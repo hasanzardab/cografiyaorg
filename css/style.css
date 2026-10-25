@@ -1,0 +1,9 @@
+/* Coğrafiya.org - ümumi üslublar (Tailwind CDN ilə birlikdə) */
+html { scroll-behavior: smooth; }
+:focus-visible { outline: 3px solid #10b981; outline-offset: 2px; border-radius: 8px; }
+.skip-link { text-decoration: none; }
+main:focus { outline: none; }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+}
