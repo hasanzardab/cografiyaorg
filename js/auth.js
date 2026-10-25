@@ -1,8 +1,8 @@
 // Coğrafiya.org - giriş və qeydiyyat (Supabase)
 // Aşağıdakı iki dəyəri Supabase panelindən götürün: Project Settings -> API.
 // Yalnız "anon public" açarını yazın. "service_role" açarını heç vaxt saytda saxlamayın.
-const SUPABASE_URL = 'https://LAYIHE-ID.supabase.co';
-const SUPABASE_ANON_KEY = 'BURA_ANON_PUBLIC_ACARINI_YAZIN';
+const SUPABASE_URL = 'https://rhdfijmephdocxksfsix.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_GLEkQjz6m-XjYBF4u6lySA_feJMRsU8';
 
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
