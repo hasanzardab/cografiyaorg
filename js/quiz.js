@@ -164,5 +164,9 @@ function resetQuiz() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    if (document.getElementById('quiz-options')) resetQuiz();
+    if (!document.getElementById('quiz-options')) return;
+    // quizzes.html?cat=fiziki kimi birbaşa keçid
+    const cat = new URLSearchParams(location.search).get('cat');
+    if (cat && quizDatabase.some(q => q.cat === cat)) filterQuizCategory(cat);
+    else resetQuiz();
 });

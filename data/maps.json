@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": "yataq-xeritesi",
+      "title": "Faydalı Qazıntı Yataqları Xəritəsi",
+      "description": "Azərbaycanın rayonlar üzrə faydalı qazıntı yataqları və Xəzərdəki neft-qaz yataqları.",
+      "tag": "İnteraktiv xəritə",
+      "url": "rayon_yataq_xeritesi.html"
+    },
+    {
+      "id": "olkeler-tapmaca",
+      "title": "Avropa Ölkələri Tapmacası",
+      "description": "Ölkələri xəritə üzərində düzgün yerinə yerləşdirin.",
+      "tag": "Oyun",
+      "url": "olkeler_tapmaca.html"
+    }
+  ]
+}

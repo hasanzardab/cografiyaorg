@@ -9,10 +9,13 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── quizzes.html      # Sınaq imtahanları
 ├── tools.html        # İnteraktiv alətlər
 ├── articles.html     # Məqalələr
-├── news.html         # Təhsil xəbərləri
+├── news.html         # Təhsil xəbərləri (menyuda yoxdur; lentdən və "Təhsil xəbərləri" yazısından açılır)
+├── xeriteler.html    # Xəritələr
 ├── contact.html      # Əlaqə
 ├── 404.html          # Tapılmadı səhifəsi
 ├── data/news.json    # Xəbər lentinin məlumat mənbəyi
+├── data/tests.json   # Əsas səhifədəki "Son əlavə edilmiş testlər"
+├── data/maps.json    # Xəritələr səhifəsindəki kartlar
 ├── css/style.css     # Ümumi üslublar
 └── js/
     ├── tailwind-config.js  # Tailwind rəng və şrift ayarları
@@ -21,6 +24,8 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
     ├── tools.js            # Kalkulyatorlar, region faktları
     ├── articles.js         # Məqalə axtarışı
     ├── ticker.js           # Əsas səhifədəki hərəkətli xəbər lenti
+    ├── home-tests.js       # Əsas səhifədə son testlər
+    ├── maps.js             # Xəritələr səhifəsi
     └── contact.js          # Əlaqə forması
 ```
 
@@ -54,3 +59,8 @@ Yeni xəbər əlavə etmək üçün həmin fayla bir blok əlavə edib saytı ye
 Hər xəbərin sahələri: `id`, `source` (lentdə görünən ad), `tag` (`dim`, `nazirlik`, `miq`, `cemiyyet` - rəng üçün), `date` (`YYYY-MM-DD`), `title`, `url`.
 Ən yeni 10 xəbər göstərilir, son 72 saatın xəbərlərində "YENİ" nişanı olur.
 Fayl birbaşa açıldıqda (`file://`) brauzer `fetch`-i bloklayır, ona görə lokal serverlə (`python3 -m http.server`) yoxlayın.
+
+## Testlər və xəritələr
+
+- **Testlər:** əsas səhifədəki "Son Əlavə Edilmiş Testlər" `data/tests.json`-dan oxunur (ən yeni yuxarıda yazılır, ən çox 4 test göstərilir). `cat` dəyəri `fiziki`, `azərbaycan` və ya `iqtisadi` olmalıdır. Sual sayı `quiz.js`-dən avtomatik hesablanır. Kart `quizzes.html?cat=...` ünvanına aparır və həmin mövzunu açır.
+- **Xəritələr:** `xeriteler.html` kartları `data/maps.json`-dan oxuyur. Hər xəritə üçün HTML faylını layihə qovluğuna qoyun və `url` sahəsini həmin fayla yönləndirin.
