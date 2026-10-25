@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coğrafiya.org - Coğrafiya Ailəsi Təhsil Portalı</title>
+    <title>Coğrafiya.org - Təhsil Portalı</title>
     <meta name="description" content="Abituriyentlər, müəllimlər və coğrafiya həvəskarları üçün sınaq imtahanları, interaktiv kalkulyatorlar, məqalələr və təhsil xəbərləri.">
     <meta name="theme-color" content="#047857">
-    <meta property="og:title" content="Coğrafiya.org - Coğrafiya Ailəsi Təhsil Portalı">
+    <meta property="og:title" content="Coğrafiya.org - Təhsil Portalı">
     <meta property="og:description" content="Abituriyentlər, müəllimlər və coğrafiya həvəskarları üçün sınaq imtahanları, interaktiv kalkulyatorlar, məqalələr və təhsil xəbərləri.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%8D%3C/text%3E%3C/svg%3E">
@@ -29,7 +29,7 @@
                     </div>
                     <div>
                         <span class="text-2xl font-black tracking-tight text-slate-900">Coğrafiya<span class="text-geo-600">.org</span></span>
-                        <span class="block text-[10px] font-bold text-slate-400 tracking-wider uppercase">Coğrafiya Ailəsi Mərkəzi</span>
+                        <span class="block text-[10px] font-bold text-slate-400 tracking-wider uppercase">Təhsil Portalı</span>
                     </div>
                 </a>
 
@@ -70,6 +70,29 @@
         </div>
     </header>
 
+    <!-- Təhsil xəbərləri lenti (data/news.json-dan avtomatik yenilənir) -->
+    <section id="news-ticker" hidden aria-label="Təhsil xəbərləri lenti" class="bg-slate-900 border-b border-slate-800 text-white">
+        <div class="max-w-7xl mx-auto flex items-stretch">
+            <div class="flex items-center gap-2 pl-4 sm:pl-6 lg:pl-8 pr-4 bg-slate-900 relative z-10 shrink-0">
+                <span class="relative flex w-2.5 h-2.5">
+                    <span class="absolute inline-flex w-full h-full rounded-full bg-rose-400 opacity-75 animate-ping"></span>
+                    <span class="relative inline-flex w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                </span>
+                <span class="text-[11px] font-black uppercase tracking-widest text-amber-400">Canlı</span>
+                <span class="hidden sm:inline text-[11px] font-bold text-slate-400">Təhsil xəbərləri</span>
+            </div>
+            <div class="ticker-viewport flex-grow py-3" role="region" aria-label="Son təhsil xəbərləri">
+                <div class="ticker-track" data-ticker-track></div>
+            </div>
+            <div class="flex items-center pl-3 pr-4 sm:pr-6 lg:pr-8 shrink-0 relative z-10 bg-slate-900">
+                <button type="button" data-ticker-toggle aria-pressed="false" aria-label="Xəbər lentini dayandır" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-600 text-slate-200 hover:bg-slate-700 hover:text-white text-xs font-bold transition">
+                    <span data-icon aria-hidden="true">❚❚</span>
+                    <span data-label>Dayandır</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
     <main id="main-content" tabindex="-1" class="flex-grow">
 <div id="page-home">
             <!-- Hero Banner -->
@@ -79,7 +102,7 @@
                         <div class="lg:col-span-8 space-y-6 text-center lg:text-left">
                             <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-geo-500/20 border border-geo-400/30 text-geo-300 text-xs font-bold">
                                 <span class="w-2 h-2 rounded-full bg-geo-400 animate-ping"></span>
-                                Coğrafiya Ailəsi Rəsmi Təhsil Portalı
+                                Rəsmi Təhsil Portalı
                             </div>
                             <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
                                 Coğrafiya Elmini <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-300">Modern və İnteraktiv</span> Öyrənin
@@ -322,5 +345,6 @@
     </footer>
 
     <script src="js/main.js" defer></script>
+    <script src="js/ticker.js" defer></script>
 </body>
 </html>

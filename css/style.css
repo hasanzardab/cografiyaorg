@@ -7,3 +7,30 @@ main:focus { outline: none; }
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Təhsil xəbərləri lenti */
+.ticker-viewport {
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
+}
+.ticker-track {
+    display: flex;
+    width: max-content;
+    margin-left: 100%; /* mətn sağ kənardan daxil olur, sağdan sola axır */
+    animation: ticker-scroll var(--ticker-duration, 40s) linear infinite;
+    will-change: transform;
+}
+.ticker-viewport:hover .ticker-track,
+.ticker-viewport:focus-within .ticker-track,
+.ticker-paused .ticker-track { animation-play-state: paused !important; }
+@keyframes ticker-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+/* Hərəkət azaldılıbsa: animasiya yox, əl ilə sürüşdürülən siyahı */
+@media (prefers-reduced-motion: reduce) {
+    .ticker-viewport { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+    .ticker-track { animation: none !important; margin-left: 0; }
+    .ticker-group[aria-hidden="true"] { display: none; }
+}

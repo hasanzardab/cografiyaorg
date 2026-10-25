@@ -1,4 +1,4 @@
-# Coğrafiya.org - Coğrafiya Ailəsi Təhsil Portalı
+# Coğrafiya.org - Təhsil Portalı
 
 Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarları üçün statik təhsil portalı: sınaq imtahanları, interaktiv kalkulyatorlar, məqalələr və təhsil xəbərləri.
 
@@ -12,6 +12,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── news.html         # Təhsil xəbərləri
 ├── contact.html      # Əlaqə
 ├── 404.html          # Tapılmadı səhifəsi
+├── data/news.json    # Xəbər lentinin məlumat mənbəyi
 ├── css/style.css     # Ümumi üslublar
 └── js/
     ├── tailwind-config.js  # Tailwind rəng və şrift ayarları
@@ -19,6 +20,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
     ├── quiz.js             # Sınaq mühərriki
     ├── tools.js            # Kalkulyatorlar, region faktları
     ├── articles.js         # Məqalə axtarışı
+    ├── ticker.js           # Əsas səhifədəki hərəkətli xəbər lenti
     └── contact.js          # Əlaqə forması
 ```
 
@@ -44,3 +46,11 @@ Sonra `http://localhost:8000` ünvanını açın.
 - Tailwind CSS, Lucide ikonları və Inter şrifti CDN-dən yüklənir, internet bağlantısı lazımdır. Daha sürətli yükləmə üçün Tailwind-i build edilmiş CSS ilə əvəz etmək tövsiyə olunur.
 - Əlaqə forması serverə göndərmir, istifadəçinin e-poçt proqramını doldurulmuş halda açır. Real göndərmə üçün Formspree, Netlify Forms və ya öz backend-iniz lazımdır.
 - Xəbərlər və məqalələr hazırda HTML-də statik yazılıb.
+
+## Xəbər lenti
+
+Əsas səhifənin yuxarısındakı hərəkətli lent `data/news.json` faylından oxunur.
+Yeni xəbər əlavə etmək üçün həmin fayla bir blok əlavə edib saytı yeniləyin: açıq səhifələr 5 dəqiqə ərzində lenti özü yeniləyir (səhifəni yenidən yükləmək lazım deyil).
+Hər xəbərin sahələri: `id`, `source` (lentdə görünən ad), `tag` (`dim`, `nazirlik`, `miq`, `cemiyyet` - rəng üçün), `date` (`YYYY-MM-DD`), `title`, `url`.
+Ən yeni 10 xəbər göstərilir, son 72 saatın xəbərlərində "YENİ" nişanı olur.
+Fayl birbaşa açıldıqda (`file://`) brauzer `fetch`-i bloklayır, ona görə lokal serverlə (`python3 -m http.server`) yoxlayın.
