@@ -12,6 +12,9 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── news.html         # Təhsil xəbərləri (menyuda yoxdur; lentdən və "Təhsil xəbərləri" yazısından açılır)
 ├── xeriteler.html    # Xəritələr
 ├── contact.html      # Əlaqə
+├── giris.html        # Giriş
+├── qeydiyyat.html    # Qeydiyyat
+├── parol-yenile.html # Parolun yenilənməsi (e-poçtdakı linkdən açılır)
 ├── 404.html          # Tapılmadı səhifəsi
 ├── data/news.json    # Xəbər lentinin məlumat mənbəyi
 ├── data/tests.json   # Əsas səhifədəki "Son əlavə edilmiş testlər"
@@ -20,6 +23,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 └── js/
     ├── tailwind-config.js  # Tailwind rəng və şrift ayarları
     ├── main.js             # Menyu, ikonlar, modal (hamı səhifələr)
+    ├── auth.js             # Supabase ilə giriş/qeydiyyat, menyudakı düymələr
     ├── quiz.js             # Sınaq mühərriki
     ├── tools.js            # Kalkulyatorlar, region faktları
     ├── articles.js         # Məqalə axtarışı
@@ -64,3 +68,15 @@ Fayl birbaşa açıldıqda (`file://`) brauzer `fetch`-i bloklayır, ona görə 
 
 - **Testlər:** əsas səhifədəki "Son Əlavə Edilmiş Testlər" `data/tests.json`-dan oxunur (ən yeni yuxarıda yazılır, ən çox 4 test göstərilir). `cat` dəyəri `fiziki`, `azərbaycan` və ya `iqtisadi` olmalıdır. Sual sayı `quiz.js`-dən avtomatik hesablanır. Kart `quizzes.html?cat=...` ünvanına aparır və həmin mövzunu açır.
 - **Xəritələr:** `xeriteler.html` kartları `data/maps.json`-dan oxuyur. Hər xəritə üçün HTML faylını layihə qovluğuna qoyun və `url` sahəsini həmin fayla yönləndirin.
+
+## Giriş və qeydiyyat (Supabase)
+
+Sayt statik olduğu üçün hesablar Supabase Auth ilə idarə olunur (pulsuz plan kifayətdir).
+
+1. supabase.com-da layihə yaradın.
+2. **Project Settings -> API** bölməsindən `Project URL` və `anon public` açarını götürüb `js/auth.js` faylındakı `SUPABASE_URL` və `SUPABASE_ANON_KEY` yerinə yazın. `service_role` açarını heç vaxt reponun içinə qoymayın.
+3. **Authentication -> URL Configuration** bölməsində *Site URL* olaraq `https://cografiya.org` yazın, *Redirect URLs*-ə `https://cografiya.org/**` əlavə edin.
+4. *Confirm email* seçimini açıq saxlayın, minimum parol uzunluğunu 8 edin.
+5. Real istifadədən əvvəl **Authentication -> SMTP** bölməsində öz e-poçt xidmətinizi (məsələn, Resend və ya Brevo) qoşun. Supabase-in daxili göndərməsi yalnız sınaq üçündür və çox məhdud limitlə işləyir.
+
+Menyudakı düymələr `#auth-menu` (masaüstü, 1280px və yuxarı) və `#auth-menu-mobile` (mobil menyu) bloklarına `js/auth.js` tərəfindən yazılır. Daha dar masaüstü ekranlarda "Giriş" və "Qeydiyyat" altlıq (footer) linklərindədir. Qeydiyyatda ad və sinif istifadəçinin hesab məlumatında (`user_metadata`) saxlanır.

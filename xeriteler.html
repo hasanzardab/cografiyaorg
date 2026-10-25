@@ -44,10 +44,8 @@
                 </nav>
 
                 <!-- Action Button -->
-                <div class="hidden lg:flex items-center gap-3">
-                    <a href="quizzes.html" class="px-4 py-2.5 text-xs font-bold text-white bg-gradient-to-r from-ocean-600 to-geo-600 hover:from-ocean-700 hover:to-geo-700 rounded-xl shadow-sm hover:shadow-md transition flex items-center gap-2">
-                        <i data-lucide="play-circle" class="w-4 h-4"></i> Testə Başla
-                    </a>
+                <div class="hidden xl:flex items-center gap-3">
+                    <div id="auth-menu" class="flex items-center gap-2"></div>
                 </div>
 
                 <!-- Mobile menu toggle button -->
@@ -67,6 +65,7 @@
             <a href="articles.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">Məqalələr</a>
             <a href="xeriteler.html" aria-current="page" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl bg-geo-600 text-white">Xəritələr</a>
             <a href="contact.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">Əlaqə</a>
+            <div id="auth-menu-mobile"></div>
         </div>
     </header>
 
@@ -113,6 +112,8 @@
                     <a href="articles.html" class="hover:text-white">Məqalələr</a>
                     <a href="xeriteler.html" class="hover:text-white">Xəritələr</a>
                     <a href="contact.html" class="hover:text-white">Əlaqə</a>
+                    <a href="giris.html" class="hover:text-white">Giriş</a>
+                    <a href="qeydiyyat.html" class="hover:text-white">Qeydiyyat</a>
                 </div>
                 <div class="text-slate-600">
                     &copy; 2026 Coğrafiya.org — Bütün hüquqlar qorunur.
@@ -123,5 +124,7 @@
 
     <script src="js/main.js" defer></script>
     <script src="js/maps.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
+    <script src="js/auth.js" defer></script>
 </body>
 </html>
