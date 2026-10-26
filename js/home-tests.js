@@ -1,5 +1,5 @@
 // Əsas səhifə: son əlavə edilmiş testlər (data/tests.json)
-// Sual sayı quiz.js-dəki quizDatabase-dən hesablanır, ona görə köhnəlmir.
+// Mövzu testlərində sual sayı quiz.js-dəki quizDatabase-dən hesablanır; imtahanlarda (cat: "imtahan") `meta` və `url` sahələri istifadə olunur.
 (function () {
     'use strict';
     const list = document.getElementById('home-tests-list');
@@ -8,7 +8,8 @@
     const STYLES = {
         'fiziki':      { badge: 'bg-geo-100 text-geo-800',     label: 'Fiziki Coğrafiya' },
         'azərbaycan':  { badge: 'bg-ocean-100 text-ocean-800', label: 'Azərbaycan Coğrafiyası' },
-        'iqtisadi':    { badge: 'bg-amber-100 text-amber-800', label: 'İqtisadi Coğrafiya' }
+        'iqtisadi':    { badge: 'bg-amber-100 text-amber-800', label: 'İqtisadi Coğrafiya' },
+        'imtahan':     { badge: 'bg-rose-100 text-rose-800',   label: 'Rəsmi imtahan' }
     };
 
     function countQuestions(cat) {
@@ -21,7 +22,7 @@
     function buildCard(t) {
         const st = STYLES[t.cat] || { badge: 'bg-slate-100 text-slate-700', label: 'Test' };
         const a = document.createElement('a');
-        a.href = 'quizzes.html?cat=' + encodeURIComponent(t.cat);
+        a.href = (typeof t.url === 'string' && /^quizzes\.html(\?[\w=&%-]*)?$/.test(t.url)) ? t.url : 'quizzes.html?cat=' + encodeURIComponent(t.cat);
         a.className = 'block bg-white border border-slate-200 rounded-2xl p-4 hover:shadow-md hover:border-ocean-500/40 transition group';
 
         const top = document.createElement('div');
@@ -30,8 +31,13 @@
         badge.className = 'px-2 py-0.5 rounded font-bold text-[10px] ' + st.badge;
         badge.textContent = st.label;
         top.appendChild(badge);
-        const n = countQuestions(t.cat);
-        if (n !== null) {
+        const n = t.meta ? null : countQuestions(t.cat);
+        if (t.meta) {
+            const c = document.createElement('span');
+            c.className = 'text-[11px] font-semibold text-slate-400';
+            c.textContent = t.meta;
+            top.appendChild(c);
+        } else if (n !== null) {
             const c = document.createElement('span');
             c.className = 'text-[11px] font-semibold text-slate-400';
             c.textContent = plural(n);

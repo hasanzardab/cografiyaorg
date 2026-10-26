@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "miq",
+      "title": "MİQ: Coğrafiya müəllimliyi üzrə sınaq",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=miq",
+      "meta": "40 sual · 60 dəq",
+      "description": "Xəritə-sxem, diaqram və hesablama tipli tapşırıqlarla real imtahan formatına yaxın sınaq."
+    },
+    {
+      "id": "bsq",
+      "title": "BSQ: 7-ci sinif I yarımil",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=bsq",
+      "meta": "15 sual · 15 dəq",
+      "description": "Böyük coğrafi kəşflər, Yerin hərəkətləri, ekzogen proseslər, relyef və miqyas."
+    },
+    {
+      "id": "ksq",
+      "title": "KSQ: Coğrafi mövqe və sərhədlər",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq",
+      "meta": "8 sual",
+      "description": "Azərbaycanın mövqeyi, qonşuları, əsas şəhərləri və inzibati bölgüsü."
+    },
+    {
       "id": "azerbaycan",
       "title": "Azərbaycan Coğrafiyası Sınağı",
       "cat": "azərbaycan",

@@ -6,8 +6,8 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 
 ```
 ├── index.html        # Əsas səhifə
-├── quizzes.html      # Sınaq imtahanları
-├── tools.html        # İnteraktiv alətlər
+├── quizzes.html      # Sınaq imtahanları (KSQ/BSQ/MİQ + mövzu üzrə sürətli test)
+├── tools.html        # İnteraktiv alətlər (kalkulyatorlar + oyunlar)
 ├── articles.html     # Məqalələr
 ├── news.html         # Təhsil xəbərləri (menyuda yoxdur; lentdən və "Təhsil xəbərləri" yazısından açılır)
 ├── xeriteler.html    # Xəritələr
@@ -18,13 +18,18 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── 404.html          # Tapılmadı səhifəsi
 ├── data/news.json    # Xəbər lentinin məlumat mənbəyi
 ├── data/tests.json   # Əsas səhifədəki "Son əlavə edilmiş testlər"
-├── data/maps.json    # Xəritələr səhifəsindəki kartlar
+├── data/maps.json    # Xəritələr səhifəsindəki kartlar (xəritələr və simulyasiyalar)
+├── data/games.json   # İnteraktiv Alətlər səhifəsindəki oyun kartları
+├── sitemap.xml, robots.txt
 ├── css/style.css     # Ümumi üslublar
 └── js/
     ├── tailwind-config.js  # Tailwind rəng və şrift ayarları
     ├── main.js             # Menyu, ikonlar, modal (hamı səhifələr)
     ├── auth.js             # Supabase ilə giriş/qeydiyyat, menyudakı düymələr
-    ├── quiz.js             # Sınaq mühərriki
+    ├── quiz.js             # Mövzu üzrə sürətli test mühərriki
+    ├── exams.js            # KSQ/BSQ/MİQ imtahan mühərriki (taymer, nömrə lövhəsi, təhlil)
+    ├── exams-data.js       # İmtahan sualları (window.EXAMS)
+    ├── games.js            # Oyun kartları (data/games.json)
     ├── tools.js            # Kalkulyatorlar, region faktları
     ├── articles.js         # Məqalə axtarışı
     ├── ticker.js           # Əsas səhifədəki hərəkətli xəbər lenti
@@ -69,6 +74,17 @@ Fayl birbaşa açıldıqda (`file://`) brauzer `fetch`-i bloklayır, ona görə 
 - **Testlər:** əsas səhifədəki "Son Əlavə Edilmiş Testlər" `data/tests.json`-dan oxunur (ən yeni yuxarıda yazılır, ən çox 4 test göstərilir). `cat` dəyəri `fiziki`, `azərbaycan` və ya `iqtisadi` olmalıdır. Sual sayı `quiz.js`-dən avtomatik hesablanır. Kart `quizzes.html?cat=...` ünvanına aparır və həmin mövzunu açır.
 - **Xəritələr:** `xeriteler.html` kartları `data/maps.json`-dan oxuyur. Hər xəritə üçün HTML faylını layihə qovluğuna qoyun və `url` sahəsini həmin fayla yönləndirin.
 
+## Sınaq imtahanları (KSQ, BSQ, MİQ)
+
+- Suallar `js/exams-data.js` faylındadır. Yeni imtahan üçün `window.EXAMS`-ə açar əlavə edin: `id`, `code`, `kind`, `title`, `level` (`Asan`/`Orta`/`Peşəkar`), `desc`, `pass` (keçid balı), `time` (saniyə, `0` = limitsiz), `shuffle` və `questions` (`q`, `opts`, `ans` indeksi, istəyə görə `img`, `exp`).
+- Şəkilli suallar üçün faylları `img/miq/sual1.png` və s. adlarla qoyun. Fayl yoxdursa imtahan pozulmur, sualın yanında xəbərdarlıq görünür. MİQ-də 15 sual şəkillidir.
+- Birbaşa keçid: `quizzes.html?exam=miq` (`ksq`, `bsq`, `miq`). Əsas səhifədəki kartlar `data/tests.json`-dan gəlir, `cat: "imtahan"` olanlarda `url` və `meta` sahələri istifadə olunur.
+- Nəticələr yalnız istifadəçinin brauzerində (`localStorage`) saxlanır. Liderlik lövhəsi və ya ad/e-poçt toplama üçün Supabase cədvəli lazımdır, hələ qurulmayıb.
+
+## Oyunlar
+
+Oyunlar `tools.html#oyunlar` bölməsindədir; kartlar `data/games.json`-dan oxunur. Yeni oyun üçün HTML faylını kök qovluğa qoyun və `games.json`-a kart yazın (`group`: `xerite`, `quiz` və ya `tesadufi`). Köhnə `oyunlar.html` yalnız yönləndirmədir.
+
 ## Giriş və qeydiyyat (Supabase)
 
 Sayt statik olduğu üçün hesablar Supabase Auth ilə idarə olunur (pulsuz plan kifayətdir).
@@ -83,9 +99,9 @@ Menyudakı düymələr `#auth-menu` (masaüstü, 1280px və yuxarı) və `#auth-
 
 ## Oyunlar, xəritələr və simulyasiyalar
 
-GeoAtlas-dan köçürülən səhifələr saytın başlıq/altlıq qabığında və yaşıl-mavi temasında açılır, menyular dəyişməyib. Kartlar `data/maps.json`-dan oxunur (`xeriteler.html`).
+GeoAtlas-dan köçürülən səhifələr saytın başlıq/altlıq qabığında və yaşıl-mavi temasında açılır, menyular dəyişməyib. Xəritə və simulyasiya kartları `data/maps.json`-dan oxunur (`xeriteler.html`).
 
-- `oyunlar.html` - oyunlar mərkəzi; `oyun-*.html` - quiz, çarx, milyonçu və tapmacalar
+- `oyun-*.html` - quiz, çarx, milyonçu və tapmacalar (siyahı: `tools.html#oyunlar`, `data/games.json`)
 - `xerite-*.html` - ölkə və Azərbaycan xəritələri (`js/*-regions.js` məlumat skriptləri)
 - `simulyasiya-*.html` - tam ekran simulyasiyalar; orijinal faylları `sim/` qovluğundadır
 - `css/geoatlas-port.css` - köçürülən səhifələrin ortaq üslubu (hamısı `.ga` daxilində məhdudlaşdırılıb, saytın qalan hissəsinə təsir etmir)

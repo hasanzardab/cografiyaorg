@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sınaq İmtahanları | Coğrafiya.org</title>
-    <meta name="description" content="DİM və MİQ səviyyəsində coğrafiya sınaq testləri: fiziki, Azərbaycan və iqtisadi coğrafiya.">
+    <meta name="description" content="KSQ, BSQ və MİQ formatında coğrafiya sınaq imtahanları, həmçinin fiziki, Azərbaycan və iqtisadi coğrafiya üzrə mövzu testləri.">
     <meta name="theme-color" content="#047857">
     <meta property="og:title" content="Sınaq İmtahanları | Coğrafiya.org">
-    <meta property="og:description" content="DİM və MİQ səviyyəsində coğrafiya sınaq testləri: fiziki, Azərbaycan və iqtisadi coğrafiya.">
+    <meta property="og:description" content="KSQ, BSQ və MİQ formatında coğrafiya sınaq imtahanları, həmçinin fiziki, Azərbaycan və iqtisadi coğrafiya üzrə mövzu testləri.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%8D%3C/text%3E%3C/svg%3E">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -73,10 +73,27 @@
 <div id="page-quizzes" class="py-12 bg-slate-900 text-white min-h-[80vh]">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-8">
-                    <span class="text-xs font-black uppercase tracking-widest text-geo-400">DİM & MİQ Səviyyəsində</span>
+                    <span class="text-xs font-black uppercase tracking-widest text-geo-400">KSQ · BSQ · MİQ · DİM</span>
                     <h1 class="text-3xl font-black text-white mt-1">Sınaq İmtahanları Portalı</h1>
-                    <p class="text-slate-400 text-sm mt-1">Biliyinizə uyğun kateqoriyanı seçin və interaktiv testləri həll edin.</p>
+                    <p class="text-slate-400 text-sm mt-1">Rəsmi formatlı imtahanları vaxtla həll edin və ya mövzu üzrə sürətli test seçin.</p>
                 </div>
+
+                <div class="flex flex-wrap gap-2 justify-center mb-8" role="tablist" aria-label="Test növləri">
+                    <button id="tab-exams" type="button" role="tab" aria-selected="true" aria-controls="panel-exams" class="px-5 py-2.5 text-xs font-bold rounded-xl bg-geo-600 text-white shadow-md">🎓 Rəsmi formatlı imtahanlar</button>
+                    <button id="tab-quick" type="button" role="tab" aria-selected="false" aria-controls="panel-quick" class="px-5 py-2.5 text-xs font-bold rounded-xl bg-slate-800 text-slate-300 hover:bg-slate-700 transition">⚡ Mövzu üzrə sürətli test</button>
+                </div>
+
+                <!-- Rəsmi formatlı imtahanlar (js/exams.js, js/exams-data.js) -->
+                <div id="panel-exams" role="tabpanel" aria-labelledby="tab-exams" class="max-w-4xl mx-auto">
+                    <div id="exam-hub" class="grid grid-cols-1 md:grid-cols-3 gap-5" aria-live="polite">
+                        <noscript><p class="text-sm text-slate-400 md:col-span-3 text-center">İmtahanlar üçün JavaScript lazımdır.</p></noscript>
+                    </div>
+                    <div id="exam-runner" class="hidden" aria-live="polite"></div>
+                    <p class="text-[11px] text-slate-500 text-center mt-6">Nəticələr yalnız bu cihazın brauzerində saxlanır. İstənilən imtahanı istənilən qədər təkrar həll edə bilərsiniz.</p>
+                </div>
+
+                <!-- Mövzu üzrə sürətli test (js/quiz.js) -->
+                <div id="panel-quick" role="tabpanel" aria-labelledby="tab-quick" class="hidden">
 
                 <!-- Category Filter Pills -->
                 <div class="flex flex-wrap gap-2 justify-center mb-8" id="quiz-cat-filters">
@@ -131,6 +148,7 @@
                         <button onclick="resetQuiz()" class="px-6 py-3 bg-ocean-600 hover:bg-ocean-500 text-white font-bold text-xs rounded-xl transition shadow-lg">Yenidən Başla</button>
                     </div>
                 </div>
+                </div>
             </div>
         </div>
     </main>
@@ -174,6 +192,8 @@
     </footer>
 
     <script src="js/main.js" defer></script>
+    <script src="js/exams-data.js" defer></script>
+    <script src="js/exams.js" defer></script>
     <script src="js/quiz.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
     <script src="js/auth.js" defer></script>

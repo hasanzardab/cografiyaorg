@@ -1,0 +1,738 @@
+// Sınaq imtahanlarının sualları (KSQ, BSQ, MİQ). Yeni imtahan əlavə etmək üçün bu obyektə yeni açar yazın.
+// Sahələr: pass (keçid balı), time (saniyə, 0 = vaxt limiti yoxdur), questions[{q, opts, ans, img?, exp?}]
+// img: şəkil yolu (məs. "img/miq/sual1.png"); fayl yoxdursa şəkil gizlədilir.
+window.EXAMS = {
+ "ksq": {
+  "id": "ksq",
+  "code": "KSQ",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "Coğrafi mövqe və sərhədlər",
+  "level": "Asan",
+  "icon": "📘",
+  "desc": "Azərbaycanın coğrafi mövqeyi, qonşu ölkələri, əsas şəhərləri və inzibati bölgüsü üzrə əsas anlayışlar.",
+  "pass": 6,
+  "time": 0,
+  "shuffle": true,
+  "passMsg": "Azərbaycanın coğrafi mövqeyi və sərhədləri üzrə əsas anlayışları yaxşı mənimsəmisən. Növbəti addım olaraq BSQ testinə keç.",
+  "failMsg": "Bəzi əsas anlayışlar üzərində yenidən işləmək faydalı olar. Xəritələr bölməsinə qayıdıb sərhədləri və şəhərləri bir daha nəzərdən keçir.",
+  "questions": [
+   {
+    "q": "Azərbaycanın paytaxtı hansı şəhərdir?",
+    "opts": [
+     "Gəncə",
+     "Bakı",
+     "Sumqayıt",
+     "Naxçıvan şəhəri"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Azərbaycan hansı dənizin sahilində yerləşir?",
+    "opts": [
+     "Qara dəniz",
+     "Aralıq dənizi",
+     "Xəzər dənizi",
+     "Egey dənizi"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Aşağıdakılardan hansı Azərbaycanla quru sərhədi olan ölkə DEYİL?",
+    "opts": [
+     "Gürcüstan",
+     "İran",
+     "Almaniya",
+     "Rusiya"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Azərbaycanın tərkibindəki muxtar respublikanın adı nədir?",
+    "opts": [
+     "Qarabağ MR",
+     "Naxçıvan MR",
+     "Lənkəran MR",
+     "Şəki MR"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "cografiya.org-un xəritəsində Azərbaycanın neçə inzibati ərazisi (rayon və şəhər) qeyd olunub?",
+    "opts": [
+     "51",
+     "66",
+     "77",
+     "82"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Azərbaycanın əhaliyə görə ikinci böyük şəhəri hansıdır?",
+    "opts": [
+     "Sumqayıt",
+     "Gəncə",
+     "Mingəçevir",
+     "Naxçıvan şəhəri"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Şəki şəhəri hansı iqtisadi rayona daxildir?",
+    "opts": [
+     "Quba-Xaçmaz",
+     "Şəki-Zaqatala",
+     "Gəncə-Qazax",
+     "Aran"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Naxçıvan Muxtar Respublikasının paytaxtı hansı şəhərdir?",
+    "opts": [
+     "Şərur",
+     "Ordubad",
+     "Naxçıvan şəhəri",
+     "Culfa"
+    ],
+    "ans": 2
+   }
+  ]
+ },
+ "bsq": {
+  "id": "bsq",
+  "code": "BSQ",
+  "kind": "Böyük Summativ Qiymətləndirmə",
+  "title": "7-ci sinif I yarımil",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Böyük coğrafi kəşflər, Yerin kainatda mövqeyi, ekzogen proseslər, relyef formaları və xəritə miqyası.",
+  "pass": 11,
+  "time": 900,
+  "shuffle": true,
+  "passMsg": "Relyef, planetar quruluş və xəritə mövzularında biliyin möhkəmdir. MİQ testi ilə özünü daha peşəkar səviyyədə sına.",
+  "failMsg": "Yaxşı nəticə üçün Yerin hərəkətləri, ekzogen proseslər və miqyas mövzularını təkrar et, sonra yenidən cəhd et.",
+  "questions": [
+   {
+    "q": "Vasko Da Qamanın səyahətinin əhəmiyyəti nədir?",
+    "opts": [
+     "Hindistana dəniz yolu açıldı",
+     "Yeni dünya kəşf olundu",
+     "Yerin kürə formasında olması sübut olundu",
+     "Vahid dünya okeanının varlığı məlum oldu"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Bir nöqtənin digər nöqtəyə nisbətən şaquli xətt üzrə hündürlük fərqi necə adlanır?",
+    "opts": [
+     "mütləq hündürlük",
+     "nisbi hündürlük",
+     "azimutal hündürlük",
+     "dəqiq hündürlük"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Yer kürəsinin öz xəyali oxu ətrafında tam dövretmə müddəti nə qədərdir?",
+    "opts": [
+     "20 saat",
+     "12 saat",
+     "24 saat",
+     "72 saat"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Dağları seçin:",
+    "opts": [
+     "Himalay, Alp, Qafqaz",
+     "Kotopaxi, Lənkəran, Kolxida",
+     "Amazon, Qafqaz, Kotopaxi",
+     "Alp, Kolxida, Lənkəran"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Günəş sisteminin daxili planetlər qrupunu müəyyən edin:",
+    "opts": [
+     "Merkuri, Venera, Yer",
+     "Saturn, Uran, Neptun",
+     "Merkuri, Saturn, Uran",
+     "Venera, Yupiter, Neptun"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Üzvi aşınma nəyə deyilir?",
+    "opts": [
+     "Süxurların suda həll olaraq tərkibini dəyişməsinə",
+     "Küləyin təsirindən süxurların parçalanmasına",
+     "Canlı orqanizmlərin təsirilə süxurların parçalanmasına",
+     "Temperatur dəyişməsindən süxurların parçalanmasına"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Ekzogen proseslərə hansılar aiddir?",
+    "opts": [
+     "Aşınma, eroziya",
+     "Eroziya, zəlzələ",
+     "Vulkanizm, denudasiya",
+     "Aşınma, tavaların hərəkəti"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Materik dayazlığı (şelf) nəyə deyilir?",
+    "opts": [
+     "Materikin sualtı davamında 200 metrə qədər dərinlikdəki əraziyə",
+     "Yer səthinin çökmüş hissələrinə",
+     "Okeanda 3000 metrə qədər dərinlikdə olan ərazilərə",
+     "Çökmə süxurların nazik olduğu ərazilərə"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Yer hansı planetlərin orbitləri arasında hərəkət edir?",
+    "opts": [
+     "Merkuri və Venera",
+     "Venera və Mars",
+     "Yupiter və Saturn",
+     "Mars və Saturn"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Yeni dünya dedikdə hansı qitə nəzərdə tutulur?",
+    "opts": [
+     "Avropa",
+     "Amerika",
+     "Asiya",
+     "Afrika"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "1:400000 ədədi miqyasını izahlı miqyasa çevirin:",
+    "opts": [
+     "1 sm-də 400 m",
+     "1 sm-də 40 km",
+     "1 sm-də 4 km",
+     "1 sm-də 400 km"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Azərbaycandan qərbdə yerləşən ölkələr hansılardır?",
+    "opts": [
+     "Portuqaliya, Qazaxıstan, Çin",
+     "Türkiyə, İtaliya, Türkmənistan",
+     "İran, İspaniya, Yunanıstan",
+     "Türkiyə, İtaliya, İspaniya"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Yerin öz oxu ətrafında hərəkəti zamanı yaranan hadisələrdən DEYİL:",
+    "opts": [
+     "Gecə-gündüz növbələşir",
+     "Fəsillər yaranır",
+     "Brizlər əmələ gəlir",
+     "Coğrafi uzunluqlar arasında yerli vaxt fərqi yaranır"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Akkumulyativ düzənlikləri seçin:",
+    "opts": [
+     "Qərbi Sibir, Turan, Amazon",
+     "Böyük Səhra, Qərbi Avstraliya, Braziliya",
+     "Qərbi Avstraliya, Amazon, Braziliya",
+     "Böyük Səhra, Qərbi Sibir, Turan"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Fəsillərin əmələ gəlməsinin ikinci səbəbini göstərin:",
+    "opts": [
+     "Ayın cazibə qüvvəsi",
+     "Yer oxunun orbit müstəvisinə meyilli olması",
+     "Yerin Günəşdən məsafəsinin dəyişməsi",
+     "Günəş şüalarının düşmə bucağının sabit qalması"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "miq": {
+  "id": "miq",
+  "code": "MİQ",
+  "kind": "Müəllimlərin İşə Qəbulu",
+  "title": "Coğrafiya müəllimliyi üzrə sınaq",
+  "level": "Peşəkar",
+  "icon": "🎓",
+  "desc": "Xəritə-sxem, diaqram və hesablama tipli tapşırıqlarla real imtahan formatına yaxın peşəkar sınaq.",
+  "pass": 28,
+  "time": 3600,
+  "shuffle": true,
+  "passMsg": "Keçid həddini üstələmisən. Coğrafiya müəllimliyi sınağına yaxşı hazırsan.",
+  "failMsg": "Keçid həddinə çatmadın. Xəritə, diaqram və hesablama tipli tapşırıqları bir daha nəzərdən keçirib yenidən sına.",
+  "questions": [
+   {
+    "q": "Xəritə-sxemə əsasən 1 və 3 rəqəmləri ilə göstərilmiş iqtisadi rayonları 2 və 4 rəqəmləri ilə göstərilən iqtisadi rayonlardan fərqləndirən əlaməti müəyyən edin:",
+    "opts": [
+     "İnzibati rayon mərkəzi olmayan şəhərə malikdirlər",
+     "Yay və qış otlaqlarına malikdirlər",
+     "İki fiziki-coğrafi vilayətdə yerləşirlər",
+     "Çayları daxili axarsız (qapalı) hövzəyə aiddir",
+     "Qışı quraq keçən mülayim-isti iqlim yarımtipinə rast gəlir"
+    ],
+    "ans": 2,
+    "img": "img/miq/sual1.png"
+   },
+   {
+    "q": "Xəritə-sxemə əsasən türkdilli dövlət qurumlarını müəyyən edin:",
+    "opts": [
+     "2, 3",
+     "3, 5",
+     "2, 4",
+     "1, 5",
+     "2, 6"
+    ],
+    "ans": 0,
+    "img": "img/miq/sual2.png"
+   },
+   {
+    "q": "A məntəqəsində Günəş 06:20-də çıxırsa, gündüzlə gecənin uzunluqları arasındakı fərqi hesablayın:",
+    "opts": [
+     "40 dəqiqə",
+     "20 dəqiqə",
+     "100 dəqiqə",
+     "160 dəqiqə",
+     "80 dəqiqə"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "Doğru olmayan fikirləri müəyyən edin:\n1. Rütubətlənmə əmsalının vahiddən kiçik olduğu ərazidə səhra və yarımsəhralar yaranır\n2. Podzol torpaqlar qütb işıqlanma qurşağında daha geniş yayılmışdır\n3. Qırmızı-qonur torpaqların yayıldığı ərazilərdə orta illik temperatur qəhvəyi torpaqların yayıldığı ərazilərdəkindən yüksəkdir\n4. Afrikada ekvatorial iqlim qurşağı qərbdən şərqə doğru tam zolaq əmələ gətirir\n5. Böyük Suayrıcı dağlarının qərb ətəkləri boyu səhra təbii zonası rast gəlir\n6. Cənubi Amerika subtropik iqlim qurşağı daxilində yalnız iki iqlim vilayəti (tipi) yayılmışdır",
+    "opts": [
+     "2, 3, 5",
+     "2, 5, 6",
+     "1, 3, 5",
+     "2, 4, 6",
+     "1, 3, 6"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Verilmiş iqlim diaqramına aid olduğu iqlim qurşağı üçün doğru fikirləri müəyyən edin:\n1. Florida yarımadası bütövlükdə bu iqlim qurşağında yerləşir\n2. Avrasiyada yayılmış bütün tiplərində qış daha rütubətli keçir\n3. Cənubi Azərbaycana rast gəlir\n4. Kanar adalarında rast gəlməsə də, bu adaların aid olduğu ölkədə yayılmışdır\n5. Yayıldığı bütün materiklərin yalnız cənub hissəsində rast gəlir",
+    "opts": [
+     "3, 4",
+     "1, 3",
+     "2, 4",
+     "1, 5",
+     "2, 5"
+    ],
+    "ans": 0,
+    "img": "img/miq/sual5.png"
+   },
+   {
+    "q": "Eyler-Venn diaqramına və xəritə-sxemə əsasən uyğunluğu müəyyən edin:\na. Federativ inzibati-ərazi quruluşuna malikdir\nb. Əhalinin əksəriyyəti Ural dil ailəsinə məxsusdur\nc. Neytral ölkə olub, NATO təşkilatına üzv deyil\nd. Ərazisindən Dunay çayı keçir\ne. Slovakiya və Sloveniya ilə quru sərhədinə malikdir",
+    "opts": [
+     "I – 4, II – 3",
+     "I – 4, II – 5",
+     "I – 1, II – 2",
+     "I – 1, II – 3",
+     "I – 2, II – 5"
+    ],
+    "ans": 0,
+    "img": "img/miq/sual6.png"
+   },
+   {
+    "q": "Ərazisi üç yarımkürədə yerləşən hansı ölkələrin xəritələrinin silindirik proyeksiyada tərtib edilməsi daha məqsədəuyğundur?\n1. Qabon\n2. Keniya\n3. Nigeriya\n4. Kolumbiya\n6. P.Y.Qvineya",
+    "opts": [
+     "1, 4",
+     "1, 2, 6",
+     "2, 3, 6",
+     "2, 3, 4",
+     "2, 5, 6"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Kiçik Qafqaz tektonik zonasında yerləşən mineral bulaqları müəyyən edin:\n1. Donuzütən\n2. Şirlan\n3. Şıx\n4. Xaşı\n5. Aşağı Ağköprü\n6. Cimi",
+    "opts": [
+     "1, 3, 4",
+     "2, 3, 5",
+     "2, 4, 6",
+     "1, 5, 6",
+     "1, 2, 3"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Cənubi və Şimali Amerika üçün ümumi əlamətləri müəyyən edin:\n1. NAFTA təşkilatına üzv ölkələr yerləşir\n2. Səhralar digər materiklərə nisbətən daha az sahə tutur\n3. Çaylarının tökülüşü dörd okeana aiddir\n4. Daxili (axarsız) hövzə Afrikaya nisbətən daha kiçik sahə tutur\n5. Suburbanizasiya prosesi səciyyəvidir\n6. Təbii qaz hasil edən ölkələr mövcuddur",
+    "opts": [
+     "1, 3, 5",
+     "1, 4, 6",
+     "2, 4, 6",
+     "1, 2, 4",
+     "2, 3, 5"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Doğru olmayan fikirləri müəyyən edin:\n1. Monqollar və Ahıska türkləri eyni dil ailəsinə məxsubdur\n2. İvanpa Solar stansiyası yerləşdiyi ölkə Şimal qütb dairəsi ilə kəsişir\n3. Salvador respublikasının sahillərini iki okean suları yuyur\n4. Yer səthinin hər kvadrat santimetr sahəsinə ildə 800 mm yağıntı düşür\n5. Fransanın ərazisi üç yarımkürədə yerləşir və bu ölkənin ərazisində mülayim-kontinental iqlim tipi yayılmışdır\n6. Araz çayının qidalanmasında ən az payı yağış suları, Kür çayında isə yeraltı sular təşkil edir",
+    "opts": [
+     "3, 4, 6",
+     "2, 3, 5",
+     "1, 3, 5",
+     "2, 4, 6",
+     "3, 4, 5"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Eyni materikdə yerləşən, lakin eroziya bazisi müxtəlif okeanlar olan çayları müəyyən edin:",
+    "opts": [
+     "Saluin və Fərat",
+     "Don və Taxo",
+     "Tuqela və İravadi",
+     "Şm.Dvina və Luara",
+     "Maqdalena və San-Fransisko"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Əgər Yer kürəsi sxemdəki vəziyyəti alsaydı, aşağıdakı fikirlərdən hansını demək olmazdı?",
+    "opts": [
+     "Günəşin zenitdə olduğu ərazinin sahəsi azalardı",
+     "Qütb işıqlanma qurşağının sahəsi artardı",
+     "Mülayim işıqlanma qurşağının sahəsi azalardı",
+     "Qış gündönümündə Bakı şəhərinə günəş şüalarının düşmə bucağı daha kiçik olardı",
+     "Yay gündönümündə Bakıda günorta vaxtı şaquli dirəyin kölgəsi daha qısa olardı"
+    ],
+    "ans": 0,
+    "img": "img/miq/sual12.png"
+   },
+   {
+    "q": "Doğru fikirləri müəyyən edin:\n1. Filippin arxipelaqı subekvatorial və ekvatorial iqlim qurşağında yerləşir\n2. Siciliya adasında yağıntılar əsasən iyun, iyul, avqust aylarında düşür\n3. Şimal yarımkürəsində səth örtüyünün istilik tutumu Cənub yarımkürəsinə nisbətən daha çoxdur\n4. Orta Sibirdə sutkalıq temperatur amplitudu illik temperatur amplitudundan çoxdur\n5. Braziliya ərazisində ekvatorial, subekvatorial və tropik iqlim qurşaqları yayılmışdır\n6. Karpat dağları əhalinin təbii artımının II tipinə aid olan ölkələrin və İƏO-ların ərazisində yerləşir",
+    "opts": [
+     "1, 5, 6",
+     "4, 5, 6",
+     "2, 3, 4",
+     "1, 3, 5",
+     "1, 2, 3"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Xəritə-sxemdə Qarabağ iqtisadi rayonuna aid olan və olmayan inzibati rayonlar göstərilmişdir. Bu iqtisadi rayona aid olmayan inzibati rayonların ümumi xüsusiyyətlərini müəyyən edin:\n1. Kürün sağ sahilində yerləşirlər, pambıqçılıq inkişaf etmişdir\n2. Arazın sol sahilində yerləşirlər, payızlıq buğda əkin sahələri var\n3. Eyni iqtisadi rayona aiddirlər\n4. Həm suvarma, həm də dəmyə əkinçiliyi inkişaf etmişdir\n5. 2020-ci il Vətən müharibəsi zamanı işğaldan azad edilibdir",
+    "opts": [
+     "2, 3, 5",
+     "1, 5, 6",
+     "1, 2, 3",
+     "1, 4, 6",
+     "2, 3, 4"
+    ],
+    "ans": 0,
+    "img": "img/miq/sual14.png"
+   },
+   {
+    "q": "Xocavənd inzibati rayonuna aid olan əlamətləri müəyyən edin:\n1. Gəlinqaya zirvəsi yerləşir\n2. Ərazisindən Zəfər yolu keçir\n3. Hadrut qəsəbəsi bu inzibati rayonundadır\n4. Ərazisindən Həkəri çayı keçir\n5. Köndələnçayın mənbəyi yerləşir\n6. Laçın, Qubadlı və Şuşa inzibati rayonları ilə həmsərhəddir",
+    "opts": [
+     "2, 3, 5",
+     "1, 5, 6",
+     "1, 2, 3",
+     "1, 4, 6",
+     "2, 3, 4"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Doğru fikirləri müəyyən edin:\n1. Quru səthindən buxarlanan suyun miqdarı yağıntıların miqdarından çox olmaz\n2. Vettern gölünün yerləşdiyi ölkə Rusiya ilə həmsərhəddir\n3. Buxarlanma qabiliyyətinin kəmiyyəti Afrika materikinin şimalında cənubuna nisbətən çoxdur\n4. Buxarlanmanın ən böyük qiyməti tropik səhralarda, ən kiçik qiyməti isə okeanların tropik enliklərində müşahidə olunur\n5. Bakı iqtisadi rayonunda ölkə əhalisinin 53 %-i cəmləşmişdir\n6. Ağcabədi və Neftçalada orta illik temperatur Culfa və Xaçmazdan daha yüksəkdir",
+    "opts": [
+     "1, 3, 6",
+     "1, 3, 5",
+     "2, 4, 6",
+     "2, 4, 5",
+     "1, 2, 3"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Eyler-Venn diaqramına əsasən göllərlə bağlı uyğunluğu müəyyən edin:\n1. Aid olduğu materikin sahəsinə görə ən böyük göldür\n2. Atlantik okeanı hövzəsinə aiddir\n3. Sahillərində üç və daha çox ölkə yerləşir\n4. İki yarımkürədə yerləşir",
+    "opts": [
+     "I – 4, II – 3, III – 1, IV – 2",
+     "I – 4, II – 3, III – 2, IV – 1",
+     "I – 1, II – 3, III – 4, IV – 2",
+     "I – 3, II – 4, III – 2, IV – 1",
+     "I – 1, II – 2, III – 3, IV – 4"
+    ],
+    "ans": 1,
+    "img": "img/miq/sual17.png"
+   },
+   {
+    "q": "Doğru olmayan fikri müəyyən edin:",
+    "opts": [
+     "1 rəqəmi ilə göstərilən ölkədə Orisaba və Popokatepetl vulkanları yerləşir",
+     "2 rəqəmi ilə göstərilən ölkə ALADİ təşkilatının üzvüdür və bu ölkənin ərazisində Ukayali və Maranyon çayları yerləşir",
+     "3 rəqəmi ilə göstərilən ölkə Fransanın asılı ərazisidir",
+     "4 rəqəmi ilə göstərilən ölkədə formalaşan təbii zonalardan hər hansı biri Korsika adasında rast gəlir",
+     "Yerin xəyali oxunun orbit müstəvisinə meylliyi 55° meyilli olsaydı 5 rəqəmi ilə göstərilən ölkədə Günəş zenitdə olardı"
+    ],
+    "ans": 2,
+    "img": "img/miq/sual18.png"
+   },
+   {
+    "q": "Ölkə əhalisinin sayı 2014-cü ildə 23 550 min nəfər, 2021-ci ildə isə 24 850 min nəfər olmuşdur. Bu artımın 310 900 nəfəri mexaniki artım hesabına yaranıbsa, hər 1000 nəfərə illik təbii artımı hesablayın (Nəzərə alın ki, keçən dövr ərzində təbii artım sabit qalmışdır).",
+    "opts": [
+     "12 nəfər",
+     "8 nəfər",
+     "5 nəfər",
+     "6 nəfər",
+     "3 nəfər"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Xəritə-sxemdə rəqəmlərlə verilmiş ölkələrə uyğun gələn əlamətləri müəyyən edin:\na. G-20 ölkələri qrupuna daxildir\nb. Sokotra adası bu ölkəyə məxsusdur\nc. İnzibati-ərazi quruluşuna görə digər üç ölkədən fərqlənir\nd. Ərazisində dünyanın ən dərin çökəkliyi yerləşir\ne. İƏO-lar qrupuna daxildir",
+    "opts": [
+     "1-d, 2-a, 3-c, 4-b",
+     "1-c, 2-a, 3-b, 4-d",
+     "1-b, 2-d, 3-a, 4-c",
+     "1-e, 2-c, 3-a, 4-b",
+     "1-b, 2-a, 3-c, 4-d"
+    ],
+    "ans": 0,
+    "img": "img/miq/sual20.png"
+   },
+   {
+    "q": "Torpaqlara aid doğru fikirləri müəyyən edin:\n1. Torpaqlarda humusun miqdarı səthdən aşağıya doğru artır\n2. Çürüntüsü çox, hissəciklərin ölçüsü iri və məsaməli olan torpaqlar strukturlu torpaqlar adlanır\n3. Torpaqlar zonal təbii komponentlərə daxildir\n4. Dünyanın torpaq fondunun yarıdan çoxunu boz torpaqlar formalaşdırır\n5. Rütubətli və isti iqlim şəraitində, dəmir birləşmələrinin üstün olduğu ərazilərdə torpaqlar qırmızı rəngdədir\n6. Arid zonalarda torpaqların suvarılması prosesi rekultivasiya adlanır",
+    "opts": [
+     "1, 4, 6",
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 6",
+     "2, 3, 5"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "Kür dağarası çökəkliyi vilayətinə aid olan xüsusiyyətləri müəyyən edin:\n1. Qışı quraq keçən mülayim-isti iqlim yarımtipi yayılmışdır\n2. Şabalıdı və qəhvəyi torpaqlar üstünlük təşkil edir\n3. Gölləri əsasən çay dərə mənşəlidir\n4. Ərazisində yarımsəhra və quru çöl, həmçinin intrazonal landşafta rast gəlinir\n5. Mümbit torpaqlarda sitrus bitkiləri becərilir\n6. İki xarici ölkə ilə həmsərhəddir",
+    "opts": [
+     "1, 3, 4",
+     "2, 4, 6",
+     "1, 3, 5",
+     "1, 2, 6",
+     "3, 4, 6"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Xəritə-sxemə əsasən uyğunluğu müəyyən edin:\na. Viktoriya, Tanqanika və Nyasa göllərinin hər üçünün sahilində yerləşir\nb. Koysan dil ailəsinə malik olan xalqlar üstünlük təşkil edir\nc. Konstitusiyalı monarxiyadır\nd. Unitar respublikadır\ne. Niger-Kordofan dil ailəsinə mənsub olan xalqlar üstünlük təşkil edir\nf. Zəngin fosfat yataqlarına malikdir",
+    "opts": [
+     "1-cf, 2-ae, 3-bd",
+     "1-ac, 2-ef, 3-bd",
+     "1-bd, 2-ae, 3-cf",
+     "1-cf, 2-ab, 3-de",
+     "1-ab, 2-de, 3-cf"
+    ],
+    "ans": 0,
+    "img": "img/miq/sual23.png"
+   },
+   {
+    "q": "ETİ üçün doğru fikirləri müəyyən edin:\n1. Yeni materialların istehsalı ETİ dövründə istehsalın inkişafının istiqamətlərindən biridir\n2. Maşınqayırmada yeni sahələrin yaranması və köhnə sahələrin sıradan çıxması ETİ-nin təsərrüfatın sahəvi strukturuna təsirinin təzahürüdür\n3. Postsənaye ölkələrdə əhalinin çox hissəsi II və III sektorda çalışır\n4. ETİ-nin təsərrüfatın ərazi strukturuna təsiri İƏO-lərdə təkmərkəzli formanın üstün olmasına səbəb olmuşdur\n5. Texnopolis və texnoparkların yaranması ETİ dövrünün təsərrüfatın inkişafına təsirinin nəticəsidir\n6. ETİ dövründə ekstremal şəraitə malik olan ərazilərin mənimsənilməsi zəifləmişdir",
+    "opts": [
+     "1, 2, 5",
+     "3, 4, 5",
+     "1, 3, 5",
+     "2, 3, 6",
+     "2, 4, 6"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Sxemdə 5 fərqli məntəqədə iki həftə üçün nisbi rütubətliliyin orta göstəriciləri verilmişdir. İkinci həftədə orta nisbi rütubətliliyi nəzərə alaraq, hansı məntəqədə havanın temperaturunun artdığını müəyyən edin:",
+    "opts": [
+     "III və V",
+     "I və III",
+     "I və II",
+     "II və IV",
+     "IV və V"
+    ],
+    "ans": 1,
+    "img": "img/miq/sual25.png"
+   },
+   {
+    "q": "8° c.e-də yerləşən düzənliyin şimala meylliyi 5°-dir. Hər dəfə bu düzənliyə Günəş şüaları günorta vaxtı 71,5° bucaqla düşür. Həmin tarixlərdə Günəşin zenitdə olduğu enliklər arasındakı məsafə 1:22 200 000 miqyaslı xəritədə neçə sm olar?",
+    "opts": [
+     "17,1",
+     "5,8",
+     "18,5",
+     "11,1",
+     "15,8"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Valdiz, Ninbo və Kure limanlarının yerləşdiyi ölkələr üçün ümumi əlamətləri müəyyən edin:\n1. Sahillərini yalnız bir okean suları yuyur\n2. İri xammal ixracatçısıdır\n3. Ərazisində musson iqlim tipinə rast gəlir\n4. Çaltık əkin sahələri mövcuddur\n5. Ərazisindən 40° şimal en xətti keçir\n6. Türkdilli ölkələrlə quru sərhədinə malikdir",
+    "opts": [
+     "1, 2, 3",
+     "1, 2, 6",
+     "2, 3, 6",
+     "1, 4, 5",
+     "3, 4, 5"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "Doğru fikirləri müəyyən edin:\n1. Qayalı dağlar və Sixote-Alin dağları Meksika yaylası ilə eyni dağəmələgəlmə mərhələsində yaranmışdır\n2. Xəzər dənizinin sahillərinin mütləq hündürlüyü Eyr gölünün sahillərinin mütləq hündürlüyündən daha çoxdur\n3. Kamçatkada və Yeni Zelandiyanın cənubunda mülayim-dəniz iqlim tipi yayılmışdır\n4. Ölkəmizdə yalnız Kiçik Qafqaz tektonik zonasında landşaft inversiyası müşahidə edilir\n5. Yeraltı sular və bataqlıqlardan qidalanan çayların su sərfi il ərzində kəskin şəkildə dəyişir\n6. Gədəbəy və Yardımlı rayonlarında yura dövrünün çöküntülərinə rast gəlinir",
+    "opts": [
+     "1, 2, 6",
+     "2, 4, 5",
+     "1, 3, 4",
+     "1, 5, 6",
+     "2, 3, 4"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Cədvələ əsasən uyğunluğu müəyyən edin:",
+    "opts": [
+     "1, 4, 6",
+     "1, 2, 3",
+     "2, 3, 6",
+     "2, 4, 6",
+     "1, 4, 5"
+    ],
+    "ans": 0,
+    "img": "img/miq/sual29.png"
+   },
+   {
+    "q": "Doğru variantı müəyyən edin:\n1. Ekvatorial – humid – laterit\n2. Mülayim – arid – çimli-podzol\n3. Subtropik – humid – sarı\n4. Mülayim – humid – tundra-qleyli\n5. Tropik – arid – boz\n6. Arktik – arid – ibtidai",
+    "opts": [
+     "1, 2, 4",
+     "2, 4, 5",
+     "1, 3, 6",
+     "1, 4, 5",
+     "1, 3, 5"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Verilən məntəqələri illik yağıntının miqdarının azalması ardıcıllığı ilə düzün:\n1. Şpitsbergen\n2. Havay\n3. Mindanao\n4. Korsika",
+    "opts": [
+     "1, 3, 4, 2",
+     "2, 1, 3, 4",
+     "2, 3, 4, 1",
+     "3, 2, 1, 4",
+     "2, 3, 1, 4"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Qarayazı və Beşitçay qoruqlarının yerləşdiyi iqtisadi rayonlara oxşar xüsusiyyətləri müəyyən edin:\n1. Yay otlaqlarına malikdirlər\n2. Civə yataqları mövcuddur\n3. Bütün inzibati rayonlar xarici ölkə ilə həmsərhəddir\n4. Əlvan metallurgiya xammalına malikdirlər\n5. Qışı quraq keçən mülayim-isti iqlim və mülayim yarımsəhra və quru çöl iqlim yarımtipinə rast gəlinir\n6. Rayon mərkəzi olmayan şəhərə malikdir",
+    "opts": [
+     "1, 4, 5",
+     "1, 2, 3",
+     "2, 3, 6",
+     "4, 5, 6",
+     "1, 4, 6"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Doğru göstərilməmişdir:",
+    "opts": [
+     "1, 3, 5",
+     "2, 4, 5",
+     "2, 3, 6",
+     "1, 4, 6",
+     "2, 4, 6"
+    ],
+    "ans": 2,
+    "img": "img/miq/sual33.png"
+   },
+   {
+    "q": "Xəritə-sxemdə rəqəmlərlə göstərilmiş dənizləri müəyyən edin:",
+    "opts": [
+     "1-Dürvil, 2-Amundsen",
+     "1-Lazarev, 2-Deyvis",
+     "1-Ueddell, 2-Ross",
+     "1-Ueddell, 2-Birlik",
+     "1-Amundsen, 2-Ross"
+    ],
+    "ans": 2,
+    "img": "img/miq/sual34.png"
+   },
+   {
+    "q": "Mineral xammal yataqları və istifadə istiqaməti doğru göstərilməmişdir: (Şərti: əlaqə düşü ilə)",
+    "opts": [
+     "Ağdaş – kənd təsərrüfatı",
+     "Şahtaxtı – tikinti",
+     "Hökməli – şüşələrin hazırlanması",
+     "İsmayıllı yanar şist – kimya sənayesi",
+     "Çovdar – neft quyularının qazılması"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "ABŞ (I) və Rusiya Federasiyası (II) və hər ikisi (III) üçün doğru uyğunluğu müəyyən edin:\n1. İki seysmik qurşaqda yerləşir\n2. Ərazisində həm sönmüş, həm də fəaliyyətdə olan vulkanlara rast gəlinir\n3. İri daş kömür ixracatçısıdır\n4. Bir neçə Avropa ölkəsi ilə həmsərhəddir\n5. Havay adaları bir ölkəyə məxsusdur\n6. İƏO-lara daxildir",
+    "opts": [
+     "I – 5, II – 6, III – 3",
+     "I – 2, II – 3, III – 5",
+     "I – 1, II – 4, III – 5",
+     "I – 5, II – 4, III – 2",
+     "I – 6, II – 4, III – 1"
+    ],
+    "ans": 0
+   },
+   {
+    "q": "Türkdilli xalqları müəyyən edin:",
+    "opts": [
+     "Noqaylar, avarlar",
+     "Çərkəzlər, çeçenlər",
+     "Tatarlar, şorlar",
+     "İnquşetlər, kabardinlər",
+     "Çuvaşlar, taciklər"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Eyler-Venn diaqramına əsasən uyğunluğu müəyyən edin:\na. Əhalisi roman dil qrupuna daxil olub, Rusiya ilə quru sərhədinə malik deyil\nb. Sahillərini Baltik dənizi suları yuyur\nc. Ərazisindən Dunay çayı keçir\nd. Qara dənizə çıxışı olan ən azı iki ölkə ilə həmsərhəddir\ne. Yalnız mövqeyinə görə daxili dənizə çıxışı var",
+    "opts": [
+     "1-c, 2-a, 3-d, 4-e, 5-b",
+     "1-b, 2-a, 3-c, 4-d, 5-e",
+     "1-b, 2-d, 3-c, 4-a, 5-e",
+     "1-b, 2-a, 3-e, 4-d, 5-c",
+     "1-e, 2-b, 3-a, 4-c, 5-d"
+    ],
+    "ans": 2,
+    "img": "img/miq/sual38.png"
+   },
+   {
+    "q": "Doğru olmayan fikirləri müəyyən edin:\n1. Orta Araz vilayətində dağ-kserofit bitkilərinə rast gəlinir\n2. Kalimantan, Tasmaniya və Folkland adalarının sahillərini iki okean suları yuyur\n3. Yamayka, Çili və İndoneziya əlvan metal yataqları ilə zəngindir\n4. Afurca şəlaləsi Böyük Qafqazın şimal-şərqində yerləşir\n5. Atmosferdə olan aerozollar stratosfer təbəqəsində yerləşir\n6. G20 ölkələrinin heç biri \"Qoşulmama hərəkatı\" təşkilatına üzv deyil",
+    "opts": [
+     "1, 4, 6",
+     "1, 3, 6",
+     "2, 5, 6",
+     "1, 3, 4",
+     "1, 2, 4"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Mülayim dəniz iqlim tipində yerləşən yarımadanı müəyyən edin:",
+    "opts": [
+     "Keyp-York",
+     "Yukatan",
+     "Kola",
+     "Malakka",
+     "Kamçatka"
+    ],
+    "ans": 4
+   }
+  ]
+ }
+};

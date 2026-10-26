@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /giris.html
+Disallow: /qeydiyyat.html
+Disallow: /parol-yenile.html
+Disallow: /oyunlar.html
+
+Sitemap: https://cografiya.org/sitemap.xml

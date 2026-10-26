@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "id": "carx",
+      "group": "tesadufi",
+      "icon": "🎡",
+      "level": "Təsadüfi",
+      "code": "ÇARX · Fırlanan Bəxt Çarxı",
+      "title": "Spin the Wheel",
+      "description": "Çarxı fırladın, düşən inzibati ərazi və ya mövzu (relyef, əhali, sərhəd, mərkəz) üzrə sualı cavablandırın.",
+      "cta": "Çarxı fırlat →",
+      "url": "oyun-carx.html"
+    },
+    {
+      "id": "rayon-tapmaca",
+      "group": "xerite",
+      "icon": "🗺️",
+      "level": "Sürət",
+      "code": "TAPMACA · Azərbaycan rayonları",
+      "title": "Azərbaycan - Xəritə Oyunu",
+      "description": "Adı göstərilən inzibati ərazini saat işləyərkən xəritədə tapın. Səhv klik vaxt itirir, düzgün klik növbəti bölgəyə keçirir.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-tapmaca-azerbaycan.html"
+    },
+    {
+      "id": "avropa-tapmaca",
+      "group": "xerite",
+      "icon": "🗺️",
+      "level": "Sürət",
+      "code": "TAPMACA · Avropa ölkələri",
+      "title": "Avropa - Xəritə Oyunu",
+      "description": "Adı göstərilən ölkəni xəritə üzərində tapın. Düzgün klik növbəti ölkəyə keçirir.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-tapmaca-avropa.html"
+    },
+    {
+      "id": "asiya-tapmaca",
+      "group": "xerite",
+      "icon": "🗺️",
+      "level": "Sürət",
+      "code": "TAPMACA · Asiya ölkələri",
+      "title": "Asiya - Xəritə Oyunu",
+      "description": "Asiya ölkələrini xəritədə tapın.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-tapmaca-asiya.html"
+    },
+    {
+      "id": "afrika-tapmaca",
+      "group": "xerite",
+      "icon": "🗺️",
+      "level": "Sürət",
+      "code": "TAPMACA · Afrika ölkələri",
+      "title": "Afrika - Xəritə Oyunu",
+      "description": "Afrika ölkələrini xəritədə tapın.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-tapmaca-afrika.html"
+    },
+    {
+      "id": "amerika-tapmaca",
+      "group": "xerite",
+      "icon": "🗺️",
+      "level": "Sürət",
+      "code": "TAPMACA · Amerika ölkələri",
+      "title": "Amerika - Xəritə Oyunu",
+      "description": "Şimali və Cənubi Amerika ölkələrini xəritədə tapın.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-tapmaca-amerika.html"
+    },
+    {
+      "id": "milyoncu",
+      "group": "quiz",
+      "icon": "💰",
+      "level": "Çətin",
+      "code": "MİLYONÇU · Milyonçu Oyunu",
+      "title": "Coğrafiya Milyonçusu",
+      "description": "15 sual, hər suala 30 saniyə. Pillə-pillə çətinləşən suallarla milyona gedin.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-milyoncu.html"
+    },
+    {
+      "id": "quiz",
+      "group": "quiz",
+      "icon": "🧠",
+      "level": "Klassik",
+      "code": "QUIZ · Sürətli Bilik Oyunu",
+      "title": "Coğrafiya Quiz Oyunu",
+      "description": "Vaxtla yarış, ardıcıl düzgün cavablara seriya bonusu və çoxvariantlı suallar.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-quiz.html"
+    }
+  ]
+}

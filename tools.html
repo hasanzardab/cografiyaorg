@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>İnteraktiv Alətlər | Coğrafiya.org</title>
-    <meta name="description" content="Miqyas, meridian-vaxt və azimut kalkulyatorları, Azərbaycan iqtisadi rayonları haqqında faktlar.">
+    <meta name="description" content="Miqyas, meridian-vaxt və azimut kalkulyatorları, Azərbaycan iqtisadi rayonları faktları, xəritə tapmacaları, quiz və milyonçu oyunları.">
     <meta name="theme-color" content="#047857">
     <meta property="og:title" content="İnteraktiv Alətlər | Coğrafiya.org">
-    <meta property="og:description" content="Miqyas, meridian-vaxt və azimut kalkulyatorları, Azərbaycan iqtisadi rayonları haqqında faktlar.">
+    <meta property="og:description" content="Miqyas, meridian-vaxt və azimut kalkulyatorları, Azərbaycan iqtisadi rayonları faktları, xəritə tapmacaları, quiz və milyonçu oyunları.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%8D%3C/text%3E%3C/svg%3E">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -75,10 +75,14 @@
                 <div class="text-center max-w-2xl mx-auto mb-10">
                     <span class="text-xs font-black uppercase tracking-widest text-geo-600">Praktik Coğrafiya</span>
                     <h1 class="text-3xl font-black text-slate-900 mt-1">İnteraktiv Coğrafiya Alətləri</h1>
-                    <p class="text-slate-500 text-sm mt-1">Xəritə miqyası, saat qurşaqları və azimut hesablamaları üçün online kalkulyatorlar.</p>
+                    <p class="text-slate-500 text-sm mt-1">Xəritə miqyası, saat qurşaqları və azimut hesablamaları üçün kalkulyatorlar, həmçinin coğrafiya oyunları.</p>
+                    <nav aria-label="Bölmələr" class="flex flex-wrap justify-center gap-2 mt-5">
+                        <a href="#kalkulyatorlar" class="px-4 py-2 text-xs font-bold rounded-xl bg-geo-600 text-white shadow-md">🧮 Kalkulyatorlar</a>
+                        <a href="#oyunlar" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 transition">🎮 Oyunlar</a>
+                    </nav>
                 </div>
 
-                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div id="kalkulyatorlar" class="grid grid-cols-1 lg:grid-cols-3 gap-8 scroll-mt-24">
                     
                     <!-- Tool 1: Miqyas Kalkulyatoru -->
                     <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
@@ -239,6 +243,18 @@
                         </div>
                     </div>
                 </div>
+                <!-- Oyunlar (data/games.json) -->
+                <section id="oyunlar" class="mt-16 scroll-mt-24" aria-labelledby="oyunlar-title">
+                    <div class="text-center max-w-2xl mx-auto mb-8">
+                        <span class="text-xs font-black uppercase tracking-widest text-geo-600">Əylənərək Öyrən</span>
+                        <h2 id="oyunlar-title" class="text-2xl font-black text-slate-900 mt-1">İnteraktiv Coğrafiya Oyunları</h2>
+                        <p class="text-slate-500 text-sm mt-1">Xəritə tapmacaları, quiz və milyonçu oyunları: sürət, təsadüfilik və xal sistemi ilə öyrənin. Rəsmi formatlı testlər üçün <a href="quizzes.html" class="font-bold text-ocean-600 hover:underline">Sınaq İmtahanları</a> bölməsinə baxın.</p>
+                    </div>
+                    <div id="game-filters" class="flex flex-wrap gap-2 justify-center mb-6" role="group" aria-label="Oyun kateqoriyaları"></div>
+                    <div id="games-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" aria-live="polite">
+                        <p class="text-sm text-slate-500 text-center py-8 sm:col-span-2 lg:col-span-3">Oyunlar yüklənir...</p>
+                    </div>
+                </section>
             </div>
         </div>
     </main>
@@ -283,6 +299,7 @@
 
     <script src="js/main.js" defer></script>
     <script src="js/tools.js" defer></script>
+    <script src="js/games.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
     <script src="js/auth.js" defer></script>
 </body>

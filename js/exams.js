@@ -1,0 +1,464 @@
+// Sınaq imtahanları mühərriki (quizzes.html): KSQ, BSQ, MİQ
+// Suallar js/exams-data.js-dədir (window.EXAMS). Nəticələr yalnız bu brauzerin localStorage-ində saxlanır.
+(function () {
+    'use strict';
+    const EXAMS = window.EXAMS || {};
+    const hub = document.getElementById('exam-hub');
+    const runner = document.getElementById('exam-runner');
+    if (!hub || !runner) return;
+
+    const STORE_KEY = 'cografiya-exam-results';
+    const LEVEL_STYLE = {
+        'Asan': 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30',
+        'Orta': 'bg-amber-500/15 text-amber-300 border-amber-500/30',
+        'Peşəkar': 'bg-rose-500/15 text-rose-300 border-rose-500/30'
+    };
+
+    // ---------- köməkçilər ----------
+    function el(tag, cls, text) {
+        const e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text !== undefined) e.textContent = text;
+        return e;
+    }
+    function shuffle(arr) {
+        for (let i = arr.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+    }
+    function fmtTime(sec) {
+        sec = Math.max(0, Math.round(sec));
+        const m = Math.floor(sec / 60), s = sec % 60;
+        return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+    }
+    function fmtLimit(sec) { return sec ? Math.round(sec / 60) + ' dəq' : 'Limitsiz'; }
+    function icons() { if (window.lucide) window.lucide.createIcons(); }
+
+    function loadResults() {
+        try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; }
+    }
+    function saveResult(id, entry) {
+        try {
+            const all = loadResults();
+            const prev = all[id] || { attempts: 0, best: 0 };
+            all[id] = {
+                attempts: prev.attempts + 1,
+                best: Math.max(prev.best || 0, entry.correct),
+                last: entry.correct,
+                total: entry.total,
+                passed: !!(prev.passed || entry.passed),
+                date: new Date().toISOString()
+            };
+            localStorage.setItem(STORE_KEY, JSON.stringify(all));
+        } catch (e) { /* məxfi rejim və ya dolu yaddaş: nəticə saxlanmır, imtahan işləyir */ }
+    }
+
+    // ---------- URL ----------
+    function setUrl(examId) {
+        try {
+            const u = new URL(location.href);
+            u.searchParams.delete('cat');
+            if (examId) u.searchParams.set('exam', examId); else u.searchParams.delete('exam');
+            history.replaceState(null, '', u.pathname + (u.search ? u.search : ''));
+        } catch (e) { /* file:// və s. */ }
+    }
+
+    // ---------- HUB ----------
+    function renderHub() {
+        stopTimer();
+        state = null;
+        window.onbeforeunload = null;
+        setUrl(null);
+        runner.classList.add('hidden');
+        runner.replaceChildren();
+        hub.classList.remove('hidden');
+
+        const results = loadResults();
+        const cards = Object.values(EXAMS).map(ex => {
+            const r = results[ex.id];
+            const a = el('button', 'exam-card text-left bg-slate-800 border border-slate-700 rounded-2xl p-6 hover:border-geo-500/60 hover:bg-slate-800/80 transition flex flex-col focus-visible:outline');
+            a.type = 'button';
+            a.addEventListener('click', () => renderIntro(ex.id));
+
+            const top = el('div', 'flex items-center justify-between mb-4');
+            const ic = el('span', 'w-12 h-12 rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-center text-2xl', ex.icon);
+            ic.setAttribute('aria-hidden', 'true');
+            top.append(ic, el('span', 'px-2.5 py-1 rounded-lg text-[10px] font-bold border ' + (LEVEL_STYLE[ex.level] || 'bg-slate-700 text-slate-300 border-slate-600'), ex.level));
+
+            const code = el('div', 'text-[10px] font-black uppercase tracking-wider text-geo-400', ex.code + ' · ' + ex.kind);
+            const h = el('h3', 'text-lg font-extrabold text-white mt-1', ex.title);
+            const p = el('p', 'text-xs text-slate-400 leading-relaxed mt-2 mb-4 flex-grow', ex.desc);
+
+            const meta = el('div', 'grid grid-cols-3 gap-2 text-center border-t border-slate-700 pt-4');
+            [[ex.questions.length, 'sual'], [fmtLimit(ex.time), 'vaxt'], [ex.pass + '/' + ex.questions.length, 'keçid balı']].forEach(([v, l]) => {
+                const c = el('div');
+                c.append(el('strong', 'block text-sm text-white', String(v)), el('span', 'text-[10px] text-slate-500 uppercase tracking-wide', l));
+                meta.appendChild(c);
+            });
+
+            a.append(top, code, h, p, meta);
+
+            if (r) {
+                const b = el('div', 'mt-4 text-[11px] font-semibold rounded-lg px-3 py-2 ' + (r.passed ? 'bg-emerald-500/10 text-emerald-300' : 'bg-slate-900 text-slate-400'),
+                    (r.passed ? '✓ Keçid balı əldə edilib · ' : '') + 'Ən yaxşı nəticə: ' + r.best + '/' + r.total + ' · ' + r.attempts + ' cəhd');
+                a.appendChild(b);
+            }
+            a.appendChild(el('span', 'mt-4 text-xs font-bold text-geo-400', 'İmtahana bax →'));
+            return a;
+        });
+        hub.replaceChildren(...cards);
+    }
+
+    // ---------- İNTRO ----------
+    function renderIntro(id) {
+        const ex = EXAMS[id];
+        if (!ex) return renderHub();
+        stopTimer();
+        state = null;
+        window.onbeforeunload = null;
+        setUrl(id);
+        hub.classList.add('hidden');
+        runner.classList.remove('hidden');
+
+        const box = el('div', 'bg-slate-800 border border-slate-700 rounded-2xl p-6 sm:p-8 max-w-2xl mx-auto');
+        const back = el('button', 'text-xs font-bold text-slate-400 hover:text-white mb-5', '← Bütün imtahanlar');
+        back.type = 'button';
+        back.addEventListener('click', renderHub);
+
+        const head = el('div', 'flex items-start gap-4 mb-5');
+        const ic = el('span', 'w-14 h-14 shrink-0 rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-center text-3xl', ex.icon);
+        ic.setAttribute('aria-hidden', 'true');
+        const ht = el('div');
+        ht.append(el('div', 'text-[10px] font-black uppercase tracking-wider text-geo-400', ex.code + ' · ' + ex.kind), el('h2', 'text-2xl font-black text-white mt-1', ex.title));
+        head.append(ic, ht);
+
+        const desc = el('p', 'text-sm text-slate-300 leading-relaxed mb-5', ex.desc);
+
+        const facts = el('div', 'grid grid-cols-3 gap-3 mb-5');
+        [[ex.questions.length, 'Sual sayı'], [fmtLimit(ex.time), 'Vaxt limiti'], [ex.pass + ' / ' + ex.questions.length, 'Keçid balı']].forEach(([v, l]) => {
+            const c = el('div', 'bg-slate-900 border border-slate-700 rounded-xl p-3 text-center');
+            c.append(el('strong', 'block text-lg font-black text-white', String(v)), el('span', 'text-[10px] text-slate-500 uppercase tracking-wide', l));
+            facts.appendChild(c);
+        });
+
+        const rules = el('ul', 'text-xs text-slate-400 space-y-1.5 mb-6 list-disc pl-5');
+        ['Cavabı imtahan bitənə qədər dəyişə bilərsən; düzgün cavablar yalnız sonda göstərilir.',
+         'Sualları keçib sonra qayıtmaq üçün nömrə lövhəsindən istifadə et.',
+         ex.time ? 'Vaxt bitəndə imtahan avtomatik tamamlanır.' : 'Bu imtahanda vaxt limiti yoxdur.',
+         'Klaviatura: 1–5 cavab seçir, ← → suallar arasında keçir.'
+        ].forEach(t => rules.appendChild(el('li', '', t)));
+
+        const hasImg = ex.questions.some(q => q.img);
+        const start = el('button', 'w-full sm:w-auto px-8 py-3 bg-geo-600 hover:bg-geo-500 text-white font-bold text-sm rounded-xl transition shadow-lg', 'Testə başla →');
+        start.type = 'button';
+        start.addEventListener('click', () => startExam(id));
+
+        box.append(back, head, desc, facts, rules);
+        const r = loadResults()[id];
+        if (r) box.appendChild(el('p', 'text-[11px] text-slate-400 mb-4', 'Əvvəlki ən yaxşı nəticən: ' + r.best + ' / ' + r.total + ' (' + r.attempts + ' cəhd)'));
+        if (hasImg) box.appendChild(el('p', 'text-[11px] text-slate-500 mb-4', 'Qeyd: bəzi suallar xəritə, diaqram və ya şəkil əsasındadır.'));
+        box.appendChild(start);
+        runner.replaceChildren(box);
+        box.scrollIntoView({ block: 'start', behavior: 'smooth' });
+        icons();
+    }
+
+    // ---------- İMTAHAN ----------
+    let state = null;
+    let timerId = null;
+    function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+
+    function startExam(id) {
+        const ex = EXAMS[id];
+        const order = ex.questions.map((_, i) => i);
+        if (ex.shuffle) shuffle(order);
+        state = {
+            ex: ex, order: order, idx: 0,
+            answers: new Array(order.length).fill(null), // order mövqeyinə görə seçilmiş variant
+            startedAt: Date.now(), left: ex.time || 0, confirming: false
+        };
+        window.onbeforeunload = e => { e.preventDefault(); e.returnValue = ''; };
+        if (ex.time) {
+            stopTimer();
+            timerId = setInterval(tick, 1000);
+        }
+        renderQuestion();
+    }
+
+    function tick() {
+        if (!state) return stopTimer();
+        const used = Math.floor((Date.now() - state.startedAt) / 1000);
+        state.left = state.ex.time - used;
+        const t = document.getElementById('exam-timer');
+        if (t) {
+            t.textContent = fmtTime(state.left);
+            t.className = 'px-3 py-1 rounded-lg text-xs font-black tabular-nums ' +
+                (state.left <= 60 ? 'bg-rose-500/20 text-rose-300' : state.left <= 180 ? 'bg-amber-500/20 text-amber-300' : 'bg-slate-900 text-slate-200');
+        }
+        if (state.left <= 0) finishExam(true);
+    }
+
+    function answeredCount() { return state.answers.filter(a => a !== null).length; }
+
+    function renderQuestion() {
+        const st = state, ex = st.ex;
+        const q = ex.questions[st.order[st.idx]];
+        const total = st.order.length;
+
+        const card = el('div', 'bg-slate-800 border border-slate-700 rounded-2xl shadow-2xl p-5 sm:p-8 max-w-3xl mx-auto');
+
+        // üst sətir
+        const top = el('div', 'flex items-center justify-between gap-3 mb-3');
+        top.appendChild(el('div', 'text-xs font-bold text-slate-400', ex.code + ' · Sual ' + (st.idx + 1) + ' / ' + total));
+        const right = el('div', 'flex items-center gap-2');
+        right.appendChild(el('span', 'text-[11px] font-semibold text-slate-500', 'Cavablanıb: ' + answeredCount() + '/' + total));
+        if (ex.time) {
+            const t = el('span', 'px-3 py-1 rounded-lg text-xs font-black tabular-nums bg-slate-900 text-slate-200', fmtTime(st.left));
+            t.id = 'exam-timer';
+            t.setAttribute('role', 'timer');
+            right.appendChild(t);
+        }
+        top.appendChild(right);
+
+        const track = el('div', 'w-full bg-slate-700 h-2 rounded-full mb-5 overflow-hidden');
+        const fill = el('div', 'bg-gradient-to-r from-ocean-500 to-geo-500 h-full transition-all duration-300');
+        fill.style.width = ((answeredCount() / total) * 100) + '%';
+        track.appendChild(fill);
+
+        // sual mətni və şəkil
+        const qt = el('h3', 'text-base sm:text-lg font-extrabold text-white mb-4 whitespace-pre-line leading-relaxed', q.q);
+        card.append(top, track, qt);
+        if (q.img) {
+            const fig = el('div', 'mb-5');
+            const img = document.createElement('img');
+            img.src = q.img;
+            img.alt = 'Sual ' + (st.idx + 1) + ' üçün şəkil';
+            img.loading = 'lazy';
+            img.className = 'block max-w-full h-auto mx-auto rounded-lg bg-white';
+            img.addEventListener('error', () => {
+                fig.replaceChildren(el('p', 'text-[11px] text-amber-300 bg-amber-500/10 border border-amber-500/30 rounded-lg px-3 py-2', 'Bu sualın şəkli yüklənmədi (' + q.img + '). Şəkil faylını həmin ünvana əlavə edin.'));
+            });
+            fig.appendChild(img);
+            card.appendChild(fig);
+        }
+
+        // variantlar
+        const opts = el('div', 'space-y-2.5 mb-6');
+        opts.setAttribute('role', 'radiogroup');
+        opts.setAttribute('aria-label', 'Cavab variantları');
+        q.opts.forEach((o, i) => {
+            const chosen = st.answers[st.idx] === i;
+            const b = el('button', 'w-full text-left p-3.5 sm:p-4 rounded-xl border text-xs sm:text-sm font-semibold transition flex gap-3 items-start ' +
+                (chosen ? 'border-geo-500 bg-geo-900/40 text-white' : 'border-slate-700 bg-slate-800 text-slate-200 hover:bg-slate-700'));
+            b.type = 'button';
+            b.setAttribute('role', 'radio');
+            b.setAttribute('aria-checked', String(chosen));
+            b.append(el('span', 'shrink-0 w-6 h-6 rounded-full text-[11px] font-black flex items-center justify-center ' + (chosen ? 'bg-geo-500 text-white' : 'bg-slate-700 text-slate-300'), String.fromCharCode(65 + i)), el('span', 'pt-0.5', o));
+            b.addEventListener('click', () => { st.answers[st.idx] = (st.answers[st.idx] === i ? null : i); st.confirming = false; renderQuestion(); });
+            opts.appendChild(b);
+        });
+        card.appendChild(opts);
+
+        // naviqasiya
+        const nav = el('div', 'flex items-center justify-between gap-3 pt-4 border-t border-slate-700');
+        const prev = el('button', 'px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-xl text-xs font-bold text-slate-200 transition disabled:opacity-40 disabled:cursor-not-allowed', '← Əvvəlki');
+        prev.type = 'button'; prev.disabled = st.idx === 0;
+        prev.addEventListener('click', () => go(st.idx - 1));
+        const last = st.idx === total - 1;
+        const next = el('button', 'px-6 py-2.5 rounded-xl text-xs font-bold text-white transition shadow-lg ' + (last ? 'bg-ocean-600 hover:bg-ocean-500' : 'bg-geo-600 hover:bg-geo-500'), last ? 'Bitir' : 'Növbəti →');
+        next.type = 'button';
+        next.addEventListener('click', () => last ? requestFinish() : go(st.idx + 1));
+        nav.append(prev, next);
+        card.appendChild(nav);
+
+        // bitirmə təsdiqi
+        if (st.confirming) {
+            const left = total - answeredCount();
+            const c = el('div', 'mt-4 p-4 rounded-xl border border-amber-500/40 bg-amber-500/10');
+            c.appendChild(el('p', 'text-xs text-amber-200 font-semibold mb-3', left ? left + ' sual cavabsız qalıb. Yenə də imtahanı bitirmək istəyirsən?' : 'İmtahanı bitirmək istəyirsən?'));
+            const row = el('div', 'flex gap-2');
+            const yes = el('button', 'px-4 py-2 bg-amber-500 hover:bg-amber-400 text-slate-900 rounded-xl text-xs font-black', 'Bəli, bitir');
+            yes.type = 'button'; yes.addEventListener('click', () => finishExam(false));
+            const no = el('button', 'px-4 py-2 bg-slate-700 hover:bg-slate-600 text-slate-200 rounded-xl text-xs font-bold', 'Davam et');
+            no.type = 'button'; no.addEventListener('click', () => { st.confirming = false; renderQuestion(); });
+            row.append(yes, no); c.appendChild(row);
+            card.appendChild(c);
+        }
+
+        // nömrə lövhəsi
+        const grid = el('div', 'mt-6 pt-4 border-t border-slate-700');
+        grid.appendChild(el('div', 'text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-2', 'Suallar'));
+        const cells = el('div', 'flex flex-wrap gap-1.5');
+        st.order.forEach((_, i) => {
+            const done = st.answers[i] !== null, cur = i === st.idx;
+            const c = el('button', 'w-8 h-8 rounded-lg text-[11px] font-bold transition border ' +
+                (cur ? 'bg-geo-600 border-geo-400 text-white' : done ? 'bg-slate-700 border-geo-500/50 text-geo-300' : 'bg-slate-900 border-slate-700 text-slate-400 hover:bg-slate-700'), String(i + 1));
+            c.type = 'button';
+            c.setAttribute('aria-label', 'Sual ' + (i + 1) + (done ? ' (cavablanıb)' : ''));
+            if (cur) c.setAttribute('aria-current', 'step');
+            c.addEventListener('click', () => go(i));
+            cells.appendChild(c);
+        });
+        grid.appendChild(cells);
+        const quit = el('button', 'mt-4 text-[11px] font-semibold text-slate-500 hover:text-rose-300', 'İmtahandan çıx (nəticə hesablanmayacaq)');
+        quit.type = 'button';
+        quit.addEventListener('click', () => { if (confirm('İmtahandan çıxsan, cavabların itəcək. Çıxmaq istəyirsən?')) renderHub(); });
+        grid.appendChild(quit);
+        card.appendChild(grid);
+
+        runner.replaceChildren(card);
+        if (ex.time) tick();
+    }
+
+    function go(i) {
+        if (!state || i < 0 || i >= state.order.length) return;
+        state.idx = i; state.confirming = false;
+        renderQuestion();
+        runner.scrollIntoView({ block: 'start' });
+    }
+
+    function requestFinish() { state.confirming = true; renderQuestion(); }
+
+    // ---------- NƏTİCƏ ----------
+    function finishExam(timedOut) {
+        if (!state) return;
+        stopTimer();
+        window.onbeforeunload = null;
+        const st = state, ex = st.ex;
+        const total = st.order.length;
+        const rows = st.order.map((qi, pos) => {
+            const q = ex.questions[qi];
+            return { n: pos + 1, q: q, picked: st.answers[pos], ok: st.answers[pos] === q.ans };
+        });
+        const correct = rows.filter(r => r.ok).length;
+        const passed = correct >= ex.pass;
+        const used = Math.min(Math.floor((Date.now() - st.startedAt) / 1000), ex.time || Infinity);
+        saveResult(ex.id, { correct: correct, total: total, passed: passed });
+        renderResult({ ex: ex, rows: rows, correct: correct, total: total, passed: passed, used: used, timedOut: !!timedOut });
+        state = null;
+    }
+
+    function renderResult(r) {
+        const ex = r.ex;
+        const pct = Math.round((r.correct / r.total) * 100);
+        const wrap = el('div', 'max-w-3xl mx-auto space-y-5');
+
+        const card = el('div', 'bg-slate-800 border border-slate-700 rounded-2xl p-6 sm:p-8 text-center');
+        const badge = el('div', 'w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center text-4xl border ' +
+            (r.passed ? 'bg-emerald-500/15 border-emerald-500/40' : 'bg-rose-500/15 border-rose-500/40'), r.passed ? '🏆' : '📚');
+        badge.setAttribute('aria-hidden', 'true');
+        card.append(badge,
+            el('div', 'text-[10px] font-black uppercase tracking-wider text-geo-400', ex.code + ' · ' + ex.title),
+            el('h2', 'text-2xl font-black text-white mt-1', r.passed ? 'Keçid balını topladın!' : 'Bu dəfə keçid balına çatmadı'));
+        if (r.timedOut) card.appendChild(el('p', 'text-xs text-amber-300 mt-1', 'Vaxt bitdi, imtahan avtomatik tamamlandı.'));
+        card.appendChild(el('div', 'text-5xl font-black mt-4 ' + (r.passed ? 'text-emerald-400' : 'text-rose-400'), r.correct + ' / ' + r.total));
+        card.appendChild(el('p', 'text-xs text-slate-400 mt-1', pct + '% · keçid balı ' + ex.pass + ' · sərf olunan vaxt ' + fmtTime(r.used)));
+        card.appendChild(el('p', 'text-sm text-slate-300 leading-relaxed mt-4 max-w-xl mx-auto', r.passed ? ex.passMsg : ex.failMsg));
+
+        const actions = el('div', 'flex flex-wrap justify-center gap-3 mt-6');
+        const again = el('button', 'px-6 py-3 bg-geo-600 hover:bg-geo-500 text-white font-bold text-xs rounded-xl transition shadow-lg', 'Yenidən cəhd et');
+        again.type = 'button'; again.addEventListener('click', () => startExam(ex.id));
+        const all = el('button', 'px-6 py-3 bg-slate-700 hover:bg-slate-600 text-slate-100 font-bold text-xs rounded-xl transition', 'Bütün imtahanlar');
+        all.type = 'button'; all.addEventListener('click', renderHub);
+        actions.append(again, all);
+        card.appendChild(actions);
+        wrap.appendChild(card);
+
+        // cavabların təhlili
+        const rev = el('div', 'bg-slate-800 border border-slate-700 rounded-2xl p-5 sm:p-6');
+        const bar = el('div', 'flex flex-wrap items-center justify-between gap-3 mb-4');
+        bar.appendChild(el('h3', 'text-base font-extrabold text-white', 'Cavabların təhlili'));
+        const filt = el('div', 'flex gap-2');
+        const list = el('div', 'space-y-3');
+        function paint(mode) {
+            [fa, fw].forEach(b => { const on = b.dataset.mode === mode; b.setAttribute('aria-pressed', String(on)); b.className = 'px-3 py-1.5 rounded-lg text-[11px] font-bold transition ' + (on ? 'bg-geo-600 text-white' : 'bg-slate-700 text-slate-300 hover:bg-slate-600'); });
+            const shown = mode === 'wrong' ? r.rows.filter(x => !x.ok) : r.rows;
+            if (!shown.length) { list.replaceChildren(el('p', 'text-xs text-emerald-300', 'Səhv cavab yoxdur. Əla nəticə!')); return; }
+            list.replaceChildren(...shown.map(reviewItem));
+        }
+        const fa = el('button', '', 'Hamısı'); fa.type = 'button'; fa.dataset.mode = 'all'; fa.addEventListener('click', () => paint('all'));
+        const fw = el('button', '', 'Yalnız səhvlər (' + r.rows.filter(x => !x.ok).length + ')'); fw.type = 'button'; fw.dataset.mode = 'wrong'; fw.addEventListener('click', () => paint('wrong'));
+        filt.append(fa, fw); bar.appendChild(filt);
+        rev.append(bar, list);
+        wrap.appendChild(rev);
+        paint(r.rows.some(x => !x.ok) ? 'wrong' : 'all');
+
+        runner.replaceChildren(wrap);
+        runner.scrollIntoView({ block: 'start', behavior: 'smooth' });
+        icons();
+    }
+
+    function reviewItem(x) {
+        const box = el('div', 'rounded-xl border p-4 ' + (x.ok ? 'border-emerald-500/30 bg-emerald-500/5' : 'border-rose-500/30 bg-rose-500/5'));
+        box.appendChild(el('div', 'text-[11px] font-bold mb-1 ' + (x.ok ? 'text-emerald-300' : 'text-rose-300'), (x.ok ? '✓ Düzgün' : (x.picked === null ? '✕ Cavabsız' : '✕ Yanlış')) + ' · Sual ' + x.n));
+        box.appendChild(el('p', 'text-xs sm:text-sm text-slate-100 font-semibold whitespace-pre-line leading-relaxed', x.q.q));
+        if (x.q.img) {
+            const img = document.createElement('img');
+            img.src = x.q.img; img.alt = 'Sual ' + x.n + ' üçün şəkil'; img.loading = 'lazy';
+            img.className = 'block max-w-full h-auto mt-3 rounded-lg bg-white max-h-72 mx-auto';
+            img.addEventListener('error', () => img.remove());
+            box.appendChild(img);
+        }
+        const o = el('div', 'mt-3 space-y-1 text-xs');
+        if (!x.ok && x.picked !== null) o.appendChild(el('div', 'text-rose-300', 'Sənin cavabın: ' + String.fromCharCode(65 + x.picked) + ') ' + x.q.opts[x.picked]));
+        o.appendChild(el('div', 'text-emerald-300', 'Düzgün cavab: ' + String.fromCharCode(65 + x.q.ans) + ') ' + x.q.opts[x.q.ans]));
+        box.appendChild(o);
+        if (x.q.exp) box.appendChild(el('p', 'text-[11px] text-slate-400 mt-2', x.q.exp));
+        return box;
+    }
+
+    // ---------- Klaviatura ----------
+    document.addEventListener('keydown', e => {
+        if (!state || e.ctrlKey || e.metaKey || e.altKey) return;
+        const tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        const q = state.ex.questions[state.order[state.idx]];
+        if (e.key >= '1' && e.key <= '9') {
+            const i = Number(e.key) - 1;
+            if (i < q.opts.length) { state.answers[state.idx] = i; state.confirming = false; renderQuestion(); }
+        } else if (e.key === 'ArrowRight') { go(state.idx + 1); }
+        else if (e.key === 'ArrowLeft') { go(state.idx - 1); }
+    });
+
+    // ---------- Tablar: rəsmi imtahanlar / mövzu üzrə sürətli test ----------
+    const tabExams = document.getElementById('tab-exams');
+    const tabQuick = document.getElementById('tab-quick');
+    const panelExams = document.getElementById('panel-exams');
+    const panelQuick = document.getElementById('panel-quick');
+    function showTab(which) {
+        const ex = which === 'exams';
+        panelExams.classList.toggle('hidden', !ex);
+        panelQuick.classList.toggle('hidden', ex);
+        [[tabExams, ex], [tabQuick, !ex]].forEach(([t, on]) => {
+            t.setAttribute('aria-selected', String(on));
+            t.className = 'px-5 py-2.5 text-xs font-bold rounded-xl transition ' + (on ? 'bg-geo-600 text-white shadow-md' : 'bg-slate-800 text-slate-300 hover:bg-slate-700');
+        });
+    }
+    if (tabExams && tabQuick && panelExams && panelQuick) {
+        tabExams.addEventListener('click', () => { showTab('exams'); });
+        tabQuick.addEventListener('click', () => {
+            if (state && !confirm('İmtahan davam edir. Başqa bölməyə keçsən, cavabların itəcək. Keçmək istəyirsən?')) return;
+            if (state) renderHub();
+            showTab('quick');
+        });
+    }
+
+    // ---------- Başlanğıc ----------
+    const params = new URLSearchParams(location.search);
+    const wantExam = params.get('exam');
+    if (params.get('cat') && tabQuick) {
+        showTab('quick');
+        renderHubSilently();
+    } else {
+        showTab('exams');
+        if (wantExam && EXAMS[wantExam]) renderIntro(wantExam); else renderHub();
+    }
+    // ?cat=... ilə gələndə də imtahan kartları hazır olsun (URL-i dəyişmədən)
+    function renderHubSilently() {
+        const keep = location.href;
+        renderHub();
+        try { history.replaceState(null, '', keep); } catch (e) { /* ignore */ }
+    }
+})();

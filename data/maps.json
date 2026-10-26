@@ -50,69 +50,6 @@
       "url": "xerite-rusiya.html"
     },
     {
-      "id": "oyunlar",
-      "title": "İnteraktiv Oyunlar",
-      "description": "Quiz, çarx, milyonçu və xəritə tapmacaları bir yerdə.",
-      "tag": "Oyun",
-      "url": "oyunlar.html"
-    },
-    {
-      "id": "olkeler-tapmaca",
-      "title": "Avropa Ölkələri Tapmacası",
-      "description": "Ölkələri xəritə üzərində düzgün yerinə yerləşdirin.",
-      "tag": "Oyun",
-      "url": "oyun-tapmaca-avropa.html"
-    },
-    {
-      "id": "asiya-tapmaca",
-      "title": "Asiya Ölkələri Tapmacası",
-      "description": "Asiya ölkələrini xəritədə tapın.",
-      "tag": "Oyun",
-      "url": "oyun-tapmaca-asiya.html"
-    },
-    {
-      "id": "afrika-tapmaca",
-      "title": "Afrika Ölkələri Tapmacası",
-      "description": "Afrika ölkələrini xəritədə tapın.",
-      "tag": "Oyun",
-      "url": "oyun-tapmaca-afrika.html"
-    },
-    {
-      "id": "amerika-tapmaca",
-      "title": "Amerika Ölkələri Tapmacası",
-      "description": "Şimali və Cənubi Amerika ölkələrini xəritədə tapın.",
-      "tag": "Oyun",
-      "url": "oyun-tapmaca-amerika.html"
-    },
-    {
-      "id": "rayon-tapmaca",
-      "title": "Azərbaycan Rayon Tapmacası",
-      "description": "Azərbaycan rayonlarını xəritədə tapın.",
-      "tag": "Oyun",
-      "url": "oyun-tapmaca-azerbaycan.html"
-    },
-    {
-      "id": "quiz",
-      "title": "Coğrafiya Quiz Oyunu",
-      "description": "Vaxtla yarış, seriya bonusu və çoxvariantlı suallar.",
-      "tag": "Quiz",
-      "url": "oyun-quiz.html"
-    },
-    {
-      "id": "milyoncu",
-      "title": "Coğrafiya Milyonçusu",
-      "description": "Pillə-pillə çətinləşən suallarla milyona gedin.",
-      "tag": "Quiz",
-      "url": "oyun-milyoncu.html"
-    },
-    {
-      "id": "carx",
-      "title": "Fırlanan Çarx",
-      "description": "Çarxı fırladın, düşən mövzuya cavab verin.",
-      "tag": "Oyun",
-      "url": "oyun-carx.html"
-    },
-    {
       "id": "fesiller",
       "title": "Fəsillər Simulyasiyası",
       "description": "Yerin Günəş ətrafında hərəkəti və fəsillərin dəyişməsi.",
