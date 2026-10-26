@@ -16,7 +16,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="https://unpkg.com/lucide@0.469.0"></script>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-full selection:bg-geo-600 selection:text-white">
+<body class="sim-page bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-full selection:bg-geo-600 selection:text-white">
     <a href="#main-content" class="skip-link sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-xl focus:shadow-lg">Əsas məzmuna keç</a>
 
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
@@ -70,8 +70,20 @@
     </header>
 
     <main id="main-content" tabindex="-1" class="flex-grow">
-<div class="ga-back"><a href="xeriteler.html">← Xəritələr</a></div>
 <iframe class="sim-frame" src="sim/gunes-sistemi.html" title="Günəş Sistemi" loading="lazy" allowfullscreen></iframe>
+<div class="sim-bar">
+<a href="xeriteler.html">← Xəritələr</a>
+<button type="button" id="sim-fs" aria-label="Tam ekran">⛶ Tam ekran</button>
+</div>
+<script>
+(function(){var b=document.getElementById('sim-fs'),fr=document.querySelector('.sim-frame'),r=document.documentElement;
+if(!(r.requestFullscreen||r.webkitRequestFullscreen)){b.style.display='none';return;}
+b.addEventListener('click',function(){var d=document;
+if(d.fullscreenElement||d.webkitFullscreenElement){(d.exitFullscreen||d.webkitExitFullscreen).call(d);}
+else{(r.requestFullscreen||r.webkitRequestFullscreen).call(r);}});
+function u(){b.textContent=(document.fullscreenElement||document.webkitFullscreenElement)?'✕ Tam ekrandan çıx':'⛶ Tam ekran';}
+document.addEventListener('fullscreenchange',u);document.addEventListener('webkitfullscreenchange',u);})();
+</script>
 </main>
 
     <div id="global-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
