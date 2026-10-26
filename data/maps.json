@@ -5,14 +5,133 @@
       "title": "Faydalı Qazıntı Yataqları Xəritəsi",
       "description": "Azərbaycanın rayonlar üzrə faydalı qazıntı yataqları və Xəzərdəki neft-qaz yataqları.",
       "tag": "İnteraktiv xəritə",
-      "url": "rayon_yataq_xeritesi.html"
+      "url": "xerite-az-faydali-qazinti.html"
+    },
+    {
+      "id": "iqtisadi-anamorfoz",
+      "title": "İqtisadi Rayonların Anamorfoz Xəritəsi",
+      "description": "14 iqtisadi rayon seçilmiş göstəriciyə görə böyüyür və ya kiçilir.",
+      "tag": "İnteraktiv xəritə",
+      "url": "xerite-az-iqtisadi-anamorfoz.html"
+    },
+    {
+      "id": "azerbaycan-xerite",
+      "title": "Azərbaycan - Rayonlar Xəritəsi",
+      "description": "Rayonlara klikləyin: sahə, əhali və coğrafi məlumatlar.",
+      "tag": "İnteraktiv xəritə",
+      "url": "xerite-azerbaycan.html"
+    },
+    {
+      "id": "turkiye-xerite",
+      "title": "Türkiyə - İnzibati Xəritə",
+      "description": "Türkiyənin əyalətləri üzrə interaktiv xəritə.",
+      "tag": "İnteraktiv xəritə",
+      "url": "xerite-turkiye.html"
+    },
+    {
+      "id": "iran-xerite",
+      "title": "İran - İnzibati Xəritə",
+      "description": "İranın ostanları üzrə interaktiv xəritə.",
+      "tag": "İnteraktiv xəritə",
+      "url": "xerite-iran.html"
+    },
+    {
+      "id": "gurcustan-xerite",
+      "title": "Gürcüstan - İnzibati Xəritə",
+      "description": "Gürcüstanın 12 inzibati ərazisi üzrə interaktiv xəritə.",
+      "tag": "İnteraktiv xəritə",
+      "url": "xerite-gurcustan.html"
+    },
+    {
+      "id": "rusiya-xerite",
+      "title": "Rusiya - İnzibati Xəritə",
+      "description": "Rusiyanın subyektləri üzrə interaktiv xəritə.",
+      "tag": "İnteraktiv xəritə",
+      "url": "xerite-rusiya.html"
+    },
+    {
+      "id": "oyunlar",
+      "title": "İnteraktiv Oyunlar",
+      "description": "Quiz, çarx, milyonçu və xəritə tapmacaları bir yerdə.",
+      "tag": "Oyun",
+      "url": "oyunlar.html"
     },
     {
       "id": "olkeler-tapmaca",
       "title": "Avropa Ölkələri Tapmacası",
       "description": "Ölkələri xəritə üzərində düzgün yerinə yerləşdirin.",
       "tag": "Oyun",
-      "url": "olkeler_tapmaca.html"
+      "url": "oyun-tapmaca-avropa.html"
+    },
+    {
+      "id": "asiya-tapmaca",
+      "title": "Asiya Ölkələri Tapmacası",
+      "description": "Asiya ölkələrini xəritədə tapın.",
+      "tag": "Oyun",
+      "url": "oyun-tapmaca-asiya.html"
+    },
+    {
+      "id": "afrika-tapmaca",
+      "title": "Afrika Ölkələri Tapmacası",
+      "description": "Afrika ölkələrini xəritədə tapın.",
+      "tag": "Oyun",
+      "url": "oyun-tapmaca-afrika.html"
+    },
+    {
+      "id": "amerika-tapmaca",
+      "title": "Amerika Ölkələri Tapmacası",
+      "description": "Şimali və Cənubi Amerika ölkələrini xəritədə tapın.",
+      "tag": "Oyun",
+      "url": "oyun-tapmaca-amerika.html"
+    },
+    {
+      "id": "rayon-tapmaca",
+      "title": "Azərbaycan Rayon Tapmacası",
+      "description": "Azərbaycan rayonlarını xəritədə tapın.",
+      "tag": "Oyun",
+      "url": "oyun-tapmaca-azerbaycan.html"
+    },
+    {
+      "id": "quiz",
+      "title": "Coğrafiya Quiz Oyunu",
+      "description": "Vaxtla yarış, seriya bonusu və çoxvariantlı suallar.",
+      "tag": "Quiz",
+      "url": "oyun-quiz.html"
+    },
+    {
+      "id": "milyoncu",
+      "title": "Coğrafiya Milyonçusu",
+      "description": "Pillə-pillə çətinləşən suallarla milyona gedin.",
+      "tag": "Quiz",
+      "url": "oyun-milyoncu.html"
+    },
+    {
+      "id": "carx",
+      "title": "Fırlanan Çarx",
+      "description": "Çarxı fırladın, düşən mövzuya cavab verin.",
+      "tag": "Oyun",
+      "url": "oyun-carx.html"
+    },
+    {
+      "id": "fesiller",
+      "title": "Fəsillər Simulyasiyası",
+      "description": "Yerin Günəş ətrafında hərəkəti və fəsillərin dəyişməsi.",
+      "tag": "Simulyasiya",
+      "url": "simulyasiya-fesiller.html"
+    },
+    {
+      "id": "gunes-sistemi",
+      "title": "Günəş Sistemi",
+      "description": "Planetlərin interaktiv 3D modeli.",
+      "tag": "Simulyasiya",
+      "url": "simulyasiya-gunes-sistemi.html"
+    },
+    {
+      "id": "tutulma",
+      "title": "Günəş və Ay Tutulması",
+      "description": "Tutulmaların necə baş verdiyini izləyin.",
+      "tag": "Simulyasiya",
+      "url": "simulyasiya-tutulma.html"
     }
   ]
 }

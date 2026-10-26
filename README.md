@@ -80,3 +80,13 @@ Sayt statik olduğu üçün hesablar Supabase Auth ilə idarə olunur (pulsuz pl
 5. Real istifadədən əvvəl **Authentication -> SMTP** bölməsində öz e-poçt xidmətinizi (məsələn, Resend və ya Brevo) qoşun. Supabase-in daxili göndərməsi yalnız sınaq üçündür və çox məhdud limitlə işləyir.
 
 Menyudakı düymələr `#auth-menu` (masaüstü, 1280px və yuxarı) və `#auth-menu-mobile` (mobil menyu) bloklarına `js/auth.js` tərəfindən yazılır. Daha dar masaüstü ekranlarda "Giriş" və "Qeydiyyat" altlıq (footer) linklərindədir. Qeydiyyatda ad və sinif istifadəçinin hesab məlumatında (`user_metadata`) saxlanır.
+
+## Oyunlar, xəritələr və simulyasiyalar
+
+GeoAtlas-dan köçürülən səhifələr saytın başlıq/altlıq qabığında və yaşıl-mavi temasında açılır, menyular dəyişməyib. Kartlar `data/maps.json`-dan oxunur (`xeriteler.html`).
+
+- `oyunlar.html` - oyunlar mərkəzi; `oyun-*.html` - quiz, çarx, milyonçu və tapmacalar
+- `xerite-*.html` - ölkə və Azərbaycan xəritələri (`js/*-regions.js` məlumat skriptləri)
+- `simulyasiya-*.html` - tam ekran simulyasiyalar; orijinal faylları `sim/` qovluğundadır
+- `css/geoatlas-port.css` - köçürülən səhifələrin ortaq üslubu (hamısı `.ga` daxilində məhdudlaşdırılıb, saytın qalan hissəsinə təsir etmir)
+- Yeni xəritə/oyun əlavə etmək: HTML faylı kök qovluğa qoyulur və `data/maps.json`-a kart yazılır.

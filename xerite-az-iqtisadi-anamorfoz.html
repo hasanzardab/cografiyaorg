@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="az" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azərbaycanın iqtisadi rayonları: anamorfoz xəritə | Coğrafiya.org</title>
+    <meta name="description" content="Azərbaycanın iqtisadi rayonları: anamorfoz xəritə — Coğrafiya.org interaktiv xəritə və oyunları.">
+    <meta name="theme-color" content="#047857">
+    <meta property="og:title" content="Azərbaycanın iqtisadi rayonları: anamorfoz xəritə | Coğrafiya.org">
+    <meta property="og:description" content="Azərbaycanın iqtisadi rayonları: anamorfoz xəritə — Coğrafiya.org interaktiv xəritə və oyunları.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%8D%3C/text%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@0.469.0"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-full selection:bg-geo-600 selection:text-white">
+    <a href="#main-content" class="skip-link sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-xl focus:shadow-lg">Əsas məzmuna keç</a>
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-ocean-600 to-geo-600 flex items-center justify-center text-white shadow-md shadow-geo-600/20 group-hover:scale-105 transition-transform">
+                        <i data-lucide="globe" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-black tracking-tight text-slate-900">Coğrafiya<span class="text-geo-600">.org</span></span>
+                        <span class="block text-[10px] font-bold text-slate-400 tracking-wider uppercase">Təhsil Portalı</span>
+                    </div>
+                </a>
+
+                <!-- Desktop SPA Navigation -->
+                <nav class="hidden md:flex items-center gap-1 lg:gap-2" id="desktop-nav">
+                    <a href="index.html" class="nav-link px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">Əsas Səhifə</a>
+                    <a href="quizzes.html" class="nav-link px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">Sınaq İmtahanları</a>
+                    <a href="tools.html" class="nav-link px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">İnteraktiv Alətlər</a>
+                    <a href="articles.html" class="nav-link px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">Məqalələr</a>
+                    <a href="xeriteler.html" aria-current="page" class="nav-link px-3.5 py-2 text-sm font-semibold rounded-xl transition bg-geo-600 text-white">Xəritələr</a>
+                    <a href="contact.html" class="nav-link px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">Əlaqə</a>
+                </nav>
+
+                <!-- Action Button -->
+                <div class="hidden xl:flex items-center gap-3">
+                    <div id="auth-menu" class="flex items-center gap-2"></div>
+                </div>
+
+                <!-- Mobile menu toggle button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" aria-label="Menyunu aç" aria-expanded="false" aria-controls="mobile-menu" class="p-2 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden border-b border-slate-200 bg-white px-4 pt-2 pb-4 space-y-1 shadow-lg">
+            <a href="index.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">Əsas Səhifə</a>
+            <a href="quizzes.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">Sınaq İmtahanları</a>
+            <a href="tools.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">İnteraktiv Alətlər</a>
+            <a href="articles.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">Məqalələr</a>
+            <a href="xeriteler.html" aria-current="page" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl bg-geo-600 text-white">Xəritələr</a>
+            <a href="contact.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">Əlaqə</a>
+            <div id="auth-menu-mobile"></div>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1" class="flex-grow">
+<div class="ga-back"><a href="xeriteler.html">← Xəritələr</a></div>
+<style>.ga{--bg:#f4f6fa;--panel:#ffffff;--fg:#14203a;--mu:#5d6b86;--bd:#d5dbe6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.ga{scroll-padding-top:env(safe-area-inset-top,0px)}
+.ga{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.ga main{max-width:760px;margin:0 auto;padding:16px}
+.ga h1{font-size:20px;margin:0 0 4px}
+.ga p{margin:0;color:var(--mu)}
+.ga select{width:100%;margin:14px 0 8px;padding:10px 12px;font:inherit;color:var(--fg);background:var(--panel,#fff);border:1px solid var(--bd);border-radius:10px;box-shadow:0 1px 2px rgb(16 24 40 / .05)}
+.ga svg{width:100%;aspect-ratio:4/3;display:block}
+.ga path{stroke:var(--bg);stroke-width:1.2;stroke-linejoin:round;cursor:pointer;fill-rule:evenodd}
+.ga path:hover,.ga path.on{stroke:var(--fg);stroke-width:2}
+.ga text{font-size:11px;font-weight:600;fill:var(--fg);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-opacity:.75;stroke-width:2.5px}
+.ga #info{min-height:44px;margin:6px 0 10px}
+.ga #info b{font-size:17px}
+.ga ol{list-style:none;margin:0;padding:0}
+.ga li{display:grid;grid-template-columns:130px 1fr 74px;gap:8px;align-items:center;padding:3px 0;font-size:13px}
+.ga li i{display:block;height:9px;border-radius:5px}
+.ga li span:last-child{text-align:right;color:var(--mu)}
+.ga .note{margin-top:12px;font-size:12px}</style>
+<div class="ga" id="ga">
+<main>
+<h1>Azərbaycanın iqtisadi rayonları</h1>
+<p>Göstəricini seç: rayonun sahəsi onun payına görə dəyişir.</p>
+<select id="sel" aria-label="Göstərici"></select>
+<svg id="map" viewBox="0 0 1000 782" role="img" aria-label="Anamorfoz xəritə"></svg>
+<div id="info"></div><ol id="list"></ol>
+<p class="note">Rəqəmlər iqtisadi rayonlar üzrə rəsmi əhali məlumatına əsaslanır (cəmi 10 262 400 nəfər).</p>
+</main><script>
+const G=[{"id":"baki","n":"Bakı","r":[[809.2,311.8,812.2,305.1,832.5,309.6,847.7,304.8,865.4,305.4,874.3,317.1,894.2,323.5,900.2,335.6,909.5,341.9,913.3,350.2,917.6,379.5,907.5,364.2,896.6,356.1,877.2,351.5,865.9,353.0,857.9,358.5,854.8,358.5,850.5,353.0,840.8,349.4,832.5,355.8,833.6,360.6,829.2,365.1,791.6,380.4,780.2,391.0,778.1,397.6,779.1,405.3,770.7,408.5,769.2,411.7,771.7,419.9,777.1,426.8,769.6,433.0,767.8,437.5,770.8,450.1,766.7,456.1,767.4,462.9,763.3,468.5,763.5,473.8,767.8,483.2,757.7,491.9,755.2,470.3,757.4,462.5,756.6,452.2,752.1,445.9,747.3,434.0,750.4,422.9,755.5,415.2,754.3,406.9,758.8,398.5,760.9,387.8,768.1,376.4,767.1,343.5,772.0,338.5,778.6,337.5,786.4,329.0,808.5,327.6,815.4,329.7,837.0,323.3,840.0,320.0,821.4,313.6,815.8,315.8,812.2,315.1],[794.7,340.9,798.6,348.8,805.8,349.2,811.1,345.5,806.0,337.5,799.6,337.8],[953.5,363.5,948.6,363.4,946.3,361.4,945.2,355.8,947.2,357.4,951.6,355.8,953.9,358.2],[917.7,342.7,912.3,343.1,913.0,338.1,908.0,331.2,908.0,326.4,912.3,326.6,913.7,332.2,918.7,338.9]],"c":"#e76f51"},{"id":"abseron-xizi","n":"Abşeron-Xızı","r":[[809.2,311.8,812.2,315.1,815.8,315.8,821.4,313.6,840.0,320.0,837.0,323.3,815.4,329.7,808.5,327.6,786.4,329.0,778.6,337.5,772.0,338.5,767.1,343.5,768.1,376.4,760.9,387.8,758.8,398.5,754.3,406.9,755.5,415.2,750.4,422.9,747.3,434.0,741.4,426.2,732.0,400.2,728.2,395.1,702.6,392.0,693.7,379.4,680.2,365.2,678.7,357.7,692.1,365.2,706.0,350.5,711.3,348.8,716.8,341.1,726.1,337.5,735.3,331.9,742.8,321.5,732.7,316.1,717.7,300.5,709.3,297.6,702.5,292.5,693.1,281.5,681.1,271.8,672.1,269.1,666.1,260.3,668.1,249.9,672.7,245.5,677.8,242.2,683.0,241.9,698.8,235.3,700.5,228.9,706.3,225.0,709.8,228.0,710.9,235.6,725.3,244.0,739.5,247.0,759.7,243.8,764.6,250.4,771.7,254.8,775.1,253.9,785.7,263.7,781.3,279.8,782.0,285.5,791.5,296.1,803.3,298.3,812.2,305.1],[794.7,340.9,799.6,337.8,806.0,337.5,811.1,345.5,809.2,347.5,805.8,349.2,798.6,348.8]],"c":"#f4a261"},{"id":"gence-daskesen","n":"Gəncə-Daşkəsən","r":[[207.8,364.1,213.6,341.9,208.3,330.9,211.1,317.8,222.1,311.0,234.6,293.7,240.7,288.6,248.1,292.6,253.8,288.5,265.2,287.1,269.4,284.0,274.2,263.0,278.9,254.5,276.2,247.3,284.1,216.6,267.6,192.0,249.5,182.3,256.9,178.9,271.4,179.8,287.5,196.2,300.0,201.2,309.6,211.0,313.0,210.9,317.0,202.2,320.3,200.1,329.3,200.8,331.5,197.7,336.0,201.2,343.1,201.5,349.3,205.2,350.9,217.0,353.2,221.7,353.5,252.1,349.5,268.4,353.1,274.3,359.3,275.3,364.5,278.9,355.8,291.8,358.6,296.3,364.9,292.4,370.2,292.9,374.2,297.4,374.8,315.0,384.0,315.8,385.3,317.6,383.0,325.1,359.6,342.3,348.0,342.3,324.2,353.8,318.9,360.8,302.6,371.0,272.2,366.4,260.1,361.9,249.2,363.0,228.7,360.4,219.9,363.8,218.5,371.2,214.4,371.4]],"c":"#e9c46a"},{"id":"qazax-tovuz","n":"Qazax-Tovuz","r":[[77.3,203.2,83.4,204.7,85.1,210.6,82.9,215.3,77.3,213.4,74.4,207.8,74.9,204.9],[139.8,217.8,132.6,221.4,129.0,220.8,114.9,217.2,99.1,203.7,97.7,209.9,91.4,207.3,89.4,203.9,91.0,197.3,106.4,197.9,111.7,194.0,111.5,190.7,101.4,181.4,85.9,179.4,85.0,176.8,86.6,172.5,80.9,160.2,119.3,128.3,129.3,126.8,142.1,132.7,152.7,131.3,160.0,138.7,182.3,147.4,196.1,150.9,196.3,152.2,190.5,154.7,187.0,159.0,190.8,164.9,208.0,177.1,231.1,185.4,238.6,186.4,249.5,182.3,267.6,192.0,284.1,216.6,283.3,223.9,277.8,240.0,276.2,247.3,278.9,254.5,274.2,263.0,269.4,284.0,265.2,287.1,253.8,288.5,248.1,292.6,240.7,288.6,234.6,293.7,222.1,311.0,211.1,317.8,208.3,330.9,213.6,341.9,207.8,364.1,171.4,343.3,162.2,334.7,155.9,321.6,151.2,317.8,149.6,309.1,140.7,300.3,138.5,295.5,138.5,286.8,142.4,279.9,148.5,274.9,166.8,266.0,170.9,261.4,173.9,252.9,173.6,248.4,164.0,245.6,154.9,234.5,145.2,228.1,145.6,216.6],[160.3,301.8,165.5,297.8,167.6,292.5,163.6,290.2,156.9,290.5,154.0,294.0,154.0,298.2,154.9,300.2]],"c":"#8ab17d"},{"id":"seki-zaqatala","n":"Şəki-Zaqatala","r":[[279.3,102.0,275.3,92.7,273.1,92.8,270.0,97.4,265.8,93.9,263.7,74.0,265.2,66.9,268.2,63.7,278.9,65.0,284.6,63.5,293.5,53.2,302.8,35.6,320.3,38.9,320.4,51.3,321.3,54.9,324.0,57.2,327.0,57.2,334.7,51.0,344.2,48.5,350.9,43.7,355.3,59.5,365.6,69.0,376.0,72.6,378.2,79.2,388.0,88.7,391.8,94.9,395.4,105.0,407.9,102.3,413.2,105.9,416.0,116.1,420.3,119.8,428.4,134.3,428.6,150.2,432.9,157.6,449.6,166.6,469.1,169.3,476.3,177.7,479.4,177.8,487.9,172.9,506.8,180.4,517.6,179.4,523.7,185.4,535.2,187.6,539.1,199.9,551.4,207.1,547.2,213.5,545.2,220.5,540.8,219.8,538.6,224.4,544.0,237.7,543.5,244.0,539.0,247.9,534.6,249.1,534.0,258.3,516.3,270.2,505.0,286.9,499.9,289.3,488.4,290.9,482.7,294.1,473.8,287.1,472.9,269.1,466.7,270.3,455.3,266.7,448.8,268.2,432.1,263.5,408.4,253.5,367.2,231.2,353.9,227.1,349.3,205.2,343.1,201.5,336.0,201.2,331.5,197.7,336.0,177.2,339.9,172.7,340.7,166.2,343.8,164.5,342.8,161.5,333.9,148.8,330.2,148.9,327.8,143.1,305.0,132.2,297.7,125.4,284.6,118.1,282.0,114.6]],"c":"#2a9d8f"},{"id":"quba-xacmaz","n":"Quba-Xaçmaz","r":[[652.2,241.7,619.6,230.9,607.1,230.7,597.9,222.6,586.2,221.7,565.1,210.4,551.4,207.1,539.1,199.9,535.2,187.6,523.7,185.4,517.6,179.4,530.2,174.9,529.8,161.7,535.6,155.4,539.3,146.7,543.4,147.4,546.8,145.4,554.9,124.8,560.0,121.6,577.9,118.2,607.7,96.3,617.3,72.2,636.5,45.0,648.4,54.3,662.1,73.4,669.6,82.0,670.5,87.1,681.1,99.1,687.1,111.9,692.8,115.8,701.1,129.2,706.2,131.1,708.6,134.6,723.1,163.4,725.9,185.8,729.7,193.6,732.3,208.3,739.7,220.7,759.7,243.8,739.5,247.0,725.3,244.0,710.9,235.6,709.8,228.0,706.3,225.0,700.5,228.9,698.8,235.3,683.0,241.9,677.8,242.2,668.1,249.9]],"c":"#5fa8d3"},{"id":"dagliq-sirvan","n":"Dağlıq Şirvan","r":[[652.2,241.7,668.1,249.9,666.1,260.3,672.1,269.1,681.1,271.8,693.1,281.5,702.5,292.5,709.3,297.6,717.7,300.5,732.7,316.1,742.8,321.5,739.6,327.5,730.9,335.4,716.8,341.1,711.3,348.8,706.0,350.5,692.1,365.2,678.7,357.7,670.2,358.5,662.6,354.4,660.6,362.3,656.1,367.4,651.0,370.0,632.6,360.4,620.2,357.1,615.0,367.9,609.6,363.4,606.2,356.6,597.2,352.7,596.6,337.0,590.5,334.0,583.6,334.5,574.7,342.0,568.7,336.2,563.2,337.2,559.0,333.2,563.4,316.1,550.8,320.0,550.2,311.8,554.0,302.4,547.5,296.9,531.3,292.1,519.6,291.5,505.0,286.9,516.3,270.2,534.0,258.3,534.6,249.1,539.0,247.9,543.5,244.0,544.0,237.7,538.6,224.4,540.8,219.8,545.2,220.5,547.2,213.5,551.4,207.1,560.7,208.6,586.2,221.7,597.9,222.6,607.1,230.7,619.6,230.9]],"c":"#7b6fd1"},{"id":"merkezi-aran","n":"Mərkəzi Aran","r":[[432.1,263.5,448.8,268.2,455.3,266.7,466.7,270.3,472.9,269.1,473.8,287.1,482.7,294.1,488.4,290.9,499.9,289.3,505.0,286.9,519.6,291.5,531.3,292.1,547.5,296.9,554.0,302.4,550.2,311.8,550.8,320.0,563.4,316.1,559.0,333.2,563.2,337.2,568.7,336.2,574.7,342.0,583.6,334.5,590.5,334.0,596.6,337.0,597.2,352.7,606.2,356.6,609.6,363.4,615.0,367.9,617.8,373.0,619.0,388.0,617.7,396.5,603.5,406.4,595.9,416.4,592.5,414.4,587.0,418.2,584.8,413.4,579.5,411.2,571.6,414.3,571.1,410.8,560.0,404.9,557.9,396.8,549.2,401.7,543.9,398.7,542.3,399.6,540.9,409.0,533.3,406.0,530.0,408.7,526.5,405.2,520.4,403.0,515.7,404.8,512.9,393.3,510.9,392.3,505.6,391.3,503.7,383.2,501.9,383.3,497.1,389.4,495.3,388.1,490.7,389.4,487.5,385.0,483.7,384.5,475.7,389.4,466.4,372.8,472.6,367.0,460.3,365.5,456.6,360.6,458.6,353.0,456.9,350.4,451.0,351.4,448.0,350.2,451.2,345.6,450.0,343.4,441.6,340.3,446.0,336.4,447.3,331.5,439.5,331.6,439.6,329.6,433.5,323.4,434.9,315.9,432.1,313.8,425.7,319.7,426.7,312.9,423.5,309.9,418.1,313.7,412.7,325.6,394.0,328.5,386.5,339.9,381.4,333.3,379.4,326.8,383.0,325.1,385.3,317.6,384.0,315.8,374.8,315.0,374.2,297.4,370.2,292.9,364.9,292.4,358.6,296.3,355.8,291.8,364.5,278.9,359.3,275.3,353.1,274.3,349.5,268.4,353.5,252.1,352.5,235.3,353.9,227.1,367.2,231.2,408.4,253.5]],"c":"#c77dbb"},{"id":"mil-mugan","n":"Mil-Muğan","r":[[513.7,493.7,507.0,500.6,488.3,511.1,488.3,502.9,478.5,494.6,471.3,484.8,466.1,483.4,458.4,468.6,462.5,465.5,460.5,459.6,463.2,455.2,470.8,449.8,478.2,449.8,488.4,446.2,493.0,441.4,498.6,414.9,508.8,392.1,512.9,393.3,515.7,404.8,522.0,403.4,530.0,408.7,533.3,406.0,540.9,409.0,542.3,399.6,543.9,398.7,549.2,401.7,557.9,396.8,560.0,404.9,571.1,410.8,571.6,414.3,576.6,411.8,582.2,411.6,587.0,418.2,592.5,414.4,595.9,416.4,603.5,406.4,617.7,396.5,632.2,396.7,646.2,400.5,649.6,402.4,649.3,405.0,650.5,413.9,662.0,417.7,665.0,421.4,677.0,423.9,682.3,428.2,682.9,439.7,687.9,443.6,692.9,453.2,692.9,460.0,695.0,465.6,692.9,470.2,700.7,479.3,700.9,481.5,697.1,490.0,684.2,499.0,684.1,506.9,676.8,503.1,665.8,504.2,662.4,514.6,661.6,525.0,667.5,533.1,665.3,543.8,652.5,541.7,647.0,549.1,646.2,560.7,641.4,565.2,636.3,562.1,634.6,554.9,631.1,549.2,625.6,549.2,615.5,559.4,609.4,561.3,605.3,565.6,599.7,562.4,599.2,552.9,597.6,550.4,599.2,549.9,591.4,536.6,580.8,526.7,554.7,495.2,542.1,484.2,539.9,483.7,534.6,488.4,519.1,489.1]],"c":"#e07a9b"},{"id":"sirvan-salyan","n":"Şirvan-Salyan","r":[[747.3,434.0,752.1,445.9,756.6,452.2,757.4,462.5,755.2,470.3,757.7,491.9,751.4,501.0,746.9,517.0,746.4,526.5,747.9,530.2,762.4,543.4,765.5,548.3,763.7,556.6,765.2,561.0,759.0,555.5,765.2,567.8,761.7,567.0,757.5,561.7,749.6,556.4,744.4,558.4,740.4,563.6,738.8,569.9,738.4,594.5,735.9,591.7,713.2,582.2,710.2,575.7,705.6,571.7,697.9,577.8,679.3,599.5,669.9,600.1,661.6,596.4,663.4,582.7,657.8,570.0,656.6,562.3,657.8,554.7,665.3,543.8,667.5,533.1,661.6,525.0,662.4,514.6,665.8,504.2,676.8,503.1,684.1,506.9,684.2,499.0,692.1,493.1,697.1,490.0,700.7,479.3,693.5,471.9,695.0,465.6,692.9,460.0,692.9,453.2,687.9,443.6,682.9,439.7,682.3,428.2,677.0,423.9,665.0,421.4,662.0,417.7,650.5,413.9,649.6,402.4,646.2,400.5,632.2,396.7,617.7,396.5,618.6,380.0,617.8,373.0,615.0,367.9,620.2,357.1,632.6,360.4,651.0,370.0,656.1,367.4,660.6,362.3,662.6,354.4,670.2,358.5,678.7,357.7,680.2,365.2,693.7,379.4,702.6,392.0,728.2,395.1,732.0,400.2,741.4,426.2]],"c":"#b5838d"},{"id":"lenkeran-astara","n":"Lənkəran-Astara","r":[[681.5,705.1,682.4,738.5,667.4,736.4,652.7,745.7,641.0,746.1,614.0,711.5,611.1,702.0,599.6,705.6,594.8,705.5,582.0,693.2,581.2,681.4,558.7,669.5,548.6,661.4,545.5,655.8,545.1,647.5,554.7,640.2,555.7,636.1,584.4,631.0,590.8,627.1,594.2,619.5,588.7,604.1,577.5,598.2,564.9,584.2,562.8,578.8,563.1,571.9,565.9,566.2,575.7,559.2,585.4,557.2,597.6,550.4,599.2,552.9,599.7,562.4,605.3,565.6,609.4,561.3,615.5,559.4,625.6,549.2,631.1,549.2,634.6,554.9,636.3,562.1,641.4,565.2,646.2,560.7,647.0,549.1,652.5,541.7,665.3,543.8,657.8,554.7,656.6,562.3,657.8,570.0,663.4,582.7,661.6,596.4,669.9,600.1,679.3,599.5,697.9,577.8,705.6,571.7,710.2,575.7,713.2,582.2,735.9,591.7,738.4,594.5,732.1,622.5,714.3,633.1,710.0,629.6,710.6,624.3,721.5,620.2,724.9,609.1,723.1,605.4,720.0,603.7,712.6,603.5,711.1,591.2,708.4,588.9,698.8,588.4,696.0,590.6,693.7,600.3,691.8,600.9,692.1,615.2,694.6,619.5,689.8,638.7,686.2,647.2,681.4,653.0,675.8,651.5,676.3,661.9,680.7,674.4]],"c":"#6d9dc5"},{"id":"qarabag","n":"Qarabağ","r":[[344.3,420.8,348.8,418.2,354.2,417.8,346.6,405.0,334.8,394.4,325.5,393.5,318.5,397.4,313.4,377.8,314.2,370.4,317.2,367.8,318.9,360.8,324.2,353.8,340.3,345.7,348.0,342.3,361.5,341.3,379.4,326.8,381.4,333.3,386.5,339.9,394.0,328.5,412.7,325.6,418.1,313.7,423.5,309.9,426.7,312.9,425.7,319.7,432.1,313.8,434.9,315.9,433.5,323.4,439.6,329.6,439.5,331.6,447.3,331.5,446.0,336.4,441.6,340.3,450.0,343.4,451.2,345.6,448.0,350.2,451.0,351.4,456.9,350.4,458.6,353.0,456.6,360.6,460.3,365.5,472.6,367.0,466.4,372.8,475.7,389.4,483.7,384.5,487.5,385.0,490.7,389.4,495.3,388.1,497.1,389.4,501.9,383.3,503.7,383.2,505.6,391.3,508.8,392.1,498.6,414.9,493.0,441.4,488.4,446.2,478.2,449.8,470.8,449.8,463.2,455.2,460.5,459.6,462.5,465.5,458.4,468.6,466.1,483.4,471.3,484.8,478.5,494.6,488.3,502.9,488.3,511.1,475.3,522.4,460.9,526.6,454.4,530.2,436.5,549.7,431.8,552.4,425.3,547.0,416.6,548.6,410.5,538.3,399.5,532.3,396.2,537.5,398.1,546.4,392.6,546.9,386.0,550.1,384.1,546.4,374.3,539.5,373.5,534.5,364.7,530.0,361.4,532.3,363.7,538.7,361.7,545.3,349.8,542.3,354.1,533.5,349.5,528.5,343.0,530.2,335.4,528.8,342.6,521.6,341.7,516.4,339.0,513.5,343.2,508.8,350.1,507.6,349.4,501.9,347.2,497.5,342.9,497.1,338.6,498.6,333.9,506.6,327.4,507.4,318.3,502.2,317.7,496.8,322.3,486.1,317.1,460.8,311.8,449.6,305.0,444.2,303.8,439.0,305.9,432.9,315.0,427.4,324.0,432.8,328.8,430.0,332.2,424.9]],"c":"#90be6d"},{"id":"serqi-zengezur","n":"Şərqi Zəngəzur","r":[[349.8,542.3,361.7,545.3,363.7,538.7,361.4,532.3,364.7,530.0,373.5,534.5,374.3,539.5,384.1,546.4,386.0,550.1,389.9,549.4,392.6,546.9,398.1,546.4,396.2,537.5,399.5,532.3,410.5,538.3,416.6,548.6,425.3,547.0,431.8,552.4,407.1,564.0,394.4,587.8,384.0,593.7,375.5,591.4,370.4,592.7,361.1,605.3,356.1,608.7,351.6,617.8,337.2,627.2,326.8,644.3,321.9,647.8,315.7,649.4,309.7,635.6,312.7,620.7,312.3,609.4,310.3,602.9,297.4,592.9,297.3,586.7,300.8,583.4,306.3,584.1,315.7,588.9,324.8,583.5,329.5,582.7,316.3,570.0,312.8,560.9,294.1,549.9,291.9,543.6,294.0,538.4,298.9,535.3,312.2,532.3,312.3,523.4,316.4,520.4,317.3,514.5,310.3,509.6,297.4,510.1,291.5,503.4,289.3,501.6,283.9,501.2,273.3,506.7,264.5,506.7,256.3,494.8,247.7,491.6,242.9,487.7,236.9,475.5,232.6,471.3,214.4,464.0,207.4,457.0,195.9,436.5,191.6,434.4,175.4,432.7,170.5,430.5,170.0,425.7,179.9,419.3,205.4,423.5,216.2,422.5,218.3,420.7,221.8,407.7,228.2,400.7,230.1,395.7,233.0,381.4,226.4,371.6,218.5,371.2,219.9,363.8,228.7,360.4,249.2,363.0,260.1,361.9,272.2,366.4,302.6,371.0,318.9,360.8,317.2,367.8,314.2,370.4,313.4,377.8,318.5,397.4,325.5,393.5,334.8,394.4,346.6,405.0,354.2,417.8,337.9,421.9,332.2,424.9,328.8,430.0,324.0,432.8,315.0,427.4,305.9,432.9,303.8,439.0,305.0,444.2,311.8,449.6,317.1,460.8,322.3,486.1,317.7,496.8,318.3,502.2,327.4,507.4,333.9,506.6,338.6,498.6,342.9,497.1,347.2,497.5,349.4,501.9,350.1,507.6,343.2,508.8,339.0,513.5,341.7,516.4,342.6,521.6,335.4,528.8,343.0,530.2,349.5,528.5,352.2,530.5,354.1,533.5]],"c":"#f9844a"},{"id":"naxcivan","n":"Naxçıvan","r":[[88.4,548.2,81.5,542.0,73.8,538.7,74.5,534.8,69.4,527.9,62.8,504.1,59.6,501.8,60.6,500.3,50.9,497.9,45.5,484.6,57.1,481.3,69.2,480.2,85.7,470.9,91.0,473.6,104.0,491.7,103.5,510.3,106.6,512.3,112.3,510.9,120.9,505.4,129.1,518.7,138.7,520.3,148.0,527.7,151.6,527.7,171.6,516.4,191.5,511.5,199.4,513.1,204.3,518.2,205.3,535.9,198.3,551.8,199.6,554.8,208.5,557.1,218.3,565.8,229.5,571.2,233.6,575.9,233.7,578.8,228.9,585.1,227.9,590.2,229.3,595.5,239.8,613.1,247.9,635.7,257.0,653.0,255.4,653.2,236.1,646.3,203.4,639.4,191.9,634.9,164.9,632.4,151.9,627.2,146.8,622.8,148.0,615.3,142.1,611.1,139.4,603.6,134.1,598.1,135.5,595.2,134.6,593.0,128.8,590.5,128.8,585.7,124.5,587.2,108.3,581.8,104.2,583.1,101.6,570.0,95.4,557.5]],"c":"#43aa8b"}],V={"Əhali (nəfər)":[2356200,880200,600400,683000,630900,552800,324500,727600,530500,499800,949300,751100,303700,472400]},NS='http://www.w3.org/2000/svg';
+const sel=document.getElementById('sel'),svg=document.getElementById('map'),info=document.getElementById('info'),list=document.getElementById('list');
+['Orijinal (sahə)',...Object.keys(V)].forEach((k,i)=>sel.add(new Option(k,i)));
+const rings=G.map(g=>g.r.map(r=>{const a=[];for(let i=0;i<r.length;i+=2)a.push([r[i],r[i+1]]);return a}));
+const area=r=>{let s=0;for(let i=0;i<r.length;i++){const a=r[i],b=r[(i+1)%r.length];s+=a[0]*b[1]-b[0]*a[1]}return s/2};
+const regArea=p=>Math.abs(p.reduce((s,r)=>s+area(r),0));
+const cen=p=>{let ax=0,ay=0,A=0;p.forEach(r=>{for(let i=0;i<r.length;i++){const a=r[i],b=r[(i+1)%r.length],c=a[0]*b[1]-b[0]*a[1];ax+=(a[0]+b[0])*c;ay+=(a[1]+b[1])*c;A+=c}});return[ax/(3*A),ay/(3*A)]};
+const A0=rings.map(regArea),T=A0.reduce((a,b)=>a+b);
+function cartogram(vals){ // Dougenik rubber-sheet
+  let P=rings.map(p=>p.map(r=>r.map(q=>[q[0],q[1]])));
+  const sum=vals.reduce((a,b)=>a+b),want=vals.map(v=>v/sum*T);
+  for(let it=0;it<60;it++){
+    const ar=P.map(regArea),ce=P.map(cen);
+    const err=ar.map((a,i)=>Math.max(a,want[i])/Math.min(a,want[i]));
+    const frf=1/(err.reduce((a,b)=>a+b)/err.length+1);
+    const rad=ar.map(a=>Math.sqrt(a/Math.PI)),mass=want.map((w,i)=>Math.sqrt(w/Math.PI)-rad[i]);
+    P.forEach(p=>p.forEach(r=>r.forEach(q=>{
+      let dx=0,dy=0;
+      for(let j=0;j<P.length;j++){
+        const vx=q[0]-ce[j][0],vy=q[1]-ce[j][1],d=Math.hypot(vx,vy)||1e-6,x=d/rad[j];
+        const f=d>rad[j]?mass[j]*rad[j]/d:mass[j]*x*x*(4-3*x);
+        dx+=f*vx/d;dy+=f*vy/d}
+      q[0]+=dx*frf;q[1]+=dy*frf})));
+  }return P}
+const els=G.map((g,i)=>{const p=document.createElementNS(NS,'path');p.setAttribute('fill',g.c);p.dataset.i=i;svg.appendChild(p);return p});
+const labs=G.map(g=>{const t=document.createElementNS(NS,'text');t.textContent=g.n;svg.appendChild(t);return t});
+const f1=n=>n.toFixed(1);
+const dstr=P=>P.map(r=>{const n=r.length;if(n<3)return'';const m=i=>{const a=r[i%n],b=r[(i+1)%n];return[(a[0]+b[0])/2,(a[1]+b[1])/2]};
+  let d='M'+m(0).map(f1).join(',');
+  for(let i=1;i<=n;i++){const c=r[i%n],e=m(i);d+='Q'+f1(c[0])+','+f1(c[1])+' '+f1(e[0])+','+f1(e[1])}
+  return d+'Z'}).join('');
+let cur=rings,vals=null,fmt=n=>Math.round(n).toLocaleString('az');
+function draw(P){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;P.forEach(p=>p.forEach(r=>r.forEach(q=>{x0=Math.min(x0,q[0]);x1=Math.max(x1,q[0]);y0=Math.min(y0,q[1]);y1=Math.max(y1,q[1])})));const m=25;svg.setAttribute('viewBox',(x0-m)+' '+(y0-m)+' '+(x1-x0+2*m)+' '+(y1-y0+2*m));els.forEach((e,i)=>e.setAttribute('d',dstr(P[i])));
+  P.forEach((p,i)=>{const c=cen(p),a=regArea(p);labs[i].setAttribute('x',c[0]);labs[i].setAttribute('y',c[1]+3);labs[i].style.display=a>900?'':'none'})}
+function go(k){
+  let to=rings;vals=null;
+  if(k>0){vals=Object.values(V)[k-1];to=cartogram(vals)}
+  const from=cur,t0=performance.now(),dur=matchMedia('(prefers-reduced-motion:reduce)').matches?1:900;
+  (function f(t){const u=Math.min(1,(t-t0)/dur),e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;
+    draw(from.map((p,i)=>p.map((r,j)=>r.map((q,m)=>[q[0]+(to[i][j][m][0]-q[0])*e,q[1]+(q[1]*0+to[i][j][m][1]-q[1])*e]))));
+    if(u<1)requestAnimationFrame(f);else cur=to})(t0);
+  const tot=vals?vals.reduce((a,b)=>a+b):T,v=vals||A0,idx=G.map((_,i)=>i).sort((a,b)=>v[b]-v[a]),mx=v[idx[0]];
+  list.innerHTML=idx.map(i=>`<li><span>${G[i].n}</span><i style="width:${Math.max(2,v[i]/mx*100)}%;background:${G[i].c}"></i><span>${(v[i]/tot*100).toFixed(1)}%</span></li>`).join('');
+  info.innerHTML='<p>Rayonun üzərinə toxun.</p>'}
+function show(i){svg.querySelectorAll('path').forEach(p=>p.classList.toggle('on',+p.dataset.i===i));
+  const v=vals?vals[i]:A0[i],tot=vals?vals.reduce((a,b)=>a+b):T;
+  info.innerHTML=`<b>${G[i].n}</b><p>${vals?fmt(v)+' ('+sel.options[sel.value].text.split('(')[1].replace(')','')+'), payı '+(v/tot*100).toFixed(1)+'%':'Orijinal sahənin payı: '+(v/tot*100).toFixed(1)+'%'}</p>`}
+svg.addEventListener('click',e=>{if(e.target.dataset&&e.target.dataset.i!==undefined)show(+e.target.dataset.i)});
+svg.addEventListener('pointerover',e=>{if(e.pointerType==='mouse'&&e.target.dataset&&e.target.dataset.i!==undefined)show(+e.target.dataset.i)});
+sel.onchange=()=>go(+sel.value);draw(rings);go(0);sel.value=1;go(1);
+</script><!-- cografiya.org ortaq menyu (kiçik üzən düymə) -->
+
+
+
+
+</div>
+</main>
+
+    <div id="global-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[85vh] overflow-y-auto">
+            <button onclick="closeModal()" aria-label="Bağla" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 p-2 rounded-xl">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <h3 id="modal-title" class="text-xl font-black text-slate-900 mb-3">Məqalə Başlığı</h3>
+            <div id="modal-body" class="text-slate-600 text-xs leading-relaxed space-y-3">
+                <!-- Injected JS Content -->
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200 text-right">
+                <button onclick="closeModal()" class="px-4 py-2 bg-slate-900 text-white rounded-xl text-xs font-bold">Bağla</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-900 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-2 text-white font-bold">
+                    <i data-lucide="globe" class="w-4 h-4 text-geo-500"></i> Coğrafiya.org
+                </div>
+                <div class="flex flex-wrap gap-4 text-slate-400">
+                    <a href="index.html" class="hover:text-white">Əsas Səhifə</a>
+                    <a href="quizzes.html" class="hover:text-white">Sınaqlar</a>
+                    <a href="tools.html" class="hover:text-white">Alətlər</a>
+                    <a href="articles.html" class="hover:text-white">Məqalələr</a>
+                    <a href="xeriteler.html" class="hover:text-white">Xəritələr</a>
+                    <a href="contact.html" class="hover:text-white">Əlaqə</a>
+                    <a href="giris.html" class="hover:text-white">Giriş</a>
+                    <a href="qeydiyyat.html" class="hover:text-white">Qeydiyyat</a>
+                </div>
+                <div class="text-slate-600">
+                    &copy; 2026 Coğrafiya.org — Bütün hüquqlar qorunur.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/maps.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
+    <script src="js/auth.js" defer></script>
+</body>
+</html>
