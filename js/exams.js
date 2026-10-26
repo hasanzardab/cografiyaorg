@@ -55,6 +55,52 @@
         } catch (e) { /* məxfi rejim və ya dolu yaddaş: nəticə saxlanmır, imtahan işləyir */ }
     }
 
+    // ---------- Hesab (Supabase): giriş edibsə nəticələr hesabda saxlanır ----------
+    // `sb` js/auth.js-də yaradılır; auth.js yüklənməyibsə (və ya xəta olarsa) yalnız yerli saxlama işləyir.
+    let remoteResults = null;   // { examId: {best,total,attempts,passed} } və ya null (qonaq / yüklənməyib)
+    let remoteHistory = [];
+
+    async function getUser() {
+        try {
+            if (typeof sb === 'undefined') return null;
+            const { data } = await sb.auth.getSession();
+            return (data && data.session && data.session.user) || null;
+        } catch (e) { return null; }
+    }
+
+    async function saveRemote(entry) {
+        const user = await getUser();
+        if (!user) return 'guest';
+        try {
+            const { error } = await sb.from('exam_results').insert({
+                exam_id: entry.id, correct: entry.correct, total: entry.total,
+                passed: entry.passed, time_used: Math.max(0, Math.round(entry.used))
+            });
+            if (error) return 'error';
+            return 'saved';
+        } catch (e) { return 'error'; }
+    }
+
+    async function loadRemote() {
+        const user = await getUser();
+        if (!user) { remoteResults = null; remoteHistory = []; return; }
+        try {
+            const { data, error } = await sb.from('exam_results')
+                .select('exam_id,correct,total,passed,time_used,created_at')
+                .order('created_at', { ascending: false }).limit(300);
+            if (error || !Array.isArray(data)) throw new Error('load');
+            const agg = {};
+            data.forEach(r => {
+                const a = agg[r.exam_id] || (agg[r.exam_id] = { best: 0, total: r.total, attempts: 0, passed: false });
+                a.attempts++; a.best = Math.max(a.best, r.correct); a.passed = a.passed || r.passed;
+            });
+            remoteResults = agg;
+            remoteHistory = data.slice(0, 8);
+        } catch (e) { remoteResults = null; remoteHistory = []; }
+    }
+
+    function shownResults() { return remoteResults || loadResults(); }
+
     // ---------- URL ----------
     function setUrl(examId) {
         try {
@@ -75,7 +121,7 @@
         runner.replaceChildren();
         hub.classList.remove('hidden');
 
-        const results = loadResults();
+        const results = shownResults();
         const cards = Object.values(EXAMS).map(ex => {
             const r = results[ex.id];
             const a = el('button', 'exam-card text-left bg-slate-800 border border-slate-700 rounded-2xl p-6 hover:border-geo-500/60 hover:bg-slate-800/80 transition flex flex-col focus-visible:outline');
@@ -109,6 +155,46 @@
             return a;
         });
         hub.replaceChildren(...cards);
+        renderHistory();
+    }
+
+    function renderHistory() {
+        const box = document.getElementById('exam-history');
+        if (!box) return;
+        box.replaceChildren();
+        if (hub.classList.contains('hidden')) return;
+        if (!remoteResults) {
+            const p = el('p', 'text-[11px] text-slate-500 text-center mt-6');
+            p.append('Nəticələrinin hesabında saxlanması üçün ');
+            const a = el('a', 'font-bold text-geo-400 hover:underline', 'daxil ol');
+            a.href = 'giris.html?next=quizzes.html';
+            p.append(a, ' və ya ');
+            const b = el('a', 'font-bold text-geo-400 hover:underline', 'qeydiyyatdan keç');
+            b.href = 'qeydiyyat.html';
+            p.append(b, '.');
+            box.appendChild(p);
+            return;
+        }
+        if (!remoteHistory.length) {
+            box.appendChild(el('p', 'text-[11px] text-slate-500 text-center mt-6', 'Hesabına bağlı nəticə hələ yoxdur. İlk imtahanı bitirdikdən sonra burada görünəcək.'));
+            return;
+        }
+        const wrap = el('div', 'mt-8 bg-slate-800 border border-slate-700 rounded-2xl p-5');
+        wrap.appendChild(el('h3', 'text-sm font-extrabold text-white mb-3', 'Son cəhdlərim'));
+        const list = el('div', 'divide-y divide-slate-700');
+        remoteHistory.forEach(r => {
+            const ex = EXAMS[r.exam_id];
+            const row = el('div', 'flex items-center justify-between gap-3 py-2 text-xs');
+            const d = new Date(r.created_at);
+            row.append(
+                el('span', 'font-bold text-slate-200', (ex ? ex.code : r.exam_id.toUpperCase())),
+                el('span', 'text-slate-500', isNaN(d) ? '' : d.toLocaleString('az-AZ', { dateStyle: 'short', timeStyle: 'short' })),
+                el('span', 'font-black ' + (r.passed ? 'text-emerald-400' : 'text-rose-400'), r.correct + ' / ' + r.total + (r.passed ? ' ✓' : ''))
+            );
+            list.appendChild(row);
+        });
+        wrap.appendChild(list);
+        box.appendChild(wrap);
     }
 
     // ---------- İNTRO ----------
@@ -156,7 +242,7 @@
         start.addEventListener('click', () => startExam(id));
 
         box.append(back, head, desc, facts, rules);
-        const r = loadResults()[id];
+        const r = shownResults()[id];
         if (r) box.appendChild(el('p', 'text-[11px] text-slate-400 mb-4', 'Əvvəlki ən yaxşı nəticən: ' + r.best + ' / ' + r.total + ' (' + r.attempts + ' cəhd)'));
         if (hasImg) box.appendChild(el('p', 'text-[11px] text-slate-500 mb-4', 'Qeyd: bəzi suallar xəritə, diaqram və ya şəkil əsasındadır.'));
         box.appendChild(start);
@@ -338,6 +424,27 @@
         saveResult(ex.id, { correct: correct, total: total, passed: passed });
         renderResult({ ex: ex, rows: rows, correct: correct, total: total, passed: passed, used: used, timedOut: !!timedOut });
         state = null;
+        saveRemote({ id: ex.id, correct: correct, total: total, passed: passed, used: used }).then(status => {
+            const n = document.getElementById('exam-save-status');
+            if (n) {
+                const T = {
+                    saved: ['✓ Nəticə hesabına yazıldı.', 'text-emerald-300'],
+                    guest: ['Nəticənin hesabında qalması üçün giriş et.', 'text-slate-400'],
+                    error: ['Nəticəni hesaba yazmaq alınmadı. Nəticə yalnız bu cihazda saxlanıb.', 'text-amber-300']
+                }[status];
+                n.textContent = T[0]; n.className = 'text-[11px] mt-3 ' + T[1];
+                if (status === 'guest') {
+                    n.append(' ');
+                    const a = el('a', 'font-bold text-geo-400 hover:underline', 'Giriş');
+                    a.href = 'giris.html?next=quizzes.html';
+                    n.append(a, ' / ');
+                    const b = el('a', 'font-bold text-geo-400 hover:underline', 'Qeydiyyat');
+                    b.href = 'qeydiyyat.html';
+                    n.append(b);
+                }
+            }
+            if (status === 'saved') loadRemote();
+        });
     }
 
     function renderResult(r) {
@@ -356,6 +463,9 @@
         card.appendChild(el('div', 'text-5xl font-black mt-4 ' + (r.passed ? 'text-emerald-400' : 'text-rose-400'), r.correct + ' / ' + r.total));
         card.appendChild(el('p', 'text-xs text-slate-400 mt-1', pct + '% · keçid balı ' + ex.pass + ' · sərf olunan vaxt ' + fmtTime(r.used)));
         card.appendChild(el('p', 'text-sm text-slate-300 leading-relaxed mt-4 max-w-xl mx-auto', r.passed ? ex.passMsg : ex.failMsg));
+        const sv = el('p', 'text-[11px] mt-3 text-slate-500', 'Nəticə yoxlanılır...');
+        sv.id = 'exam-save-status';
+        card.appendChild(sv);
 
         const actions = el('div', 'flex flex-wrap justify-center gap-3 mt-6');
         const again = el('button', 'px-6 py-3 bg-geo-600 hover:bg-geo-500 text-white font-bold text-xs rounded-xl transition shadow-lg', 'Yenidən cəhd et');
@@ -446,6 +556,10 @@
     }
 
     // ---------- Başlanğıc ----------
+    // auth.js (defer) bu skriptdən sonra işləyir; DOMContentLoaded-də hesab nəticələrini yükləyib kartları yeniləyirik
+    document.addEventListener('DOMContentLoaded', () => {
+        loadRemote().then(() => { if (!state && !hub.classList.contains('hidden')) { const keep = location.href; renderHub(); try { history.replaceState(null, '', keep); } catch (e) { /* ignore */ } } });
+    });
     const params = new URLSearchParams(location.search);
     const wantExam = params.get('exam');
     if (params.get('cat') && tabQuick) {

@@ -114,60 +114,8 @@
                                 </a>
                             </div>
 
-                            <div class="space-y-4" id="home-articles-list">
-                                <!-- Featured Article Card 1 -->
-                                <article class="bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-md transition flex flex-col sm:flex-row gap-5 items-center">
-                                    <div class="w-full sm:w-40 h-32 bg-slate-800 rounded-xl overflow-hidden shrink-0 relative">
-                                        <img loading="lazy" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=400&q=80" alt="Böyük Qafqaz" class="w-full h-full object-cover">
-                                        <span class="absolute top-2 left-2 bg-geo-600 text-white text-[9px] font-bold px-2 py-0.5 rounded-full">Fiziki Coğrafiya</span>
-                                    </div>
-                                    <div class="flex-grow space-y-2">
-                                        <div class="text-[11px] font-medium text-slate-400">22 Oktyabr 2026 • 5 dəq oxuma</div>
-                                        <h3 class="text-base font-bold text-slate-900 hover:text-geo-600 transition">Böyük Qafqazın Landşaft Tipləri və Hündürlük Qurşaqlığı</h3>
-                                        <p class="text-xs text-slate-600 line-clamp-2">
-                                            Qafqaz dağ sistemində hündürlük qurşaqlığı qanunauyğunluqları, nival zonadan meşə zonasına qədər dəyişən landşaftlar.
-                                        </p>
-                                        <button onclick="openModal('Böyük Qafqazın Landşaft Tipləri', 'Qafqaz dağ sistemi Avrasiyanın mühüm iqlimayırıcı silsiləsidir. Azərbaycan ərazisində Böyük Qafqazın cənub və şərq yamacları yerləşir. Burada nival, subnival, dağ-çəmən, dağ-meşə və dağ-bozqır landşaftları ardıcıl olaraq bir-birini əvəz edir.')" class="text-xs font-bold text-geo-600 hover:text-geo-700 flex items-center gap-1 pt-1">
-                                            Ətraflı oxu <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-                                        </button>
-                                    </div>
-                                </article>
-
-                                <!-- Featured Article Card 2 -->
-                                <article class="bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-md transition flex flex-col sm:flex-row gap-5 items-center">
-                                    <div class="w-full sm:w-40 h-32 bg-slate-800 rounded-xl overflow-hidden shrink-0 relative">
-                                        <img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80" alt="Xəzər dənizi" class="w-full h-full object-cover">
-                                        <span class="absolute top-2 left-2 bg-ocean-600 text-white text-[9px] font-bold px-2 py-0.5 rounded-full">Hidrologiya</span>
-                                    </div>
-                                    <div class="flex-grow space-y-2">
-                                        <div class="text-[11px] font-medium text-slate-400">18 Oktyabr 2026 • 7 dəq oxuma</div>
-                                        <h3 class="text-base font-bold text-slate-900 hover:text-ocean-600 transition">Xəzər Dənizinin Səviyyə Tərəddüdləri və Ekologiyası</h3>
-                                        <p class="text-xs text-slate-600 line-clamp-2">
-                                            Dünyanın ən böyük gölü olan Xəzər dənizində son illərdə müşahidə olunan səviyyə enmələrinin səbəbləri.
-                                        </p>
-                                        <button onclick="openModal('Xəzər Dənizinin Səviyyə Tərəddüdləri', 'Xəzər dənizi qapalı su hövzəsinə malik olub dünya göllərinin ümumi sahəsinin 44%-ni təşkil edir. Dəniz səviyyəsinin tərəddüdü iklim dəyişiklikləri və Volqa çayının axımı ilə sıx bağlıdır.')" class="text-xs font-bold text-ocean-600 hover:text-ocean-700 flex items-center gap-1 pt-1">
-                                            Ətraflı oxu <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-                                        </button>
-                                    </div>
-                                </article>
-
-                                <!-- Featured Article Card 3 -->
-                                <article class="bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-md transition flex flex-col sm:flex-row gap-5 items-center">
-                                    <div class="w-full sm:w-40 h-32 bg-slate-800 rounded-xl overflow-hidden shrink-0 relative">
-                                        <img loading="lazy" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400&q=80" alt="Qlobal İqlim" class="w-full h-full object-cover">
-                                        <span class="absolute top-2 left-2 bg-amber-600 text-white text-[9px] font-bold px-2 py-0.5 rounded-full">İqlimşünaslıq</span>
-                                    </div>
-                                    <div class="flex-grow space-y-2">
-                                        <div class="text-[11px] font-medium text-slate-400">12 Oktyabr 2026 • 4 dəq oxuma</div>
-                                        <h3 class="text-base font-bold text-slate-900 hover:text-amber-600 transition">Qlobal İqlim Dəyişmələri və Azərbaycanın Su Ehtiyatları</h3>
-                                        <p class="text-xs text-slate-600 line-clamp-2">
-                                            İstiləşmənin şirin su mənbələrinə, buzlaqlara və kənd təsərrüfatına təsiri.
-                                        </p>
-                                        <button onclick="openModal('Qlobal İqlim Dəyişmələri', 'Qlobal temperatur artımı Azərbaycanın dağ buzlaqlarının sahəsinin kiçilməsinə və çayların sululuğunun azalmasına gətirib çıxarır. Xüsusilə Kür-Araz ovalığında su ehtiyatlarından səmərəli istifadə önəm kəsb edir.')" class="text-xs font-bold text-amber-600 hover:text-amber-700 flex items-center gap-1 pt-1">
-                                            Ətraflı oxu <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-                                        </button>
-                                    </div>
-                                </article>
+                            <div class="space-y-4" id="home-articles-list" aria-live="polite">
+                                <p class="text-xs text-slate-500">Məqalələr yüklənir...</p>
                             </div>
                         </div>
 
@@ -235,6 +183,7 @@
     <script src="js/main.js" defer></script>
     <script src="js/quiz.js" defer></script>
     <script src="js/home-tests.js" defer></script>
+    <script src="js/articles.js" defer></script>
     <script src="js/ticker.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
     <script src="js/auth.js" defer></script>

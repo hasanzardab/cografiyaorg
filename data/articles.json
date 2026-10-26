@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "litosfer-plitalari",
+      "date": "2026-10-22",
+      "read": 6,
+      "tag": "Litosfer & Tektonika",
+      "color": "geo",
+      "title": "Litosfer Plitələrinin Hərəkəti və Seysmik Qurşaqlar",
+      "summary": "Astenosfer üzərində plitələrin divergent və konvergent sərhədlərində baş verən geoloji proseslər, zəlzələ ocaqları.",
+      "body": "Litosfer plitələri astenosfer təbəqəsi üzərində ildə bir neçə santimetr sürətlə hərəkət edir. Plitələrin toqquşması zolağında (konvergent) dağlar və dərin okean novları, aralanması zolağında (divergent) isə okean silsilələri əmələ gəlir.",
+      "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80",
+      "alt": "Litosfer"
+    },
+    {
+      "id": "boyuk-qafqaz-landsaft",
+      "date": "2026-10-22",
+      "read": 5,
+      "tag": "Fiziki Coğrafiya",
+      "color": "geo",
+      "title": "Böyük Qafqazın Landşaft Tipləri və Hündürlük Qurşaqlığı",
+      "summary": "Qafqaz dağ sistemində hündürlük qurşaqlığı qanunauyğunluqları, nival zonadan meşə zonasına qədər dəyişən landşaftlar.",
+      "body": "Qafqaz dağ sistemi Avrasiyanın mühüm iqlimayırıcı silsiləsidir. Azərbaycan ərazisində Böyük Qafqazın cənub və şərq yamacları yerləşir. Burada nival, subnival, dağ-çəmən, dağ-meşə və dağ-bozqır landşaftları ardıcıl olaraq bir-birini əvəz edir.",
+      "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80",
+      "alt": "Böyük Qafqaz"
+    },
+    {
+      "id": "okean-sorluq",
+      "date": "2026-10-18",
+      "read": 8,
+      "tag": "Hidrologiya",
+      "color": "ocean",
+      "title": "Dünya Okeanında Şorluq və Temperatur Paylanması",
+      "summary": "Ekvatordan qütblərə doğru okean sularının temperaturunun və şorluğunun dəyişmə amilləri.",
+      "body": "Dünya okeanının orta şorluğu 35 promilledir (‰). Ən yüksək şorluq tropik enliklərdə (Qırmızı dəniz 42‰) buxarlanmanın yüksək olması səbəbindən müşahidə olunur.",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80",
+      "alt": "Hidrologiya"
+    },
+    {
+      "id": "xezer-seviyye",
+      "date": "2026-10-18",
+      "read": 7,
+      "tag": "Hidrologiya",
+      "color": "ocean",
+      "title": "Xəzər Dənizinin Səviyyə Tərəddüdləri və Ekologiyası",
+      "summary": "Dünyanın ən böyük gölü olan Xəzər dənizində son illərdə müşahidə olunan səviyyə enmələrinin səbəbləri.",
+      "body": "Xəzər dənizi qapalı su hövzəsinə malik olub dünya göllərinin ümumi sahəsinin 44%-ni təşkil edir. Dəniz səviyyəsinin tərəddüdü iklim dəyişiklikləri və Volqa çayının axımı ilə sıx bağlıdır.",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80",
+      "alt": "Xəzər dənizi"
+    },
+    {
+      "id": "demografik-kecid",
+      "date": "2026-10-14",
+      "read": 5,
+      "tag": "Əhali Coğrafiyası",
+      "color": "purple",
+      "title": "Dünya Əhalisinin Demoqrafik Keçid Mərhələləri",
+      "summary": "Təbii artım tipləri, urbanizasiya səviyyəsi və inkişaf etmiş ölkələrdə qocalma problemi.",
+      "body": "Demoqrafik keçid 4 mərhələdən ibarətdir. İnkişaf etməkdə olan ölkələrdə yüksək doğum və azalan ölüm göstəriciləri demoqrafik partlayışa səbəb olur.",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80",
+      "alt": "Əhali"
+    },
+    {
+      "id": "iqlim-su-ehtiyatlari",
+      "date": "2026-10-12",
+      "read": 4,
+      "tag": "İqlimşünaslıq",
+      "color": "amber",
+      "title": "Qlobal İqlim Dəyişmələri və Azərbaycanın Su Ehtiyatları",
+      "summary": "İstiləşmənin şirin su mənbələrinə, buzlaqlara və kənd təsərrüfatına təsiri.",
+      "body": "Qlobal temperatur artımı Azərbaycanın dağ buzlaqlarının sahəsinin kiçilməsinə və çayların sululuğunun azalmasına gətirib çıxarır. Xüsusilə Kür-Araz ovalığında su ehtiyatlarından səmərəli istifadə önəm kəsb edir.",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80",
+      "alt": "Qlobal İqlim"
+    }
+  ]
+}

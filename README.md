@@ -18,6 +18,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── 404.html          # Tapılmadı səhifəsi
 ├── data/news.json    # Xəbər lentinin məlumat mənbəyi
 ├── data/tests.json   # Əsas səhifədəki "Son əlavə edilmiş testlər"
+├── data/articles.json # Məqalələr (articles.html və əsas səhifədəki "Son Məqalələr")
 ├── data/maps.json    # Xəritələr səhifəsindəki kartlar (xəritələr və simulyasiyalar)
 ├── data/games.json   # İnteraktiv Alətlər səhifəsindəki oyun kartları
 ├── sitemap.xml, robots.txt
@@ -31,7 +32,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
     ├── exams-data.js       # İmtahan sualları (window.EXAMS)
     ├── games.js            # Oyun kartları (data/games.json)
     ├── tools.js            # Kalkulyatorlar, region faktları
-    ├── articles.js         # Məqalə axtarışı
+    ├── articles.js         # Məqalələrin siyahısı və axtarışı (data/articles.json)
     ├── ticker.js           # Əsas səhifədəki hərəkətli xəbər lenti
     ├── home-tests.js       # Əsas səhifədə son testlər
     ├── maps.js             # Xəritələr səhifəsi
@@ -59,7 +60,7 @@ Sonra `http://localhost:8000` ünvanını açın.
 
 - Tailwind CSS, Lucide ikonları və Inter şrifti CDN-dən yüklənir, internet bağlantısı lazımdır. Daha sürətli yükləmə üçün Tailwind-i build edilmiş CSS ilə əvəz etmək tövsiyə olunur.
 - Əlaqə forması serverə göndərmir, istifadəçinin e-poçt proqramını doldurulmuş halda açır. Real göndərmə üçün Formspree, Netlify Forms və ya öz backend-iniz lazımdır.
-- Xəbərlər və məqalələr hazırda HTML-də statik yazılıb.
+- Xəbərlər `data/news.json`-dan, məqalələr `data/articles.json`-dan oxunur.
 
 ## Xəbər lenti
 
@@ -79,7 +80,8 @@ Fayl birbaşa açıldıqda (`file://`) brauzer `fetch`-i bloklayır, ona görə 
 - Suallar `js/exams-data.js` faylındadır. Yeni imtahan üçün `window.EXAMS`-ə açar əlavə edin: `id`, `code`, `kind`, `title`, `level` (`Asan`/`Orta`/`Peşəkar`), `desc`, `pass` (keçid balı), `time` (saniyə, `0` = limitsiz), `shuffle` və `questions` (`q`, `opts`, `ans` indeksi, istəyə görə `img`, `exp`).
 - Şəkilli suallar üçün faylları `img/miq/sual1.png` və s. adlarla qoyun. Fayl yoxdursa imtahan pozulmur, sualın yanında xəbərdarlıq görünür. MİQ-də 15 sual şəkillidir.
 - Birbaşa keçid: `quizzes.html?exam=miq` (`ksq`, `bsq`, `miq`). Əsas səhifədəki kartlar `data/tests.json`-dan gəlir, `cat: "imtahan"` olanlarda `url` və `meta` sahələri istifadə olunur.
-- Nəticələr yalnız istifadəçinin brauzerində (`localStorage`) saxlanır. Liderlik lövhəsi və ya ad/e-poçt toplama üçün Supabase cədvəli lazımdır, hələ qurulmayıb.
+- Qonaqların nəticələri yalnız brauzerdə (`localStorage`) saxlanır. Daxil olmuş istifadəçilərin nəticələri Supabase-dəki `exam_results` cədvəlinə yazılır və imtahan səhifəsində "Son cəhdlərim" kimi görünür. Cədvəli yaratmaq üçün `supabase/exam_results.sql` faylını Supabase panelində **SQL Editor**-də bir dəfə işə salın. Cədvəl yoxdursa sayt xəta vermir, nəticə yalnız brauzerdə qalır.
+- Bal brauzerdə hesablanır, ona görə hesabdakı nəticələr rəsmi qiymətləndirmə üçün deyil, şəxsi irəliləyiş üçündür.
 
 ## Oyunlar
 
@@ -106,3 +108,7 @@ GeoAtlas-dan köçürülən səhifələr saytın başlıq/altlıq qabığında v
 - `simulyasiya-*.html` - tam ekran simulyasiyalar; orijinal faylları `sim/` qovluğundadır
 - `css/geoatlas-port.css` - köçürülən səhifələrin ortaq üslubu (hamısı `.ga` daxilində məhdudlaşdırılıb, saytın qalan hissəsinə təsir etmir)
 - Yeni xəritə/oyun əlavə etmək: HTML faylı kök qovluğa qoyulur və `data/maps.json`-a kart yazılır.
+
+## Məqalələr
+
+Məqalələr `data/articles.json` faylındadır. Yeni məqalə üçün `items`-ə blok əlavə edin: `id`, `date` (`YYYY-MM-DD`), `read` (oxuma dəqiqəsi), `tag`, `color` (`geo`, `ocean`, `amber`, `purple`), `title`, `summary`, `body`, `image` (https ünvanı, istəyə görə), `alt`. Faylda yerləşmə sırasının əhəmiyyəti yoxdur: məqalələr `date`-ə görə sıralanır, ən yenisi əvvəldə görünür. Əsas səhifədə ən yeni 3 məqalə göstərilir, son 7 gündə əlavə olunanlarda "YENİ" nişanı olur.
