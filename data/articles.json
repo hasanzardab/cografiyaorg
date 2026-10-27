@@ -10,7 +10,69 @@
       "summary": "Qlobus – Yerin kiçildilmiş modelidir. Qlobusun tarixi, miqyas üzrə növləri və əsas xüsusiyyətləri haqqında ətraflı məlumat.",
       "body": "Qlobus – Yerin kiçildilmiş modelidir. Qlobusda bütün coğrafi obyektlər Yer səthində olduğu kimi təsvir olunur. O, Yerin formasını daha düzgün əks etdirir.\n\nİlk qlobusu b.e.ə. II əsrdə yaşamış yunan kartoqrafı Krates Malosski düzəltmişdir. X-XI əsrlərdə Səmərqənddə yaşamış Türk dünyasının məşhur alimi Əbu Reyhan Biruni Şərqdə ilk dəfə gildən qlobus hazırlamışdır. 1492-ci ildə alman alimi Martin Behaym qlobus hazırlamış və onu \"Yer alması\" adlandırmışdır. Onun tərtib etdiyi qlobus bizim dövrə gəlib çatan ən qədim qlobusdur və Almaniyada, Nürnberq şəhərindəki muzeydə saxlanılır.\n\nMiqyasına görə tədris qlobusları 3 qrupa bölünür:\n1. Böyük miqyaslı – 1:30 000 000\n2. Orta miqyaslı – 1:50 000 000\n3. Kiçik miqyaslı – 1:83 000 000\n\nQlobusda eyni anda Yerin yarısı görünür, meridianlar və paralellər hər yerdə bir-birinə perpendikulyar çəkilir. Üzərində fiziki və siyasi xəritə təsvir olunur.",
       "image": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=600&q=80",
-      "alt": "Qlobus - Yerin kiçildilmiş modeli"
+      "alt": "Qlobus - Yerin kiçildilmiş modeli",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Qlobus** – Yerin kiçildilmiş modelidir. Qlobusda bütün coğrafi obyektlər Yer səthində olduğu kimi təsvir olunur. O, Yerin formasını daha düzgün əks etdirir.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=800&q=80",
+            "alt": "Qlobus - Yerin kiçildilmiş modeli",
+            "caption": "Tədris qlobusu",
+            "align": "right",
+            "size": "md"
+          }
+        },
+        {
+          "type": "p",
+          "text": "İlk qlobusu b.e.ə. II əsrdə yaşamış yunan kartoqrafı Krates Malosski düzəltmişdir. X-XI əsrlərdə Səmərqənddə yaşamış Türk dünyasının məşhur alimi Əbu Reyhan Biruni Şərqdə ilk dəfə gildən qlobus hazırlamışdır."
+        },
+        {
+          "type": "p",
+          "text": "1492-ci ildə alman alimi Martin Behaym qlobus hazırlamış və onu \"Yer alması\" adlandırmışdır. Onun tərtib etdiyi qlobus bizim dövrə gəlib çatan ən qədim qlobusdur və Almaniyada, Nürnberq şəhərindəki muzeydə saxlanılır."
+        },
+        {
+          "type": "h",
+          "text": "Miqyasına görə qlobusların növləri"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "№",
+            "Qrup",
+            "Miqyas"
+          ],
+          "rows": [
+            [
+              "1",
+              "Böyük miqyaslı",
+              "1:30 000 000"
+            ],
+            [
+              "2",
+              "Orta miqyaslı",
+              "1:50 000 000"
+            ],
+            [
+              "3",
+              "Kiçik miqyaslı",
+              "1:83 000 000"
+            ]
+          ],
+          "caption": "Tədris qlobuslarının miqyas üzrə bölgüsü"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=800&q=80",
+          "alt": "Qlobus",
+          "caption": "Şəkil ortada, orta ölçüdə (align yazılmadıqda)",
+          "size": "md"
+        },
+        {
+          "type": "p",
+          "text": "Qlobusda eyni anda Yerin yarısı görünür, meridianlar və paralellər hər yerdə bir-birinə perpendikulyar çəkilir. Üzərində fiziki və siyasi xəritə təsvir olunur."
+        }
+      ]
     },
     {
       "id": "cografiya-elminin-inkisaf-merheleleri",
