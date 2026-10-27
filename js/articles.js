@@ -54,10 +54,120 @@
         if (isNew(a.date)) box.appendChild(el('span', 'absolute top-3 right-3 bg-rose-600 text-white text-[10px] font-black px-2 py-1 rounded-full', 'YENİ'));
         return box;
     }
+    // ---------- məqalə daxilində şəkil / cədvəl / siyahı blokları ----------
+    // JSON-da `blocks` massivi varsa istifadə olunur; yoxdursa köhnə `body` mətni əvvəlki kimi göstərilir.
+    // Blok növləri: p, h, image, gallery, table, list  (ətraflı: JSON nümunəsinə bax)
+    const FLOAT_W  = { sm: 'sm:w-40', md: 'sm:w-56', lg: 'sm:w-72' };
+    const CENTER_W = { sm: 'max-w-xs', md: 'max-w-md', lg: 'max-w-xl' };
+
+    // yalnız https:// və ya saytın öz qovluğundakı nisbi yol (məs. images/qlobus.jpg)
+    function safeSrc(u) {
+        if (typeof u !== 'string') return null;
+        if (/^https:\/\//i.test(u)) return u;
+        return (/^[\w\-./%]+$/.test(u) && !u.startsWith('//')) ? u : null;
+    }
+    // **qalın** mətn dəstəyi (təhlükəsiz, innerHTML istifadə olunmur)
+    function inline(parent, text) {
+        String(text == null ? '' : text).split(/(\*\*[^*]+\*\*)/g).forEach(part => {
+            if (/^\*\*[^*]+\*\*$/.test(part)) parent.appendChild(el('strong', 'font-bold text-slate-800', part.slice(2, -2)));
+            else if (part) parent.appendChild(document.createTextNode(part));
+        });
+        return parent;
+    }
+    function figure(b, inGallery) {
+        const src = safeSrc(b.src);
+        if (!src) return null;
+        let cls;
+        if (inGallery) cls = '';
+        else if (b.align === 'right') cls = 'my-2 w-full max-w-xs mx-auto sm:mx-0 sm:float-right sm:ml-4 sm:mb-2 ' + (FLOAT_W[b.size] || FLOAT_W.md);
+        else if (b.align === 'left') cls = 'my-2 w-full max-w-xs mx-auto sm:mx-0 sm:float-left sm:mr-4 sm:mb-2 ' + (FLOAT_W[b.size] || FLOAT_W.md);
+        else cls = 'my-4 mx-auto clear-both w-full ' + (CENTER_W[b.size] || '');
+        const fig = el('figure', cls);
+        const img = el('img', 'w-full h-auto rounded-xl border border-slate-200');
+        img.loading = 'lazy'; img.src = src; img.alt = b.alt || b.caption || '';
+        img.addEventListener('error', () => fig.remove());
+        fig.appendChild(img);
+        if (b.caption) fig.appendChild(el('figcaption', 'text-[11px] text-slate-500 mt-1.5 text-center', b.caption));
+        return fig;
+    }
+    function tableBlock(b) {
+        const wrap = el('div', 'my-4 clear-both overflow-x-auto rounded-xl border border-slate-200');
+        const t = el('table', 'w-full text-xs text-left border-collapse');
+        if (b.caption) t.appendChild(el('caption', 'text-[11px] text-slate-500 py-2 caption-bottom', b.caption));
+        if (Array.isArray(b.headers) && b.headers.length) {
+            const tr = el('tr');
+            b.headers.forEach(h => tr.appendChild(el('th', 'px-3 py-2 bg-slate-100 font-bold text-slate-800 border-b border-slate-200 whitespace-nowrap', String(h))));
+            t.appendChild(el('thead')).appendChild(tr);
+        }
+        const tb = el('tbody');
+        (Array.isArray(b.rows) ? b.rows : []).forEach(r => {
+            const tr = el('tr', 'odd:bg-white even:bg-slate-50');
+            (Array.isArray(r) ? r : [r]).forEach(c => tr.appendChild(inline(el('td', 'px-3 py-2 border-b border-slate-100 align-top'), c)));
+            tb.appendChild(tr);
+        });
+        t.appendChild(tb);
+        wrap.appendChild(t);
+        return wrap;
+    }
+    function renderBlocks(blocks) {
+        const root = el('div', 'flow-root space-y-3 text-sm leading-relaxed text-slate-600');
+        blocks.forEach(b => {
+            if (!b || typeof b !== 'object') return;
+            let node = null;
+            switch (b.type) {
+                case 'h':
+                    node = inline(el('h4', 'text-base font-bold text-slate-900 pt-2'), b.text); break;
+                case 'image':
+                    node = figure(b); break;
+                case 'gallery': {
+                    const imgs = (Array.isArray(b.images) ? b.images : []).map(i => figure(i, true)).filter(Boolean);
+                    if (imgs.length) {
+                        node = el('div', 'clear-both grid gap-3 ' + (imgs.length === 1 ? 'grid-cols-1' : imgs.length === 3 ? 'grid-cols-1 sm:grid-cols-3' : 'grid-cols-1 sm:grid-cols-2'));
+                        node.append(...imgs);
+                    }
+                    break;
+                }
+                case 'table':
+                    node = tableBlock(b); break;
+                case 'list': {
+                    node = el(b.ordered ? 'ol' : 'ul', (b.ordered ? 'list-decimal' : 'list-disc') + ' pl-5 space-y-1');
+                    (Array.isArray(b.items) ? b.items : []).forEach(i => node.appendChild(inline(el('li'), i)));
+                    break;
+                }
+                default: { // 'p' və ya növ yazılmayıbsa
+                    if (b.image) { const f = figure(b.image); if (f) root.appendChild(f); }
+                    if (b.text) node = inline(el('p'), b.text);
+                }
+            }
+            if (node) root.appendChild(node);
+        });
+        return root;
+    }
+    // Məqalə pəncərəsini şəkilli/cədvəlli məzmun üçün genişləndirir, bağlananda əvvəlki ölçüyə qaytarır
+    function setWide(on) {
+        const body = document.getElementById('modal-body');
+        const box = body && body.parentElement;
+        if (!box) return;
+        box.classList.toggle('max-w-3xl', on);
+        box.classList.toggle('max-w-xl', !on);
+    }
+    function openArticle(a) {
+        if (!Array.isArray(a.blocks) || !a.blocks.length) {
+            setWide(false);
+            openModal(a.title, a.body || a.summary || '');
+            return;
+        }
+        openModal(a.title, '');
+        const body = document.getElementById('modal-body');
+        if (!body) return;
+        body.replaceChildren(renderBlocks(a.blocks));
+        setWide(true);
+    }
+
     function readBtn(a, cls) {
         const b = el('button', cls, 'Ətraflı oxu');
         b.type = 'button';
-        b.addEventListener('click', () => openModal(a.title, a.body || a.summary || ''));
+        b.addEventListener('click', () => openArticle(a));
         return b;
     }
 
