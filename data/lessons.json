@@ -1,22 +1,237 @@
 {
   "channel": "",
   "items": [
-{
-  "date": "2026-10-29",
-  "tag": "Atmosfer",
-  "title": "Atmosferin tərkibi və quruluşu",
-  "summary": "Atmosferin tərkibi və quruluşu haqqında videodərsdə atmosferi təşkil edən qazlar, onların faiz nisbəti, həmçinin atmosferin əsas təbəqələri və xüsusiyyətləri izah olunur.",
-  "youtube": "https://youtu.be/Vu4QnnQUW_c?si=6TplpfrpJxpxlRs9",
-  "duration": 4
-},
-{
-  "date": "2026-10-29",
-  "tag": "Azərbaycan",
-  "title": "Azərbaycanın iqtisadi-coğrafi mövqeyi",
-  "summary": "Azərbaycanın iqtisadi-coğrafi mövqeyi haqqında videodərsdə ölkəmizin coğrafi yerləşməsi, qonşu dövlətlərlə iqtisadi əlaqələri, nəqliyyat yolları, Xəzər dənizinə çıxışı və beynəlxalq iqtisadi münasibətlərdə rolu izah olunur.",
-  "youtube": "https://youtu.be/PvGYzdUvMFs?si=XH9f4rG3lHxP1b08",
-  "duration": 3
-}
-    
-  ]
+  {
+    "date": "2026-10-29",
+    "tag": "Yer və Kosmos",
+    "title": "Günlər necə dəyişir?",
+    "summary": "Videoda dünya üzrə gün və saatın necə dəyişdiyi vizual şəkildə izah olunur.",
+    "youtube": "https://youtu.be/DBsW01t3YrQ",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Yer və Kosmos",
+    "title": "Saat qurşaqları nədir 🌍  Dünya saat fərqləri sadə izah",
+    "summary": "Videoda saat qurşaqlarının nə olduğu və dünya üzrə saat fərqlərinin necə yarandığı sadə dillə izah olunur.",
+    "youtube": "https://youtu.be/G8Usp-f-CzI",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Siyasi coğrafiya",
+    "title": "Dünyanın siyasi xəritəsinin formalaşması",
+    "summary": "Videoda dünyanın siyasi xəritəsinin tarixi inkişaf prosesində necə formalaşdığı izah olunur.",
+    "youtube": "https://youtu.be/P2JH5dIRAlo",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Atmosfer",
+    "title": "Atmosferin tərkibi və quruluşu (izahlı)",
+    "summary": "Videoda atmosferin tərkibi və təbəqələr üzrə quruluşu izahlı şəkildə təqdim olunur.",
+    "youtube": "https://youtu.be/Vu4QnnQUW_c",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Yer və Kosmos",
+    "title": "Fəsillərin yaranması (izahlı)",
+    "summary": "Videoda fəsillərin yaranma səbəbləri izahlı şəkildə göstərilir.",
+    "youtube": "https://youtu.be/mh8Nw41Lazo",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Yer və Kosmos",
+    "title": "Yerin günəş ətrafında hərəkəti",
+    "summary": "Videoda Yerin Günəş ətrafında hərəkəti və bu hərəkətin nəticələri izah olunur.",
+    "youtube": "https://youtu.be/Adrj0OFEFKg",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Hidrosfer",
+    "title": "Xəzər dənizi haqqında ümumi məlumat",
+    "summary": "Videoda Xəzər dənizinin coğrafi xüsusiyyətləri haqqında ümumi məlumat verilir.",
+    "youtube": "https://youtu.be/GQBcyMjTaLo",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Xəritə və plan",
+    "title": "Paletka məsələləri. Xəritə üzərində hesablamalar",
+    "summary": "Videoda paletka istifadə edərək xəritə üzərində hesablama məsələlərinin həlli göstərilir.",
+    "youtube": "https://youtu.be/SnS_0hOd7i8",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Xəritə və plan",
+    "title": "Coğrafiya Məsələ 1. Horizontallar.",
+    "summary": "Videoda horizontallarla bağlı coğrafiya məsələsinin həlli addım-addım izah olunur.",
+    "youtube": "https://youtu.be/4bnDIZ8caJk",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Materiklər",
+    "title": "Materiklərin ən yüksək nöqtələri",
+    "summary": "Videoda materiklərin ən yüksək nöqtələri haqqında məlumat verilir.",
+    "youtube": "https://youtu.be/NZ4bLXcN5dI",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Litosfer",
+    "title": "Yerin daxili quruluşu. İzahlı video dərs.",
+    "summary": "Videoda Yerin daxili quruluşu izahlı video dərs şəklində təqdim olunur.",
+    "youtube": "https://youtu.be/NT8HSGyGlVc",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Relyef",
+    "title": "Relyefin təsviri. Nisbi və mütləq hündürlük. Horizontallar.",
+    "summary": "Videoda relyefin təsviri, nisbi və mütləq hündürlük və horizontallar izah olunur.",
+    "youtube": "https://youtu.be/o1OAq5lBt-4",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Yer və Kosmos",
+    "title": "Günəş şüalarının düşmə bucağının hesablanması",
+    "summary": "Videoda Günəş şüalarının düşmə bucağının necə hesablandığı göstərilir.",
+    "youtube": "https://youtu.be/q_7g5i43j48",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Relyef",
+    "title": "DAĞLAR",
+    "summary": "Videoda dağlar, onların yaranması və xüsusiyyətləri haqqında məlumat verilir.",
+    "youtube": "https://youtu.be/tShs4c2cDaE",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Relyef",
+    "title": "RELYEF haqqında ümumi məlumat",
+    "summary": "Videoda relyef və onun əsas formaları haqqında ümumi məlumat verilir.",
+    "youtube": "https://youtu.be/QxwZwRTOnU8",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Hidrosfer",
+    "title": "Hidrosfer",
+    "summary": "Videoda hidrosfer və onun tərkib hissələri haqqında məlumat verilir.",
+    "youtube": "https://youtu.be/uiSXsSzlkb8",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Yer və Kosmos",
+    "title": "Eratosfenin hesablamaları",
+    "summary": "Videoda Eratosfenin Yerin ölçülərini hesablama üsulu izah olunur.",
+    "youtube": "https://youtu.be/-iiE4SKu3UA",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Yer və Kosmos",
+    "title": "Fəsillərin Yaranması",
+    "summary": "Videoda fəsillərin yaranmasının səbəbləri izah olunur.",
+    "youtube": "https://youtu.be/6AlXEpaLKxM",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Əhali",
+    "title": "İnsanın İnkişaf Səviyyəsi",
+    "summary": "Videoda insanın inkişaf səviyyəsi və onun göstəriciləri haqqında məlumat verilir.",
+    "youtube": "https://youtu.be/4ESYHuu7zWo",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Afrika",
+    "title": "Kinşasa şəhərindən görüntülər.",
+    "summary": "Videoda Kinşasa şəhərindən görüntülər təqdim olunur.",
+    "youtube": "https://youtu.be/rxK3xb5TgJI",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Hidrosfer",
+    "title": "Xəzər dənizi haqqında qısa məlumat",
+    "summary": "Videoda Xəzər dənizi haqqında qısa məlumat verilir.",
+    "youtube": "https://youtu.be/SV82bqMn0NU",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Əhali",
+    "title": "Dünya əhalisi, demoqrafik problemlər.",
+    "summary": "Videoda dünya əhalisi və demoqrafik problemlər izah olunur.",
+    "youtube": "https://youtu.be/gDxnkH7riYw",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Cənubi Amerika",
+    "title": "Amazon meşələri, Transamazon xətti (Görüntülər)",
+    "summary": "Videoda Amazon meşələri və Transamazon xəttindən görüntülər təqdim olunur.",
+    "youtube": "https://youtu.be/YON05_JeglE",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Cənubi Amerika",
+    "title": "Cənubi Amerika haqqında",
+    "summary": "Videoda Cənubi Amerika materikinin coğrafiyası haqqında məlumat verilir.",
+    "youtube": "https://youtu.be/CPf9TsBLMuk",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Xəritə və plan",
+    "title": "Xəritələrin təsnifatı",
+    "summary": "Videoda xəritələrin təsnifatı və növləri izah olunur.",
+    "youtube": "https://youtu.be/dNSxP_Z4FDI",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Azərbaycan",
+    "title": "Azərbaycan Respublikasının relyefi",
+    "summary": "Videoda Azərbaycan Respublikasının relyefi və əsas relyef formaları izah olunur.",
+    "youtube": "https://youtu.be/vJoG4wLOlIs",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Afrika",
+    "title": "Afrika haqqında",
+    "summary": "Videoda Afrika materikinin coğrafiyası haqqında məlumat verilir.",
+    "youtube": "https://youtu.be/Gc_V3Zk1uVI",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Avstraliya",
+    "title": "Avstraliya Şəhərləri",
+    "summary": "Videoda Avstraliyanın şəhərləri haqqında məlumat verilir.",
+    "youtube": "https://youtu.be/sSDzIK3KF7U",
+    "duration": 3
+  },
+  {
+    "date": "2026-10-29",
+    "tag": "Azərbaycan",
+    "title": "Zərdab rayonunun kəndlərindən görüntülər",
+    "summary": "Videoda Zərdab rayonunun kəndlərindən görüntülər təqdim olunur.",
+    "youtube": "https://youtu.be/gWxR88baFKE",
+    "duration": 3
+  }
+]
 }
