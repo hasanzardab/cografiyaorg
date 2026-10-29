@@ -19,6 +19,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── data/news.json    # Xəbər lentinin məlumat mənbəyi
 ├── data/tests.json   # Əsas səhifədəki "Son əlavə edilmiş testlər"
 ├── data/articles.json # Məqalələr (articles.html və əsas səhifədəki "Son Məqalələr")
+├── data/lessons.json  # Videodərslər (articles.html → "Dərslər" bölməsi)
 ├── data/maps.json    # Xəritələr səhifəsindəki kartlar (xəritələr və simulyasiyalar)
 ├── data/games.json   # İnteraktiv Alətlər səhifəsindəki oyun kartları
 ├── sitemap.xml, robots.txt
@@ -33,6 +34,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
     ├── games.js            # Oyun kartları (data/games.json)
     ├── tools.js            # Kalkulyatorlar, region faktları
     ├── articles.js         # Məqalələrin siyahısı və axtarışı (data/articles.json)
+    ├── lessons.js          # Məqalələr/Dərslər bölmə keçidi, videodərslər və YouTube pleyeri (data/lessons.json)
     ├── ticker.js           # Əsas səhifədəki hərəkətli xəbər lenti
     ├── home-tests.js       # Əsas səhifədə son testlər
     ├── maps.js             # Xəritələr səhifəsi
@@ -112,3 +114,25 @@ GeoAtlas-dan köçürülən səhifələr saytın başlıq/altlıq qabığında v
 ## Məqalələr
 
 Məqalələr `data/articles.json` faylındadır. Yeni məqalə üçün `items`-ə blok əlavə edin: `id`, `date` (`YYYY-MM-DD`), `read` (oxuma dəqiqəsi), `tag`, `color` (`geo`, `ocean`, `amber`, `purple`), `title`, `summary`, `body`, `image` (https ünvanı, istəyə görə), `alt`. Faylda yerləşmə sırasının əhəmiyyəti yoxdur: məqalələr `date`-ə görə sıralanır, ən yenisi əvvəldə görünür. Əsas səhifədə ən yeni 3 məqalə göstərilir, son 7 gündə əlavə olunanlarda "YENİ" nişanı olur.
+
+## Dərslər (videodərslər)
+
+`articles.html` səhifəsində iki bölmə var: **Məqalələr** və **Dərslər**. Keçid düymələri başlığın altındadır; birbaşa keçid üçün `articles.html#dersler` ünvanından istifadə edin. Dərslər `data/lessons.json` faylından oxunur. Yeni dərs üçün `items`-ə blok əlavə edin:
+
+```json
+{
+  "date": "2026-10-30",
+  "tag": "7-ci sinif",
+  "color": "geo",
+  "title": "Litosfer plitələri",
+  "summary": "Qısa təsvir (2-3 cümlə).",
+  "youtube": "https://youtu.be/XXXXXXXXXXX",
+  "duration": 12
+}
+```
+
+- `title` və `youtube` mütləqdir. `youtube` sahəsinə video linki (`watch?v=`, `youtu.be`, `shorts`) və ya 11 simvollu video ID yazılır. Linkdəki `?t=90` və ya `"start": 90` videonu həmin saniyədən başladır.
+- `playlist` (istəyə görə): playlist linki və ya ID-si. `youtube` olmadan yalnız `playlist` yazılsa, kart bütöv playlisti açır.
+- `date` (`YYYY-MM-DD`), `duration` (dəqiqə), `summary`, `tag` (mövzu və ya sinif), `color` (`geo`, `ocean`, `amber`, `purple`) istəyə görədir. Eyni `tag`-dan ən azı iki fərqli olduqda yuxarıda mövzu süzgəci düymələri görünür.
+- Üst səviyyədə `"channel": "https://www.youtube.com/@kanalın"` yazılsa, "YouTube kanalı" düyməsi çıxır.
+- Video saytın içində `youtube-nocookie.com` pleyerində açılır. Yoxlamanı `file://` ilə yox, `http://` və ya Cloudflare ünvanında edin, əks halda YouTube xəta göstərir.

@@ -34,3 +34,11 @@ main:focus { outline: none; }
     .ticker-track { animation: none !important; margin-left: 0; }
     .ticker-group[aria-hidden="true"] { display: none; }
 }
+
+/* Məqalələr / Dərslər bölmə keçidi (articles.html) */
+.tab-btn { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1rem; font-size: .875rem; font-weight: 700; border-radius: .75rem; color: #475569; transition: background-color .15s, color .15s; }
+.tab-btn:hover { background: #f1f5f9; color: #0f172a; }
+.tab-btn[aria-selected="true"] { background: #059669; color: #fff; box-shadow: 0 1px 2px rgba(5, 150, 105, .35); }
+.tab-count { min-width: 1.4rem; padding: .05rem .4rem; font-size: .6875rem; font-weight: 800; text-align: center; border-radius: 999px; background: #f1f5f9; color: #64748b; }
+.tab-btn[aria-selected="true"] .tab-count { background: rgba(255, 255, 255, .24); color: #fff; }
+.tab-count:empty { display: none; }
