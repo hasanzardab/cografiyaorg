@@ -59,6 +59,7 @@
     // `sb` js/auth.js-də yaradılır; auth.js yüklənməyibsə (və ya xəta olarsa) yalnız yerli saxlama işləyir.
     let remoteResults = null;   // { examId: {best,total,attempts,passed} } və ya null (qonaq / yüklənməyib)
     let remoteHistory = [];
+    let lastRemoteError = null;
 
     async function getUser() {
         try {
@@ -76,9 +77,9 @@
                 exam_id: entry.id, correct: entry.correct, total: entry.total,
                 passed: entry.passed, time_used: Math.max(0, Math.round(entry.used))
             });
-            if (error) return 'error';
+            if (error) { console.error('exam_results insert xətası:', error); lastRemoteError = error; return 'error'; }
             return 'saved';
-        } catch (e) { return 'error'; }
+        } catch (e) { console.error('exam_results insert xətası:', e); lastRemoteError = e; return 'error'; }
     }
 
     async function loadRemote() {
@@ -433,6 +434,14 @@
                     error: ['Nəticəni hesaba yazmaq alınmadı. Nəticə yalnız bu cihazda saxlanıb.', 'text-amber-300']
                 }[status];
                 n.textContent = T[0]; n.className = 'text-[11px] mt-3 ' + T[1];
+                if (status === 'error' && lastRemoteError) {
+                    const c = lastRemoteError.code || '', m = String(lastRemoteError.message || '');
+                    const hint = (c === 'PGRST205' || c === '42P01' || /exam_results/.test(m) && /not find|does not exist/i.test(m))
+                        ? ' Səbəb: Supabase-də exam_results cədvəli yaradılmayıb.'
+                        : (c === '42501' || /row-level security/i.test(m)) ? ' Səbəb: yazma icazəsi (RLS siyasəti) yoxdur.'
+                        : (m ? ' Səbəb: ' + m : '');
+                    n.textContent += hint;
+                }
                 if (status === 'guest') {
                     n.append(' ');
                     const a = el('a', 'font-bold text-geo-400 hover:underline', 'Giriş');
