@@ -9,7 +9,7 @@
       "title": "Kartoqrafik Təsvirlərin Elementləri. Miqyas",
       "summary": "Miqyasın növləri (ədədi, izahlı, xətti), şərti işarələrin 3 qrupu və miqyasa əsasən məsafə və sahənin hesablanma düsturları.",
       "body": "Yer səthindəki coğrafi obyektlərin kartoqrafik təsvirini tərtib etmək üçün miqyas, şərti işarələr, üfüqün cəhətləri, azimut və dərəcə toru anlayışlarından istifadə olunur.\n\nMiqyas – Yer səthinin kartoqrafik təsvirlərdə necə dəfə kiçildiyini göstərən kəsr ədədidir. Miqyas yazılışına görə ədədi, izahlı (adlı) və xətti (qrafik) növlərə bölünür.\n\nŞərti işarələr 3 qrupa bölünür: konturlu (sahəvi), xətti və miqyassız.",
-      "image": "https://hasanzardab.github.io/share/miyas.png",
+      "image": "https://hasanzardab.github.io/share/miqyas.png",
       "blocks": [
         {
           "type": "p",
