@@ -7,8 +7,8 @@
       "tag": "Kartoqrafiya",
       "color": "geo",
       "title": "Kartoqrafik Təsvirlərin Elementləri. Miqyas",
-      "summary": "Miqyasın növləri (adi, izahlı, xətti), şərti işarələrin 3 qrupu və miqyasa əsasən məsafə və sahənin hesablanma düsturları.",
-      "body": "Yer səthindəki coğrafi obyektlərin kartoqrafik təsvirini tərtib etmək üçün miqyas, şərti işarələr, üfüqün cəhətləri, azimut və dərəcə toru anlayışlarından istifadə olunur.\n\nMiqyas – Yer səthinin kartoqrafik təsvirlərdə necə dəfə kiçildiyini göstərən kəsr ədədidir. Miqyas yazılışına görə adi, izahlı (adlı) və xətti (qrafik) növlərə bölünür.\n\nŞərti işarələr 3 qrupa bölünür: konturlu (sahəvi), xətti və miqyassız.",
+      "summary": "Miqyasın növləri (ədədi, izahlı, xətti), şərti işarələrin 3 qrupu və miqyasa əsasən məsafə və sahənin hesablanma düsturları.",
+      "body": "Yer səthindəki coğrafi obyektlərin kartoqrafik təsvirini tərtib etmək üçün miqyas, şərti işarələr, üfüqün cəhətləri, azimut və dərəcə toru anlayışlarından istifadə olunur.\n\nMiqyas – Yer səthinin kartoqrafik təsvirlərdə necə dəfə kiçildiyini göstərən kəsr ədədidir. Miqyas yazılışına görə ədədi, izahlı (adlı) və xətti (qrafik) növlərə bölünür.\n\nŞərti işarələr 3 qrupa bölünür: konturlu (sahəvi), xətti və miqyassız.",
       "blocks": [
         {
           "type": "p",
@@ -29,7 +29,7 @@
         },
         {
           "type": "p",
-          "text": "**Miqyas** – Yer səthinin kartoqrafik təsvirlərdə necə dəfə kiçildiyini göstərən kəsr ədədidir. Kartoqrafik təsvirlərin 1 sm-nə Yer səthində uyğun gələn məsafəyə **miqyasın kamiyyəti** deyilir."
+          "text": "**Miqyas** – Yer səthinin kartoqrafik təsvirlərdə necə dəfə kiçildiyini göstərən kəsr ədədidir. Kartoqrafik təsvirlərin 1 sm-nə Yer səthində uyğun gələn məsafəyə **miqyasın kəmiyyəti** deyilir."
         },
         {
           "type": "p",
@@ -39,22 +39,22 @@
           "type": "list",
           "ordered": true,
           "items": [
-            "adi",
+            "ədədi",
             "izahlı (adlı)",
             "xətti (qrafik)"
           ]
         },
         {
           "type": "p",
-          "text": "**Adi miqyas** – surəti vahid, məxrəci isə Yer səthindəki coğrafi obyektlərin kiçilmə dərəcəsini göstərən yuvarlaq rəqəmdən ibarət olan kəsrdir (1:600 000; 1:1 000 000 və s.). Miqyasın məxrəcindəki rəqəm böyüdükcə, miqyas kiçilir. Məsələn, 1:1000 və 1:10 000 adi miqyaslı kartoqrafik təsvirlərdə ölçülər müvafiq olaraq 1000 və 10 000 dəfə kiçildilib."
+          "text": "**Ədədi miqyas** – surəti vahid, məxrəci isə Yer səthindəki coğrafi obyektlərin kiçilmə dərəcəsini göstərən yuvarlaq rəqəmdən ibarət olan kəsrdir (1:600 000; 1:1 000 000 və s.). Miqyasın məxrəcindəki rəqəm böyüdükcə, miqyas kiçilir. Məsələn, 1:1000 və 1:10 000 ədədi miqyaslı kartoqrafik təsvirlərdə ölçülər müvafiq olaraq 1000 və 10 000 dəfə kiçildilib."
         },
         {
           "type": "p",
-          "text": "**İzahlı miqyas** – adi miqyası izah edir. Məsələn, 1:600 000 adi miqyasda verilən kartoqrafik təsvirin 1 sm-nə Yer səthində 600 000 sm həqiqi məsafə uyğundur. Bunu metr və ya kilometrlə ifadə etsək, onda 1 sm – 6000 m və ya 1 sm – 6 km alınar."
+          "text": "**İzahlı miqyas** – ədədi miqyası izah edir. Məsələn, 1:600 000 ədədi miqyasda verilən kartoqrafik təsvirin 1 sm-nə Yer səthində 600 000 sm həqiqi məsafə uyğundur. Bunu metr və ya kilometrlə ifadə etsək, onda 1 sm – 6000 m və ya 1 sm – 6 km alınar."
         },
         {
           "type": "p",
-          "text": "**Xətti miqyas** – adi və izahlı miqyasın qrafik şəklində təsviridir. Ondan istifadə etməklə, heç bir hesablama aparmadan kartoqrafik təsvirlərdə parçanın həqiqi məsafəsini təyin etmək olar. 1:500 000 adi miqyası izahlı miqyasla ifadə etsək, 1 sm = 5 km olur. Yəni 500 000 sm-i 5 km-ə çevirmiş oluruq (çünki 1 km = 100 000 sm olduğundan 500 000 : 100 000 = 5 km)."
+          "text": "**Xətti miqyas** – ədədi və izahlı miqyasın qrafik şəklində təsviridir. Ondan istifadə etməklə, heç bir hesablama aparmadan kartoqrafik təsvirlərdə parçanın həqiqi məsafəsini təyin etmək olar. 1:500 000 adi miqyası izahlı miqyasla ifadə etsək, 1 sm = 5 km olur. Yəni 500 000 sm-i 5 km-ə çevirmiş oluruq (çünki 1 km = 100 000 sm olduğundan 500 000 : 100 000 = 5 km)."
         },
         {
           "type": "table",
@@ -64,7 +64,7 @@
           ],
           "rows": [
             [
-              "Adi miqyas",
+              "Ədədi miqyas",
               "1 : 500 000"
             ],
             [
