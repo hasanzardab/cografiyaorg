@@ -1,6 +1,181 @@
 {
   "items": [
     {
+      "id": "kartoqrafik-tesvirlerin-elementleri-miqyas",
+      "date": "2026-10-30",
+      "read": 6,
+      "tag": "Kartoqrafiya",
+      "color": "geo",
+      "title": "Kartoqrafik Təsvirlərin Elementləri. Miqyas",
+      "summary": "Miqyasın növləri (adi, izahlı, xətti), şərti işarələrin 3 qrupu və miqyasa əsasən məsafə və sahənin hesablanma düsturları.",
+      "body": "Yer səthindəki coğrafi obyektlərin kartoqrafik təsvirini tərtib etmək üçün miqyas, şərti işarələr, üfüqün cəhətləri, azimut və dərəcə toru anlayışlarından istifadə olunur.\n\nMiqyas – Yer səthinin kartoqrafik təsvirlərdə necə dəfə kiçildiyini göstərən kəsr ədədidir. Miqyas yazılışına görə adi, izahlı (adlı) və xətti (qrafik) növlərə bölünür.\n\nŞərti işarələr 3 qrupa bölünür: konturlu (sahəvi), xətti və miqyassız.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yer səthindəki coğrafi obyektlərin kartoqrafik təsvirini tərtib etmək üçün aşağıda verilmiş anlayışlardan istifadə olunur:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "miqyas;",
+            "şərti işarələr;",
+            "üfüqün cəhətləri, azimut;",
+            "dərəcə toru."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Miqyas"
+        },
+        {
+          "type": "p",
+          "text": "**Miqyas** – Yer səthinin kartoqrafik təsvirlərdə necə dəfə kiçildiyini göstərən kəsr ədədidir. Kartoqrafik təsvirlərin 1 sm-nə Yer səthində uyğun gələn məsafəyə **miqyasın kamiyyəti** deyilir."
+        },
+        {
+          "type": "p",
+          "text": "Miqyas yazılışına görə 3 növə bölünür (Şəkil 2):"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "adi",
+            "izahlı (adlı)",
+            "xətti (qrafik)"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Adi miqyas** – surəti vahid, məxrəci isə Yer səthindəki coğrafi obyektlərin kiçilmə dərəcəsini göstərən yuvarlaq rəqəmdən ibarət olan kəsrdir (1:600 000; 1:1 000 000 və s.). Miqyasın məxrəcindəki rəqəm böyüdükcə, miqyas kiçilir. Məsələn, 1:1000 və 1:10 000 adi miqyaslı kartoqrafik təsvirlərdə ölçülər müvafiq olaraq 1000 və 10 000 dəfə kiçildilib."
+        },
+        {
+          "type": "p",
+          "text": "**İzahlı miqyas** – adi miqyası izah edir. Məsələn, 1:600 000 adi miqyasda verilən kartoqrafik təsvirin 1 sm-nə Yer səthində 600 000 sm həqiqi məsafə uyğundur. Bunu metr və ya kilometrlə ifadə etsək, onda 1 sm – 6000 m və ya 1 sm – 6 km alınar."
+        },
+        {
+          "type": "p",
+          "text": "**Xətti miqyas** – adi və izahlı miqyasın qrafik şəklində təsviridir. Ondan istifadə etməklə, heç bir hesablama aparmadan kartoqrafik təsvirlərdə parçanın həqiqi məsafəsini təyin etmək olar. 1:500 000 adi miqyası izahlı miqyasla ifadə etsək, 1 sm = 5 km olur. Yəni 500 000 sm-i 5 km-ə çevirmiş oluruq (çünki 1 km = 100 000 sm olduğundan 500 000 : 100 000 = 5 km)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Miqyasın növü",
+            "Nümunə (Şəkil 2)"
+          ],
+          "rows": [
+            [
+              "Adi miqyas",
+              "1 : 500 000"
+            ],
+            [
+              "İzahlı miqyas",
+              "1 sm-də 5 km"
+            ],
+            [
+              "Xətti miqyas",
+              "0 – 5 – 10 – 15 – 20 – 25 km (bölgü xətti)"
+            ]
+          ],
+          "caption": "Şəkil 2. Miqyasın növləri"
+        },
+        {
+          "type": "p",
+          "text": "**Baş və xüsusi miqyas.** Xəritənin hər yerində miqyas eyni olmur. Xəritədə yazılan miqyas **baş miqyasdır**. Baş miqyas təhrifsiz ərazilər üçün nəzərdə tutulur. Xəritənin digər hissələrində **xüsusi miqyasdan** istifadə edilir. Xüsusi miqyas baş miqyasdan kiçik və ya böyük ola bilər. Qlobusda yalnız baş miqyas olur."
+        },
+        {
+          "type": "h",
+          "text": "Şərti işarələr"
+        },
+        {
+          "type": "p",
+          "text": "Şərti işarələr coğrafi obyektlərin nəzərdə tutulan əsas əlamətlərini sadələşdirilmiş şəkildə göstərməyə imkan verir. Məsələn: bitki örtüyü və su obyektləri öz rəngləri ilə, zavod və fabriklər isə xarici görünüşünə uyğun işarə ilə göstərilir."
+        },
+        {
+          "type": "p",
+          "text": "Şərti işarələr 3 əsas qrupa bölünür:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Konturlu (sahəvi) şərti işarələr.** Bunların köməyi ilə təsvir edilən obyektin sahəsini (meşə, çəmən, bağ, göl və s.) miqyasa əsasən hesablamaq olar.",
+            "**Xətti şərti işarələr.** Bunların köməyi ilə təsvir edilən obyektin uzunluğunu (yollar, rabitə xətləri, çaylar və s.) miqyasa əsasən hesablamaq olar.",
+            "**Miqyassız şərti işarələr.** Bunların köməyi ilə təsvir edilən obyektlərin (su quyusu, körpü, dəyirman, zavod, məktəb və s.) yalnız mövqeyini (yerini) təyin etmək olar (Şəkil 1)."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Qrup",
+            "Şərti işarələr (Şəkil 1)"
+          ],
+          "rows": [
+            [
+              "Konturlu (sahəvi)",
+              "qumluq-barxan, enliyarpaq meşə, göl-bataqlıq, bataqlıq, meyvə bağı, iynəyarpaqlı meşə, çəmənlik, qarışıq meşə, kolluq, seyrək meşə, qırılmış meşə"
+            ],
+            [
+              "Xətti",
+              "çayın axın istiqaməti, beton band, dəmir yolu, ciğır, yarğan"
+            ],
+            [
+              "Miqyassız",
+              "şəhər, quyu, taxta körpü, metal körpü, məktəb, külək dəyirmanı"
+            ]
+          ],
+          "caption": "Şəkil 1. Şərti işarələr"
+        },
+        {
+          "type": "h",
+          "text": "Miqyasa əsasən hesablama"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Hesablanan kəmiyyət",
+            "Düstur"
+          ],
+          "rows": [
+            [
+              "Həqiqi məsafə",
+              "H.m. = X.m. · M"
+            ],
+            [
+              "Xəritədəki məsafə",
+              "X.m. = H.m. : M"
+            ],
+            [
+              "Miqyas (məsafəyə görə)",
+              "M = H.m. : X.m."
+            ],
+            [
+              "Həqiqi sahə",
+              "H.s. = X.s. · M²"
+            ],
+            [
+              "Xəritədəki sahə",
+              "X.s. = H.s. : M²"
+            ],
+            [
+              "Miqyas (sahəyə görə)",
+              "M = √(H.s. : X.s.)"
+            ]
+          ],
+          "caption": "Miqyasa əsasən məsafə və sahənin hesablanması"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**H.m.** – həqiqi məsafə, ölçü vahidi: m, km",
+            "**X.m.** – xəritədəki məsafə, ölçü vahidi: sm",
+            "**M** – xəritənin miqyası",
+            "**H.s.** – həqiqi sahə, ölçü vahidi: m², km²",
+            "**X.s.** – xəritədəki sahə, ölçü vahidi: sm²"
+          ]
+        }
+      ]
+    },
+    {
       "id": "qlobus-yerin-kicildilmis-modeli",
       "date": "2026-10-27",
       "read": 5,
