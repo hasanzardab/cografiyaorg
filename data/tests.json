@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "id": "bsq2",
+      "title": "BSQ 2: 7-ci sinif",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=bsq2",
+      "meta": "10 sual · 20 dəq",
+      "description": "Atmosfer təzyiqi və küləklər, dəniz və göl növləri, Bakı-Ceyhan neft kəməri, dövlət quruluşu, Azərbaycan bölgələri və çaylar."
+    },
+    {
       "id": "miq",
       "title": "MİQ: Coğrafiya müəllimliyi üzrə sınaq",
       "cat": "imtahan",

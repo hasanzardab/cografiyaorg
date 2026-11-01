@@ -81,7 +81,7 @@ Fayl birbaşa açıldıqda (`file://`) brauzer `fetch`-i bloklayır, ona görə 
 
 - Suallar `js/exams-data.js` faylındadır. Yeni imtahan üçün `window.EXAMS`-ə açar əlavə edin: `id`, `code`, `kind`, `title`, `level` (`Asan`/`Orta`/`Peşəkar`), `desc`, `pass` (keçid balı), `time` (saniyə, `0` = limitsiz), `shuffle` və `questions` (`q`, `opts`, `ans` indeksi, istəyə görə `img`, `exp`).
 - Şəkilli suallar üçün faylları `img/miq/sual1.png` və s. adlarla qoyun. Fayl yoxdursa imtahan pozulmur, sualın yanında xəbərdarlıq görünür. MİQ-də 15 sual şəkillidir.
-- Birbaşa keçid: `quizzes.html?exam=miq` (`ksq`, `bsq`, `miq`). Əsas səhifədəki kartlar `data/tests.json`-dan gəlir, `cat: "imtahan"` olanlarda `url` və `meta` sahələri istifadə olunur.
+- Birbaşa keçid: `quizzes.html?exam=miq` (`ksq`, `bsq`, `bsq2`, `miq`). Əsas səhifədəki kartlar `data/tests.json`-dan gəlir, `cat: "imtahan"` olanlarda `url` və `meta` sahələri istifadə olunur.
 - Qonaqların nəticələri yalnız brauzerdə (`localStorage`) saxlanır. Daxil olmuş istifadəçilərin nəticələri Supabase-dəki `exam_results` cədvəlinə yazılır və imtahan səhifəsində "Son cəhdlərim" kimi görünür. Cədvəli yaratmaq üçün `supabase/exam_results.sql` faylını Supabase panelində **SQL Editor**-də bir dəfə işə salın. Cədvəl yoxdursa sayt xəta vermir, nəticə yalnız brauzerdə qalır.
 - Bal brauzerdə hesablanır, ona görə hesabdakı nəticələr rəsmi qiymətləndirmə üçün deyil, şəxsi irəliləyiş üçündür.
 

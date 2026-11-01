@@ -264,6 +264,132 @@ window.EXAMS = {
    }
   ]
  },
+ "bsq2": {
+  "id": "bsq2",
+  "code": "BSQ 2",
+  "kind": "Böyük Summativ Qiymətləndirmə",
+  "title": "7-ci sinif · BSQ 2",
+  "level": "Orta",
+  "icon": "📙",
+  "desc": "Atmosfer təzyiqi və küləklər, dəniz və göl növləri, dünyanın ən hündür şəlaləsi, Bakı-Ceyhan neft kəməri, dövlət quruluşu forması, Azərbaycan bölgələri və çaylar.",
+  "pass": 7,
+  "time": 1200,
+  "shuffle": true,
+  "passMsg": "Atmosfer, hidrosfer və Azərbaycan bölgələri üzrə biliyin yaxşıdır. Növbəti addım olaraq MİQ testi ilə özünü sına.",
+  "failMsg": "Külək növləri, dəniz və göl təsnifatı, çay deltası və Azərbaycan bölgələrinin məhsullarını təkrar edib yenidən cəhd et.",
+  "questions": [
+   {
+    "q": "Normal atmosfer təzyiqi hansı bənddə düzgün verilmişdir?",
+    "opts": [
+     "760 mm c.s.",
+     "670 mm c.s.",
+     "706 mm c.s.",
+     "607 mm c.s."
+    ],
+    "ans": 0,
+    "exp": "Dəniz səviyyəsində, 0°C temperaturda normal atmosfer təzyiqi 760 mm civə sütunudur."
+   },
+   {
+    "q": "Xəmsin, Bora, Səmum, Villivilli, Sirokko, Sarma, Mistal nədir?",
+    "opts": [
+     "Mobil telefonlar",
+     "Yerli küləklər",
+     "Şəhər adları",
+     "Bitki növləri"
+    ],
+    "ans": 1,
+    "exp": "Bunlar müəyyən ərazilərdə əsən yerli küləklərin adlarıdır (məs. Xəmsin Misirdə, Bora Adriatik sahilində, Mistal Fransada, Sarma Baykalda)."
+   },
+   {
+    "q": "Dənizləri cədvəldəki sətirlərə uyğun qruplaşdırın:\nQara d., Bering d., Filippin d., Azov d., Oxot d., Sulavesi d., Aralıq d., Karib d., Yava d., Qırmızı d., Norveç d., Fici d.\n\nHansı bənddə dənizlər daxili, kənar və adalararası dənizlər üzrə düzgün bölünüb?",
+    "opts": [
+     "Daxili: Qara, Azov, Aralıq, Norveç; Kənar: Bering, Oxot, Karib, Qırmızı; Adalararası: Filippin, Sulavesi, Yava, Fici",
+     "Daxili: Qara, Azov, Aralıq, Qırmızı; Kənar: Bering, Oxot, Karib, Norveç; Adalararası: Filippin, Sulavesi, Yava, Fici",
+     "Daxili: Qara, Azov, Qırmızı, Bering; Kənar: Oxot, Karib, Norveç, Aralıq; Adalararası: Filippin, Sulavesi, Yava, Fici",
+     "Daxili: Qara, Aralıq, Qırmızı, Yava; Kənar: Bering, Oxot, Karib, Norveç; Adalararası: Filippin, Sulavesi, Azov, Fici"
+    ],
+    "ans": 1,
+    "exp": "Daxili dənizlər materikin içərisinə soxulur (Qara, Azov, Aralıq, Qırmızı). Kənar dənizlər okeanın materik kənarındakı hissəsidir (Bering, Oxot, Karib, Norveç). Adalararası dənizlər adalar arasında yerləşir (Filippin, Sulavesi, Yava, Fici)."
+   },
+   {
+    "q": "Dünyanın ən hündür şəlaləsi hansı şəlalədir və hansı materikdədir?",
+    "opts": [
+     "Niaqara – Şimali Amerika",
+     "Viktoriya – Afrika",
+     "Anhel – Cənubi Amerika",
+     "Murrey – Avstraliya"
+    ],
+    "ans": 2,
+    "exp": "Anhel şəlaləsi (təxminən 979 m) Cənubi Amerikada, Venesuelada yerləşir və dünyanın ən hündür şəlaləsidir."
+   },
+   {
+    "q": "Hansı bənddə ancaq göllər verilmişdir?",
+    "opts": [
+     "Aral, Baykal, Himalay, İssık-Kul, Ladoqa, Masazır",
+     "Viktoriya, Çad, Titikaka, Ölü dəniz, Maral göl, Atlantik",
+     "Ladoqa, Tanqanika, Xəzər, Göy göl, Baykal, Yuxarı göl",
+     "Eyr, Ağzıbirçala, Ontario, Böyük Şor, Qazaxstan"
+    ],
+    "ans": 2,
+    "exp": "A bəndində Himalay (dağ sistemi), B bəndində Atlantik (okean), D bəndində Qazaxstan (ölkə) göl deyil. C bəndindəkilərin hamısı göldür."
+   },
+   {
+    "q": "Bakı-Ceyhan neft kəmərinin keçdiyi ölkələri müəyyən edin:\n1) Rusiya  2) Gürcüstan  3) Ukrayna  4) Azərbaycan  5) Yunanıstan  6) Türkiyə  7) İran",
+    "opts": [
+     "1, 4, 6",
+     "2, 4, 5",
+     "3, 4, 7",
+     "2, 4, 6"
+    ],
+    "ans": 3,
+    "exp": "Bakı-Ceyhan boru kəməri Azərbaycan, Gürcüstan və Türkiyə ərazisindən keçərək Aralıq dənizi sahilindəki Ceyhan limanına çatır."
+   },
+   {
+    "q": "Bəzi ölkələr vahid mərkəzdən idarə olunur, bəzi ölkələrdə isə mərkəzi hakimiyyət orqanları ilə yanaşı özünüidarə vahidləri də mövcuddur. Söhbət nədən gedir?",
+    "opts": [
+     "Respublika və monarxiyalardan",
+     "İcra nümayəndəliyi və bələdiyyələrdən",
+     "Unitar və federativ ölkələrdən",
+     "Neft məhsulları istehsal edən ölkələrdən"
+    ],
+    "ans": 2,
+    "exp": "Unitar dövlətlər vahid mərkəzdən idarə olunur. Federativ dövlətlərdə isə mərkəzi hakimiyyətlə yanaşı özünüidarə edən subyektlər (ştat, vilayət, kanton və s.) var."
+   },
+   {
+    "q": "Azərbaycanın bölgələrinə uyğun gələn məhsulları müəyyən edin. Hansı bənddə bölgə və məhsul düzgün uyğunlaşdırılıb?",
+    "opts": [
+     "Lənkəran – çay, limon; Kür-Araz – pambıq; Naxçıvan – ərik, şaftalı; Abşeron – neft",
+     "Lənkəran – ərik, şaftalı; Kür-Araz – pambıq; Naxçıvan – çay, limon; Abşeron – neft",
+     "Lənkəran – çay, limon; Kür-Araz – neft; Naxçıvan – ərik, şaftalı; Abşeron – pambıq",
+     "Lənkəran – pambıq; Kür-Araz – çay, limon; Naxçıvan – neft; Abşeron – ərik, şaftalı"
+    ],
+    "ans": 0,
+    "exp": "Lənkəranın subtropik iqlimi çay və sitrus meyvələrinə, Kür-Araz ovalığı pambıqçılığa, Naxçıvanın quru subtropik iqlimi ərik və şaftalıya əlverişlidir. Abşeron isə neft hasilatı ilə tanınır."
+   },
+   {
+    "q": "Coğrafi anlayışların izahını nəzərə alın: göl nədir, axarlı və axarsız göllər necə fərqlənir? Düzgün izahı seçin.",
+    "opts": [
+     "Göl – yer səthinin çökəkliyində toplanan su hövzəsidir; axarlı göllərdən çay çıxmır, axarsız göllərdən çay çıxır (məs. Baykal)",
+     "Göl – yer səthinin çökəkliyində toplanan və okeanla əlaqəsi olmayan su hövzəsidir; axarlı göllərdən çay çıxır (məs. Baykal), axarsız göllərdən isə çay çıxmır (məs. Xəzər)",
+     "Göl – yer səthinin çökəkliyində toplanan və okeanla birbaşa birləşən su hövzəsidir; axarlı göllərdən çay çıxır (məs. Baykal), axarsız göllərdən çay çıxmır (məs. Xəzər)",
+     "Göl – yer səthinin çökəkliyində toplanan su hövzəsidir; axarlı göllərin suyu həmişə şirin, axarsız göllərin suyu həmişə duzlu olur"
+    ],
+    "ans": 1,
+    "exp": "Göl okeanla əlaqəsi olmayan, çökəklikdə toplanmış sudur. Axarlı göldən çay çıxır (Baykaldan Anqara), axarsız göldən çay çıxmır (Xəzər, Aral). Suyun şirin və ya duzlu olması axarlılığı müəyyən etmir."
+   },
+   {
+    "q": "Çayların gətirdiyi materiallar onun mənsəbində toplanaraq ______ əmələ gətirir.",
+    "opts": [
+     "Alfa",
+     "Beta",
+     "Omeqa",
+     "Delta"
+    ],
+    "ans": 3,
+    "exp": "Çay mənsəbində gətirdiyi çöküntüləri yığaraq delta əmələ gətirir (məs. Nil, Volqa, Missisipi deltası)."
+   }
+  ]
+ },
  "miq": {
   "id": "miq",
   "code": "MİQ",
