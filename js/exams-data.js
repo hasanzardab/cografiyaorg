@@ -14,7 +14,7 @@ window.EXAMS = {
   "time": 0,
   "shuffle": true,
   "passMsg": "Azərbaycanın coğrafi mövqeyi və sərhədləri üzrə əsas anlayışları yaxşı mənimsəmisən. Növbəti addım olaraq BSQ testinə keç.",
-  "failMsg": "Bəzi əsas anlayışlar üzərində yenidən işləmək faydalı olar. Xəritələr bölməsinə qayıdıb sərhədləri və şəhərləri bir daha nəzərdən keçir.",
+  "failMsg": "Bəzi əsas anlayışlar üzərində yenidən işləmək faydalı olar. Xəritə və Simulyasiya bölməsinə qayıdıb sərhədləri və şəhərləri bir daha nəzərdən keçir.",
   "questions": [
    {
     "q": "Azərbaycanın paytaxtı hansı şəhərdir?",

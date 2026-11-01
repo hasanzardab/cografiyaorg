@@ -15,9 +15,9 @@
 "© 2026 Coğrafiya.org — All rights reserved.",
 "© 2026 Coğrafiya.org — Все права защищены."
 ],
-"Xəritələr": [
-"Maps",
-"Карты"
+"Xəritə və Simulyasiya": [
+"Maps & Simulations",
+"Карты и симуляции"
 ],
 "Giriş": [
 "Log in",
@@ -75,9 +75,9 @@
 "Coğrafiya.org - Education Portal",
 "Coğrafiya.org - Образовательный портал"
 ],
-"← Xəritələr": [
-"← Maps",
-"← Карты"
+"← Xəritə və Simulyasiya": [
+"← Maps & Simulations",
+"← Карты и симуляции"
 ],
 "← İnteraktiv Alətlər / Oyunlar": [
 "← Interactive Tools / Games",
