@@ -30,7 +30,8 @@ main:focus { outline: none; }
 }
 /* Hərəkət azaldılıbsa: animasiya yox, əl ilə sürüşdürülən siyahı */
 @media (prefers-reduced-motion: reduce) {
-    .ticker-viewport { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+    .ticker-viewport { overflow-x: auto; -webkit-mask-image: none; mask-image: none; scrollbar-width: none; -ms-overflow-style: none; }
+    .ticker-viewport::-webkit-scrollbar { display: none; }
     .ticker-track { animation: none !important; margin-left: 0; }
     .ticker-group[aria-hidden="true"] { display: none; }
 }
