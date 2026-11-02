@@ -71,23 +71,41 @@
 
     window.CgStats = { hit: hit, badge: badge };
 
-    // ---------- footer: ümumi say ----------
-    function footerRow() {
+    // ---------- footer: kiçik çərçivədə ümumi say (sağ tərəf) ----------
+    // Kanal statistikası (channel-stats.js) ilə eyni çərçivəni paylaşır.
+    function footerCard() {
         var footer = document.querySelector('footer');
         var wrap = footer && footer.querySelector('.max-w-7xl');
-        if (!wrap) return;
+        if (!wrap) return null;
+        var slot = document.getElementById('cg-footer-stats');
+        if (!slot) {
+            slot = document.createElement('div');
+            slot.id = 'cg-footer-stats';
+            slot.className = 'mb-5 flex justify-end';
+            var card = document.createElement('div');
+            card.className = 'flex flex-col gap-2 max-w-full border border-slate-800 rounded-lg bg-slate-900/40 px-3 py-2 text-[10px] text-slate-400';
+            card.style.display = 'none';
+            slot.appendChild(card);
+            wrap.insertBefore(slot, wrap.firstChild);
+        }
+        return slot.firstChild;
+    }
+
+    function footerRow() {
+        var card = footerCard();
+        if (!card) return;
         var row = document.createElement('div');
-        row.hidden = true;
-        row.className = 'mb-6 pb-6 border-b border-slate-900 flex flex-wrap justify-center gap-8 text-center';
+        row.className = 'flex flex-wrap justify-center gap-4 text-center leading-tight border-t border-slate-800 pt-2 first:border-0 first:pt-0';
+        row.style.display = 'none';
         [['site', 'Sayta giriş'], ['article', 'Məqalə oxunması'], ['video', 'Video baxışı']].forEach(function (x) {
             var d = document.createElement('div');
             d.dataset.k = x[0];
-            d.hidden = true;
-            d.innerHTML = '<div class="n text-white text-base font-bold"></div><div></div>';
+            d.style.display = 'none';
+            d.innerHTML = '<div class="n text-white text-xs font-bold"></div><div></div>';
             d.lastChild.textContent = x[1];
             row.appendChild(d);
         });
-        wrap.insertBefore(row, wrap.firstChild);
+        card.appendChild(row);
 
         function total(m, kind) {
             var t = 0;
@@ -98,8 +116,9 @@
             var d = row.querySelector('[data-k="' + kind + '"]');
             if (!d || !m) return;
             d.querySelector('.n').textContent = fmt(total(m, kind));
-            d.hidden = false;
-            row.hidden = false;
+            d.style.display = '';
+            row.style.display = '';
+            card.style.display = '';
         }
         ['site', 'article', 'video'].forEach(function (kind) {
             if (kind === 'site') {
