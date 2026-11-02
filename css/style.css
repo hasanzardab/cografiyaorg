@@ -43,3 +43,56 @@ main:focus { outline: none; }
 .tab-count { min-width: 1.4rem; padding: .05rem .4rem; font-size: .6875rem; font-weight: 800; text-align: center; border-radius: 999px; background: #f1f5f9; color: #64748b; }
 .tab-btn[aria-selected="true"] .tab-count { background: rgba(255, 255, 255, .24); color: #fff; }
 .tab-count:empty { display: none; }
+
+/* ===== Tünd mövzu (js/theme.js: <html class="dark">) ===== */
+.theme-toggle .ti-sun { display: none; }
+.dark .theme-toggle .ti-sun { display: block; }
+.dark .theme-toggle .ti-moon { display: none; }
+
+html.dark { color-scheme: dark; }
+.dark .bg-slate-50 { background-color: #0b1220; }
+.dark .bg-white { background-color: #111a2e; }
+.dark .bg-white\/95 { background-color: rgba(15, 23, 42, .95); }
+.dark .bg-white\/90 { background-color: rgba(15, 23, 42, .9); }
+.dark .bg-slate-100 { background-color: #1b2740; }
+.dark .bg-slate-200 { background-color: #27344f; }
+.dark .hover\:bg-slate-50:hover { background-color: #16213a; }
+.dark .hover\:bg-slate-100:hover { background-color: #1b2740; }
+.dark .hover\:bg-slate-200:hover { background-color: #27344f; }
+
+.dark .text-slate-900 { color: #f1f5f9; }
+.dark .text-slate-800 { color: #e2e8f0; }
+.dark .text-slate-700 { color: #cbd5e1; }
+.dark .text-slate-600 { color: #a5b1c4; }
+.dark .text-slate-500 { color: #94a3b8; }
+.dark .hover\:text-slate-900:hover { color: #fff; }
+
+.dark .border-slate-100 { border-color: #1b2740; }
+.dark .border-slate-200 { border-color: #243049; }
+.dark .border-slate-300 { border-color: #2f3d5a; }
+.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) { border-color: #243049; }
+
+/* rəngli yumşaq fonlar və mətnlər */
+.dark .bg-geo-50 { background-color: rgba(16, 185, 129, .12); }
+.dark .bg-geo-100 { background-color: rgba(16, 185, 129, .18); }
+.dark .bg-ocean-50 { background-color: rgba(14, 165, 233, .12); }
+.dark .bg-ocean-100 { background-color: rgba(14, 165, 233, .18); }
+.dark .bg-rose-100 { background-color: rgba(244, 63, 94, .18); }
+.dark .bg-amber-100 { background-color: rgba(245, 158, 11, .18); }
+.dark .border-geo-200 { border-color: rgba(16, 185, 129, .3); }
+.dark .border-ocean-200 { border-color: rgba(14, 165, 233, .3); }
+.dark .border-rose-200 { border-color: rgba(244, 63, 94, .3); }
+.dark .border-amber-200 { border-color: rgba(245, 158, 11, .3); }
+.dark .border-emerald-200 { border-color: rgba(16, 185, 129, .3); }
+.dark .text-geo-600, .dark .text-geo-700, .dark .text-geo-800, .dark .text-emerald-800 { color: #34d399; }
+.dark .text-ocean-600, .dark .text-ocean-700, .dark .text-ocean-800 { color: #38bdf8; }
+.dark .text-amber-600, .dark .text-amber-700, .dark .text-amber-800 { color: #fbbf24; }
+.dark .text-rose-700, .dark .text-rose-800 { color: #fda4af; }
+.dark .text-purple-600, .dark .text-purple-700 { color: #c084fc; }
+
+/* xüsusi komponentlər */
+.dark .tab-btn { color: #a5b1c4; }
+.dark .tab-btn:hover { background: #1b2740; color: #f1f5f9; }
+.dark .tab-btn[aria-selected="true"] { background: #059669; color: #fff; }
+.dark .tab-count { background: #1b2740; color: #94a3b8; }
+.dark .tab-btn[aria-selected="true"] .tab-count { background: rgba(255, 255, 255, .24); color: #fff; }
