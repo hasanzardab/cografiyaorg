@@ -109,8 +109,15 @@
     const frame = document.getElementById('video-frame');
     const closeBtn = document.getElementById('video-modal-close');
 
+    function statKey(l) {
+        if (l.id) return l.id;
+        const m = /[?&]list=([\w-]+)/.exec(l.embed);
+        return m ? 'pl-' + m[1] : '';
+    }
+
     function openVideo(l, from) {
         if (!modal) return;
+        if (window.CgStats && statKey(l)) window.CgStats.hit('video', statKey(l));
         opener = from || null;
         document.getElementById('video-modal-title').textContent = l.title;
         document.getElementById('video-modal-desc').textContent = l.summary;
@@ -170,8 +177,9 @@
         thumb.addEventListener('click', () => openVideo(l, thumb));
 
         const body = el('div', 'p-5 pb-3');
-        const meta = fmtDate(l.date);
-        if (meta) body.appendChild(el('div', 'text-[11px] text-slate-400 mb-2', meta));
+        const metaBox = el('div', 'text-[11px] text-slate-400 mb-2', fmtDate(l.date));
+        if (window.CgStats && statKey(l)) metaBox.append(metaBox.textContent ? ' • ' : '', window.CgStats.badge('video', statKey(l), 'baxış'));
+        if (metaBox.textContent || metaBox.childNodes.length) body.appendChild(metaBox);
         body.appendChild(el('h3', 'text-base font-bold text-slate-900 mb-2', l.title));
         if (l.summary) body.appendChild(el('p', 'text-xs text-slate-600 line-clamp-3', l.summary));
 

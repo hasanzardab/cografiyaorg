@@ -152,6 +152,7 @@
         box.classList.toggle('max-w-xl', !on);
     }
     function openArticle(a) {
+        if (window.CgStats && a.id) window.CgStats.hit('article', a.id);
         if (!Array.isArray(a.blocks) || !a.blocks.length) {
             setWide(false);
             openModal(a.title, a.body || a.summary || '');
@@ -176,7 +177,9 @@
         const art = el('article', 'article-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between');
         const top = el('div');
         const body = el('div', 'p-5');
-        body.append(el('div', 'text-[11px] text-slate-400 mb-2', metaLine(a)),
+        const meta = el('div', 'text-[11px] text-slate-400 mb-2', metaLine(a));
+        if (window.CgStats && a.id) meta.append(' • ', window.CgStats.badge('article', a.id, 'oxunma'));
+        body.append(meta,
             el('h3', 'text-base font-bold text-slate-900 mb-2 article-title', a.title),
             el('p', 'text-xs text-slate-600 line-clamp-3', a.summary || ''));
         top.append(imageBox(a, 'h-44 bg-slate-800 relative overflow-hidden'), body);
@@ -190,7 +193,9 @@
         const c = color(a);
         const art = el('article', 'bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-md transition flex flex-col sm:flex-row gap-5 items-center');
         const info = el('div', 'flex-grow space-y-2');
-        info.append(el('div', 'text-[11px] font-medium text-slate-400', metaLine(a)),
+        const meta = el('div', 'text-[11px] font-medium text-slate-400', metaLine(a));
+        if (window.CgStats && a.id) meta.append(' • ', window.CgStats.badge('article', a.id, 'oxunma'));
+        info.append(meta,
             el('h3', 'text-base font-bold text-slate-900 ' + c.title + ' transition', a.title),
             el('p', 'text-xs text-slate-600 line-clamp-2', a.summary || ''),
             readBtn(a, 'text-xs font-bold ' + c.link + ' pt-1'));

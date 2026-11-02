@@ -7,6 +7,42 @@
     var LANGS = ['az', 'en', 'ru'];
     var LABEL = { az: 'Azərbaycan dili', en: 'English', ru: 'Русский' };
     var DICT = {
+"Sayta giriş": [
+"Site visits",
+"Посещения сайта"
+],
+"Məqalə oxunması": [
+"Article reads",
+"Прочтения статей"
+],
+"Video baxışı": [
+"Video views",
+"Просмотры видео"
+],
+"oxunma": [
+"reads",
+"прочтений"
+],
+"baxış": [
+"views",
+"просмотров"
+],
+"YouTube kanalımız": [
+"Our YouTube channel",
+"Наш YouTube-канал"
+],
+"Abunəçi": [
+"Subscribers",
+"Подписчики"
+],
+"Baxış": [
+"Views",
+"Просмотры"
+],
+"Video": [
+"Videos",
+"Видео"
+],
 "İnteraktiv Alətlər": [
 "Interactive Tools",
 "Интерактивные инструменты"
