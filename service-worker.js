@@ -1,6 +1,6 @@
 // Coğrafiya.org service worker
 // JS/CSS/HTML-in məzmunu dəyişəndə VERSION-u artırın ki, köhnə keş silinsin.
-const VERSION = 'v12';
+const VERSION = 'v13';
 const STATIC_CACHE = `cografiya-static-${VERSION}`;
 const DATA_CACHE = `cografiya-data-${VERSION}`;
 const CDN_CACHE = `cografiya-cdn-${VERSION}`;
@@ -21,6 +21,8 @@ const PRECACHE = [
   '/js/i18n.js',
   '/js/articles.js',
   '/js/lessons.js',
+  '/js/stats.js',
+  '/js/channel-stats.js',
   '/js/pwa.js',
   '/icon/icon-192.png'
 ];
