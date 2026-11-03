@@ -86,22 +86,40 @@ Deno.serve(async (req) => {
     parts: [{ text: m.content }],
   }));
 
-  const g = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, {
-    method: "POST",
-    headers: { "x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json" },
-    body: JSON.stringify({
-      systemInstruction: { parts: [{ text: `${SYSTEM}\n\nKONTEKST:\n${context}` }] },
-      contents,
-      generationConfig: { temperature: 0.3, maxOutputTokens: 2048 },
-    }),
+  const reqBody = JSON.stringify({
+    systemInstruction: { parts: [{ text: `${SYSTEM}\n\nKONTEKST:\n${context}` }] },
+    contents,
+    generationConfig: { temperature: 0.3, maxOutputTokens: 2048 },
   });
 
-  if (!g.ok) {
-    const status = g.status === 429 ? 429 : 502;
-    console.error("Gemini xətası", g.status, (await g.text()).slice(0, 300));
-    return json(req, {
-      error: status === 429 ? "AI hazırda məşğuldur (pulsuz limit). Bir az sonra yenə cəhd edin." : "AI cavab vermədi.",
-    }, status);
+  // Əsas model + ehtiyat modellər; 503/500 olarsa növbətisinə keçir
+  const models = [MODEL, "gemini-2.5-flash", "gemini-2.0-flash"].filter((m, i, a) => a.indexOf(m) === i);
+  let g: Response | null = null;
+  let lastStatus = 0, lastText = "";
+  for (const m of models) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      g = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
+        method: "POST",
+        headers: { "x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json" },
+        body: reqBody,
+      });
+      if (g.ok) break;
+      lastStatus = g.status; lastText = (await g.text()).slice(0, 400);
+      console.error("Gemini xətası", m, lastStatus, lastText);
+      if (![500, 503].includes(lastStatus)) break;       // müvəqqəti xəta deyil
+      await new Promise((r) => setTimeout(r, 700));
+    }
+    if (g && g.ok) break;
+    if (lastStatus === 400 || lastStatus === 401 || lastStatus === 403 || lastStatus === 429) break; // açar/limit problemi - modeli dəyişmək kömək etmir
+  }
+
+  if (!g || !g.ok) {
+    const msg =
+      lastStatus === 429 ? "AI hazırda məşğuldur (pulsuz limit). Bir az sonra yenə cəhd edin." :
+      lastStatus === 400 || lastStatus === 401 || lastStatus === 403 ? "AI xidmətinin açarı/icazəsi işləmir (administrator yoxlamalıdır)." :
+      lastStatus === 404 ? "AI modeli tapılmadı (administrator model adını yoxlamalıdır)." :
+      "AI cavab vermədi.";
+    return json(req, { error: msg, code: lastStatus }, lastStatus === 429 ? 429 : 502);
   }
   const data = await g.json();
   const reply = data?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("").trim();
