@@ -5,6 +5,8 @@
 const SB_URL = Deno.env.get("SUPABASE_URL")!;
 const SB_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const GEMINI_KEY = Deno.env.get("GEMINI_API_KEY") ?? "";
+const GROQ_KEY = Deno.env.get("GROQ_API_KEY") ?? "";
+const GROQ_MODEL = Deno.env.get("GROQ_MODEL") ?? "llama-3.3-70b-versatile";
 const MODEL = Deno.env.get("GEMINI_MODEL") ?? "gemini-flash-latest";
 const ALLOWED = (Deno.env.get("ALLOWED_ORIGINS") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
 
@@ -59,7 +61,7 @@ async function search(q: string) {
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors(req) });
   if (req.method !== "POST") return json(req, { error: "Yalnız POST" }, 405);
-  if (!GEMINI_KEY) return json(req, { error: "GEMINI_API_KEY təyin edilməyib" }, 500);
+  if (!GEMINI_KEY && !GROQ_KEY) return json(req, { error: "AI açarı təyin edilməyib" }, 500);
 
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "?";
   if (limited(ip)) return json(req, { error: "Çox tez-tez sual verirsiniz. Bir az gözləyin." }, 429);
@@ -92,38 +94,63 @@ Deno.serve(async (req) => {
     generationConfig: { temperature: 0.3, maxOutputTokens: 2048 },
   });
 
-  // Əsas model + ehtiyat modellər; 503/500 olarsa növbətisinə keçir
-  const models = [MODEL, "gemini-2.5-flash", "gemini-2.0-flash"].filter((m, i, a) => a.indexOf(m) === i);
-  let g: Response | null = null;
-  let lastStatus = 0, lastText = "";
-  for (const m of models) {
-    for (let attempt = 0; attempt < 2; attempt++) {
-      g = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
-        method: "POST",
-        headers: { "x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json" },
-        body: reqBody,
-      });
-      if (g.ok) break;
-      lastStatus = g.status; lastText = (await g.text()).slice(0, 400);
-      console.error("Gemini xətası", m, lastStatus, lastText);
-      if (![500, 503].includes(lastStatus)) break;       // müvəqqəti xəta deyil
-      await new Promise((r) => setTimeout(r, 700));
+  const sysText = `${SYSTEM}\n\nKONTEKST:\n${context}`;
+  let reply = "";
+  let lastStatus = 0;
+
+  // 1) Gemini (əsas model + ehtiyat modellər; 503/500 olarsa təkrar/keçid)
+  if (GEMINI_KEY) {
+    const models = [MODEL, "gemini-2.5-flash"].filter((m, i, a) => a.indexOf(m) === i);
+    outer: for (const m of models) {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        const g = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
+          method: "POST",
+          headers: { "x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json" },
+          body: reqBody,
+        });
+        if (g.ok) {
+          const data = await g.json();
+          reply = data?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("").trim() ?? "";
+          if (reply) break outer;
+          break;
+        }
+        lastStatus = g.status;
+        console.error("Gemini xətası", m, g.status, (await g.text()).slice(0, 300));
+        if (![500, 503].includes(g.status)) break outer; // açar/limit problemi - Groq-a keç
+        await new Promise((r) => setTimeout(r, 500));
+      }
     }
-    if (g && g.ok) break;
-    if (lastStatus === 400 || lastStatus === 401 || lastStatus === 403 || lastStatus === 429) break; // açar/limit problemi - modeli dəyişmək kömək etmir
   }
 
-  if (!g || !g.ok) {
-    const msg =
-      lastStatus === 429 ? "AI hazırda məşğuldur (pulsuz limit). Bir az sonra yenə cəhd edin." :
-      lastStatus === 400 || lastStatus === 401 || lastStatus === 403 ? "AI xidmətinin açarı/icazəsi işləmir (administrator yoxlamalıdır)." :
-      lastStatus === 404 ? "AI modeli tapılmadı (administrator model adını yoxlamalıdır)." :
-      "AI cavab vermədi.";
-    return json(req, { error: msg, code: lastStatus }, lastStatus === 429 ? 429 : 502);
+  // 2) Groq ehtiyatı (Gemini cavab verməyəndə)
+  if (!reply && GROQ_KEY) {
+    try {
+      const gr = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${GROQ_KEY}`, "Content-Type": "application/json" },
+        body: JSON.stringify({
+          model: GROQ_MODEL,
+          temperature: 0.3,
+          max_tokens: 1024,
+          messages: [{ role: "system", content: sysText }, ...msgs.map((m) => ({ role: m.role, content: m.content }))],
+        }),
+      });
+      if (gr.ok) {
+        const d = await gr.json();
+        reply = (d?.choices?.[0]?.message?.content ?? "").trim();
+      } else {
+        lastStatus = gr.status;
+        console.error("Groq xətası", gr.status, (await gr.text()).slice(0, 300));
+      }
+    } catch (e) { console.error("Groq bağlantı xətası", e); }
   }
-  const data = await g.json();
-  const reply = data?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("").trim();
-  if (!reply) return json(req, { error: "Cavab boş gəldi, sualı fərqli yazın." }, 502);
+
+  if (!reply) {
+    return json(req, {
+      error: lastStatus === 429 ? "AI hazırda məşğuldur (pulsuz limit). Bir az sonra yenə cəhd edin." : "AI cavab vermədi. Bir az sonra yenə cəhd edin.",
+      code: lastStatus,
+    }, lastStatus === 429 ? 429 : 502);
+  }
 
   const seen = new Set<string>();
   const sources = hits
