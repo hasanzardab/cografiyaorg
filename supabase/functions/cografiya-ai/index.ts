@@ -6,7 +6,7 @@ const SB_URL = Deno.env.get("SUPABASE_URL")!;
 const SB_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const GEMINI_KEY = Deno.env.get("GEMINI_API_KEY") ?? "";
 const GROQ_KEY = Deno.env.get("GROQ_API_KEY") ?? "";
-const GROQ_MODEL = Deno.env.get("GROQ_MODEL") ?? "llama-3.3-70b-versatile";
+const GROQ_MODEL = Deno.env.get("GROQ_MODEL") ?? "openai/gpt-oss-120b";
 const MODEL = Deno.env.get("GEMINI_MODEL") ?? "gemini-flash-latest";
 const ALLOWED = (Deno.env.get("ALLOWED_ORIGINS") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
 
@@ -131,7 +131,8 @@ Deno.serve(async (req) => {
         body: JSON.stringify({
           model: GROQ_MODEL,
           temperature: 0.3,
-          max_tokens: 1024,
+          max_tokens: 2048,
+          reasoning_effort: "low",
           messages: [{ role: "system", content: sysText }, ...msgs.map((m) => ({ role: m.role, content: m.content }))],
         }),
       });
