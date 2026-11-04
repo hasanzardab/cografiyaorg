@@ -50,7 +50,7 @@
     'html.dark .cgai-src{border-color:#334155;color:#94a3b8}html.dark .cgai-src a{color:#34d399}' +
     'html.dark #cgai-form,html.dark #cgai-note{background:#0f172a;border-color:#334155}' +
     'html.dark #cgai-in{background:#1e293b;border-color:#475569;color:#e2e8f0}' +
-    '@media(max-width:480px){#cgai-panel{right:0;bottom:0;width:100vw;max-width:100vw;height:100vh;height:100dvh;max-height:none;border-radius:0}#cgai-btn{padding:11px 14px}}';
+    '@media(max-width:480px){#cgai-panel{left:0;right:0;bottom:0;width:100%;max-width:100%;height:82vh;height:82dvh;max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);border-radius:18px 18px 0 0;border-bottom:0}#cgai-in{font-size:16px}#cgai-btn{padding:11px 14px}}';
 
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
@@ -139,9 +139,24 @@
             .then(function () { clearTimeout(to); busy = false; send.disabled = false; input.focus(); });
     }
 
+    // Mobil: klaviatura açılanda panel görünən sahəyə sığsın (başlıq yuxarı qaçmasın)
+    var vv = window.visualViewport;
+    function fit() {
+        if (!panel.classList.contains('open')) return;
+        if (!vv || window.innerWidth > 480) { panel.style.height = panel.style.bottom = ''; return; }
+        var kb = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+        panel.style.bottom = kb + 'px';
+        panel.style.height = Math.min(vv.height - 12, window.innerHeight * 0.82) + 'px';
+        box.scrollTop = box.scrollHeight;
+    }
+    if (vv) { vv.addEventListener('resize', fit); vv.addEventListener('scroll', fit); }
+
     function open(v) {
         panel.classList.toggle('open', v); btn.style.display = v ? 'none' : 'flex';
-        if (v) { render(); setTimeout(function () { input.focus(); }, 50); }
+        var mob = window.innerWidth <= 480;
+        document.documentElement.style.overflow = (v && mob) ? 'hidden' : '';
+        if (v) { render(); fit(); if (!mob) setTimeout(function () { input.focus(); }, 50); }
+        else { panel.style.height = panel.style.bottom = ''; }
     }
     btn.onclick = function () { open(true); };
     panel.querySelector('#cgai-x').onclick = function () { open(false); btn.focus(); };
