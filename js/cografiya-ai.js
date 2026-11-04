@@ -12,7 +12,12 @@
     var css = '' +
     '#cgai-btn{position:fixed;right:16px;bottom:16px;z-index:45;display:flex;align-items:center;gap:8px;padding:12px 16px;border:0;border-radius:999px;background:#059669;color:#fff;font:700 14px Inter,system-ui,sans-serif;box-shadow:0 8px 24px rgba(5,150,105,.45);cursor:pointer;transition:transform .15s,background .15s}' +
     '#cgai-btn:hover{background:#047857;transform:translateY(-2px)}' +
-    '#cgai-btn svg{width:20px;height:20px}' +
+    '#cgai-btn svg{width:20px;height:20px;flex:none}' +
+    '.cgai-lbl{display:inline-grid;align-items:center}' +
+    '.cgai-lbl i{grid-area:1/1;font-style:normal;white-space:nowrap;animation:cgai-sw 4s ease-in-out infinite both}' +
+    '.cgai-lbl i:nth-child(2){animation-delay:2s}' +
+    '@keyframes cgai-sw{0%{opacity:0;transform:translateY(7px)}10%,40%{opacity:1;transform:none}50%,100%{opacity:0;transform:translateY(-7px)}}' +
+    '@media(prefers-reduced-motion:reduce){.cgai-lbl i{animation:none}.cgai-lbl i:nth-child(2){display:none}}' +
     '#cgai-panel{position:fixed;right:16px;bottom:16px;z-index:46;width:380px;max-width:calc(100vw - 24px);height:560px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);display:none;flex-direction:column;background:#fff;color:#0f172a;border:1px solid #e2e8f0;border-radius:20px;box-shadow:0 24px 60px rgba(15,23,42,.3);overflow:hidden;font:14px/1.5 Inter,system-ui,sans-serif}' +
     '#cgai-panel.open{display:flex}' +
     '#cgai-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:#047857;color:#fff}' +
@@ -45,15 +50,15 @@
     'html.dark .cgai-src{border-color:#334155;color:#94a3b8}html.dark .cgai-src a{color:#34d399}' +
     'html.dark #cgai-form,html.dark #cgai-note{background:#0f172a;border-color:#334155}' +
     'html.dark #cgai-in{background:#1e293b;border-color:#475569;color:#e2e8f0}' +
-    '@media(max-width:480px){#cgai-panel{right:0;bottom:0;width:100vw;max-width:100vw;height:100vh;height:100dvh;max-height:none;border-radius:0}#cgai-btn{padding:12px}#cgai-btn span{display:none}}';
+    '@media(max-width:480px){#cgai-panel{right:0;bottom:0;width:100vw;max-width:100vw;height:100vh;height:100dvh;max-height:none;border-radius:0}#cgai-btn{padding:11px 14px}}';
 
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
-    var ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></svg>';
+    var ICON = '<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/><path d=\"M8 9h8\"/><path d=\"M8 13h5\"/></svg>';
 
     var btn = document.createElement('button');
     btn.id = 'cgai-btn'; btn.type = 'button';
-    btn.setAttribute('aria-label', 'Coğrafiya AI ilə söhbət'); btn.innerHTML = ICON + '<span>Coğrafiya AI</span>';
+    btn.setAttribute('aria-label', 'Coğrafiya AI ilə söhbət'); btn.innerHTML = ICON + '<span class="cgai-lbl"><i>Sual ver</i><i>Coğrafiya Aİ</i></span>';
 
     var panel = document.createElement('div');
     panel.id = 'cgai-panel'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Coğrafiya AI');
