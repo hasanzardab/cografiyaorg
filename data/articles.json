@@ -1,6 +1,128 @@
 {
   "items": [
     {
+      "id": "insan-inkisafi-indeksi",
+      "date": "2026-11-04",
+      "read": 4,
+      "tag": "Əhali Coğrafiyası",
+      "color": "purple",
+      "title": "İnsan İnkişafı İndeksi",
+      "summary": "İnsan İnkişafı İndeksinin hesablanma göstəriciləri (ömür, təhsil, gəlir), ölkələrin 4 qrupa bölünməsi və 2022-ci il üzrə reytinq.",
+      "body": "Dünya ölkələrinin inkişaf səviyyəsini və bu ölkələrdə yaşayan əhalinin həyat səviyyəsini müqayisə etmək üçün İnsan İnkişafı İndeksi (İİİ) göstəricisi hesablanır. 1990-cı ildən BMT-nin İnkişaf Proqramı çərçivəsində “İnsan inkişafı haqqında Məruzə” hazırlanır və hər il çap edilir.\n\nİnsan İnkişafı İndeksini hesablamaq üçün uzun və sağlam ömür, təhsil səviyyəsi və layiqli yaşayış standartları müəyyən edilir.",
+      "image": "img/iii.jpg",
+      "alt": "İnsan İnkişafı İndeksinə görə ölkələrin qrupları, 2022",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dünyanın müxtəlif regionlarında yerləşən ölkələrin iqtisadi, sosial və mədəni inkişafı, əhalinin demoqrafik göstəriciləri arasında kəskin fərqlər vardır. Ona görə bu göstəricilərdən istifadə edilməsi əsasında bütün dünya ölkələrinin müqayisə edilməsi çətindir. Buna baxmayaraq, BMT-nin ekspertləri tərəfindən **“İnsan İnkişafı İndeksi”** kəmiyyəti müəyyən edilir. Bu kəmiyyətlər əsasında hər il ölkələrin sırası verilir."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** İnsan İnkişafı İndeksi. Təhsil göstəriciləri. Sağlamlıq göstəriciləri. Ekologi göstəricilər. İqtisadi göstəricilər."
+        },
+        {
+          "type": "h",
+          "text": "İnsan İnkişafı İndeksi (İİİ)"
+        },
+        {
+          "type": "p",
+          "text": "Dünya ölkələrinin inkişaf səviyyəsini və bu ölkələrdə yaşayan əhalinin həyat səviyyəsini müqayisə etmək üçün **İnsan İnkişafı İndeksi (İİİ)** göstəricisi hesablanır. 1990-cı ildən BMT-nin İnkişaf Proqramı çərçivəsində “İnsan İnkişafı haqqında Məruzə” hazırlanır və hər il çap edilir. Proqramda göstərilir ki, iqtisadi inkişafın məqsədi insanların həyat səviyyəsini yüksəltmək, onların əmək potensialından tam istifadə etməkdir."
+        },
+        {
+          "type": "image",
+          "src": "img/iii.jpg",
+          "alt": "İnsan İnkişafı İndeksinə görə ölkələrin qrupları, 2022",
+          "caption": "İnsan İnkişafı İndeksinə görə ölkələrin qrupları, 2022",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "İndeksin hesablanması"
+        },
+        {
+          "type": "p",
+          "text": "İnsan İnkişafı İndeksini hesablamaq üçün aşağıdakılar müəyyən edilir:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Uzun və sağlam ömür** (orta ömür uzunluğu əsasında hesablanır);",
+            "**Təhsil səviyyəsi** (böyüklər arasında savadlılıq, həmçinin ibtidai, orta və ali məktəblərdə təhsil alanların say nisbəti əsasında hesablanır);",
+            "**Layiqli yaşayış standartları** (gəlir əsasında hesablanan alıcılıq qabiliyyəti)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ölkələrin qruplaşdırılması"
+        },
+        {
+          "type": "p",
+          "text": "BMT-nin hesabatlarında İnsan İnkişafı İndeksi 0,800-dən yuxarı olan ölkələr çox yüksək, 0,799–0,700 arasında əmsala malik olan ölkələr yüksək, 0,550–0,699 arasında əmsala malik olan ölkələr orta, 0,350–0,549 arasında əmsala malik olan ölkələr aşağı inkişaf səviyyəsinə aid edilir."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "İnkişaf səviyyəsi",
+            "İİİ əmsalı"
+          ],
+          "rows": [
+            [
+              "Çox yüksək",
+              "0,800-dən yuxarı"
+            ],
+            [
+              "Yüksək",
+              "0,700 – 0,799"
+            ],
+            [
+              "Orta",
+              "0,550 – 0,699"
+            ],
+            [
+              "Aşağı",
+              "0,350 – 0,549"
+            ]
+          ],
+          "caption": "İnsan İnkişafı İndeksinə görə ölkələrin qrupları"
+        },
+        {
+          "type": "p",
+          "text": "Xəritədə ölkələr 5 qrupa ayrılıb: çox yüksək, yüksək, orta, aşağı və məlumat yoxdur."
+        },
+        {
+          "type": "h",
+          "text": "2022-ci il üzrə reytinq"
+        },
+        {
+          "type": "p",
+          "text": "2022-ci il üçün tərtib edilmiş siyahıya əsasən İnsan İnkişafı İndeksinə görə ilk beş yerdə **İsveçrə, Norveç, İslandiya, Avstraliya və Danimarka** durur. 158 ölkə arasında son beş yer **Burundi, Burkina-Faso, Çad, Niger, MAR**-a məxsusdur. **Azərbaycan 0,745 bal ilə 91-ci yeri** tutur."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Göstərici",
+            "Nəticə"
+          ],
+          "rows": [
+            [
+              "İlk beş ölkə",
+              "İsveçrə, Norveç, İslandiya, Avstraliya, Danimarka"
+            ],
+            [
+              "Son beş ölkə",
+              "Burundi, Burkina-Faso, Çad, Niger, MAR"
+            ],
+            [
+              "Azərbaycan",
+              "0,745 bal, 91-ci yer"
+            ]
+          ],
+          "caption": "İnsan İnkişafı İndeksi, 2022"
+        }
+      ]
+    },
+    {
       "id": "kartoqrafik-tesvirlerin-elementleri-miqyas",
       "date": "2026-10-30",
       "read": 6,
