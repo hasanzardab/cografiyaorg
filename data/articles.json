@@ -9,7 +9,7 @@
       "title": "İnsan İnkişafı İndeksi",
       "summary": "İnsan İnkişafı İndeksinin hesablanma göstəriciləri (ömür, təhsil, gəlir), ölkələrin 4 qrupa bölünməsi və 2022-ci il üzrə reytinq.",
       "body": "Dünya ölkələrinin inkişaf səviyyəsini və bu ölkələrdə yaşayan əhalinin həyat səviyyəsini müqayisə etmək üçün İnsan İnkişafı İndeksi (İİİ) göstəricisi hesablanır. 1990-cı ildən BMT-nin İnkişaf Proqramı çərçivəsində “İnsan inkişafı haqqında Məruzə” hazırlanır və hər il çap edilir.\n\nİnsan İnkişafı İndeksini hesablamaq üçün uzun və sağlam ömür, təhsil səviyyəsi və layiqli yaşayış standartları müəyyən edilir.",
-      "image": "img/iii.jpg",
+      "image": "https://hasanzardab.github.io/share/iii.jpg",
       "alt": "İnsan İnkişafı İndeksinə görə ölkələrin qrupları, 2022",
       "blocks": [
         {
@@ -30,7 +30,7 @@
         },
         {
           "type": "image",
-          "src": "img/iii.jpg",
+          "src": "https://hasanzardab.github.io/share/iii.jpg",
           "alt": "İnsan İnkişafı İndeksinə görə ölkələrin qrupları, 2022",
           "caption": "İnsan İnkişafı İndeksinə görə ölkələrin qrupları, 2022",
           "size": "lg"
