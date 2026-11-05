@@ -1,6 +1,775 @@
 {
   "items": [
     {
+      "id": "ufuqun-cehetleri-azimut",
+      "date": "2026-11-05",
+      "read": 4,
+      "tag": "Kartoqrafiya",
+      "color": "geo",
+      "title": "Üfüqün Cəhətləri. Azimut",
+      "summary": "Üfüqün 4 əsas və 4 aralıq cəhəti, kompas və Qütb ulduzu ilə istiqamətin təyini, azimutun mənası və tərs azimutun hesablanması.",
+      "body": "Yer səthində gözlə görünən hissə **üfüq** adlanır. Uzaqda göy qübbəsi sanki yerə birləşir, bu birləşmə xətti **üfüq xəttidir**. Məsafəni və istiqaməti müəyyən etmək üçün əvvəlcə üfüqün cəhətlərini bilmək lazımdır.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yer səthində gözlə görünən hissə **üfüq** adlanır. Uzaqda göy qübbəsi sanki yerə birləşir, bu birləşmə xətti **üfüq xəttidir**. Məsafəni və istiqaməti müəyyən etmək üçün əvvəlcə üfüqün cəhətlərini bilmək lazımdır."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** üfüq, üfüqün cəhətləri, kompas, maqnit qütbləri, azimut, tərs azimut."
+        },
+        {
+          "type": "h",
+          "text": "Üfüqün cəhətləri"
+        },
+        {
+          "type": "p",
+          "text": "Üfüqün **4 əsas cəhəti** var: şimal, canub, şərq, qərb. Onların arasındakı **4 aralıq cəhət** isə şimal-şərq, şimal-qərb, canub-şərq və canub-qərbdir. Beləliklə, üfüq üzrə cəmi 8 istiqamət fərqləndirilir."
+        },
+        {
+          "type": "p",
+          "text": "Qədim insanlar istiqaməti Günəşə baxaraq tapırdılar. Günəş şərqdən çıxır, qərbdə batır, günorta isə canub yarımkürəsinə doğru yüksəlir. Bu hərəkət üfüqdə Günəşin vəziyyətinin dəyişməsi kimi izlənilir."
+        },
+        {
+          "type": "h",
+          "text": "İstiqaməti necə təyin edirik?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Kompasla.** Maqnitləşmiş əqrəb həmişə maqnit sahəsinin istiqamətini göstərir. Kompas ilk dəfə Çində, eramızdan əvvəl II əsrdə icad edilib.",
+            "**Qütb ulduzu ilə (gecə).** Qütb ulduzu Şimal qütbünün üzərində yerləşdiyi üçün həmişə şimalı göstərir. Canub yarımkürəsindən bu ulduz görünmür.",
+            "**Yerli əlamətlərlə.** Yazda qar evlərin damının canub tərəfində daha tez əriyir. Tək ağacın şimal tərəfində gövdədə mamır yaranır, kəsilmiş ağacın illik halqaları şimal tərəfdə bir-birinə daha yaxın olur.",
+            "**Naviqatorla (GPS).** Müasir dövrdə istiqamət peyk naviqasiyası cihazları ilə də müəyyən edilir."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Maqnit qütbləri"
+        },
+        {
+          "type": "p",
+          "text": "Kompasın əqrəbi Yerin maqnit qütbləri tərəfə yönəlir. Şimal maqnit qütbü Kanada-Arktika arxipelaqı yaxınlığında, canub maqnit qütbü isə Antarktidada, Adeli torpağı yaxınlığındadır. Coğrafiyada şərti olaraq şimal maqnit və şimal coğrafi qütblərinin ekvatora nəzərən eyni yarımkürədə yerləşdiyi qəbul edilir."
+        },
+        {
+          "type": "h",
+          "text": "Azimut"
+        },
+        {
+          "type": "p",
+          "text": "Üfüqün istiqamətinin dərəcə ilə ifadəsi **azimut** adlanır. Şimal istiqaməti 0° və ya 360°, şərq 90°, canub 180°, qərb 270° qəbul edilib. **Azimut bucağı** şimala olan istiqamətdən başlayaraq saat əqrəbinin hərəkəti istiqamətində obyektə olan istiqamətə qədər ölçülür və 0°–360° arasında qiymət alır."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "İstiqamət",
+            "Azimut"
+          ],
+          "rows": [
+            [
+              "Şimal",
+              "0° (360°)"
+            ],
+            [
+              "Şərq",
+              "90°"
+            ],
+            [
+              "Canub",
+              "180°"
+            ],
+            [
+              "Qərb",
+              "270°"
+            ]
+          ],
+          "caption": "Əsas cəhətlərin azimutu"
+        },
+        {
+          "type": "h",
+          "text": "Tərs azimut"
+        },
+        {
+          "type": "p",
+          "text": "Hərəkətin geriyə, yəni başlanğıc nöqtəyə doğru istiqamətini tapmaq üçün verilən azimutdan istifadə olunur:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "azimut **180°-dən kiçikdirsə**, ona 180° əlavə edilir;",
+            "azimut **180°-dən böyükdürsə**, ondan 180° çıxılır."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Nümunə.** Turistlər A məntəqəsindən B məntəqəsinə 90° azimutla 5 km getdilər. Geri qayıtmaq üçün 90° + 180° = **270°** azimutla, yəni qərb istiqamətində getməlidirlər."
+        }
+      ]
+    },
+    {
+      "id": "relyefin-tesviri-horizontallar",
+      "date": "2026-11-05",
+      "read": 5,
+      "tag": "Kartoqrafiya",
+      "color": "geo",
+      "title": "Relyefin Kartoqrafik Təsviri. Horizontallar",
+      "summary": "Nisbi və mütləq hündürlük, horizontal (izohips), kəsmə yüksəklik, berqştrix, izobat və relyef profilinin qurulması.",
+      "body": "Yerin səthi dağlardan, dərələrdən və düzənliklərdən ibarətdir. Bu qeyri-hamarlıqların məcmusuna **relyef** deyilir. Plan və xəritə tərtib edərkən relyef formalarının hündürlüyünü və dərinliyini bilmək lazımdır.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yerin səthi dağlardan, dərələrdən və düzənliklərdən ibarətdir. Bu qeyri-hamarlıqların məcmusuna **relyef** deyilir. Plan və xəritə tərtib edərkən relyef formalarının hündürlüyünü və dərinliyini bilmək lazımdır."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** nisbi hündürlük, mütləq hündürlük, horizontal, kəsmə yüksəklik, berqştrix, izobat, profil."
+        },
+        {
+          "type": "h",
+          "text": "Nisbi və mütləq hündürlük"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Nisbi hündürlük** — yer səthində bir nöqtənin digərinə nəzərən şaquli xətt üzrə hündürlük fərqidir. Dəyişkəndir, sadə halda məktəb niveli ilə ölçülür.",
+            "**Mütləq hündürlük** — nöqtənin okean və dəniz səviyyəsindən (0 m) olan hündürlüyüdür."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Horizontallar"
+        },
+        {
+          "type": "p",
+          "text": "Plan və topoqrafik xəritələrdə relyef **horizontalların** köməyi ilə göstərilir. Eyni mütləq hündürlüyə malik nöqtələri birləşdirən qapalı əyri xətlər **horizontal (izohips)** adlanır. Horizontallar heç vaxt bir-biri ilə kəsişmir."
+        },
+        {
+          "type": "p",
+          "text": "Qonşu horizontallar arasındakı hündürlük fərqi **kəsmə yüksəklik** adlanır. Plan və topoqrafik xəritələrdə o bütün hissələrdə sabitdir və nisbətən kiçikdir (məsələn, 10 m). Kəsmə yüksəkliyin qiyməti xətti miqyasın altında yazılır. Kiçik miqyaslı fiziki xəritələrdə isə relyefin mürəkkəbliyindən asılı olaraq kəsmə yüksəklik müxtəlif və daha böyük olur."
+        },
+        {
+          "type": "h",
+          "text": "Yamacın meylliyi və berqştrix"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Yamaclar **dik** olan yerlərdə horizontallar **sıx**, **az meylli (hamar)** yerlərdə isə **seyrək** çəkilir.",
+            "**Berqştrix** horizontallara perpendikulyar çəkilmiş qısa xətlərdir. Onlar suyun axın istiqamətini və yamacın alçalan tərəfini göstərir.",
+            "Qapalı horizontallarda berqştrix **daxilə** doğru çəkilərsə **çökəklik**, **kənara** doğru çəkilərsə **qabarıq** relyef forması (təpə, dağ) təsvir olunur.",
+            "Horizontalların üzərinə rəqəmlər yazılır; rəqəmin yuxarı tərəfi hündürlüyün artma istiqamətini göstərir."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Rəng və legenda"
+        },
+        {
+          "type": "p",
+          "text": "Fiziki xəritələrdə relyef lay-lay rənglənir. Legenda **hündürlük və dərinlik şkalası** ilə verilir: dərinliklər tünddən açığa doğru mavi çalarlarla, düzənliklər yaşıl, dağlıq sahələr isə sarıdan qəhvəyiyə doğru rənglərlə göstərilir. Hündürlük şkalası quru səthinin relyefini, dərinlik şkalası isə dəniz (göl) dibinin relyefini oxumaq üçündür."
+        },
+        {
+          "type": "h",
+          "text": "İzobat"
+        },
+        {
+          "type": "p",
+          "text": "Su obyektlərində eyni dərinliyə malik nöqtələri birləşdirən xətlər **izobat** adlanır."
+        },
+        {
+          "type": "h",
+          "text": "Relyef profili"
+        },
+        {
+          "type": "p",
+          "text": "**Profil** Yer səthinin müəyyən hissəsinin şaquli kəsiyinin təsviridir. Ondan relyef formalarının öyrənilməsində, yamacların meylliyinin və torpaq qatlarının yatım formalarının təyinində istifadə olunur. Profil qurmaq üçün xəritədə A–B xətti çəkilir, onun horizontallarla kəsişdiyi nöqtələrin hündürlükləri şaquli şkalada qeyd olunur və nöqtələr hamar xətlə birləşdirilir."
+        }
+      ]
+    },
+    {
+      "id": "plan-ve-planaalma",
+      "date": "2026-11-05",
+      "read": 4,
+      "tag": "Kartoqrafiya",
+      "color": "geo",
+      "title": "Plan və Planaalma",
+      "summary": "Planın miqyası, aerofotoplanaalma və yerüstü planaalma, gözayarı planaalma (qütb və marşrut üsulu), menzula və topoqrafik plan.",
+      "body": "Kiçik ərazilərin böyük miqyasla və şərti işarələrlə təsvirinə **plan** deyilir. Planda məktəbin həyəti, parklar, kənd yaşayış məntəqələri, əkin sahələri, otlaqlar, kolluqlar və turizm obyektləri kimi nisbətən kiçik ölçülü ərazilər göstərilir. Planın miqyası **1:10 000 və daha böyük** olur.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kiçik ərazilərin böyük miqyasla və şərti işarələrlə təsvirinə **plan** deyilir. Planda məktəbin həyəti, parklar, kənd yaşayış məntəqələri, əkin sahələri, otlaqlar, kolluqlar və turizm obyektləri kimi nisbətən kiçik ölçülü ərazilər göstərilir. Planın miqyası **1:10 000 və daha böyük** olur."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** plan, planaalma, aerofotoplanaalma, yerüstü planaalma, gözayarı planaalma, qütb üsulu, marşrut üsulu, menzula, topoqrafik plan."
+        },
+        {
+          "type": "h",
+          "text": "Planaalmanın növləri"
+        },
+        {
+          "type": "p",
+          "text": "Ərazinin plana alınması iki üsulla aparılır:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Havadan planaalma (aerofotoplanaalma)** — təyyarə, kosmik peyk və helikopterlərdən çəkilmiş şəkillər əsasında aparılır. Bu üsul geniş ərazilərin kartoqrafik təsvirinin hazırlanmasında geniş istifadə olunur.",
+            "**Yerüstü planaalma** — Yer səthində aparılan ölçmə işləri ilə həyata keçirilir. Dəqiq alətlərlə aparıldıqda **dəqiq**, sadə alətlərlə aparıldıqda isə **gözayarı** planaalma adlanır."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Gözayarı planaalma"
+        },
+        {
+          "type": "p",
+          "text": "Gözayarı planaalma ətrafdakı obyektlərin aydın göründüyü kiçik və açıq ərazilərdə həyata keçirilir. İki üsul var:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Qütb üsulu** — mahallın bir nöqtəsindən (**qütb nöqtəsi**) aparılır. Qütb nöqtəsində menzula yerləşdirilir. Qütb nöqtəsindən görünən obyektlərə qədər məsafələr və istiqamətlər müəyyən edilir, seçilən miqyasa uyğun kiçildilir və şərti işarələrlə planşetdə qeyd olunur.",
+            "**Marşrut üsulu** — yürüş və ekskursiyalarda istifadə olunur, daha geniş və mürəkkəb relyefli ərazilərin planaalması üçün əlverişlidir. Bu zaman menzula bir neçə nöqtədə qurulur və hər nöqtədən müvafiq obyektlər plana köçürülür."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Topoqrafik plan"
+        },
+        {
+          "type": "p",
+          "text": "Tərtib məqsədinə görə **topoqrafik plan** xüsusilə seçilir. Topoqrafik plan 1:2000 və daha böyük miqyaslarda hazırlanır. Kiçik ərazilər təsvir olunduğu üçün plan mükəmməl dəqiqliklə verilir. Ondan mühəndis qurğularının və texniki layihələrin hazırlanmasında və tikintisində, faydalı qazıntıların çıxarılmasında, şəhər təsərrüfatı işlərində istifadə olunur."
+        }
+      ]
+    },
+    {
+      "id": "derece-toru-cografi-koordinatlar",
+      "date": "2026-11-05",
+      "read": 7,
+      "tag": "Kartoqrafiya",
+      "color": "geo",
+      "title": "Dərəcə Toru. Coğrafi Koordinatlar",
+      "summary": "Meridian və paralellər, coğrafi enlik və uzunluq, 1° qövsün uzunluğu cədvəli və xəritədə iki məntəqə arasındakı məsafənin hesablanması.",
+      "body": "Qlobusda və xəritədə meridianların və paralellərin kəsişməsindən əmələ gələn şəbəkə **dərəcə toru** adlanır. Dərəcə toru əsasında məntəqələrin dəqiq coğrafi mövqeyi müəyyən edilir. Coğrafi qütblər, paralellər və meridianlar dərəcə torunun əsas elementləridir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Qlobusda və xəritədə meridianların və paralellərin kəsişməsindən əmələ gələn şəbəkə **dərəcə toru** adlanır. Dərəcə toru əsasında məntəqələrin dəqiq coğrafi mövqeyi müəyyən edilir. Coğrafi qütblər, paralellər və meridianlar dərəcə torunun əsas elementləridir."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** dərəcə toru, meridian, paralel, ekvator, coğrafi enlik, coğrafi uzunluq, Qrinviç, 1° qövsün uzunluğu."
+        },
+        {
+          "type": "h",
+          "text": "Paralellər və meridianlar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Paralellər** ekvatora paralel çəkilmiş xəyali çevrələrdir. Ən uzun paralel ekvatordur, qütblərə doğru paralellərin uzunluğu kiçilir. Ekvator qlobusda coğrafi qütblərdən bərabər məsafədə yerləşir və Yeri **Şimal** və **Canub** yarımkürələrinə bölür.",
+            "**Meridianlar** qlobusda coğrafi qütbləri birləşdirən xəyali yarımçevrələrdir. Bütün meridianların uzunluğu bərabərdir. Başlanğıc meridian kimi London yaxınlığındakı **Qrinviç** rəsədxanasından keçən (0°) meridian qəbul olunub; 180° meridianla birlikdə Yeri **Şərq** və **Qərb** yarımkürələrinə bölür."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ekvatordan qütblərə doğru paralellərin uzunluğunun kiçilməsinin səbəbi Yerin öz oxu ətrafında fırlanması nəticəsində kürə formasının əmələ gəlməsidir."
+        },
+        {
+          "type": "h",
+          "text": "Meridian və ekvator qövsünün uzunluğu"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kəmiyyət",
+            "Qiymət"
+          ],
+          "rows": [
+            [
+              "Meridianın uzunluğu",
+              "20 004,5 km (180°)"
+            ],
+            [
+              "1° meridian qövsünün uzunluğu",
+              "20 004,5 : 180 ≈ 111,1 km"
+            ],
+            [
+              "Ekvator çevrəsinin uzunluğu",
+              "40 076 km (360°)"
+            ],
+            [
+              "1° ekvator qövsünün uzunluğu",
+              "40 076 : 360 ≈ 111,3 km"
+            ]
+          ],
+          "caption": "Cədvəl 1"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Enlik",
+            "0°",
+            "10°",
+            "20°",
+            "30°",
+            "40°",
+            "50°",
+            "60°",
+            "70°",
+            "80°",
+            "90°"
+          ],
+          "rows": [
+            [
+              "1° paralel qövsü (km)",
+              "111,3",
+              "109,6",
+              "104,6",
+              "96,5",
+              "85,4",
+              "71,7",
+              "55,8",
+              "38,2",
+              "19,4",
+              "0"
+            ]
+          ],
+          "caption": "Cədvəl 2. 1° paralel qövsünün uzunluğu"
+        },
+        {
+          "type": "h",
+          "text": "Coğrafi enlik"
+        },
+        {
+          "type": "p",
+          "text": "**Coğrafi enlik** — ekvatorla verilən məntəqədən keçən paralel arasında qalan meridian qövsünün dərəcələrlə uzunluğudur. Qiyməti 0°–90° arasında dəyişir. Ekvatordan şimalda yerləşən məntəqələrin enliyi **şimal enliyi (şm.e.)**, canubda yerləşənlərin enliyi isə **canub enliyi (c.e.)** adlanır."
+        },
+        {
+          "type": "h",
+          "text": "Coğrafi uzunluq"
+        },
+        {
+          "type": "p",
+          "text": "**Coğrafi uzunluq** — Qrinviç meridiani ilə verilən məntəqədən keçən meridian arasında qalan paralel qövsünün dərəcələrlə uzunluğudur. Qiyməti 0°–180° arasında dəyişir. Məntəqə Qrinviç meridianından şərqdə yerləşirsə **şərq uzunluğu (ş.u.)**, qərbdə yerləşirsə **qərb uzunluğu (q.u.)** adlanır. Bakının koordinatları: 40° şm.e., 50° ş.u."
+        },
+        {
+          "type": "h",
+          "text": "İki məntəqə arasındakı dərəcə fərqinin hesablanması"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Məntəqələr eyni yarımkürədə yerləşirsə, böyük dərəcədən kiçik dərəcə çıxılır.",
+            "Müxtəlif yarımkürələrdə yerləşirsə, dərəcələr toplanır."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Məsafənin hesablanması"
+        },
+        {
+          "type": "p",
+          "text": "Xəritədə iki məntəqə arasında məsafəni hesablamaq üçün əvvəlcə onlar arasındakı dərəcə fərqi tapılır, sonra məntəqələr paralel üzərində yerləşirsə paralelin, meridian üzərində yerləşirsə meridianın 1°-lik qövsünün uzunluğuna vurulur."
+        },
+        {
+          "type": "p",
+          "text": "**Nümunə 1.** Ekvator üzərində A (35° ş.u.) və B (137° ş.u.) məntəqələri arasındakı məsafə: 137° − 35° = 102°; ekvatorda 1° qövs 111,3 km olduğundan 102 · 111,3 = **11 352,6 km**."
+        },
+        {
+          "type": "p",
+          "text": "**Nümunə 2.** Bakıdan 0° azimutda (şimal) 7770 km məsafədə yerləşən A məntəqəsinin koordinatları: 1° meridian qövsü 111 km olduğundan 7770 : 111 = 70°. Bakı 40° şm.e.-dədir, 40° + 70° = 110° alınır. Enlik 90°-dən böyük ola bilməz, deməli yol qütbdən keçir: 110° − 90° = 20° qütbdən sonrakı məsafədir, enlik 90° − 20° = **70° şm.e.** Qütbdən keçdiyi üçün uzunluq əks tərəfə keçir: 180° − 50° = **130° q.u.** Cavab: A məntəqəsi 70° şm.e., 130° q.u.-da yerləşir."
+        }
+      ]
+    },
+    {
+      "id": "cografiya-xeritelerinin-tesnifati",
+      "date": "2026-11-05",
+      "read": 4,
+      "tag": "Kartoqrafiya",
+      "color": "geo",
+      "title": "Coğrafiya Xəritələri və Onların Təsnifatı",
+      "summary": "Xəritənin tərifi, miqyasa, əhatə etdiyi əraziyə və məzmuna görə təsnifat, siyasi, fiziki, topoqrafik, tematik və kompleks xəritələr.",
+      "body": "**Coğrafiya xəritəsi** Yer kürəsinin və ya onun bir hissəsinin ümumiləşdirilmiş, riyazi əsaslarla müstəvi üzərində kiçildilmiş təsviridir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Coğrafiya xəritəsi** Yer kürəsinin və ya onun bir hissəsinin ümumiləşdirilmiş, riyazi əsaslarla müstəvi üzərində kiçildilmiş təsviridir."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** siyasi xəritə, fiziki xəritə, kontur xəritə, atlas, topoqrafik xəritə, tematik xəritə, kompleks xəritə."
+        },
+        {
+          "type": "h",
+          "text": "Miqyasa görə"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Qrup",
+            "Miqyas",
+            "Başqa adı",
+            "İstifadəsi"
+          ],
+          "rows": [
+            [
+              "Böyük miqyaslı",
+              "1:10 000 – 1:200 000",
+              "Topoqrafik xəritələr",
+              "Dəqiq ölçmə işləri"
+            ],
+            [
+              "Orta miqyaslı",
+              "1:200 000 – 1:1 000 000",
+              "İcmal-topoqrafik xəritələr",
+              "Çox dəqiqlik tələb etməyən ölçmələr"
+            ],
+            [
+              "Kiçik miqyaslı",
+              "1:1 000 000-dan kiçik",
+              "İcmal xəritələr",
+              "Ümumi təsəvvür"
+            ]
+          ],
+          "caption": "Xəritələrin miqyas üzrə qrupları"
+        },
+        {
+          "type": "h",
+          "text": "Əhatə etdiyi əraziyə görə"
+        },
+        {
+          "type": "list",
+          "items": [
+            "dünyanın və yarımkürələrin xəritələri;",
+            "materiklərin, okeanların və onların bir hissəsinin xəritələri;",
+            "ölkələrin və onların bir hissəsinin xəritələri."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Məzmununa görə"
+        },
+        {
+          "type": "p",
+          "text": "Məzmununa görə xəritələr **ümumcoğrafi** və **xüsusi (tematik)** olur."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Ümumcoğrafi xəritələrə** fiziki və iqtisadi xəritələr daxildir. Onlarda bütün coğrafi obyektlər (çaylar, göllər, sərhədlər, şəhərlər, faydalı qazıntılar) eyni səviyyədə göstərilir. Belə xəritələr ərazi ilə ümumi tanışlıq üçün tərtib edilir.",
+            "**Siyasi xəritədə** ölkələr, dövlət sərhədləri, paytaxtlar və iri şəhərlər qeyd olunur.",
+            "**Fiziki xəritələrdə** dağlıq yerlər qəhvəyi, ovalıqlar yaşıl, okean və dənizlər mavi rənglə verilir.",
+            "**Topoqrafik xəritələr** də ümumcoğrafi qrupa aiddir. Onlarda rənglərin mənası fiziki xəritələrdəkindən fərqlənə bilər: su obyektləri hər iki xəritədə göy rənglə verilir, lakin fiziki xəritədə yaşıl rəng ovalıqları, topoqrafik xəritədə isə bitki örtüyünü göstərir.",
+            "**Xüsusi (tematik) xəritələrdə** hər hansı bir mövzu və ya hadisə daha müfəssəl təsvir olunur: iqlim, torpaq, bitki örtüyü, siyasi-inzibati bölgü, əhalinin sıxlığı, kənd təsərrüfatı xəritələri və s.",
+            "Bir neçə təbii və sosial-iqtisadi elementin birgə təsvir olunduğu tematik xəritələr **kompleks xəritələr** adlanır; onlar hadisələr arasındakı qarşılıqlı əlaqəni göstərmək üçün hazırlanır."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Müxtəlif məzmunlu xəritələrin toplusu **atlas** adlanır. Üzərində coğrafi obyektlərin təsvir edilmədiyi rəngsiz xəritələr isə **kontur xəritələr** adlanır."
+        }
+      ]
+    },
+    {
+      "id": "kartoqrafik-tesvir-usullari",
+      "date": "2026-11-05",
+      "read": 5,
+      "tag": "Kartoqrafiya",
+      "color": "geo",
+      "title": "Kartoqrafik Təsvir Üsulları",
+      "summary": "Tematik xəritələrdə keyfiyyət fonu, izoxətlər, hərəkət xətləri, areal, nöqtələr üsulu, kartoqram, kartodiaqram və xəritə-sxem.",
+      "body": "Tematik xəritələrdə müxtəlif təsvir üsulları tətbiq edilir. Hər üsul müəyyən növ coğrafi məlumatı göstərmək üçün daha münasibdir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tematik xəritələrdə müxtəlif təsvir üsulları tətbiq edilir. Hər üsul müəyyən növ coğrafi məlumatı göstərmək üçün daha münasibdir."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** keyfiyyət fonu, izoxətlər, hərəkət xətləri, areal üsulu, nöqtələr üsulu, kartoqram, kartodiaqram, xəritə-sxem."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Üsul",
+            "Nəyi göstərir",
+            "Nümunə"
+          ],
+          "rows": [
+            [
+              "Keyfiyyət fonu",
+              "Bütün ərazini müəyyən bir keyfiyyət əlamətinə görə rənglə fərqləndirir",
+              "Fiziki xəritədə ovalıqlar, yüksəkliklər; iqlim xəritəsində yağıntıların paylanması"
+            ],
+            [
+              "İzoxətlər",
+              "Eyni qiymətli nöqtələri birləşdirən xətlər",
+              "Temperatur, atmosfer təzyiqi, yağıntı; relyefi ifadə edən horizontallar"
+            ],
+            [
+              "Hərəkət xətləri",
+              "Obyektlərin hərəkət istiqamətini",
+              "Okean cərəyanları, küləklər, nəqliyyat axınları, neft və qazın daşınması"
+            ],
+            [
+              "Areal üsulu",
+              "Obyektin yayıldığı sahəni",
+              "Landşaftlar, tabii zonalar, bitki və heyvan növlərinin yayılması"
+            ],
+            [
+              "Nöqtələr üsulu",
+              "Obyektin kəmiyyətini və ərazi üzrə yayılmasını",
+              "Əhalinin yerləşməsi (1 nöqtə = 100 nəfər)"
+            ],
+            [
+              "Kartoqram",
+              "Göstəricinin ərazi bölgüsü daxilində orta qiymətini rənglə",
+              "Dənli bitkilərin məhsuldarlığı (s/ha)"
+            ],
+            [
+              "Kartodiaqram",
+              "Xəritə ilə diaqramın sintezi",
+              "Sənayenin sahə strukturunun dairə diaqramı ilə göstərilməsi"
+            ]
+          ],
+          "caption": "Kartoqrafik təsvir üsulları"
+        },
+        {
+          "type": "h",
+          "text": "İzoxətlər üsulu"
+        },
+        {
+          "type": "p",
+          "text": "İzoxətlər üsulu ilə xəritədə hər hansı hadisə və prosesləri xarakterizə etmək olur. İqlim xəritəsində havanın temperaturunun, atmosfer təzyiqinin, yağıntıların paylanması, fiziki xəritələrdə isə relyefi ifadə edən horizontallar izoxətlərin köməyi ilə təsvir olunur."
+        },
+        {
+          "type": "h",
+          "text": "Areal üsulu"
+        },
+        {
+          "type": "p",
+          "text": "Areal üsulu ilə xəritələrdə təsvir olunan coğrafi obyektlərin yayıldığı ərazilər göstərilir. Areallar əvvəlcə kontur xətlərlə çəkilir, sonra isə göstərilən elementlərin yayılma sahəsi rənglənir və ya müxtəlif şərti işarələrlə təsvir edilir."
+        },
+        {
+          "type": "h",
+          "text": "Nöqtələr üsulu"
+        },
+        {
+          "type": "p",
+          "text": "Nöqtələr üsulu ilə coğrafi obyektlərin ərazi üzrə yayılması və kəmiyyət göstəriciləri ifadə edilir. Məsələn, əhalinin yerləşməsini göstərən xəritədə hər nöqtə müəyyən sayda insanı (məsələn, 100 nəfəri) bildirir; nöqtələrin sıxlığı ərazidə əhalinin necə paylandığını göstərir."
+        },
+        {
+          "type": "h",
+          "text": "Kartoqram və kartodiaqram"
+        },
+        {
+          "type": "p",
+          "text": "**Kartoqram** hər hansı göstəricinin ərazi daxilində dəyişməsini vizual əks etdirən təsvirdir; xəritədə məlumat müxtəlif ştrixlər, rənglər və nöqtələrlə verilir. **Kartodiaqram** coğrafiya xəritəsi ilə diaqramın sintezidir: burada məlumatlar xəritələrdə handasi fiqurlar (daha çox dairə və sütunlar) vasitəsilə verilir, fiqurların ölçüləri göstəricilərin kəmiyyətini əks etdirir."
+        },
+        {
+          "type": "h",
+          "text": "Xəritə-sxem"
+        },
+        {
+          "type": "p",
+          "text": "Ərazinin öyrənilməsində xəritələrlə yanaşı **xəritə-sxemlərdən** də istifadə edilir. Xəritə-sxem sadələşdirilmiş və ümumiləşdirilmiş, şərti işarəli coğrafi tasvirdir; onda coğrafi məlumatların aydın və anlaşıqlı üsulla göstərilməsinə çalışılır."
+        }
+      ]
+    },
+    {
+      "id": "kartoqrafik-proyeksiyalar",
+      "date": "2026-11-05",
+      "read": 6,
+      "tag": "Kartoqrafiya",
+      "color": "geo",
+      "title": "Kartoqrafik Proyeksiyalar",
+      "summary": "Proyeksiyanın mahiyyəti, 4 təhrif növü, təhrif xüsusiyyətinə (konform, ekvivalent, ixtiyari) və köməkçi səthə görə növlər, məsafə təhrifinin hesablanması.",
+      "body": "Yer kürə formasında olduğu üçün onu qlobusda daha düzgün təsvir etmək mümkündür. Xəritə isə müstəvi üzərində təsvir olduğu üçün orada təhriflər yaranır. **Kartoqrafik proyeksiya** — Yerin kürə səthinin müstəvi üzərində təsvirinin riyazi üsuludur.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yer kürə formasında olduğu üçün onu qlobusda daha düzgün təsvir etmək mümkündür. Xəritə isə müstəvi üzərində təsvir olduğu üçün orada təhriflər yaranır. **Kartoqrafik proyeksiya** — Yerin kürə səthinin müstəvi üzərində təsvirinin riyazi üsuludur."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** kartoqrafik proyeksiya, təhrif, konform, ekvivalent, ixtiyari proyeksiya, silindrik, konus, azimutal, çoxüzlü."
+        },
+        {
+          "type": "p",
+          "text": "Qlobusun səthini müstəvidə göstərərkən onun dilimlərə bölünən hissələri arasında boşluqlar yaranır; xəritə isə ardıcıl (kəsilməz) təsvir olduğu üçün bu boşluqlar doldurulmalıdır. Boşluqların doldurulması təhriflərin yaranmasına səbəb olur. Təhriflərdən tamamilə qaçmaq mümkün deyil, lakin müxtəlif proyeksiyalarla onları müəyyən qədər azaltmaq olar."
+        },
+        {
+          "type": "h",
+          "text": "Təhrifin 4 növü"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Bucaq (istiqamət) təhrifi;",
+            "Sahə təhrifi;",
+            "Məsafə (uzunluq) təhrifi;",
+            "Forma təhrifi."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Təhrif xüsusiyyətinə görə proyeksiyalar"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Bərabərbucaqlı (konform)** — istiqamətlər və bucaqlar təhrif olunmur, lakin sahə, məsafə və forma təhrifi çox olur. Dəniz naviqasiyasında və aviasiyada istifadə edilir. İlk dəniz naviqasiya xəritəsi 1569-cu ildə N. Merkator tərəfindən tərtib edilib.",
+            "**Bərabərsahəli (ekvivalent)** — sahə təhrifi yoxdur, lakin bucaq, məsafə və forma təhrifləri çox olur. Materik və okeanların sahəsini hesablamaq üçün əlverişlidir.",
+            "**İxtiyari (sərbəst)** — bütün təhrif növləri müəyyən qədər özünü göstərir. Belə xəritələr tədris prosesi üçün daha əhəmiyyətlidir."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Köməkçi səthə görə proyeksiyalar"
+        },
+        {
+          "type": "p",
+          "text": "Köməkçi həndəsi səthin növünə görə proyeksiyalar 4 qrupa bölünür:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Proyeksiya",
+            "Köməkçi səth",
+            "Təhrifsiz xətt/nöqtə",
+            "İstifadə sahəsi"
+          ],
+          "rows": [
+            [
+              "Silindrik",
+              "Qlobusun daxilinə yerləşdirilən şəffaf silindr; ekvatorda toxunur",
+              "Ekvator (sıfır təhrifli xətt)",
+              "Əsasən dünya xəritələri"
+            ],
+            [
+              "Konus",
+              "Qlobusun üzərinə qoyulan konus; paralel boyunca toxunur",
+              "Toxunma paraleli",
+              "Orta enliklərdə yerləşən ərazilər (Rusiya, Kanada)"
+            ],
+            [
+              "Azimutal",
+              "Qlobusa bir nöqtədə toxunan müstəvi",
+              "Toxunma nöqtəsi (məsələn, qütb)",
+              "Qütb ərazilər (Arktika, Antarktida), yarımkürə xəritələri"
+            ],
+            [
+              "Çoxüzlü",
+              "Yer səthi çoxlu trapesiyalara bölünür",
+              "Hər trapesiyada təhrif çox azdır",
+              "Topoqrafik xəritələr"
+            ]
+          ],
+          "caption": "Köməkçi səthə görə proyeksiyalar"
+        },
+        {
+          "type": "p",
+          "text": "Azərbaycan Respublikasının xəritələri ən çox bərabərbucaqlı və konus proyeksiyalarında tərtib olunur. Lakin çoxüzlü proyeksiyada tərtib olunmuş xəritələri də vardır."
+        },
+        {
+          "type": "h",
+          "text": "Təhrifin hesablanması (nümunə)"
+        },
+        {
+          "type": "p",
+          "text": "**Məsələ.** Coğrafi koordinatları A (40° şm.e., 40° ş.u.) və B (20° c.e., 40° ş.u.) olan iki məntəqə arasında məsafə 1:10 000 000 miqyaslı xəritədə 50 sm-dir. Xəritədə məsafə təhrifini hesablayın."
+        },
+        {
+          "type": "p",
+          "text": "**Həlli.** İki məntəqə eyni meridian üzərindədir: 40° + 20° = 60° fərq. Həqiqi məsafə 60 · 111 = 6660 km. Miqyasa görə xəritədə məsafə 50 sm · 100 km = 5000 km (1 sm = 100 km). Məsafə təhrifi: 6660 − 5000 = **1660 km**."
+        }
+      ]
+    },
+    {
+      "id": "kartoqrafik-tedqiqat-usullari",
+      "date": "2026-11-05",
+      "read": 5,
+      "tag": "Kartoqrafiya",
+      "color": "geo",
+      "title": "Kartoqrafik Tədqiqat Üsulları",
+      "summary": "Kartoqrafik modelləşdirmə və onun 3 prinsipi, vizual, kartometrik və qrafik tədqiqat üsulları, anamorfoz xəritələr və coğrafi informasiya sistemi.",
+      "body": "**Kartoqrafik modelləşdirmə** coğrafiya xəritələri (fiziki, siyasi, iqtisadi və s.) dünyanı və ya hər hansı bir ərazini daha aydın təsvir edən modellərdir. Onlar kartoqrafik modelləşdirmə ilə yaradılır.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Kartoqrafik modelləşdirmə** coğrafiya xəritələri (fiziki, siyasi, iqtisadi və s.) dünyanı və ya hər hansı bir ərazini daha aydın təsvir edən modellərdir. Onlar kartoqrafik modelləşdirmə ilə yaradılır."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** kartoqrafik modelləşdirmə, riyazi əsas, generalizasiya, şərti işarələr, vizual, kartometrik və qrafik tədqiqat, anamorfoz."
+        },
+        {
+          "type": "h",
+          "text": "Modelləşdirmənin mərhələləri"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Makana (obyekt, hadisə və prosesə) dair coğrafi informasiyanın alınması;",
+            "İnformasiyanın təhlil edilməsi;",
+            "İnformasiya əsasında xəritələrin tərtib edilməsi."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Modelləşdirmənin 3 prinsipi"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Riyazi əsas** — kartoqrafik proyeksiyaların köməyi ilə Yerin kürə səthindən müstəvi səthə keçid təmin edilir.",
+            "**Kartoqrafik generalizasiya (ümumiləşdirmə)** — miqyas, məqsəd və məzmundan asılı olaraq obyektlər seçilir və ümumiləşdirilir.",
+            "**Kartoqrafik işarələr** — şərti işarələr qəbul edilir."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Kartoqrafik tədqiqat üsulları"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Vizual təhlil** — müvafiq xəritələrdən ərazinin relyefi, çay şəbəkəsi, iqlim xüsusiyyətləri, bitki və heyvanlar aləminin müxtəlifliyi, əhalinin yerləşməsi, nəqliyyat magistralları və s. haqqında məlumat alınır. Xəritələrdən obyekt, hadisə və proseslərin keyfiyyət və bəzi kəmiyyət göstəricilərini oxumaq və bir sıra coğrafi qanunauyğunluqları aşkar etmək mümkündür.",
+            "**Kartometrik tədqiqat** — coğrafi koordinatların təyin olunması, hündürlük, uzunluq və sahələrin ölçülməsi, miqyasa əsasən məsafələrin hesablanması və digər kəmiyyət göstəricilərinin təhlilidir. Kartometrik təhlil lokal və qlobal xarakterli olur.",
+            "**Qrafik təhlil** — xəritələrə əsasən qurulmuş qrafik təsvirlər vasitəsilə aparılan tədqiqatlardır. Məsələn, ərazinin profili, qrafik və xətti diaqramlar, statistik məlumatların əyani təsviridir."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Qrafik və xətti diaqramlarda məlumatlar bir-biri ilə birləşdirilmiş nöqtələr vasitəsilə təsvir olunur; qrafiklər coğrafi kəmiyyətlər (hadisə, proses) arasında asılılığı əks etdirir."
+        },
+        {
+          "type": "h",
+          "text": "Anamorfoz xəritələr"
+        },
+        {
+          "type": "p",
+          "text": "Ölkə daxilində daha “güclü mərkəz”lərlə yanaşı, “zəif əyalətlər” də mövcuddur. Kartoqrafik təsvirlərdə bu fərqləri əks etdirmək üçün son illərdə **anamorfoz xəritələrdən** istifadə olunur. Anamorfoz xəritələr ənənəvi xəritələrdən tamamilə fərqlənir: onlar riyazi statistika üsulları əsasında tərtib edilir və ərazilərin ölçüsü real sahəyə deyil, göstəricinin qiymətinə uyğun dəyişdirilir."
+        },
+        {
+          "type": "h",
+          "text": "Coğrafi İnformasiya Sistemi (CİS)"
+        },
+        {
+          "type": "p",
+          "text": "Müasir texnologiyalar coğrafi məlumatların sürətlə alınmasına, işlənilməsinə və proqnozlaşdırılmasına imkan verir. Bu sahədə **Coğrafi İnformasiyalar Sistemi (CİS)** böyük əhəmiyyətə malikdir. CİS vasitəsilə kompüterdə xüsusi proqrama və statistik materiallara əsasən kompleks rəqəmsal xəritələr tərtib edilir. İnsanlar obyekt, hadisə və prosesləri öyrənmək, onları daha aydın təsvir etmək və ya nümayiş etdirmək üçün modellər yaradır; coğrafiyada müxtəlif modellərdən istifadə olunur, məsələn üçölçülü xəritə — sahənin üçölçülü təsvirini verir."
+        }
+      ]
+    },
+    {
       "id": "insan-inkisafi-indeksi",
       "date": "2026-11-04",
       "read": 4,
