@@ -1,0 +1,87 @@
+# Kartoqrafik təsvirlər — qısa konspekt
+Ümumi fiziki coğrafiya, I bölmə, mövzular 2.3–2.10. Ətraflı izah saytdakı məqalələrdədir; burada yalnız əsas anlayışlar və düsturlar verilir.
+
+# 2.3. Üfüqün Cəhətləri. Azimut
+
+Üfüqün 4 əsas (şimal, canub, şərq, qərb) və 4 aralıq cəhəti var. İstiqamət kompasla, Qütb ulduzu ilə, yerli əlamətlərlə və GPS-lə təyin olunur. Azimut şimaldan saat əqrəbi istiqamətində 0°–360° ölçülür; tərs azimut ±180° ilə tapılır.
+
+# 2.4. Relyefin Kartoqrafik Təsviri. Horizontallar
+
+Relyef Yer səthinin qeyri-hamarlıqlarının məcmusudur. Mütləq hündürlük dəniz səviyyəsindən, nisbi hündürlük isə nöqtələr arasında ölçülür. Horizontallar eyni hündürlüklü nöqtələri birləşdirir, kəsişmir; sıx olduqda yamac dikdir. Berqştrix yamacın alçalma istiqamətini göstərir. İzobat eyni dərinlikli nöqtələri birləşdirir. Profil relyefin şaquli kəsiyidir.
+
+# 2.5. Plan və Planaalma
+
+Plan 1:10 000 və daha böyük miqyaslıdır. Planaalma havadan (aerofotoplanaalma) və yerüstü aparılır; yerüstü dəqiq və ya gözayarı olur. Gözayarı planaalma qütb və marşrut üsulları ilə edilir; topoqrafik plan 1:2000 və daha böyük miqyasda hazırlanır.
+
+# 2.6. Dərəcə Toru. Coğrafi Koordinatlar
+
+Dərəcə toru meridian və paralellərdən ibarətdir. Meridian 20 004,5 km (1° ≈ 111,1 km), ekvator 40 076 km (1° ≈ 111,3 km). Enlik 0°–90° (şm.e./c.e.), uzunluq 0°–180° (ş.u./q.u.), başlanğıc meridian Qrinvicdir. Məsafə = dərəcə fərqi × 1° qövsün uzunluğu. Bakı: 40° şm.e., 50° ş.u.
+
+# 2.7. Coğrafiya Xəritələri və Onların Təsnifatı
+
+Miqyasa görə: böyük (1:10 000–1:200 000, topoqrafik), orta (1:200 000–1:1 000 000, icmal-topoqrafik), kiçik (1:1 000 000-dan kiçik, icmal). Məzmununa görə: ümumcoğrafi (fiziki, siyasi, iqtisadi, topoqrafik) və tematik (kompleks daxil). Xəritələr toplusu atlasdır; rəngsiz xəritə kontur xəritədir.
+
+# 2.8. Kartoqrafik Təsvir Üsulları
+
+Üsullar: keyfiyyət fonu, izoxətlər, hərəkət xətləri, areal, nöqtələr, kartoqram (orta göstərici, rənglə), kartodiaqram (xəritə üzərində diaqram), xəritə-sxem.
+
+# 2.9. Kartoqrafik Proyeksiyalar
+
+Proyeksiya Yer səthinin müstəvidə riyazi təsviridir; 4 təhrif növü var (bucaq, sahə, məsafə, forma). Təhrifə görə: konform, ekvivalent, ixtiyari. Köməkçi səthə görə: silindrik, konus, azimutal, çoxüzlü. Məsafə təhrifi = həqiqi məsafə − xəritədəki məsafə (məsələn, 6660 − 5000 = 1660 km).
+
+# 2.10. Kartoqrafik Tədqiqat Üsulları
+
+Modelləşdirmənin 3 prinsipi: riyazi əsas, generalizasiya, şərti işarələr. Tədqiqat üsulları: vizual, kartometrik, qrafik. Anamorfoz xəritələrdə ərazi göstəricinin qiymətinə görə deformasiya olunur. CİS kompüterdə rəqəmsal xəritə yaratmağa imkan verir.
+
+# Tez-tez verilən suallar (kartoqrafik təsvirlər)
+
+Azimut nədir?
+Üfüqün istiqamətinin dərəcə ilə ifadəsidir; şimaldan saat əqrəbi istiqamətində 0°–360° ölçülür. Şimal 0°, şərq 90°, canub 180°, qərb 270°.
+
+Tərs azimut necə tapılır?
+Azimut 180°-dən kiçikdirsə 180° əlavə edilir, böyükdürsə 180° çıxılır. Məsələn, 90° azimutun tərsi 270°-dir.
+
+Nisbi və mütləq hündürlüyün fərqi nədir?
+Nisbi hündürlük iki nöqtə arasındakı hündürlük fərqidir və dəyişkəndir; mütləq hündürlük nöqtənin okean və dəniz səviyyəsindən (0 m) hündürlüyüdür.
+
+Horizontal nədir?
+Eyni mütləq hündürlüyə malik nöqtələri birləşdirən qapalı əyri xətdir (izohips). Horizontallar bir-biri ilə kəsişmir. Qonşu horizontallar arasındakı hündürlük fərqi kəsmə yüksəklikdir.
+
+Berqştrix nə göstərir?
+Horizontallara perpendikulyar çəkilən qısa xətdir; yamacın alçalan tərəfini və suyun axın istiqamətini göstərir.
+
+İzobat nədir?
+Su obyektində eyni dərinliyə malik nöqtələri birləşdirən xəttdir.
+
+Plan hansı miqyasda olur?
+Plan 1:10 000 və daha böyük miqyasda tərtib olunur; topoqrafik plan 1:2000 və daha böyük miqyasda hazırlanır.
+
+Qütb və marşrut üsulunun fərqi nədir?
+Qütb üsulunda planaalma bir nöqtədən (qütb nöqtəsindən) aparılır; marşrut üsulunda menzula bir neçə nöqtədə qurulur və geniş, mürəkkəb ərazilər üçün əlverişlidir.
+
+Meridianın və ekvatorun uzunluğu nə qədərdir?
+Meridian 20 004,5 km (1° ≈ 111,1 km), ekvator 40 076 km-dir (1° ≈ 111,3 km).
+
+Coğrafi enlik və uzunluğun hüdudları nədir?
+Enlik 0°–90° (şm.e. və ya c.e.), uzunluq 0°–180° (ş.u. və ya q.u.) arasında dəyişir.
+
+Bakının coğrafi koordinatları nədir?
+40° şm.e. və 50° ş.u.
+
+Xəritələr miqyasa görə necə bölünür?
+Böyük miqyaslı (1:10 000–1:200 000, topoqrafik), orta miqyaslı (1:200 000–1:1 000 000, icmal-topoqrafik) və kiçik miqyaslı (1:1 000 000-dan kiçik, icmal) xəritələr.
+
+Konform və ekvivalent proyeksiyanın fərqi nədir?
+Konform proyeksiyada bucaqlar və istiqamətlər təhrif olunmur (naviqasiya üçün), ekvivalent proyeksiyada isə sahələr təhrif olunmur (materik və okean sahələrini hesablamaq üçün).
+
+Kartoqrafik proyeksiyalar köməkçi səthə görə neçə qrupa bölünür?
+Dörd qrupa: silindrik, konus, azimutal və çoxüzlü.
+
+Kartoqram ilə kartodiaqramın fərqi nədir?
+Kartoqram göstəricinin ərazi vahidləri üzrə orta qiymətini rəng və ştrixlə, kartodiaqram isə xəritə üzərində diaqram fiqurları (dairə, sütun) ilə göstərir.
+
+Kartoqrafik modelləşdirmənin 3 prinsipi hansılardır?
+Riyazi əsas, kartoqrafik generalizasiya (ümumiləşdirmə) və şərti işarələr.
+
+Kartoqrafik tədqiqatın üsulları hansılardır?
+Vizual, kartometrik və qrafik təhlil.
