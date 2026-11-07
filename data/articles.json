@@ -115,6 +115,7 @@
       "color": "geo",
       "title": "Relyefin Kartoqrafik Təsviri. Horizontallar",
       "summary": "Nisbi və mütləq hündürlük, horizontal (izohips), kəsmə yüksəklik, berqştrix, izobat və relyef profilinin qurulması.",
+           "image": "https://hasanzardab.github.io/share/horizontal.jpg",
       "body": "Yerin səthi dağlardan, dərələrdən və düzənliklərdən ibarətdir. Bu qeyri-hamarlıqların məcmusuna **relyef** deyilir. Plan və xəritə tərtib edərkən relyef formalarının hündürlüyünü və dərinliyini bilmək lazımdır.",
       "blocks": [
         {
@@ -195,6 +196,7 @@
       "color": "geo",
       "title": "Plan və Planaalma",
       "summary": "Planın miqyası, aerofotoplanaalma və yerüstü planaalma, gözayarı planaalma (qütb və marşrut üsulu), menzula və topoqrafik plan.",
+      "image": "https://hasanzardab.github.io/share/plan.jpg",
       "body": "Kiçik ərazilərin böyük miqyasla və şərti işarələrlə təsvirinə **plan** deyilir. Planda məktəbin həyəti, parklar, kənd yaşayış məntəqələri, əkin sahələri, otlaqlar, kolluqlar və turizm obyektləri kimi nisbətən kiçik ölçülü ərazilər göstərilir. Planın miqyası **1:10 000 və daha böyük** olur.",
       "blocks": [
         {
@@ -253,6 +255,7 @@
       "color": "geo",
       "title": "Dərəcə Toru. Coğrafi Koordinatlar",
       "summary": "Meridian və paralellər, coğrafi enlik və uzunluq, 1° qövsün uzunluğu cədvəli və xəritədə iki məntəqə arasındakı məsafənin hesablanması.",
+      "image": "https://hasanzardab.github.io/share/koordinantlar.jpg",
       "body": "Qlobusda və xəritədə meridianların və paralellərin kəsişməsindən əmələ gələn şəbəkə **dərəcə toru** adlanır. Dərəcə toru əsasında məntəqələrin dəqiq coğrafi mövqeyi müəyyən edilir. Coğrafi qütblər, paralellər və meridianlar dərəcə torunun əsas elementləridir.",
       "blocks": [
         {
@@ -393,6 +396,7 @@
       "color": "geo",
       "title": "Coğrafiya Xəritələri və Onların Təsnifatı",
       "summary": "Xəritənin tərifi, miqyasa, əhatə etdiyi əraziyə və məzmuna görə təsnifat, siyasi, fiziki, topoqrafik, tematik və kompleks xəritələr.",
+      "image": "https://hasanzardab.github.io/share/xeritetesnifat.jpg",
       "body": "**Coğrafiya xəritəsi** Yer kürəsinin və ya onun bir hissəsinin ümumiləşdirilmiş, riyazi əsaslarla müstəvi üzərində kiçildilmiş təsviridir.",
       "blocks": [
         {
@@ -482,6 +486,7 @@
       "color": "geo",
       "title": "Kartoqrafik Təsvir Üsulları",
       "summary": "Tematik xəritələrdə keyfiyyət fonu, izoxətlər, hərəkət xətləri, areal, nöqtələr üsulu, kartoqram, kartodiaqram və xəritə-sxem.",
+      "image": "https://hasanzardab.github.io/share/tesvirusulu.jpg",
       "body": "Tematik xəritələrdə müxtəlif təsvir üsulları tətbiq edilir. Hər üsul müəyyən növ coğrafi məlumatı göstərmək üçün daha münasibdir.",
       "blocks": [
         {
@@ -699,6 +704,7 @@
       "color": "geo",
       "title": "Kartoqrafik Tədqiqat Üsulları",
       "summary": "Kartoqrafik modelləşdirmə və onun 3 prinsipi, vizual, kartometrik və qrafik tədqiqat üsulları, anamorfoz xəritələr və coğrafi informasiya sistemi.",
+      "image": "https://hasanzardab.github.io/share/tedqiqatusulu.jpg",
       "body": "**Kartoqrafik modelləşdirmə** coğrafiya xəritələri (fiziki, siyasi, iqtisadi və s.) dünyanı və ya hər hansı bir ərazini daha aydın təsvir edən modellərdir. Onlar kartoqrafik modelləşdirmə ilə yaradılır.",
       "blocks": [
         {
