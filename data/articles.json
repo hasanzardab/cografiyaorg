@@ -593,6 +593,7 @@
       "color": "geo",
       "title": "Kartoqrafik Proyeksiyalar",
       "summary": "Proyeksiyanın mahiyyəti, 4 təhrif növü, təhrif xüsusiyyətinə (konform, ekvivalent, ixtiyari) və köməkçi səthə görə növlər, məsafə təhrifinin hesablanması.",
+      "image": "https://hasanzardab.github.io/share/proyeksiya.gif",
       "body": "Yer kürə formasında olduğu üçün onu qlobusda daha düzgün təsvir etmək mümkündür. Xəritə isə müstəvi üzərində təsvir olduğu üçün orada təhriflər yaranır. **Kartoqrafik proyeksiya** — Yerin kürə səthinin müstəvi üzərində təsvirinin riyazi üsuludur.",
       "blocks": [
         {
