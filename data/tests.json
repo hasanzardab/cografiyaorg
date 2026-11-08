@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "lit3",
+      "title": "Litosfer 3: Platformalar, vulkanlar və zəlzələlər",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=lit3",
+      "meta": "10 sual · 15 dəq",
+      "description": "Platforma və geosinklinallar, litosfer tavaları, vulkanlar, zəlzələ ocağı və episentr."
+    },
+    {
+      "id": "lit2",
+      "title": "Litosfer 2: Süxurlar və minerallar",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=lit2",
+      "meta": "10 sual · 15 dəq",
+      "description": "Maqmatik, çökmə və metamorfik süxurlar, faydalı qazıntılar və süxur laylarının nisbi yaşı."
+    },
+    {
+      "id": "lit1",
+      "title": "Litosfer 1: Yerin yaranması və geoloji inkişafı",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=lit1",
+      "meta": "10 sual · 15 dəq",
+      "description": "Geoloji eralar və dövrlər, Kriptozoy, Fanerozoy, Pangeya, Laurasiya və Qondvana."
+    },
+    {
       "id": "bsq2",
       "title": "BSQ 2: 7-ci sinif",
       "cat": "imtahan",
