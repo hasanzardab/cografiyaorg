@@ -860,5 +860,412 @@ window.EXAMS = {
     "ans": 4
    }
   ]
+ },
+ "lit1": {
+  "id": "lit1",
+  "code": "LİTOSFER 1",
+  "kind": "Mövzu testi",
+  "title": "Yerin yaranması və geoloji inkişafı",
+  "level": "Orta",
+  "icon": "🌍",
+  "desc": "Geoloji eralar və dövrlər, Kriptozoy və Fanerozoy, Pangeya, Laurasiya və Qondvana, dağəmələgəlmə mərhələləri.",
+  "pass": 6,
+  "time": 900,
+  "shuffle": true,
+  "passMsg": "Geoloji eralar və dövrlər üzrə biliyin yaxşıdır. Növbəti mövzu testinə keç.",
+  "failMsg": "Geoloji eraların və dövrlərin ardıcıllığını təkrar edib yenidən cəhd et.",
+  "questions": [
+   {
+    "q": "Fanerozoy eonuna daxil olmayan era hansıdır?",
+    "opts": [
+     "Paleozoy",
+     "Mezozoy",
+     "Kaynozoy",
+     "Arxey"
+    ],
+    "ans": 3,
+    "exp": "Fanerozoy eonu Paleozoy, Mezozoy və Kaynozoy eralarını əhatə edir. Arxey isə Kriptozoy eonuna aiddir."
+   },
+   {
+    "q": "Aşağıdakı geoloji dövrləri qədimdən cavana doğru düzgün sıralayın:\n1. Trias\n2. Perm\n3. Yura\n4. Təbaşir",
+    "opts": [
+     "1, 2, 3, 4",
+     "2, 1, 3, 4",
+     "2, 1, 4, 3",
+     "3, 1, 2, 4",
+     "4, 3, 2, 1"
+    ],
+    "ans": 1,
+    "exp": "Düzgün ardıcıllıq: Perm (Paleozoy), sonra Trias, Yura və Təbaşir (Mezozoy)."
+   },
+   {
+    "q": "Daş kömür dövrü hansı erada baş vermişdir?",
+    "opts": [
+     "Arxey",
+     "Proterozoy",
+     "Paleozoy",
+     "Mezozoy",
+     "Kaynozoy"
+    ],
+    "ans": 2,
+    "exp": "Daş kömür dövrü Paleozoy erasına aiddir; bu dövrdə geniş bataqlıq meşələrindən daş kömür yataqları yaranmışdır."
+   },
+   {
+    "q": "Kriptozoy eonu üçün səciyyəvi olan əlamət hansıdır?",
+    "opts": [
+     "Skeletli heyvanların kütləvi yayılması",
+     "Üzvi aləmin skelet və qabıq əmələ gətirməyən sadə formaları",
+     "Çiçəkli bitkilərin geniş yayılması",
+     "İnsanın meydana gəlməsi",
+     "Sürünənlərin hökmranlığı"
+    ],
+    "ans": 1,
+    "exp": "Kriptozoy ('gizli həyat') eonunda orqanizmlərin skeleti olmadığından onların qalıqları az qalmışdır."
+   },
+   {
+    "q": "Pangeyanın Laurasiya və Qondvanaya parçalanması hansı erada başlamışdır?",
+    "opts": [
+     "Arxey",
+     "Proterozoy",
+     "Paleozoy",
+     "Mezozoy",
+     "Kaynozoy"
+    ],
+    "ans": 3,
+    "exp": "Pangeyanın parçalanması Mezozoy erasında başlamış, materiklərin müasir görünüşü sonradan formalaşmışdır."
+   },
+   {
+    "q": "Aşağıdakı materiklərdən hansı Qondvananın tərkibinə daxil olmamışdır?",
+    "opts": [
+     "Afrika",
+     "Cənubi Amerika",
+     "Avstraliya",
+     "Şimali Amerika",
+     "Antarktida"
+    ],
+    "ans": 3,
+    "exp": "Şimali Amerika Laurasiyanın tərkibində olmuşdur. Qondvanaya Afrika, Cənubi Amerika, Avstraliya, Antarktida və Hindistan daxil idi."
+   },
+   {
+    "q": "Alp-Himalay qırışıqlığı hansı erada baş vermişdir?",
+    "opts": [
+     "Arxey",
+     "Paleozoy",
+     "Mezozoy",
+     "Kaynozoy",
+     "Proterozoy"
+    ],
+    "ans": 3,
+    "exp": "Himalay, Alp və Qafqaz kimi cavan dağlar Kaynozoy erasında yaranmışdır."
+   },
+   {
+    "q": "Yerin yaşı təxminən neçə milyard ildir?",
+    "opts": [
+     "2,5",
+     "3,8",
+     "4,6",
+     "6,0",
+     "10"
+    ],
+    "ans": 2,
+    "exp": "Yerin yaşı təxminən 4,6 milyard il hesab olunur."
+   },
+   {
+    "q": "İnsanın meydana gəldiyi geoloji dövr hansıdır?",
+    "opts": [
+     "Neogen",
+     "Paleogen",
+     "Təbaşir",
+     "Antropogen",
+     "Trias"
+    ],
+    "ans": 3,
+    "exp": "İnsan Antropogen (dördüncü) dövrdə, Kaynozoy erasında formalaşmışdır."
+   },
+   {
+    "q": "Mezozoy erasına daxil olan dövrlər hansı sırada düzgün verilmişdir?",
+    "opts": [
+     "Trias, Yura, Təbaşir",
+     "Perm, Trias, Yura",
+     "Devon, Silur, Kembri",
+     "Paleogen, Neogen, Antropogen",
+     "Daş kömür, Perm, Trias"
+    ],
+    "ans": 0,
+    "exp": "Mezozoy erası Trias, Yura və Təbaşir dövrlərindən ibarətdir."
+   }
+  ]
+ },
+ "lit2": {
+  "id": "lit2",
+  "code": "LİTOSFER 2",
+  "kind": "Mövzu testi",
+  "title": "Süxurlar və minerallar",
+  "level": "Orta",
+  "icon": "🪨",
+  "desc": "Maqmatik, çökmə və metamorfik süxurlar, onların mənşəyi, faydalı qazıntılar və süxur laylarının nisbi yaşı.",
+  "pass": 6,
+  "time": 900,
+  "shuffle": true,
+  "passMsg": "Süxur və faydalı qazıntı növlərini yaxşı bilirsən.",
+  "failMsg": "Süxurların mənşəyinə görə təsnifatını və faydalı qazıntıları təkrar edib yenidən cəhd et.",
+  "questions": [
+   {
+    "q": "Maqmatik süxurlar necə əmələ gəlir?",
+    "opts": [
+     "Maqmanın yer qabığında və ya səthində soyuyub bərkiməsi ilə",
+     "Üzvi qalıqların toplanması ilə",
+     "Süxurların yüksək təzyiq altında dəyişməsi ilə",
+     "Suyun buxarlanması ilə",
+     "Küləyin qum daşıması ilə"
+    ],
+    "ans": 0,
+    "exp": "Maqmatik süxurlar maqmanın soyuyub kristallaşması nəticəsində yaranır."
+   },
+   {
+    "q": "Yalnız maqmatik süxurlardan ibarət sıranı seçin:",
+    "opts": [
+     "Qranit, bazalt, pemza",
+     "Mərmər, qranit, gnays",
+     "Əhəngdaşı, gil, qum",
+     "Çınqıl, torf, gips",
+     "Kvarsit, mərmər, gillicəli şist"
+    ],
+    "ans": 0,
+    "exp": "Qranit (intruziv), bazalt və pemza (effuziv) maqmatik süxurlardır."
+   },
+   {
+    "q": "Üzvi mənşəli çökmə süxurlar hansı sırada verilmişdir?",
+    "opts": [
+     "Qranit, bazalt, pemza",
+     "Torf, daş kömür, üzvi əhəngdaşı",
+     "Mərmər, gnays, kvarsit",
+     "Gips, xörək duzu, kalium duzu",
+     "Qum, çınqıl, gil"
+    ],
+    "ans": 1,
+    "exp": "Torf, daş kömür və üzvi əhəngdaşı bitki və heyvan qalıqlarından yaranır."
+   },
+   {
+    "q": "Aşağıdakılardan hansı kimyəvi mənşəli çökmə süxurdur?",
+    "opts": [
+     "Xörək duzu",
+     "Daş kömür",
+     "Qranit",
+     "Mərmər",
+     "Torf"
+    ],
+    "ans": 0,
+    "exp": "Xörək duzu, gips və kalium duzu suda həll olmuş maddələrin çökməsi ilə yaranır."
+   },
+   {
+    "q": "Metamorfik süxurlar necə yaranır?",
+    "opts": [
+     "Maqmanın səthdə soyuması ilə",
+     "Yüksək temperatur və təzyiq təsirilə mövcud süxurların dəyişməsi ilə",
+     "Bitki qalıqlarının yığılması ilə",
+     "Çayların gətirdiyi qumun çökməsi ilə",
+     "Göl suyunun buxarlanması ilə"
+    ],
+    "ans": 1,
+    "exp": "Metamorfizm — süxurun əriməmiş halda tərkibinin və quruluşunun dəyişməsidir."
+   },
+   {
+    "q": "Metamorfik süxurlar hansı sırada düzgün göstərilmişdir?",
+    "opts": [
+     "Mərmər, gnays, kvarsit",
+     "Qranit, mərmər, gips",
+     "Bazalt, gil, qum",
+     "Torf, mərmər, pemza",
+     "Əhəngdaşı, qum, gnays"
+    ],
+    "ans": 0,
+    "exp": "Mərmər, gnays və kvarsit metamorfik süxurlardır."
+   },
+   {
+    "q": "Mərmər hansı süxurun dəyişməsi nəticəsində əmələ gəlir?",
+    "opts": [
+     "Qranit",
+     "Əhəngdaşı",
+     "Gil",
+     "Bazalt",
+     "Qum"
+    ],
+    "ans": 1,
+    "exp": "Əhəngdaşı yüksək temperatur və təzyiq altında mərmərə çevrilir."
+   },
+   {
+    "q": "Çökmə mənşəli faydalı qazıntılar hansı sırada verilmişdir?",
+    "opts": [
+     "Daş kömür, neft, xörək duzu",
+     "Mis, nikel, xrom",
+     "Qızıl, platin, almaz",
+     "Qranit, mis, qalay",
+     "Xrom, nikel, platin"
+    ],
+    "ans": 0,
+    "exp": "Daş kömür, neft və duz yataqları çökmə süxurlarla bağlıdır; filiz yataqları əsasən maqmatik və metamorfik mənşəlidir."
+   },
+   {
+    "q": "Aşağıdakılardan hansı metamorfik mənşəli faydalı qazıntıdır?",
+    "opts": [
+     "Qrafit",
+     "Neft",
+     "Torf",
+     "Xörək duzu",
+     "Daş kömür"
+    ],
+    "ans": 0,
+    "exp": "Qrafit metamorfizm nəticəsində yaranan faydalı qazıntıdır."
+   },
+   {
+    "q": "Pozulmamış yatımda alt süxur layları üst laylara nisbətən necədir?",
+    "opts": [
+     "Daha cavandır",
+     "Daha qədimdir",
+     "Eyni yaşdadır",
+     "Yaşı müəyyən edilə bilməz",
+     "Yaşı lay qalınlığından asılıdır"
+    ],
+    "ans": 1,
+    "exp": "Normal yatımda altdakı layların yaşı üstdəkilərdən qədimdir."
+   }
+  ]
+ },
+ "lit3": {
+  "id": "lit3",
+  "code": "LİTOSFER 3",
+  "kind": "Mövzu testi",
+  "title": "Platformalar, vulkanlar və zəlzələlər",
+  "level": "Orta",
+  "icon": "🌋",
+  "desc": "Platforma və geosinklinallar, litosfer tavaları, vulkanlar, zəlzələ ocağı və episentr.",
+  "pass": 6,
+  "time": 900,
+  "shuffle": true,
+  "passMsg": "Tektonika, vulkan və zəlzələ mövzularında biliyin möhkəmdir.",
+  "failMsg": "Platforma, vulkan və zəlzələ anlayışlarını təkrar edib yenidən cəhd et.",
+  "questions": [
+   {
+    "q": "Zəlzələnin Yer səthində ən güclü hiss edildiyi nöqtə necə adlanır?",
+    "opts": [
+     "Hiposentr",
+     "Episentr",
+     "Krater",
+     "Nüvə",
+     "Vulkan konusu"
+    ],
+    "ans": 1,
+    "exp": "Episentr — hiposentrin (zəlzələ ocağının) üstündə, Yer səthində yerləşən nöqtədir."
+   },
+   {
+    "q": "Zəlzələlər Yer qabığının hansı sahələrində daha çox baş verir?",
+    "opts": [
+     "Litosfer tavalarının sərhədlərində və fəal çat zonalarında",
+     "Qədim platformaların mərkəzi hissələrində",
+     "Akkumulyativ düzənliklərdə",
+     "Qalxan sahələrdə",
+     "Okeanların sakit dərin çökəkliklərində"
+    ],
+    "ans": 0,
+    "exp": "Zəlzələlər əsasən tektonik cəhətdən fəal sahələrdə, tavaların toqquşma və ayrılma zonalarında olur."
+   },
+   {
+    "q": "Vulkan kraterindən Yer səthinə çıxan maqma necə adlanır?",
+    "opts": [
+     "Lava",
+     "Maqmatik süxur",
+     "Episentr",
+     "Kül",
+     "Hiposentr"
+    ],
+    "ans": 0,
+    "exp": "Maqma Yer səthinə çıxdıqda lava adlanır."
+   },
+   {
+    "q": "Vulkan konusunun zirvəsindəki qıfşəkilli çökəklik necə adlanır?",
+    "opts": [
+     "Krater",
+     "Episentr",
+     "Hiposentr",
+     "Lava",
+     "Delta"
+    ],
+    "ans": 0,
+    "exp": "Krater vulkan kanalının yer səthindəki ağzıdır."
+   },
+   {
+    "q": "Şimal yarımkürəsində yerləşən vulkanlar hansı sırada verilmişdir?",
+    "opts": [
+     "Fudziyama, Hekla, Etna",
+     "Kilimancaro, Krakatau, Erebus",
+     "Kotopaxi, Kilimancaro, Krakatau",
+     "Kotopaxi, Erebus, Krakatau",
+     "Vezuvi, Kilimancaro, Kotopaxi"
+    ],
+    "ans": 0,
+    "exp": "Fudziyama (Yaponiya), Hekla (İslandiya) və Etna (İtaliya) Şimal yarımkürəsindədir."
+   },
+   {
+    "q": "Aşağıdakı vulkanlardan hansı Afrikada yerləşir?",
+    "opts": [
+     "Kilimancaro",
+     "Etna",
+     "Hekla",
+     "Fudziyama",
+     "Vezuvi"
+    ],
+    "ans": 0,
+    "exp": "Kilimancaro Şərqi Afrikada (Tanzaniya) yerləşir."
+   },
+   {
+    "q": "Qədim platformaların əsas əlaməti hansıdır?",
+    "opts": [
+     "Kristallik bünövrənin üzərində çökmə süxur örtüyünün olması",
+     "Güclü vulkanizm",
+     "Yüksək seysmiklik",
+     "Intensiv dağəmələgəlmə",
+     "Dərin okean çökəklikləri"
+    ],
+    "ans": 0,
+    "exp": "Platformalar kristallik bünövrə və onu örtən çökmə süxurlardan ibarətdir, tektonik cəhətdən sakitdir."
+   },
+   {
+    "q": "Qədim platformaların qalxan sahələrində hansı faydalı qazıntılar daha çoxdur?",
+    "opts": [
+     "Maqmatik və metamorfik mənşəli filiz yataqları",
+     "Neft və təbii qaz",
+     "Daş duz",
+     "Torf",
+     "Daş kömür"
+    ],
+    "ans": 0,
+    "exp": "Qalxanlarda kristallik bünövrə səthə yaxın olduğundan filiz yataqları çoxdur."
+   },
+   {
+    "q": "Geosinklinal nədir?",
+    "opts": [
+     "Yer qabığının hərəkətli, güclü çökən və sonra qırışıqlığa uğrayan sahəsi",
+     "Qədim sabit platforma sahəsi",
+     "Okean dibinin düzənlik hissəsi",
+     "Vulkan konusunun zirvəsi",
+     "Çayın delta sahəsi"
+    ],
+    "ans": 0,
+    "exp": "Geosinklinallar hərəkətli sahələrdir, sonradan qırışıqlığa uğrayıb dağlıq ərazilərə çevrilir."
+   },
+   {
+    "q": "Materik və okean tipli litosfer tavaları toqquşduqda adətən nə baş verir?",
+    "opts": [
+     "Okean tavası materik tavasının altına dalır",
+     "İki tava bir-birindən uzaqlaşır",
+     "Tavalar tamamilə yox olur",
+     "Okean tavası materik üzərinə qalxır",
+     "Heç bir dəyişiklik olmur"
+    ],
+    "ans": 0,
+    "exp": "Daha ağır okean tavası materik tavasının altına dalır; nəticədə dərin okean çökəkliyi və vulkanlı dağ silsiləsi yaranır."
+   }
+  ]
  }
 };
