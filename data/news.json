@@ -1,93 +1,16 @@
 {
   "updated": "2026-11-02",
   "items": [
-    {
-      "id": "nazir-muavini-terter-2026",
-      "source": "Elm və Təhsil Nazirliyi",
-      "tag": "nazirlik",
-      "date": "2026-11-02",
-      "title": "Nazir müavini Firudin Qurbanov Tərtər rayonuna səfər edib",
-      "url": "https://edu.gov.az/az/news-and-updates/23435-1"
-    },
-    {
-      "id": "telebe-liqasi-2026-2027",
-      "source": "Elm və Təhsil Nazirliyi",
-      "tag": "ali-tehsil",
-      "date": "2026-11-02",
-      "title": "Azərbaycan Tələbə Liqasının 2026/2027 mövsümünə start verilib",
-      "url": "https://edu.gov.az/az/news-and-updates/23434-1"
-    },
-    {
-      "id": "agstafa-vetendas-qebulu-2026",
-      "source": "Elm və Təhsil Nazirliyi",
-      "tag": "nazirlik",
-      "date": "2026-11-02",
-      "title": "Elm və təhsil naziri Ağstafada vətəndaşları qəbul edəcək",
-      "url": "https://edu.gov.az/az/news-and-updates/23433-1"
-    },
-    {
-      "id": "nasco29-2026",
-      "source": "Elm və Təhsil Nazirliyi",
-      "tag": "elm",
-      "date": "2026-10-30",
-      "title": "NDU-da Doktorantların və gənc tədqiqatçıların Respublika Elmi Konfransı (NASCO29) öz işinə başlayıb",
-      "url": "https://edu.gov.az/az/news-and-updates/23428-1"
-    },
-    {
-      "id": "merkezi-asiya-tehsil-forumu-2026",
-      "source": "Elm və Təhsil Nazirliyi",
-      "tag": "beynelxalq",
-      "date": "2026-10-28",
-      "title": "Elm və Təhsil Nazirliyi Mərkəzi Asiya Beynəlxalq Təhsil Forumunda iştirak edib",
-      "url": "https://edu.gov.az/az/news-and-updates/23423-1"
-    },
-    {
-      "id": "sagird-yerdeyisme-noyabr-2026",
-      "source": "Elm və Təhsil Nazirliyi",
-      "tag": "mekteb",
-      "date": "2026-10-28",
-      "title": "Şagirdlərin elektron yerdəyişməsi prosesinə başlanılır",
-      "url": "https://edu.gov.az/az/news-and-updates/23418-1"
-    },
-    {
-      "id": "dim-model-2026-10",
-      "source": "DİM",
-      "tag": "dim",
-      "date": "2026-10-24",
-      "title": "DİM: Coğrafiya fənni üzrə buraxılış və qəbul imtahanı modelində yeniliklər açıqlandı",
-      "url": "https://dim.gov.az"
-    },
-    {
-      "id": "dim-aciq-suallar-2027",
-      "source": "DİM",
-      "tag": "dim",
-      "date": "2026-10-24",
-      "title": "2027-ci il qəbul imtahanlarında coğrafiya üzrə açıq sualların cədvəli təsdiqləndi",
-      "url": "https://dim.gov.az"
-    },
-    {
-      "id": "olimpiada-2026",
-      "source": "Elm və Təhsil Nazirliyi",
-      "tag": "nazirlik",
-      "date": "2026-10-20",
-      "title": "Respublika Coğrafiya Olimpiadasının I mərhələsi üçün qeydiyyat başladı",
-      "url": "https://edu.gov.az"
-    },
-    {
-      "id": "miq-cerceve-2026",
-      "source": "MİQ / Sertifikasiya",
-      "tag": "miq",
-      "date": "2026-10-15",
-      "title": "Müəllimlərin işə qəbulu imtahanı üçün coğrafiya çərçivə sənədi yeniləndi",
-      "url": "https://edu.gov.az"
-    },
-    {
-      "id": "atlas-2026",
-      "source": "Coğrafiya Cəmiyyəti",
-      "tag": "cemiyyet",
-      "date": "2026-10-10",
-      "title": "Azərbaycanın yeni Fiziki-Coğrafi Atlası təqdim olundu",
-      "url": "news.html"
-    }
+    {"id": "nazir-muavini-terter-2026", "source": "Elm və Təhsil Nazirliyi", "tag": "nazirlik", "date": "2026-11-02", "title": "Nazir müavini Firudin Qurbanov Tərtər rayonuna səfər edib", "url": "https://edu.gov.az/az/news-and-updates/23435-1"},
+    {"id": "telebe-liqasi-2026-2027", "source": "Elm və Təhsil Nazirliyi", "tag": "ali-tehsil", "date": "2026-11-02", "title": "Azərbaycan Tələbə Liqasının 2026/2027 mövsümünə start verilib", "url": "https://edu.gov.az/az/news-and-updates/23434-1"},
+    {"id": "agstafa-vetendas-qebulu-2026", "source": "Elm və Təhsil Nazirliyi", "tag": "nazirlik", "date": "2026-11-02", "title": "Elm və təhsil naziri Ağstafada vətəndaşları qəbul edəcək", "url": "https://edu.gov.az/az/news-and-updates/23433-1"},
+    {"id": "nasco29-2026", "source": "Elm və Təhsil Nazirliyi", "tag": "elm", "date": "2026-10-30", "title": "NDU-da Doktorantların və gənc tədqiqatçıların Respublika Elmi Konfransı (NASCO29) öz işinə başlayıb", "url": "https://edu.gov.az/az/news-and-updates/23428-1"},
+    {"id": "merkezi-asiya-tehsil-forumu-2026", "source": "Elm və Təhsil Nazirliyi", "tag": "beynelxalq", "date": "2026-10-28", "title": "Elm və Təhsil Nazirliyi Mərkəzi Asiya Beynəlxalq Təhsil Forumunda iştirak edib", "url": "https://edu.gov.az/az/news-and-updates/23423-1"},
+    {"id": "sagird-yerdeyisme-noyabr-2026", "source": "Elm və Təhsil Nazirliyi", "tag": "mekteb", "date": "2026-10-28", "title": "Şagirdlərin elektron yerdəyişməsi prosesinə başlanılır", "url": "https://edu.gov.az/az/news-and-updates/23418-1"},
+    {"id": "dim-model-2026-10", "source": "DİM", "tag": "dim", "date": "2026-10-24", "title": "DİM: Coğrafiya fənni üzrə buraxılış və qəbul imtahanı modelində yeniliklər açıqlandı", "url": "https://dim.gov.az"},
+    {"id": "dim-aciq-suallar-2027", "source": "DİM", "tag": "dim", "date": "2026-10-24", "title": "2027-ci il qəbul imtahanlarında coğrafiya üzrə açıq sualların cədvəli təsdiqləndi", "url": "https://dim.gov.az"},
+    {"id": "olimpiada-2026", "source": "Elm və Təhsil Nazirliyi", "tag": "nazirlik", "date": "2026-10-20", "title": "Respublika Coğrafiya Olimpiadasının I mərhələsi üçün qeydiyyat başladı", "url": "https://edu.gov.az"},
+    {"id": "miq-cerceve-2026", "source": "MİQ / Sertifikasiya", "tag": "miq", "date": "2026-10-15", "title": "Müəllimlərin işə qəbulu imtahanı üçün coğrafiya çərçivə sənədi yeniləndi", "url": "https://edu.gov.az"},
+    {"id": "atlas-2026", "source": "Coğrafiya Cəmiyyəti", "tag": "cemiyyet", "date": "2026-10-10", "title": "Azərbaycanın yeni Fiziki-Coğrafi Atlası təqdim olundu", "url": "news.html"}
   ]
 }
