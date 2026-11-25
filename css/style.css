@@ -96,3 +96,15 @@ html.dark { color-scheme: dark; }
 .dark .tab-btn[aria-selected="true"] { background: #059669; color: #fff; }
 .dark .tab-count { background: #1b2740; color: #94a3b8; }
 .dark .tab-btn[aria-selected="true"] .tab-count { background: rgba(255, 255, 255, .24); color: #fff; }
+
+/* ===== Tam ekran düzən: əsas konteynerlər ekranın bütün enini tutur ===== */
+/* (Tailwind CDN sonradan yükləndiyi üçün "body" ilə güclü selektor istifadə olunur) */
+body .max-w-7xl {
+    max-width: none;
+}
+@media (min-width: 1536px) {
+    body .max-w-7xl.px-4 {
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}
