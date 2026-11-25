@@ -1,6 +1,244 @@
 {
   "items": [
     {
+  "id": "etnos-ve-etnogenez",
+  "date": "2026-11-25",
+  "read": 5,
+  "tag": "Əhali Coğrafiyası",
+  "color": "purple",
+  "title": "Etnos və Etnogenez",
+  "summary": "Etnos anlayışı, böyük və kiçik etnoslar, etnogenez, L.N.Qumilyovun passionarlıq nəzəriyyəsi, etnogenezin 4 mərhələsi və etnosların yaranma və məhvolma səbəbləri.",
+  "body": "**Etnos** mədəni irsin daşıyıcısı və yayılma arealından asılı olmayaraq eyni etnik mənsubiyyətli (dil, mədəniyyət, əxlaq və s.) insanların birliyidir. Etnoslar hər hansı coğrafi mühitdə və müəyyən tarixi dövr ərzində formalaşır, müəyyən müddət mövcud olur, sonra isə tarixdən silinə bilər.",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Tarixi dövrlər ərzində cəmiyyətin inkişaf səviyyəsi regionlar üzrə müxtəlif olmuşdur. Bu da regionlarda fərqli sivilizasiyaların yaranmasına, onların zaman keçdikcə bir-birini əvəz etməsinə, bəzi sivilizasiyaların isə assimilyasiyaya uğrayaraq tarixin səhifəsindən silinib getməsinə səbəb olmuşdur. Buna baxmayaraq onların müəyyən izləri, maddi mədəniyyət nümunələrinin bəzi qalıqları hələ də qalmışdır."
+    },
+    {
+      "type": "p",
+      "text": "**Açar sözlər:** etnos, etnogenez, assimilyasiya, landşaft, passionarlıq, passionar."
+    },
+    {
+      "type": "h",
+      "text": "Etnos anlayışı"
+    },
+    {
+      "type": "p",
+      "text": "**Etnos** – mədəni irsin daşıyıcısı və yayılma arealından asılı olmayaraq eyni etnik mənsubiyyətli (dil, mədəniyyət, əxlaq və s.) insanların birliyidir. Etnoslar hər hansı coğrafi mühitdə və müəyyən tarixi dövr ərzində formalaşır. Onlar yaranır, müəyyən dövr ərzində mövcud olurlar, sonra bəşər tarixindən silinirlər. Yeni yaranan etnoslarla birlikdə yeni ideologiyalar və fərqli dünyagörüşü də formalaşır."
+    },
+    {
+      "type": "h",
+      "text": "Etnosların sayı"
+    },
+    {
+      "type": "p",
+      "text": "Yer kürəsinin əhalisi irq, dil, din, maddi-mənəvi dəyərlər, mədəni irs və s. xüsusiyyətlərinə görə bir-birindən fərqlənir. Buna səbəb onların müxtəlif ərazilərdə məskunlaşması və həmin mühitə uyğunlaşmasıdır. Dünyada **4-5 min etnos** vardır."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Etnos qrupu",
+        "Xüsusiyyəti",
+        "Nümunələr"
+      ],
+      "rows": [
+        [
+          "Böyük etnoslar",
+          "Sayı 100 mln. nəfərdən çoxdur",
+          "Çinlilər, hindlilər, benqallar, ruslar, yaponlar"
+        ],
+        [
+          "Kiçik etnoslar",
+          "Sayca azdır",
+          "Şri-Lankada veddi, Braziliyada botokud, Azərbaycanda xınalıq və buduq"
+        ]
+      ],
+      "caption": "Etnosların say etibarilə qrupları"
+    },
+    {
+      "type": "p",
+      "text": "Qloballaşma prosesinin sürətlə getdiyi müasir dövrdə müxtəlif sivilizasiyaların assimilyasiyası baş verir ki, bu proses də çox vaxt milli dəyərlərin itirilməsi ilə müşayiət olunur. Buna baxmayaraq bəzi xalqlar hələ də özlərinəməxsus adət-ənənələrini (geyim, yemək, milli bayramlar və s.), əxlaqi davranış keyfiyyətlərini qorumağa çalışırlar. Hər bir insan bilik və bacarığı, mənəvi zənginliyi, daxili mədəniyyəti, digərlərinə olan hörmət və ehtiramı ilə yanaşı, həm də mənsub olduğu müəyyən bir etnosu təmsil edir."
+    },
+    {
+      "type": "h",
+      "text": "Etnogenez"
+    },
+    {
+      "type": "p",
+      "text": "Hər bir etnos yaranmasından yox olmasına qədər tarixi bir inkişaf dövrü keçir. Bu proses **etnogenez** adlanır. Etnogenez nəsildən-millətə qədər olan təkamül yolunu əhatə edir."
+    },
+    {
+      "type": "h",
+      "text": "Etnosların formalaşmasına təsir edən amillər"
+    },
+    {
+      "type": "p",
+      "text": "Etnosların formalaşmasına bir çox amillər təsir edir. Bu amillərdən ən mühümü **təbii mühitdir**. Tarixçi alim, etnoqraf **L.N.Qumilyov** etnosun yaranmasının onu əhatə edən landşaftla əlaqədar olduğunu əsaslandırmışdır. Tədqiqatçının fikrincə, yeni etnoslar eyni zamanda müxtəlif landşaftların sərhədlərində bir-birindən asılı olmayaraq yaranır. Məsələn, VI əsrdə yaranmış ərəb-hind-çin-koreya-yapon etnosları buna misal ola bilər."
+    },
+    {
+      "type": "p",
+      "text": "Avrasiya materikində etnogenez prosesi landşaftlarla belə əlaqədardır:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Avrasiyanın hissəsi",
+        "Landşaft"
+      ],
+      "rows": [
+        [
+          "Qərb",
+          "Meşə və meşə-çöl"
+        ],
+        [
+          "Canub-qərb",
+          "Səhra və vahə"
+        ],
+        [
+          "Mərkəzi hissə",
+          "Çöl"
+        ],
+        [
+          "Şimal",
+          "Tundra və meşə-tundra"
+        ]
+      ],
+      "caption": "Avrasiyada etnogenez və landşaftlar"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Eynicinsli landşaftlarda məskunlaşan xalqlar etnik və sosial baxımdan daha **dayanıqlı** olurlar.",
+        "Dağlıq ərazilərdə formalaşan etnoslar isə **dəyişkən və azsaylı** olurlar.",
+        "Ərazinin relyefi, iqlim şəraiti və landşaftı orada məskunlaşan xalqların adət-ənənəsinə, geyim tərzinə, əmək məşğuliyyətinə, hətta xarakterinə belə təsir göstərir."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Müasir dövrdə vəziyyət dəyişmişdir. Hazırda etnosların formalaşmasına yalnız təbii mühit deyil, siyasi, iqtisadi, sosial və digər amillər də təsir edir."
+    },
+    {
+      "type": "h",
+      "text": "Etnosların yaranması və məhvolması"
+    },
+    {
+      "type": "p",
+      "text": "Etnos istənilən vaxt yarana bilər. Onların məhvolma səbəbləri isə çoxdur:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "geniş arealda yayılması nəticəsində bir-birindən uzaq düşmə;",
+        "hərbi müdaxilə;",
+        "ekoloji gərginlik;",
+        "iqtisadi gerilik və s."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Proses iki yolla baş verir:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "dəyişilib parçalanma nəticəsində yeni etnosun əmələ gəlməsi ilə;",
+        "assimilyasiyaya uğraması və ya yox olması ilə."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Lakin məhvolma zamanı etnoslar yenidən inkişaf mərhələsinə başlaya və özlərini bərpa edə bilərlər."
+    },
+    {
+      "type": "h",
+      "text": "Passionarlıq"
+    },
+    {
+      "type": "p",
+      "text": "L.N.Qumilyov etnosun özünübərpasını **passionarlıqla** əlaqələndirir. **Passionarlıq** – etnosun ətraf mühitdən daha çox enerji qəbul edərək onu fəaliyyət şəklində istifadə etməsinə deyilir. Passionarlıq, adətən, güclü şəxsiyyətlərin – **passionarların** mövcudluğu ilə əlaqəli olur. Passionarlar isə özünəməxsus güclü enerjiyə malik olan və fəaliyyət göstərən insanlardır."
+    },
+    {
+      "type": "p",
+      "text": "Passionarların sayının az və yaxud çox olması etnos üçün eyni dərəcədə təhlükəlidir. Etnosun məhvolma ərəfəsində passionar insanların olmaması onun məhvini sürətləndirir. Passionarlar siyasət, incəsənət, elm və təhsil sahəsində də ola bilərlər. Tarixi şəxsiyyətlərdən Atilla, Makedoniyalı İsgəndər, Çingizxan, Napoleon, Hitler, elm sahəsində Eynşteyn, Nyuton və b. passionarlardır."
+    },
+    {
+      "type": "h",
+      "text": "Xəzər dənizi və türk xalqları"
+    },
+    {
+      "type": "p",
+      "text": "Lev Qumilyov (rus tarixçi və etnoloqu) Xəzər dənizi və Aral gölündə suyun səviyyəsinin tərəddüdü ilə türk xalqlarının güclənməsi və tənəzzülü arasında əlaqənin olduğunu iddia etmişdir. O, tədqiqatlar nəticəsində keçmişdə türk xalqlarının güclənməsi və ya zəifləməsi ilə Xəzər dənizinin səviyyəsinin artıb-azalması arasında əlaqənin olduğunu aşkarlamışdır."
+    },
+    {
+      "type": "p",
+      "text": "L.Qumilyov Xəzər dənizinin səviyyəsinin artdığı vaxtlarda türk xalqlarının güclənməsini və yeni ərazilər tutmasını etnosun təbiətdə baş verən dəyişikliklərdən enerji alması ilə əlaqələndirir. Bununla da zəif dövlətin qüdrətli imperiyaya çevrilə biləcəyini, enerji azalanda isə imperiyaların zəifləyəcəyini əsaslandırmışdır."
+    },
+    {
+      "type": "h",
+      "text": "Etnogenezin mərhələləri"
+    },
+    {
+      "type": "p",
+      "text": "Etnogenezin inkişaf prosesi bir neçə mərhələdən ibarətdir:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "№",
+        "Mərhələ",
+        "Xüsusiyyəti"
+      ],
+      "rows": [
+        [
+          "1",
+          "Uyğunlaşma",
+          "Etnos ətraf aləmə uyğunlaşır və sakit həyat tərzi keçirir. Əhalinin sayı çoxalır, artan tələbatı ödəmək üçün landşaftlardan intensiv istifadə olunur, təbii sərvətlərin çatışmazlığı hiss olunmağa başlayır."
+        ],
+        [
+          "2",
+          "Passionarların sıçrayışı",
+          "Passionar insanların sayı artır. Etnos mübarizəyə hazır olur, yüksək səviyyəli həyat uğrunda çalışır və yalnız qələbə haqqında düşünür."
+        ],
+        [
+          "3",
+          "Passionarlığın zirvəsi",
+          "Passionarlıq ən yüksək həddə çatır. Etnos ideya uğrunda yox olmağa belə hazır olur. Bu mərhələ uzun çəkmir."
+        ],
+        [
+          "4",
+          "Tənəzzül",
+          "Passionarlıq gücünü itirir, milli dəyərlər aşınır, landşaftlar məhv edilir."
+        ]
+      ],
+      "caption": "Etnogenezin mərhələləri"
+    },
+    {
+      "type": "p",
+      "text": "Sonuncu mərhələdən sonra bəzi etnoslar tarix səhnəsindən silinir, bəziləri isə yenidən ilkin mərhələsinə qayıdır; məsələn, monqol etnogenezi hazırda ilkin mərhələsini yaşayır."
+    },
+    {
+      "type": "h",
+      "text": "Azərbaycanda milli azlıqların hüquqları"
+    },
+    {
+      "type": "p",
+      "text": "Azərbaycan Respublikası hökuməti insan haqları və milli azlıqların müdafiəsi ilə bağlı 50-dən çox beynəlxalq konvensiyaya qoşulmuşdur. Ölkə prezidenti tərəfindən 1992-ci ildə “Azərbaycan Respublikasında yaşayan milli azlıq, azsaylı xalq və etnik qrupların hüquq və azadlıqlarının qorunması, dil və mədəniyyətlərinin inkişafı üçün dövlət yardımı haqqında” fərman imzalanmışdır. Bundan başqa, konstitusiyada milli siyasətin əsas müddəalarından biri kimi etnik mənsubiyyətindən və dinindən asılı olmayaraq bütün vətəndaşların bərabərliyinin təmin edildiyi qeyd olunmuşdur."
+    },
+    {
+      "type": "h",
+      "text": "Müzakirə edin və nəticə çıxarın"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Etnosların yaranmasına və məhvinə nə səbəb ola bilər?",
+        "Qloballaşma şəraitində milli dəyərləri qorumaq üçün nə etmək olar?"
+      ]
+    }
+  ]
+}
+    {
       "id": "ufuqun-cehetleri-azimut",
       "date": "2026-11-05",
       "read": 4,
