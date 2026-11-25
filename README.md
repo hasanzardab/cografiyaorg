@@ -136,3 +136,12 @@ Məqalələr `data/articles.json` faylındadır. Yeni məqalə üçün `items`-�
 - `date` (`YYYY-MM-DD`), `duration` (dəqiqə), `summary`, `tag` (mövzu və ya sinif), `color` (`geo`, `ocean`, `amber`, `purple`) istəyə görədir. Eyni `tag`-dan ən azı iki fərqli olduqda yuxarıda mövzu süzgəci düymələri görünür.
 - Üst səviyyədə `"channel": "https://www.youtube.com/@kanalın"` yazılsa, "YouTube kanalı" düyməsi çıxır.
 - Video saytın içində `youtube-nocookie.com` pleyerində açılır. Yoxlamanı `file://` ilə yox, `http://` və ya Cloudflare ünvanında edin, əks halda YouTube xəta göstərir.
+
+## Xəbərlərin avtomatik yenilənməsi
+
+`.github/workflows/update-news.yml` hər 3 saatdan bir `scripts/update-news.mjs` skriptini işə salır. Skript edu.gov.az xəbər səhifəsini oxuyub `data/news.json`-a yeni xəbərləri əlavə edir və dəyişiklik varsa commit edir (sayt yenidən yayımlanır).
+
+- Avtomatik xəbərlərin `id`-si `auto-` ilə başlayır. Əl ilə yazdığınız xəbərlərə (DİM, MİQ və s.) toxunulmur.
+- 45 gündən köhnə və ən yeni 15-dən kənar avtomatik xəbərlər silinir.
+- Parse alınmasa fayl dəyişmir, GitHub Actions uğursuz görünür və bildiriş gəlir.
+- Əl ilə yoxlamaq: GitHub → Actions → "Təhsil xəbərlərini yenilə" → Run workflow. Lokal: `node scripts/update-news.mjs`.
