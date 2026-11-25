@@ -1,6 +1,6 @@
 // Coğrafiya.org service worker
 // JS/CSS/HTML-in məzmunu dəyişəndə VERSION-u artırın ki, köhnə keş silinsin.
-const VERSION = 'v18';
+const VERSION = 'v19';
 const STATIC_CACHE = `cografiya-static-${VERSION}`;
 const DATA_CACHE = `cografiya-data-${VERSION}`;
 const CDN_CACHE = `cografiya-cdn-${VERSION}`;
