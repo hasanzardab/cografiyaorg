@@ -1,5 +1,5 @@
 // Coğrafiya.org service worker
-// JS/CSS/HTML-in məzmunu dəyişəndə VERSION-u artırın ki, köhnə keş silinsin.
+// VERSION scripts/build.mjs tərəfindən build zamanı avtomatik yaradılır.
 const VERSION = 'v19';
 const STATIC_CACHE = `cografiya-static-${VERSION}`;
 const DATA_CACHE = `cografiya-data-${VERSION}`;
@@ -24,6 +24,21 @@ const PRECACHE = [
   '/js/stats.js',
   '/js/channel-stats.js',
   '/js/pwa.js',
+  '/js/layout.js',
+  '/js/tapmaca-engine.js',
+  '/img/iii.webp',
+  '/img/solar/sun.jpg',
+  '/img/solar/mercury.jpg',
+  '/img/solar/venus.jpg',
+  '/img/solar/venusAtmo.jpg',
+  '/img/solar/earth.jpg',
+  '/img/solar/moon.jpg',
+  '/img/solar/mars.jpg',
+  '/img/solar/jupiter.jpg',
+  '/img/solar/saturn.jpg',
+  '/img/solar/uranus.jpg',
+  '/img/solar/neptune.jpg',
+  '/img/solar/stars.jpg',
   '/icon/icon-192.png'
 ];
 

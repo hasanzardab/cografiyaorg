@@ -12,7 +12,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/icon/favicon.png">
     <link rel="shortcut icon" href="/favicon.ico">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="js/tailwind-config.js"></script>
+    
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <script src="https://unpkg.com/lucide@0.469.0"></script>
@@ -21,57 +21,12 @@
     <link rel="apple-touch-icon" href="/icon/apple-touch-icon.png">
     <script src="/js/pwa.js" defer></script>
     <script src="js/theme.js"></script>
+    <script src="/js/layout.js" defer></script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-full selection:bg-geo-600 selection:text-white">
     <a href="#main-content" class="skip-link sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-xl focus:shadow-lg">Əsas məzmuna keç</a>
 
-    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <!-- Brand Logo -->
-                <a href="index.html" class="flex items-center gap-3 group">
-                    <img src="/icon/logo.png" alt="Coğrafiya.org" width="44" height="44" class="w-11 h-11 group-hover:scale-105 transition-transform">
-                    <div>
-                        <span class="text-2xl font-black tracking-tight text-slate-900">Coğrafiya<span class="text-geo-600">.org</span></span>
-                        <span class="block text-[10px] font-bold text-slate-400 tracking-wider uppercase">Təhsil Portalı</span>
-                    </div>
-                </a>
-
-                <!-- Desktop SPA Navigation -->
-                <nav class="hidden xl:flex items-center gap-1 2xl:gap-2" id="desktop-nav">
-                    <a href="index.html" class="nav-link whitespace-nowrap px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">Əsas Səhifə</a>
-                    <a href="quizzes.html" class="nav-link whitespace-nowrap px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">İmtahanlar</a>
-                    <a href="tools.html" class="nav-link whitespace-nowrap px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">İnteraktiv Alətlər</a>
-                    <a href="articles.html" class="nav-link whitespace-nowrap px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">Məqalə və dərslər</a>
-                    <a href="xeriteler.html" aria-current="page" class="nav-link whitespace-nowrap px-3.5 py-2 text-sm font-semibold rounded-xl transition bg-geo-600 text-white">Xəritə və Simulyasiya</a>
-                    <a href="contact.html" class="nav-link whitespace-nowrap px-3.5 py-2 text-sm font-semibold rounded-xl transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">Əlaqə</a>
-                </nav>
-
-                <!-- Action Button -->
-                <div class="hidden xl:flex items-center gap-3">
-                    <div id="auth-menu" class="flex items-center gap-2"></div>
-                </div>
-
-                <!-- Mobile menu toggle button -->
-                <div class="xl:hidden flex items-center">
-                    <button id="mobile-menu-btn" type="button" aria-label="Menyunu aç" aria-expanded="false" aria-controls="mobile-menu" class="p-2 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition">
-                        <i data-lucide="menu" class="w-6 h-6"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mobile Menu Dropdown -->
-        <div id="mobile-menu" class="hidden xl:hidden border-b border-slate-200 bg-white px-4 pt-2 pb-4 space-y-1 shadow-lg">
-            <a href="index.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">Əsas Səhifə</a>
-            <a href="quizzes.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">İmtahanlar</a>
-            <a href="tools.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">İnteraktiv Alətlər</a>
-            <a href="articles.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">Məqalə və dərslər</a>
-            <a href="xeriteler.html" aria-current="page" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl bg-geo-600 text-white">Xəritə və Simulyasiya</a>
-            <a href="contact.html" class="mobile-nav-link block px-3 py-2.5 text-base font-semibold rounded-xl text-slate-700 hover:bg-slate-100">Əlaqə</a>
-            <div id="auth-menu-mobile"></div>
-        </div>
-    </header>
+    <div id="site-header"></div>
 
     <main id="main-content" tabindex="-1" class="flex-grow">
 <div class="ga-back"><a href="xeriteler.html">← Xəritə və Simulyasiya</a></div>
@@ -418,3 +373,4 @@
     <script src="js/cografiya-ai.js" defer></script>
 </body>
 </html>
+<div id="site-footer"></div>

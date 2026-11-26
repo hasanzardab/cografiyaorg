@@ -145,3 +145,23 @@ Məqalələr `data/articles.json` faylındadır. Yeni məqalə üçün `items`-�
 - 45 gündən köhnə və ən yeni 15-dən kənar avtomatik xəbərlər silinir.
 - Parse alınmasa fayl dəyişmir, GitHub Actions uğursuz görünür və bildiriş gəlir.
 - Əl ilə yoxlamaq: GitHub → Actions → "Təhsil xəbərlərini yenilə" → Run workflow. Lokal: `node scripts/update-news.mjs`.
+
+## Production build və optimallaşdırma
+
+- Ortaq header/footer `js/layout.js`-də saxlanılır; səhifələrdəki 7 menyu variantı aktiv menyu vəziyyətini qoruyur.
+- Amerika, Afrika, Asiya və Avropa tapmacaları `js/tapmaca-engine.js` mühərrikindən, regiona məxsus məlumatları isə `data/tapmaca/*.json` fayllarından istifadə edir.
+- Azərbaycan tapmacası ayrıca quruluşa malik olduğundan bu mərhələdə ayrıca saxlanılıb.
+- Xəritə regionlarının məlumatları `data/regions/*.json` fayllarına çıxarılıb; müvafiq xəritə səhifəsi yalnız öz JSON faylını yükləyir.
+- Günəş sistemi teksturaları `img/solar/` qovluğundadır. Məqalə şəkli WebP formatına keçirilib.
+- `js/i18n.js` heç bir səhifədə istifadə edilmədiyi üçün silinib. `css/geoatlas-port.css` yalnız onu tələb edən 7 səhifədə saxlanılır.
+
+### Tailwind CSS-i lokal build etmək
+
+Tailwind-in CDN versiyası build-dən əvvəl geri uyğunluq üçün saxlanılır. Production CSS yaratmaq və HTML səhifələrini avtomatik lokal CSS-ə keçirmək üçün:
+
+```bash
+npm install
+npm run build
+```
+
+Build bütün HTML/JS fayllarını skan edir, `css/tailwind.css` yaradır və Service Worker keş versiyasını mənbə fayllarının heşindən avtomatik yeniləyir. Build uğurla tamamlandıqdan sonra CDN əvəzinə lokal CSS istifadə olunur.
