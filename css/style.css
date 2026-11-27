@@ -108,3 +108,16 @@ body .max-w-7xl {
         padding-right: 3rem;
     }
 }
+
+
+/* Auth menu buttons: explicit styles for links created dynamically by auth.js */
+#auth-menu a[href="giris.html"], #auth-menu-mobile a[href="giris.html"] {
+  color: #047857 !important; background: #fff !important; border: 2px solid #047857 !important;
+  border-radius: .75rem; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+}
+#auth-menu a[href="qeydiyyat.html"], #auth-menu-mobile a[href="qeydiyyat.html"] {
+  color: #fff !important; background: linear-gradient(90deg,#0284c7,#047857) !important;
+  border: 2px solid #047857 !important; border-radius: .75rem; text-decoration: none;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+#auth-menu a[href]:hover, #auth-menu-mobile a[href]:hover { filter: brightness(.96); }
