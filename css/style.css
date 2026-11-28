@@ -135,3 +135,45 @@ body .max-w-7xl {
     background-color: #047857;
     color: #fff;
 }
+
+/* ===== İmtahan portalı (quizzes.html + js/exams.js): açıq mövzu =====
+   Portal tünd siniflərlə (bg-slate-800, text-white...) yazılıb, ona görə də açıq rejimdə də tünd qalırdı.
+   Tünd rejimdə heç nə dəyişmir; yalnız <html> üzərində "dark" sinfi yoxdursa açıq rənglər tətbiq olunur. */
+html:not(.dark) #page-quizzes { background-color: #f8fafc; color: #1e293b; }
+
+/* fonlar */
+html:not(.dark) #page-quizzes .bg-slate-900 { background-color: #f1f5f9; }
+html:not(.dark) #page-quizzes .bg-slate-800,
+html:not(.dark) #page-quizzes .bg-slate-800\/80,
+html:not(.dark) #page-quizzes .hover\:bg-slate-800\/80:hover { background-color: #fff; }
+html:not(.dark) #page-quizzes .bg-slate-700 { background-color: #e2e8f0; }
+html:not(.dark) #page-quizzes .hover\:bg-slate-700:hover { background-color: #e2e8f0; }
+html:not(.dark) #page-quizzes .hover\:bg-slate-600:hover { background-color: #cbd5e1; }
+html:not(.dark) #page-quizzes .bg-geo-900\/40 { background-color: rgba(16, 185, 129, .14); }
+
+/* haşiyələr */
+html:not(.dark) #page-quizzes .border-slate-700 { border-color: #e2e8f0; }
+html:not(.dark) #page-quizzes .border-slate-600 { border-color: #cbd5e1; }
+html:not(.dark) #page-quizzes .divide-slate-700 > :not([hidden]) ~ :not([hidden]) { border-color: #e2e8f0; }
+
+/* mətn */
+html:not(.dark) #page-quizzes .text-white,
+html:not(.dark) #page-quizzes .hover\:text-white:hover,
+html:not(.dark) #page-quizzes .text-slate-100 { color: #0f172a; }
+html:not(.dark) #page-quizzes .text-slate-200 { color: #1e293b; }
+html:not(.dark) #page-quizzes .text-slate-300 { color: #334155; }
+html:not(.dark) #page-quizzes .text-slate-400 { color: #64748b; }
+html:not(.dark) #page-quizzes .text-geo-300,
+html:not(.dark) #page-quizzes .text-geo-400,
+html:not(.dark) #page-quizzes .text-emerald-300 { color: #047857; }
+html:not(.dark) #page-quizzes .text-emerald-400 { color: #059669; }
+html:not(.dark) #page-quizzes .text-rose-300,
+html:not(.dark) #page-quizzes .hover\:text-rose-300:hover { color: #be123c; }
+html:not(.dark) #page-quizzes .text-rose-400 { color: #e11d48; }
+html:not(.dark) #page-quizzes .text-amber-300 { color: #b45309; }
+html:not(.dark) #page-quizzes .text-amber-200 { color: #92400e; }
+
+/* rəngli düymələrdə mətn ağ qalır */
+html:not(.dark) #page-quizzes .bg-geo-500.text-white,
+html:not(.dark) #page-quizzes .bg-geo-600.text-white,
+html:not(.dark) #page-quizzes .bg-ocean-600.text-white { color: #fff; }
