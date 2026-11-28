@@ -1,7 +1,118 @@
-// Sınaq imtahanlarının sualları (KSQ, BSQ, MİQ). Yeni imtahan əlavə etmək üçün bu obyektə yeni açar yazın.
+// Sınaq imtahanlarının sualları (KSQ, BSQ, MİQ). Yeni imtahan əlavə etmək üçün bu obyektə yeni açar yazın (ən yeni imtahanı obyektin ƏN ƏVVƏLİNƏ yazın: portalda kartlar bu ardıcıllıqla göstərilir).
 // Sahələr: pass (keçid balı), time (saniyə, 0 = vaxt limiti yoxdur), questions[{q, opts, ans, img?, exp?}]
 // img: şəkil yolu (məs. "img/miq/sual1.png"); fayl yoxdursa şəkil gizlədilir.
 window.EXAMS = {
+ "bsq8_1": {
+  "id": "bsq8_1",
+  "code": "BSQ 1",
+  "kind": "Böyük Summativ Qiymətləndirmə",
+  "title": "8-ci sinif · BSQ 1",
+  "level": "Orta",
+  "icon": "📕",
+  "desc": "İqtisadi coğrafiya, xəritələr və miqyas, coğrafi koordinatlar, saat qurşaqları, litosfer tavaları, passat və musson küləkləri.",
+  "pass": 10,
+  "time": 1200,
+  "shuffle": true,
+  "passMsg": "Xəritə, koordinat, saat qurşağı və atmosfer mövzularında biliyin yaxşıdır. Növbəti addım olaraq digər BSQ və MİQ testlərinə keç.",
+  "failMsg": "Coğrafi koordinatlarla məsafə hesablama, saat qurşaqları, tematik xəritələr və küləklər mövzularını təkrar edib yenidən cəhd et.",
+  "questions": [
+   {
+    "q": "\"İqtisadi coğrafiya\" terminini ilk dəfə elmə hansı alim gətirmişdir?",
+    "opts": ["Q.K. Gül", "M.V. Lomonosov", "B. Budaqov", "M. Lazarev"],
+    "ans": 1,
+    "exp": "\"İqtisadi coğrafiya\" terminini elmə ilk dəfə rus alimi M.V. Lomonosov gətirmişdir."
+   },
+   {
+    "q": "Yeni ərazilərin kəşf edilib xəritəyə köçürülməsi hansı elmin inkişafına səbəb olmuşdur?",
+    "opts": ["Botanika", "Kartoqrafiya", "Fizika", "Okeanologiya"],
+    "ans": 1,
+    "exp": "Xəritələrin hazırlanması elmi kartoqrafiyadır; yeni kəşflər onun inkişafına güclü təkan vermişdir."
+   },
+   {
+    "q": "Bakıdan başlanğıc meridiana qədər olan məsafəni tapın (Bakı 50° şərq uzunluğunda yerləşir, 40° şm. enliyinin 1° qövsünün uzunluğu 85,4 km-dir).",
+    "opts": ["3416 km", "4270 km", "2135 km", "5124 km"],
+    "ans": 1,
+    "exp": "Məsafə = 50° × 85,4 km = 4270 km."
+   },
+   {
+    "q": "Tematik xəritələrə aid olanları seçin:\n1) fiziki  2) siyasi  3) torpaq  4) iqtisadi  5) əhali  6) kompleks",
+    "opts": ["1, 2, 6", "3, 4, 5", "1, 3, 4", "2, 5, 6", "3, 4, 6"],
+    "ans": 1,
+    "exp": "Torpaq, iqtisadi və əhali xəritələri konkret bir mövzunu əks etdirən tematik xəritələrdir. Fiziki və siyasi xəritələr ümumcoğrafi xəritələrdir."
+   },
+   {
+    "q": "Bu üsul vasitəsilə əhalinin yerləşməsini, heyvanların sayını göstərmək olar. Bu üsul hansıdır?",
+    "opts": ["Nöqtələr", "İzoxətlər", "Keyfiyyət fonu", "Areal", "Hərəkət xətləri"],
+    "ans": 0,
+    "exp": "Nöqtələr üsulu ilə əhalinin yerləşməsi, heyvanların sayı kimi kəmiyyət göstəriciləri xəritədə nöqtələrlə verilir."
+   },
+   {
+    "q": "Bakıda (III saat qurşağı) saat 12:30-dur. Tokioda (IX saat qurşağı) saat neçədir?",
+    "opts": ["18:30", "06:30", "21:30", "15:30"],
+    "ans": 0,
+    "exp": "Saat qurşaqları arasındakı fərq 9 − 3 = 6 saatdır. Tokio şərqdə olduğundan 12:30 + 6 saat = 18:30."
+   },
+   {
+    "q": "İqtisadi və sosial coğrafiyanın sahələrini seçin:\n1) Sənaye coğrafiyası  2) Əhali coğrafiyası  3) İqlimşünaslıq  4) Kənd təsərrüfatı coğrafiyası  5) Hidrologiya  6) Torpaq coğrafiyası",
+    "opts": ["1, 2, 4", "1, 3, 5", "2, 4, 6", "3, 5, 6", "1, 4, 6"],
+    "ans": 0,
+    "exp": "Sənaye, əhali və kənd təsərrüfatı coğrafiyası iqtisadi və sosial coğrafiyaya aiddir. İqlimşünaslıq, hidrologiya və torpaq coğrafiyası fiziki coğrafiyanın sahələridir."
+   },
+   {
+    "q": "1:200 000-dən 1:1 000 000-a qədər olan xəritələr miqyasına görə necə xəritələrdir?",
+    "opts": ["Böyük miqyaslı", "Kiçik miqyaslı", "Orta miqyaslı", "Plan miqyaslı"],
+    "ans": 2,
+    "exp": "Miqyası 1:200 000 ilə 1:1 000 000 arasında olan xəritələr orta miqyaslı xəritələrdir."
+   },
+   {
+    "q": "Bakı şəhəri 40° şm. en. və 50° şq. u.-da yerləşir. Bakı şəhərindən ekvatora qədər məsafəni tapın.",
+    "opts": ["5550 km", "5613,4 km", "4440 km", "4611,6 km"],
+    "ans": 2,
+    "exp": "Meridianın 1° qövsü təxminən 111 km-dir. Məsafə = 40° × 111 km = 4440 km."
+   },
+   {
+    "q": "Tetis okeanının qalıqlarını seçin:\n1) Aralıq dənizi  2) Xəzər dənizi  3) Şimal dənizi  4) Yapon dənizi  5) Qara dəniz  6) Qvineya körfəzi",
+    "opts": ["1, 2, 5", "2, 3, 4", "1, 3, 6", "3, 4, 6", "2, 4, 5"],
+    "ans": 0,
+    "exp": "Aralıq, Xəzər və Qara dənizlər qədim Tetis okeanının qalıqlarıdır."
+   },
+   {
+    "q": "Cümləni tamamlayın: Materik tipli litosfer tavalarının toqquşmasından ______ dağlar yaranır.",
+    "opts": ["qırışıqlı", "vulkanik", "bloklu", "günbəzvari"],
+    "ans": 0,
+    "exp": "Materik tavaları toqquşduqda süxur layları qırışıq əmələ gətirir və qırışıqlı dağlar yaranır (məs. Himalay, Alp)."
+   },
+   {
+    "q": "Passat küləklərinin istiqamətini müəyyənləşdirin.",
+    "opts": ["Ekvatordan tropiklərə", "Tropiklərdən ekvatora", "Tropiklərdən mülayim enliklərə", "Qütblərdən mülayim enliklərə"],
+    "ans": 1,
+    "exp": "Passatlar tropik yüksək təzyiq qurşaqlarından ekvatorial aşağı təzyiq qurşağına doğru əsir."
+   },
+   {
+    "q": "Mussonların təsirinə məruz qalan əraziləri seçin:\n1) Malakka y.a.  2) Madaqaskar a.  3) Alyaska y.a.  4) Kuril a.-rı  5) Şimal d.  6) Yapon d.",
+    "opts": ["1, 2, 3", "4, 5, 6", "1, 4, 6", "2, 3, 5"],
+    "ans": 2,
+    "exp": "Malakka yarımadası, Kuril adaları və Yapon dənizi sahəsi Şərqi və Cənub-Şərqi Asiyanın musson təsirinə məruz qalan ərazilərdir."
+   },
+   {
+    "q": "Yay mussonları haradan haraya əsir?",
+    "opts": ["Okeandan quruya", "Qurudan okeana", "Qütblərdən ekvatora", "Mülayim enliklərdən qütblərə"],
+    "ans": 0,
+    "exp": "Yayda quru qızdığından təzyiq azalır və nəmli hava kütlələri okeandan quruya doğru əsir; bu, yağıntılı yay mussonudur."
+   },
+   {
+    "q": "Xəzər dənizini tədqiq etmiş alim kimdir?",
+    "opts": ["B. Budaqov", "M. Müseyibov", "Q.R. Mirzəzadə", "Q. Gül"],
+    "ans": 2
+   },
+   {
+    "q": "Tokio (140° ş.u.) hansı saat qurşağındadır?",
+    "opts": ["VIII", "VII", "IX", "X"],
+    "ans": 2,
+    "exp": "Saat qurşağı nömrəsi coğrafi uzunluğun 15°-yə bölünməsi ilə tapılır: 140° : 15° ≈ 9,3, yəni IX saat qurşağı."
+   }
+  ]
+ },
  "ksq": {
   "id": "ksq",
   "code": "KSQ",
@@ -242,117 +353,6 @@ window.EXAMS = {
     "opts": ["Alfa", "Beta", "Omeqa", "Delta"],
     "ans": 3,
     "exp": "Çay mənsəbində gətirdiyi çöküntüləri yığaraq delta əmələ gətirir (məs. Nil, Volqa, Missisipi deltası)."
-   }
-  ]
- },
- "bsq8_1": {
-  "id": "bsq8_1",
-  "code": "BSQ 1",
-  "kind": "Böyük Summativ Qiymətləndirmə",
-  "title": "8-ci sinif · BSQ 1",
-  "level": "Orta",
-  "icon": "📕",
-  "desc": "İqtisadi coğrafiya, xəritələr və miqyas, coğrafi koordinatlar, saat qurşaqları, litosfer tavaları, passat və musson küləkləri.",
-  "pass": 10,
-  "time": 1200,
-  "shuffle": true,
-  "passMsg": "Xəritə, koordinat, saat qurşağı və atmosfer mövzularında biliyin yaxşıdır. Növbəti addım olaraq digər BSQ və MİQ testlərinə keç.",
-  "failMsg": "Coğrafi koordinatlarla məsafə hesablama, saat qurşaqları, tematik xəritələr və küləklər mövzularını təkrar edib yenidən cəhd et.",
-  "questions": [
-   {
-    "q": "\"İqtisadi coğrafiya\" terminini ilk dəfə elmə hansı alim gətirmişdir?",
-    "opts": ["Q.K. Gül", "M.V. Lomonosov", "B. Budaqov", "M. Lazarev"],
-    "ans": 1,
-    "exp": "\"İqtisadi coğrafiya\" terminini elmə ilk dəfə rus alimi M.V. Lomonosov gətirmişdir."
-   },
-   {
-    "q": "Yeni ərazilərin kəşf edilib xəritəyə köçürülməsi hansı elmin inkişafına səbəb olmuşdur?",
-    "opts": ["Botanika", "Kartoqrafiya", "Fizika", "Okeanologiya"],
-    "ans": 1,
-    "exp": "Xəritələrin hazırlanması elmi kartoqrafiyadır; yeni kəşflər onun inkişafına güclü təkan vermişdir."
-   },
-   {
-    "q": "Bakıdan başlanğıc meridiana qədər olan məsafəni tapın (Bakı 50° şərq uzunluğunda yerləşir, 40° şm. enliyinin 1° qövsünün uzunluğu 85,4 km-dir).",
-    "opts": ["3416 km", "4270 km", "2135 km", "5124 km"],
-    "ans": 1,
-    "exp": "Məsafə = 50° × 85,4 km = 4270 km."
-   },
-   {
-    "q": "Tematik xəritələrə aid olanları seçin:\n1) fiziki  2) siyasi  3) torpaq  4) iqtisadi  5) əhali  6) kompleks",
-    "opts": ["1, 2, 6", "3, 4, 5", "1, 3, 4", "2, 5, 6", "3, 4, 6"],
-    "ans": 1,
-    "exp": "Torpaq, iqtisadi və əhali xəritələri konkret bir mövzunu əks etdirən tematik xəritələrdir. Fiziki və siyasi xəritələr ümumcoğrafi xəritələrdir."
-   },
-   {
-    "q": "Bu üsul vasitəsilə əhalinin yerləşməsini, heyvanların sayını göstərmək olar. Bu üsul hansıdır?",
-    "opts": ["Nöqtələr", "İzoxətlər", "Keyfiyyət fonu", "Areal", "Hərəkət xətləri"],
-    "ans": 0,
-    "exp": "Nöqtələr üsulu ilə əhalinin yerləşməsi, heyvanların sayı kimi kəmiyyət göstəriciləri xəritədə nöqtələrlə verilir."
-   },
-   {
-    "q": "Bakıda (III saat qurşağı) saat 12:30-dur. Tokioda (IX saat qurşağı) saat neçədir?",
-    "opts": ["18:30", "06:30", "21:30", "15:30"],
-    "ans": 0,
-    "exp": "Saat qurşaqları arasındakı fərq 9 − 3 = 6 saatdır. Tokio şərqdə olduğundan 12:30 + 6 saat = 18:30."
-   },
-   {
-    "q": "İqtisadi və sosial coğrafiyanın sahələrini seçin:\n1) Sənaye coğrafiyası  2) Əhali coğrafiyası  3) İqlimşünaslıq  4) Kənd təsərrüfatı coğrafiyası  5) Hidrologiya  6) Torpaq coğrafiyası",
-    "opts": ["1, 2, 4", "1, 3, 5", "2, 4, 6", "3, 5, 6", "1, 4, 6"],
-    "ans": 0,
-    "exp": "Sənaye, əhali və kənd təsərrüfatı coğrafiyası iqtisadi və sosial coğrafiyaya aiddir. İqlimşünaslıq, hidrologiya və torpaq coğrafiyası fiziki coğrafiyanın sahələridir."
-   },
-   {
-    "q": "1:200 000-dən 1:1 000 000-a qədər olan xəritələr miqyasına görə necə xəritələrdir?",
-    "opts": ["Böyük miqyaslı", "Kiçik miqyaslı", "Orta miqyaslı", "Plan miqyaslı"],
-    "ans": 2,
-    "exp": "Miqyası 1:200 000 ilə 1:1 000 000 arasında olan xəritələr orta miqyaslı xəritələrdir."
-   },
-   {
-    "q": "Bakı şəhəri 40° şm. en. və 50° şq. u.-da yerləşir. Bakı şəhərindən ekvatora qədər məsafəni tapın.",
-    "opts": ["5550 km", "5613,4 km", "4440 km", "4611,6 km"],
-    "ans": 2,
-    "exp": "Meridianın 1° qövsü təxminən 111 km-dir. Məsafə = 40° × 111 km = 4440 km."
-   },
-   {
-    "q": "Tetis okeanının qalıqlarını seçin:\n1) Aralıq dənizi  2) Xəzər dənizi  3) Şimal dənizi  4) Yapon dənizi  5) Qara dəniz  6) Qvineya körfəzi",
-    "opts": ["1, 2, 5", "2, 3, 4", "1, 3, 6", "3, 4, 6", "2, 4, 5"],
-    "ans": 0,
-    "exp": "Aralıq, Xəzər və Qara dənizlər qədim Tetis okeanının qalıqlarıdır."
-   },
-   {
-    "q": "Cümləni tamamlayın: Materik tipli litosfer tavalarının toqquşmasından ______ dağlar yaranır.",
-    "opts": ["qırışıqlı", "vulkanik", "bloklu", "günbəzvari"],
-    "ans": 0,
-    "exp": "Materik tavaları toqquşduqda süxur layları qırışıq əmələ gətirir və qırışıqlı dağlar yaranır (məs. Himalay, Alp)."
-   },
-   {
-    "q": "Passat küləklərinin istiqamətini müəyyənləşdirin.",
-    "opts": ["Ekvatordan tropiklərə", "Tropiklərdən ekvatora", "Tropiklərdən mülayim enliklərə", "Qütblərdən mülayim enliklərə"],
-    "ans": 1,
-    "exp": "Passatlar tropik yüksək təzyiq qurşaqlarından ekvatorial aşağı təzyiq qurşağına doğru əsir."
-   },
-   {
-    "q": "Mussonların təsirinə məruz qalan əraziləri seçin:\n1) Malakka y.a.  2) Madaqaskar a.  3) Alyaska y.a.  4) Kuril a.-rı  5) Şimal d.  6) Yapon d.",
-    "opts": ["1, 2, 3", "4, 5, 6", "1, 4, 6", "2, 3, 5"],
-    "ans": 2,
-    "exp": "Malakka yarımadası, Kuril adaları və Yapon dənizi sahəsi Şərqi və Cənub-Şərqi Asiyanın musson təsirinə məruz qalan ərazilərdir."
-   },
-   {
-    "q": "Yay mussonları haradan haraya əsir?",
-    "opts": ["Okeandan quruya", "Qurudan okeana", "Qütblərdən ekvatora", "Mülayim enliklərdən qütblərə"],
-    "ans": 0,
-    "exp": "Yayda quru qızdığından təzyiq azalır və nəmli hava kütlələri okeandan quruya doğru əsir; bu, yağıntılı yay mussonudur."
-   },
-   {
-    "q": "Xəzər dənizini tədqiq etmiş alim kimdir?",
-    "opts": ["B. Budaqov", "M. Müseyibov", "Q.R. Mirzəzadə", "Q. Gül"],
-    "ans": 2
-   },
-   {
-    "q": "Tokio (140° ş.u.) hansı saat qurşağındadır?",
-    "opts": ["VIII", "VII", "IX", "X"],
-    "ans": 2,
-    "exp": "Saat qurşağı nömrəsi coğrafi uzunluğun 15°-yə bölünməsi ilə tapılır: 140° : 15° ≈ 9,3, yəni IX saat qurşağı."
    }
   ]
  },
