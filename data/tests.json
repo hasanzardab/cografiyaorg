@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "id": "bsq8_1",
+      "title": "BSQ 1: 8-ci sinif",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=bsq8_1",
+      "meta": "16 sual · 20 dəq",
+      "description": "İqtisadi coğrafiya, xəritələr və miqyas, coğrafi koordinatlar, saat qurşaqları, litosfer tavaları, passat və musson küləkləri."
+    },
+    {
       "id": "lit3",
       "title": "Litosfer 3: Platformalar, vulkanlar və zəlzələlər",
       "cat": "imtahan",
