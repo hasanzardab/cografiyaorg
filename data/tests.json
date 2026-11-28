@@ -55,24 +55,6 @@
       "url": "quizzes.html?exam=ksq",
       "meta": "8 sual",
       "description": "Azərbaycanın mövqeyi, qonşuları, əsas şəhərləri və inzibati bölgüsü."
-    },
-    {
-      "id": "azerbaycan",
-      "title": "Azərbaycan Coğrafiyası Sınağı",
-      "cat": "azərbaycan",
-      "description": "Relyef, su ehtiyatları və ərazi üzrə DİM modelinə uyğun suallar."
-    },
-    {
-      "id": "iqtisadi",
-      "title": "İqtisadi Coğrafiya Sınağı",
-      "cat": "iqtisadi",
-      "description": "İqtisadi rayonlar, təsərrüfat sahələri və ixtisaslaşma."
-    },
-    {
-      "id": "fiziki",
-      "title": "Fiziki Coğrafiya Sınağı",
-      "cat": "fiziki",
-      "description": "Xəritə, meridian, saat qurşaqları və təbii obyektlər."
     }
   ]
 }
