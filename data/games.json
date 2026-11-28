@@ -76,17 +76,7 @@
       "description": "15 sual, hər suala 30 saniyə. Pillə-pillə çətinləşən suallarla milyona gedin.",
       "cta": "Oyuna başla →",
       "url": "oyun-milyoncu.html"
-    },
-    {
-      "id": "quiz",
-      "group": "quiz",
-      "icon": "🧠",
-      "level": "Klassik",
-      "code": "QUIZ · Sürətli Bilik Oyunu",
-      "title": "Coğrafiya Quiz Oyunu",
-      "description": "Vaxtla yarış, ardıcıl düzgün cavablara seriya bonusu və çoxvariantlı suallar.",
-      "cta": "Oyuna başla →",
-      "url": "oyun-quiz.html"
     }
+    
   ]
 }
