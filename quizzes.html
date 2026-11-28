@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>İmtahanlar | Coğrafiya.org</title>
-    <meta name="description" content="KSQ, BSQ və MİQ formatında coğrafiya sınaq imtahanları, həmçinin fiziki, Azərbaycan və iqtisadi coğrafiya üzrə mövzu testləri.">
+    <meta name="description" content="KSQ, BSQ və MİQ formatında coğrafiya sınaq imtahanları.">
     <meta name="theme-color" content="#047857">
     <meta property="og:title" content="İmtahanlar | Coğrafiya.org">
-    <meta property="og:description" content="KSQ, BSQ və MİQ formatında coğrafiya sınaq imtahanları, həmçinin fiziki, Azərbaycan və iqtisadi coğrafiya üzrə mövzu testləri.">
+    <meta property="og:description" content="KSQ, BSQ və MİQ formatında coğrafiya sınaq imtahanları.">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/png" sizes="32x32" href="/icon/favicon.png">
     <link rel="shortcut icon" href="/favicon.ico">
@@ -33,80 +33,17 @@
                 <div class="text-center mb-8">
                     <span class="text-xs font-black uppercase tracking-widest text-geo-400">KSQ · BSQ · MİQ · DİM</span>
                     <h1 class="text-3xl font-black text-white mt-1">İmtahanlar Portalı</h1>
-                    <p class="text-slate-400 text-sm mt-1">Rəsmi formatlı imtahanları vaxtla həll edin və ya mövzu üzrə sürətli test seçin.</p>
-                </div>
-
-                <div class="flex flex-wrap gap-2 justify-center mb-8" role="tablist" aria-label="Test növləri">
-                    <button id="tab-exams" type="button" role="tab" aria-selected="true" aria-controls="panel-exams" class="px-5 py-2.5 text-xs font-bold rounded-xl bg-geo-600 text-white shadow-md">🎓 Rəsmi formatlı imtahanlar</button>
-                    <button id="tab-quick" type="button" role="tab" aria-selected="false" aria-controls="panel-quick" class="px-5 py-2.5 text-xs font-bold rounded-xl bg-slate-800 text-slate-300 hover:bg-slate-700 transition">⚡ Mövzu üzrə sürətli test</button>
+                    <p class="text-slate-400 text-sm mt-1">Rəsmi formatlı imtahanları vaxtla həll edin.</p>
                 </div>
 
                 <!-- Rəsmi formatlı imtahanlar (js/exams.js, js/exams-data.js) -->
-                <div id="panel-exams" role="tabpanel" aria-labelledby="tab-exams" class="max-w-4xl mx-auto">
+                <div id="panel-exams" class="max-w-4xl mx-auto">
                     <div id="exam-hub" class="grid grid-cols-1 md:grid-cols-2 gap-5" aria-live="polite">
                         <noscript><p class="text-sm text-slate-400 md:col-span-3 text-center">İmtahanlar üçün JavaScript lazımdır.</p></noscript>
                     </div>
                     <div id="exam-runner" class="hidden" aria-live="polite"></div>
                     <div id="exam-history"></div>
                     <p class="text-[11px] text-slate-500 text-center mt-6">Nəticələr yalnız bu cihazın brauzerində saxlanır. İstənilən imtahanı istənilən qədər təkrar həll edə bilərsiniz.</p>
-                </div>
-
-                <!-- Mövzu üzrə sürətli test (js/quiz.js) -->
-                <div id="panel-quick" role="tabpanel" aria-labelledby="tab-quick" class="hidden">
-
-                <!-- Category Filter Pills -->
-                <div class="flex flex-wrap gap-2 justify-center mb-8" id="quiz-cat-filters">
-                    <button onclick="filterQuizCategory('all')" class="quiz-cat-btn px-4 py-2 text-xs font-bold rounded-xl bg-geo-600 text-white shadow-md">Bütün Mövzular</button>
-                    <button onclick="filterQuizCategory('fiziki')" class="quiz-cat-btn px-4 py-2 text-xs font-bold rounded-xl bg-slate-800 text-slate-300 hover:bg-slate-700">Fiziki Coğrafiya</button>
-                    <button onclick="filterQuizCategory('azərbaycan')" class="quiz-cat-btn px-4 py-2 text-xs font-bold rounded-xl bg-slate-800 text-slate-300 hover:bg-slate-700">Azərbaycan Coğrafiyası</button>
-                    <button onclick="filterQuizCategory('iqtisadi')" class="quiz-cat-btn px-4 py-2 text-xs font-bold rounded-xl bg-slate-800 text-slate-300 hover:bg-slate-700">İqtisadi Coğrafiya</button>
-                </div>
-
-                <!-- Quiz Card Container -->
-                <div class="bg-slate-800 border border-slate-700 rounded-2xl shadow-2xl p-6 sm:p-8 relative">
-                    <!-- Progress bar -->
-                    <div class="w-full bg-slate-700 h-2.5 rounded-full mb-6 overflow-hidden">
-                        <div id="quiz-progress" class="bg-gradient-to-r from-ocean-500 to-geo-500 h-full w-1/5 transition-all duration-300"></div>
-                    </div>
-
-                    <div class="flex items-center justify-between text-xs font-bold text-slate-400 mb-4">
-                        <span id="quiz-counter">Sual 1 / 5</span>
-                        <span id="quiz-score" class="text-amber-400">Xal: 0</span>
-                    </div>
-
-                    <!-- Question Block -->
-                    <div id="quiz-content">
-                        <h3 id="quiz-question" class="text-lg sm:text-xl font-extrabold text-white mb-6">
-                            <!-- Question text injected by JS -->
-                        </h3>
-
-                        <!-- Answer Options -->
-                        <div id="quiz-options" class="space-y-3 mb-6">
-                            <!-- Injected by JS -->
-                        </div>
-
-                        <!-- Feedback Box -->
-                        <div id="quiz-feedback" class="hidden p-4 rounded-xl mb-6 text-xs sm:text-sm font-medium"></div>
-
-                        <!-- Actions -->
-                        <div class="flex justify-between items-center pt-4 border-t border-slate-700">
-                            <button id="quiz-prev-btn" onclick="prevQuestion()" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-xl text-xs font-bold text-slate-300 transition disabled:opacity-40">Əvvəlki</button>
-                            <button id="quiz-next-btn" onclick="nextQuestion()" class="px-6 py-2.5 bg-geo-600 hover:bg-geo-500 rounded-xl text-xs font-bold text-white transition shadow-lg">Növbəti Sual</button>
-                        </div>
-                    </div>
-
-                    <!-- Quiz Result Display -->
-                    <div id="quiz-result" class="hidden text-center py-8">
-                        <div class="w-20 h-20 rounded-full bg-geo-500/20 text-geo-400 flex items-center justify-center mx-auto mb-4 border border-geo-500/40">
-                            <i data-lucide="trophy" class="w-10 h-10"></i>
-                        </div>
-                        <h3 class="text-2xl font-black text-white mb-2">Test Tamamlandı!</h3>
-                        <p class="text-slate-300 text-sm mb-4">Yığdığınız nəticə:</p>
-                        <div class="text-4xl font-black text-geo-400 mb-4" id="final-score">0 / 100</div>
-                        <p id="result-badge-text" class="text-xs text-slate-400 mb-6 font-semibold">Sertifikat dərəcəsi: Coğrafiya Həvəskarı</p>
-                        <button onclick="resetQuiz()" class="px-6 py-3 bg-ocean-600 hover:bg-ocean-500 text-white font-bold text-xs rounded-xl transition shadow-lg">Yenidən Başla</button>
-                    </div>
-                </div>
                 </div>
             </div>
         </div>
@@ -130,7 +67,6 @@
     <script src="js/main.js" defer></script>
     <script src="js/exams-data.js" defer></script>
     <script src="js/exams.js" defer></script>
-    <script src="js/quiz.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
     <script src="js/auth.js" defer></script>
     <script src="js/channel-stats.js" defer></script>

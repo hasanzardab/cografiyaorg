@@ -6,7 +6,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 
 ```
 ├── index.html        # Əsas səhifə
-├── quizzes.html      # Sınaq imtahanları (KSQ/BSQ/MİQ + mövzu üzrə sürətli test)
+├── quizzes.html      # Sınaq imtahanları (KSQ/BSQ/MİQ)
 ├── tools.html        # İnteraktiv alətlər (kalkulyatorlar + oyunlar)
 ├── articles.html     # Məqalələr
 ├── news.html         # Təhsil xəbərləri (menyuda yoxdur; lentdən və "Təhsil xəbərləri" yazısından açılır)
@@ -28,7 +28,6 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
     ├── tailwind-config.js  # Tailwind rəng və şrift ayarları
     ├── main.js             # Menyu, ikonlar, modal (hamı səhifələr)
     ├── auth.js             # Supabase ilə giriş/qeydiyyat, menyudakı düymələr
-    ├── quiz.js             # Mövzu üzrə sürətli test mühərriki
     ├── exams.js            # KSQ/BSQ/MİQ imtahan mühərriki (taymer, nömrə lövhəsi, təhlil)
     ├── exams-data.js       # İmtahan sualları (window.EXAMS)
     ├── games.js            # Oyun kartları (data/games.json)
@@ -74,7 +73,7 @@ Fayl birbaşa açıldıqda (`file://`) brauzer `fetch`-i bloklayır, ona görə 
 
 ## Testlər və xəritələr
 
-- **Testlər:** əsas səhifədəki "Son Əlavə Edilmiş Testlər" `data/tests.json`-dan oxunur (ən yeni yuxarıda yazılır, ən çox 4 test göstərilir). `cat` dəyəri `fiziki`, `azərbaycan` və ya `iqtisadi` olmalıdır. Sual sayı `quiz.js`-dən avtomatik hesablanır. Kart `quizzes.html?cat=...` ünvanına aparır və həmin mövzunu açır.
+- **Testlər:** əsas səhifədəki "Son Əlavə Edilmiş Testlər" `data/tests.json`-dan oxunur (ən yeni yuxarıda yazılır, ən çox 4 test göstərilir). Bütün kartlar `cat: "imtahan"` olmalıdır; `url` (`quizzes.html?exam=...`) və `meta` (məs. "10 sual · 15 dəq") sahələri doldurulur.
 - **Xəritələr:** `xeriteler.html` kartları `data/maps.json`-dan oxuyur. Hər xəritə üçün HTML faylını layihə qovluğuna qoyun və `url` sahəsini həmin fayla yönləndirin.
 
 ## Sınaq imtahanları (KSQ, BSQ, MİQ)
