@@ -178,36 +178,89 @@ html:not(.dark) #page-quizzes .bg-geo-500.text-white,
 html:not(.dark) #page-quizzes .bg-geo-600.text-white,
 html:not(.dark) #page-quizzes .bg-ocean-600.text-white { color: #fff; }
 
+/* ===== Mobil məzmun kartları: Grid (əsas naviqasiya menyusuna toxunmur) =====
+   Yalnız bölmələrin daxilindəki məqalə, dərs, imtahan, oyun, xəritə və alət kartları düzülür.
+   #mobile-menu və .mobile-nav-link qəsdən bu qaydalara daxil edilməyib. */
+@media (max-width: 767px) {
+    #articles-grid,
+    #lessons-grid,
+    #maps-grid,
+    #games-grid,
+    #exam-hub,
+    #kalkulyatorlar,
+    #home-articles-list,
+    #home-tests-list {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: .65rem !important;
+        align-items: stretch;
+    }
 
-/* Mobil menyunun özü adi açılan panel olaraq qalır; yalnız onun keçid elementləri grid düzülüşündədir. */
-@media (max-width: 1279px) {
-  #mobile-menu .mobile-menu-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: .55rem;
-    align-items: stretch;
-  }
-  #mobile-menu .mobile-menu-grid > .mobile-nav-link {
-    display: flex;
-    min-height: 58px;
-    align-items: center;
-    justify-content: center;
-    padding: .65rem .45rem;
-    text-align: center;
-    font-size: .82rem;
-    line-height: 1.25;
-    border: 1px solid rgba(148,163,184,.25);
-    background: rgba(148,163,184,.08);
-  }
-  #mobile-menu .mobile-menu-grid > .mobile-nav-link[aria-current="page"] {
-    background: #059669;
-    color: #fff;
-    border-color: #059669;
-  }
+    #articles-grid > *,
+    #lessons-grid > *,
+    #maps-grid > *,
+    #games-grid > *,
+    #exam-hub > *,
+    #kalkulyatorlar > *,
+    #home-articles-list > *,
+    #home-tests-list > * {
+        min-width: 0;
+        max-width: 100%;
+        grid-column: auto !important;
+        margin-top: 0 !important;
+    }
+
+    #articles-grid > *,
+    #lessons-grid > *,
+    #maps-grid > *,
+    #games-grid > *,
+    #exam-hub > *,
+    #kalkulyatorlar > * {
+        padding: .7rem !important;
+        border-radius: .9rem;
+    }
+
+    #articles-grid h2, #articles-grid h3,
+    #lessons-grid h2, #lessons-grid h3,
+    #maps-grid h2, #maps-grid h3,
+    #games-grid h2, #games-grid h3,
+    #exam-hub h2, #exam-hub h3,
+    #kalkulyatorlar h2, #kalkulyatorlar h3 {
+        font-size: .78rem !important;
+        line-height: 1.25 !important;
+        overflow-wrap: anywhere;
+    }
+
+    #articles-grid p, #lessons-grid p,
+    #maps-grid p, #games-grid p,
+    #exam-hub p, #kalkulyatorlar p {
+        font-size: .65rem !important;
+        line-height: 1.35 !important;
+    }
+
+    #articles-grid img, #lessons-grid img,
+    #maps-grid img, #games-grid img,
+    #exam-hub img, #kalkulyatorlar img {
+        max-width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    /* Kartların içindəki kalkulyator formaları dar ekranda rahat istifadə olunsun. */
+    #kalkulyatorlar input, #kalkulyatorlar select,
+    #kalkulyatorlar button { min-width: 0; font-size: .7rem; }
 }
-@media (min-width: 520px) and (max-width: 1279px) {
-  #mobile-menu .mobile-menu-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+@media (max-width: 359px) {
+    #articles-grid, #lessons-grid, #maps-grid, #games-grid,
+    #exam-hub, #kalkulyatorlar, #home-articles-list, #home-tests-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
 }
-@media (max-width: 350px) {
-  #mobile-menu .mobile-menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+@media (min-width: 768px) {
+    #articles-grid, #lessons-grid, #maps-grid, #games-grid,
+    #exam-hub, #kalkulyatorlar {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
