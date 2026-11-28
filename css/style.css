@@ -121,3 +121,17 @@ body .max-w-7xl {
   display: inline-flex; align-items: center; justify-content: center;
 }
 #auth-menu a[href]:hover, #auth-menu-mobile a[href]:hover { filter: brightness(.96); }
+
+/* Menyuda aktiv səhifə (aria-current="page"): bg-geo-600 / text-white Tailwind-in "geo" rəngi
+   yüklənməyəndə açıq temada ağ fonda ağ yazı qalırdı (mobil menyuda "Əsas Səhifə" görünmürdü).
+   ID ilə başlayan selektor utility siniflərdən güclüdür; rəng hər iki temada eynidir. */
+#desktop-nav a[aria-current="page"],
+#mobile-menu a[aria-current="page"] {
+    background-color: #059669;
+    color: #fff;
+}
+#desktop-nav a[aria-current="page"]:hover,
+#mobile-menu a[aria-current="page"]:hover {
+    background-color: #047857;
+    color: #fff;
+}
