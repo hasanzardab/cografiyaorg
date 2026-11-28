@@ -541,29 +541,6 @@
         else if (e.key === 'ArrowLeft') { go(state.idx - 1); }
     });
 
-    // ---------- Tablar: rəsmi imtahanlar / mövzu üzrə sürətli test ----------
-    const tabExams = document.getElementById('tab-exams');
-    const tabQuick = document.getElementById('tab-quick');
-    const panelExams = document.getElementById('panel-exams');
-    const panelQuick = document.getElementById('panel-quick');
-    function showTab(which) {
-        const ex = which === 'exams';
-        panelExams.classList.toggle('hidden', !ex);
-        panelQuick.classList.toggle('hidden', ex);
-        [[tabExams, ex], [tabQuick, !ex]].forEach(([t, on]) => {
-            t.setAttribute('aria-selected', String(on));
-            t.className = 'px-5 py-2.5 text-xs font-bold rounded-xl transition ' + (on ? 'bg-geo-600 text-white shadow-md' : 'bg-slate-800 text-slate-300 hover:bg-slate-700');
-        });
-    }
-    if (tabExams && tabQuick && panelExams && panelQuick) {
-        tabExams.addEventListener('click', () => { showTab('exams'); });
-        tabQuick.addEventListener('click', () => {
-            if (state && !confirm('İmtahan davam edir. Başqa bölməyə keçsən, cavabların itəcək. Keçmək istəyirsən?')) return;
-            if (state) renderHub();
-            showTab('quick');
-        });
-    }
-
     // ---------- Başlanğıc ----------
     // auth.js (defer) bu skriptdən sonra işləyir; DOMContentLoaded-də hesab nəticələrini yükləyib kartları yeniləyirik
     document.addEventListener('DOMContentLoaded', () => {
@@ -571,17 +548,5 @@
     });
     const params = new URLSearchParams(location.search);
     const wantExam = params.get('exam');
-    if (params.get('cat') && tabQuick) {
-        showTab('quick');
-        renderHubSilently();
-    } else {
-        showTab('exams');
-        if (wantExam && EXAMS[wantExam]) renderIntro(wantExam); else renderHub();
-    }
-    // ?cat=... ilə gələndə də imtahan kartları hazır olsun (URL-i dəyişmədən)
-    function renderHubSilently() {
-        const keep = location.href;
-        renderHub();
-        try { history.replaceState(null, '', keep); } catch (e) { /* ignore */ }
-    }
+    if (wantExam && EXAMS[wantExam]) renderIntro(wantExam); else renderHub();
 })();
