@@ -102,7 +102,7 @@ Menyudakı düymələr `#auth-menu` (masaüstü, 1280px və yuxarı) və `#auth-
 
 ## İdarə paneli (admin.html)
 
-Kodu dəyişmədən və GitHub-a yükləmədən imtahan və xəbər əlavə etmək üçün `admin.html` səhifəsi var. Məzmun Supabase-dəki `site_content` cədvəlinə yazılır, sayt onu hər açılışda oxuyur (`js/dynamic.js`). Supabase əlçatmaz olsa sayt köhnə statik fayllarla (`exams-data.js`, `data/*.json`) olduğu kimi işləyir.
+Kodu dəyişmədən və GitHub-a yükləmədən imtahan, məqalə, videodərs, xəbər və günün faktı əlavə etmək üçün `admin.html` səhifəsi var. Məzmun Supabase-dəki `site_content` cədvəlinə yazılır, sayt onu hər açılışda oxuyur (`js/dynamic.js`). Supabase əlçatmaz olsa sayt köhnə statik fayllarla (`exams-data.js`, `data/*.json`) olduğu kimi işləyir.
 
 **Bir dəfəlik quraşdırma**
 
@@ -116,6 +116,11 @@ Kodu dəyişmədən və GitHub-a yükləmədən imtahan və xəbər əlavə etm�
 - **Xəbər lenti:** əl ilə xəbər əlavə etmək; avtomatik toplanan `data/news.json` ilə birləşib tarixə görə sıralanır.
 - Admin imtahanları əsas səhifədəki "Son əlavə edilmiş testlər"də də avtomatik görünür (`data/tests.json`-a toxunmaq lazım deyil).
 - **Günün faktı:** əsas səhifədəki "Günün coğrafi faktı" kartı (`js/daily-fact.js`) hər gün gecə yarısı avtomatik növbəti fakta keçir, heç bir server və ya cron lazım deyil. Siyahı `data/facts.json` (hazır faktlar) və admin paneldəki "Günün faktı" bölməsindəndir. Faktda konkret tarix seçsəniz, həmin gün məhz o göstərilir (məs. bayram və ya tarixi gün); tarixsiz faktlar ümumi növbəyə qoşulur. Mövcud quraşdırmada `supabase/admin.sql` faylını təkrar işə salın (təhlükəsizdir), çünki cədvələ yeni `fact` növü əlavə olunub.
+- **Məqalələr və Videodərslər:** panelin "Məqalələr" və "Videodərslər" bölmələri `data/articles.json` və `data/lessons.json` fayllarını əl ilə dəyişmək ehtiyacını aradan qaldırır. Admin məzmunu bazada (`kind = 'article'` / `'lesson'`) saxlanılır və JSON-dakılarla birlikdə, tarixə görə göstərilir (`js/articles.js`, `js/lessons.js`). JSON faylları olduğu kimi qalır:
+  - Məqalə redaktorunda abzas, alt başlıq, siyahı, cədvəl, şəkil və qalereya blokları var; mətni yapışdırıb (`## Başlıq`, `- maddə`) bloklara çevirmək də olur.
+  - Videodərs üçün YouTube linkini yapışdırmaq kifayətdir (video ID avtomatik tanınır). Eyni video iki dəfə göstərilmir.
+  - Siyahıdakı "Köçür və aç" hazır (JSON) elementi redaktə üçün bazaya köçürür: eyni id/video ilə yadda saxlanılan versiya JSON-dakını əvəz edir. "Saytdan gizlət" JSON-dakı elementi silmədən saytdan çıxarır, "Yenidən göstər" qaytarır.
+  - "Gizlət" bazadakı elementi dərc etmədən saxlayır. Mövcud quraşdırmada `supabase/admin.sql` faylını təkrar işə salın (təhlükəsizdir), çünki cədvələ yeni `article` və `lesson` növləri əlavə olunub.
 - Yazma icazəsi yalnız `admins` cədvəlindəki hesablara verilir (RLS). Oxumaq hamıya açıqdır, ancaq dərc olunmuş sətirlər görünür.
 
 ## Oyunlar, xəritələr və simulyasiyalar
@@ -130,11 +135,11 @@ GeoAtlas-dan köçürülən səhifələr saytın başlıq/altlıq qabığında v
 
 ## Məqalələr
 
-Məqalələr `data/articles.json` faylındadır. Yeni məqalə üçün `items`-ə blok əlavə edin: `id`, `date` (`YYYY-MM-DD`), `read` (oxuma dəqiqəsi), `tag`, `color` (`geo`, `ocean`, `amber`, `purple`), `title`, `summary`, `body`, `image` (https ünvanı, istəyə görə), `alt`. Faylda yerləşmə sırasının əhəmiyyəti yoxdur: məqalələr `date`-ə görə sıralanır, ən yenisi əvvəldə görünür. Əsas səhifədə ən yeni 3 məqalə göstərilir, son 7 gündə əlavə olunanlarda "YENİ" nişanı olur.
+Məqalələr `data/articles.json` faylındadır (və ya admin paneldən əlavə olunur, yuxarıya bax). Faylda yeni məqalə üçün `items`-ə blok əlavə edin: `id`, `date` (`YYYY-MM-DD`), `read` (oxuma dəqiqəsi), `tag`, `color` (`geo`, `ocean`, `amber`, `purple`), `title`, `summary`, `body`, `image` (https ünvanı, istəyə görə), `alt`. Faylda yerləşmə sırasının əhəmiyyəti yoxdur: məqalələr `date`-ə görə sıralanır, ən yenisi əvvəldə görünür. Əsas səhifədə ən yeni 3 məqalə göstərilir, son 7 gündə əlavə olunanlarda "YENİ" nişanı olur.
 
 ## Dərslər (videodərslər)
 
-`articles.html` səhifəsində iki bölmə var: **Məqalələr** və **Dərslər**. Keçid düymələri başlığın altındadır; birbaşa keçid üçün `articles.html#dersler` ünvanından istifadə edin. Dərslər `data/lessons.json` faylından oxunur. Yeni dərs üçün `items`-ə blok əlavə edin:
+`articles.html` səhifəsində iki bölmə var: **Məqalələr** və **Dərslər**. Keçid düymələri başlığın altındadır; birbaşa keçid üçün `articles.html#dersler` ünvanından istifadə edin. Dərslər `data/lessons.json` faylından və admin paneldən oxunur. Faylda yeni dərs üçün `items`-ə blok əlavə edin:
 
 ```json
 {
