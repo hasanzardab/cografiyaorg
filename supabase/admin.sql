@@ -13,7 +13,7 @@ returns boolean language sql stable security definer set search_path = public as
     select exists (select 1 from public.admins where user_id = auth.uid());
 $$;
 
--- 2) Məzmun cədvəli: kind = 'exam' | 'news' | 'fact'
+-- 2) Məzmun cədvəli: kind = 'exam' | 'news' | 'fact' | 'article' | 'lesson'
 create table if not exists public.site_content (
     kind        text not null,
     id          text not null check (id ~ '^[A-Za-z0-9_-]{1,60}$'),
@@ -24,9 +24,9 @@ create table if not exists public.site_content (
     updated_at  timestamptz not null default now(),
     primary key (kind, id)
 );
--- Növlər: exam, news, fact (kod təkrar işə salınanda da təhlükəsizdir)
+-- Növlər: exam, news, fact, article, lesson (kod təkrar işə salınanda da təhlükəsizdir)
 alter table public.site_content drop constraint if exists site_content_kind_check;
-alter table public.site_content add constraint site_content_kind_check check (kind in ('exam','news','fact'));
+alter table public.site_content add constraint site_content_kind_check check (kind in ('exam','news','fact','article','lesson'));
 
 create index if not exists site_content_kind_idx on public.site_content (kind, published, sort desc, created_at desc);
 

@@ -1,4 +1,5 @@
 // Coğrafiya.org - idarə paneli (admin.html). Məzmun Supabase-dəki site_content cədvəlinə yazılır.
+// İmtahan, məqalə, videodərs, xəbər və günün faktı idarə olunur.
 // Əvvəlcə supabase/admin.sql faylını SQL Editor-də işə salın və özünüzü admins cədvəlinə əlavə edin.
 (function () {
     'use strict';
@@ -61,6 +62,7 @@
     function dbErr(e) {
         var m = ((e && e.message) || '').toLowerCase();
         if (m.includes('relation') && m.includes('does not exist')) return 'Cədvəl yoxdur: supabase/admin.sql faylını SQL Editor-də işə salın.';
+        if (m.includes('site_content_kind_check')) return 'Bazada "article" və "lesson" növləri hələ açılmayıb: supabase/admin.sql faylını SQL Editor-də təkrar işə salın.';
         if (m.includes('row-level security') || m.includes('permission')) return 'İcazə yoxdur: hesabınız admins cədvəlində deyil.';
         if (m.includes('jwt') || m.includes('expired')) return 'Sessiya bitib. Səhifəni yeniləyib yenidən daxil olun.';
         return 'Xəta: ' + ((e && e.message) || 'naməlum');
@@ -116,7 +118,7 @@
     function render() {
         paintTabs();
         view.replaceChildren(h('p', 'text-sm text-slate-500', 'Yüklənir…'));
-        ({ exam: renderExamList, news: renderNewsList, fact: renderFactList })[tab]();
+        ({ exam: renderExamList, article: renderArticleList, lesson: renderLessonList, news: renderNewsList, fact: renderFactList })[tab]();
     }
 
     // ---------- bazaya əməliyyatlar ----------
@@ -155,13 +157,13 @@
                 var card = h('div', 'bg-white border border-slate-200 rounded-xl p-3 flex flex-wrap items-center gap-3');
                 var info = h('div', 'flex-1 min-w-[200px]');
                 info.append(h('div', 'font-bold text-sm text-slate-900', d.title || row.id),
-                    h('div', 'text-xs text-slate-500', row.id + ' · ' + ((d.questions || []).length) + ' sual · ' + (row.published ? 'dərc olunub' : 'gizlidir')));
+                    h('div', 'text-xs text-slate-500', row.id + ' · ' + ((d.questions || []).length) + ' sual · ' + (row.published ? 'dərc olunub' : (d.draft ? 'qaralama' : 'gizlidir'))));
                 var acts = h('div', 'flex flex-wrap gap-2');
                 acts.append(
                     btn('Redaktə', BTN_LIGHT, function () { renderExamEditor(row, rows); }),
-                    btn(row.published ? 'Gizlət' : 'Dərc et', BTN_LIGHT, function () {
+                    (d.draft ? h('span', 'text-xs text-amber-700 self-center', 'Dərc üçün redaktə edib saxlayın') : btn(row.published ? 'Gizlət' : 'Dərc et', BTN_LIGHT, function () {
                         setPublished('exam', row.id, !row.published).then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else render(); });
-                    }),
+                    })),
                     btn('Önə çıxar', BTN_LIGHT, function () {
                         bringFront('exam', row.id, rows).then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else render(); });
                     }),
@@ -206,6 +208,7 @@
             return { q: q.q || '', opts: (q.opts || []).slice(), ans: Number.isInteger(q.ans) ? q.ans : 0, img: q.img || '', exp: q.exp || '' };
         });
         if (!questions.length) questions.push({ q: '', opts: ['', '', '', ''], ans: 0, img: '', exp: '' });
+        questions.forEach(function (q) { while (q.opts.length < 2) q.opts.push(''); });
 
         var f = {
             id: inp(row ? row.id : '', 'məs. bsq3_7'),
@@ -225,7 +228,7 @@
         ['Asan', 'Orta', 'Peşəkar'].forEach(function (l) { var o = h('option', '', l); o.value = l; level.append(o); });
         level.value = d.level || 'Orta';
         var shuffle = h('input'); shuffle.type = 'checkbox'; shuffle.checked = d.shuffle !== false;
-        var published = h('input'); published.type = 'checkbox'; published.checked = row ? !!row.published : true;
+        var published = h('input'); published.type = 'checkbox'; published.checked = row ? (d.draft ? true : !!row.published) : true;
 
         var qBox = h('div', 'space-y-4');
 
@@ -300,12 +303,28 @@
             } catch (e) { say('JSON xətası: ' + e.message, 'err'); }
         }));
 
-        function collect() {
+        function collect(draft) {
             var id = f.id.value.trim();
             if (!/^[A-Za-z0-9_-]{1,60}$/.test(id)) throw new Error('ID yalnız latın hərfləri, rəqəm, _ və - ola bilər (məs. bsq3_7).');
             if (isNew && allRows.some(function (x) { return x.id === id; })) throw new Error('Bu ID artıq mövcuddur.');
             var title = f.title.value.trim();
             if (!title) throw new Error('Başlıq boş ola bilməz.');
+            if (draft) {
+                // qaralama: suallar yarımçıq ola bilər, olduğu kimi saxlanılır
+                var dq = questions.map(function (q) {
+                    var o = { q: q.q, opts: q.opts.map(String), ans: q.ans };
+                    if (q.img.trim()) o.img = q.img.trim();
+                    if (q.exp.trim()) o.exp = q.exp.trim();
+                    return o;
+                });
+                var dp = parseInt(f.pass.value, 10), dm = parseInt(f.time.value || '0', 10);
+                return { id: id, data: {
+                    code: f.code.value.trim(), kind: f.kind.value.trim(), title: title, level: level.value,
+                    icon: f.icon.value.trim() || '📘', desc: f.desc.value.trim(), pass: dp >= 0 ? dp : 0,
+                    time: (dm >= 0 && dm <= 600 ? dm : 0) * 60, shuffle: shuffle.checked,
+                    passMsg: f.passMsg.value.trim(), failMsg: f.failMsg.value.trim(), questions: dq, draft: true
+                } };
+            }
             var qs = questions.map(function (q, i) {
                 var keep = [], ans = 0;
                 q.opts.forEach(function (o, oi) {
@@ -356,6 +375,14 @@
             saveRow('exam', c.id, c.data, published.checked).then(function (x) {
                 if (x.error) { say(dbErr(x.error), 'err'); return; }
                 say('Yadda saxlandı. Dəyişiklik saytda dərhal görünür.');
+                tab = 'exam'; render();
+            });
+        }), btn('Qaralama kimi saxla', BTN_LIGHT, function () {
+            var c;
+            try { c = collect(true); } catch (e) { say(e.message, 'err'); return; }
+            saveRow('exam', c.id, c.data, false).then(function (x) {
+                if (x.error) { say(dbErr(x.error), 'err'); return; }
+                say('Qaralama saxlandı (saytda görünmür). Siyahıdan "Redaktə" ilə davam edə bilərsiniz.');
                 tab = 'exam'; render();
             });
         }), btn('Ləğv et', BTN_LIGHT, function () { say(''); render(); }));
@@ -496,6 +523,540 @@
             });
         }), btn('Ləğv et', BTN_LIGHT, function () { say(''); render(); }));
         view.replaceChildren(form);
+    }
+
+    // =====================  MƏQALƏLƏR VƏ VİDEODƏRSLƏR  =====================
+    // Növlər: article, lesson. data/articles.json və data/lessons.json fayllarına toxunulmur:
+    // admin məzmunu onların üzərinə əlavə olunur (eyni id / eyni video olarsa admin versiyası əvəz edir).
+    // data.hidden = true -> element saytda göstərilmir; data.tombstone = true -> yalnız statik elementi gizlədir.
+    var COLORS = [['geo', 'Yaşıl'], ['ocean', 'Mavi'], ['amber', 'Narıncı'], ['purple', 'Bənövşəyi']];
+    var BLOCK_TYPES = [['p', 'Abzas'], ['h', 'Alt başlıq'], ['list', 'Siyahı'], ['table', 'Cədvəl'], ['image', 'Şəkil'], ['gallery', 'Qalereya']];
+
+    function pad2(n) { return (n < 10 ? '0' : '') + n; }
+    function todayStr() { var d = new Date(); return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+    function slugH(s) { return slug(s).replace(/_/g, '-').replace(/^-+|-+$/g, ''); }
+    function uniq(a) { return a.filter(function (x, i) { return x && a.indexOf(x) === i; }); }
+    function clone(x) { return JSON.parse(JSON.stringify(x)); }
+    function okSrc(u) { return /^https:\/\//i.test(u) || (/^[\w\-./%]+$/.test(u) && u.indexOf('//') !== 0); }
+
+    function selectEl(opts, value, fn) {
+        var s = h('select', INPUT);
+        opts.forEach(function (o) { var op = h('option', '', o[1]); op.value = o[0]; s.append(op); });
+        s.value = value || '';
+        if (fn) s.addEventListener('change', function () { fn(s.value); });
+        return s;
+    }
+    function checkbox(checked) { var c = h('input'); c.type = 'checkbox'; c.checked = !!checked; return c; }
+    function tagInp(value, tags, id) {
+        var i = inp(value, 'məs. Kartoqrafiya');
+        var dl = h('datalist'); dl.id = id;
+        uniq(tags).forEach(function (t) { var o = h('option'); o.value = t; dl.append(o); });
+        i.setAttribute('list', id);
+        var w = h('div'); w.append(i, dl); w.input = i;
+        return w;
+    }
+    function fetchStatic(file) {
+        return fetch('data/' + file + '?t=' + Date.now(), { cache: 'no-store' })
+            .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+            .then(function (d) { return Array.isArray(d.items) ? d.items : []; })
+            .catch(function () { return []; });
+    }
+    function toggleHidden(kind, row) {
+        var data = Object.assign({}, row.data || {});
+        if (data.hidden) delete data.hidden; else data.hidden = true;
+        return saveRow(kind, row.id, data, true);
+    }
+    function done(x, okMsg) {
+        if (x.error) say(dbErr(x.error), 'err');
+        else { if (okMsg) say(okMsg); render(); }
+    }
+
+    // Ortaq siyahı: bazadakı elementlər + saytdakı statik (JSON) elementlər
+    function renderContentList(cfg) {
+        Promise.all([listRows(cfg.kind), fetchStatic(cfg.file)]).then(function (res) {
+            var r = res[0];
+            if (r.error) { view.replaceChildren(); say(dbErr(r.error), 'err'); return; }
+            var rows = (r.data || []).slice().sort(function (a, b) {
+                return String((b.data || {}).date || '').localeCompare(String((a.data || {}).date || ''));
+            });
+            var statics = res[1].map(function (it) { return { item: it, id: cfg.staticId(it) }; }).filter(function (s) { return s.id; });
+            var byId = {}, have = {};
+            statics.forEach(function (s) { byId[s.id] = s; });
+            rows.forEach(function (x) { have[x.id] = true; });
+            var ctx = { rows: rows, statics: statics };
+            var real = rows.filter(function (x) { return !(x.data || {}).tombstone; });
+
+            var wrap = h('div', 'space-y-6');
+            var head = h('div', 'flex flex-wrap items-center justify-between gap-3');
+            head.append(h('h2', 'text-lg font-black text-slate-900', cfg.title + ' (' + real.length + ')'),
+                btn(cfg.newLabel, BTN_PRIMARY, function () { cfg.edit(null, ctx); }));
+            wrap.append(head, h('p', 'text-xs text-slate-500', cfg.note));
+
+            var list = h('div', 'space-y-2');
+            if (!rows.length) list.append(h('p', 'text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-xl p-4', cfg.emptyText));
+            rows.forEach(function (row) {
+                var d = row.data || {};
+                var card = h('div', 'bg-white border border-slate-200 rounded-xl p-3 flex flex-wrap items-center gap-3');
+                var info = h('div', 'flex-1 min-w-[200px]');
+                var acts = h('div', 'flex flex-wrap gap-2');
+                if (d.tombstone) {
+                    info.append(h('div', 'font-bold text-sm text-slate-900', d.title || row.id),
+                        h('div', 'text-xs text-amber-700', 'Saytdakı statik element gizlədilib'));
+                    acts.append(btn('Yenidən göstər', BTN_LIGHT, function () { delRow(cfg.kind, row.id).then(function (x) { done(x, 'Element yenidən saytda görünür.'); }); }));
+                } else {
+                    var overrides = !!byId[row.id];
+                    info.append(h('div', 'font-bold text-sm text-slate-900', d.title || row.id),
+                        h('div', 'text-xs text-slate-500', cfg.rowMeta(row) + ' · ' + (d.draft ? 'qaralama' : d.hidden ? 'gizlidir' : 'dərc olunub') + (overrides ? ' · statik versiyanı əvəz edir' : '')));
+                    var a = h('a', BTN_LIGHT, 'Bax'); a.href = cfg.viewHref; a.target = '_blank'; a.rel = 'noopener';
+                    acts.append(
+                        btn('Redaktə', BTN_LIGHT, function () { cfg.edit(row, ctx); }),
+                        (d.draft ? h('span', 'text-xs text-amber-700 self-center', 'Dərc üçün redaktə edib saxlayın') : btn(d.hidden ? 'Göstər' : 'Gizlət', BTN_LIGHT, function () { toggleHidden(cfg.kind, row).then(function (x) { done(x); }); })),
+                        a,
+                        btn('Sil', BTN_DANGER, function () {
+                            var extra = overrides ? '\nSaytdakı köhnə (statik) versiya yenidən görünəcək.' : '';
+                            if (!confirm('"' + (d.title || row.id) + '" həmişəlik silinsin?' + extra)) return;
+                            delRow(cfg.kind, row.id).then(function (x) { done(x, 'Silindi.'); });
+                        }));
+                }
+                card.append(info, acts);
+                list.append(card);
+            });
+            wrap.append(list);
+
+            var rest = statics.filter(function (s) { return !have[s.id]; });
+            if (rest.length) {
+                var box = h('details', 'bg-white border border-slate-200 rounded-xl p-3');
+                box.append(h('summary', 'text-sm font-bold text-slate-700 cursor-pointer', cfg.staticTitle + ' (' + rest.length + ')'));
+                var sl = h('div', 'mt-3 space-y-2');
+                rest.forEach(function (s) {
+                    var line = h('div', 'flex flex-wrap items-center gap-3');
+                    var t = h('div', 'flex-1 min-w-[200px]');
+                    t.append(h('div', 'text-sm text-slate-900', cfg.itemTitle(s.item)), h('div', 'text-[11px] text-slate-400', cfg.itemMeta(s.item)));
+                    line.append(t,
+                        btn('Köçür və aç', BTN_LIGHT, function () { cfg.edit({ id: s.id, data: clone(s.item), isCopy: true }, ctx); }),
+                        btn('Saytdan gizlət', BTN_DANGER, function () {
+                            if (!confirm('"' + cfg.itemTitle(s.item) + '" saytdan gizlədilsin? (Sonra "Yenidən göstər" ilə qaytarmaq olar.)')) return;
+                            saveRow(cfg.kind, s.id, Object.assign({ hidden: true, tombstone: true, title: cfg.itemTitle(s.item) }, cfg.keep ? cfg.keep(s.item) : {}), true).then(function (x) { done(x, 'Gizlədildi.'); });
+                        }));
+                    sl.append(line);
+                });
+                box.append(sl, h('p', 'text-[11px] text-slate-400 mt-2', 'Köçürülən element yadda saxlandıqda saytdakı JSON versiyasının yerinə keçir (eyni id). JSON faylına toxunulmur.'));
+                wrap.append(box);
+            }
+            view.replaceChildren(wrap);
+        });
+    }
+
+    // ---------- məqalələr ----------
+    function renderArticleList() {
+        renderContentList({
+            kind: 'article', file: 'articles.json', title: 'Məqalələr', newLabel: '+ Yeni məqalə', viewHref: 'articles.html',
+            note: 'Burada əlavə etdiyiniz məqalələr data/articles.json-dakı məqalələrlə birlikdə, tarixə görə (ən yenisi əvvəldə) göstərilir.',
+            emptyText: 'Hələ məqalə əlavə edilməyib. "Yeni məqalə" düyməsi ilə başlayın.',
+            staticTitle: 'Saytdakı hazır (JSON) məqalələr', edit: renderArticleEditor,
+            staticId: function (a) { return a && a.title && /^[A-Za-z0-9_-]{1,60}$/.test(a.id || '') ? a.id : ''; },
+            itemTitle: function (a) { return a.title; },
+            itemMeta: function (a) { return (a.date || '') + ' · ' + (a.tag || '') + ' · ' + a.id; },
+            rowMeta: function (row) { var d = row.data || {}; return (d.date || '') + ' · ' + (d.tag || '') + ' · ' + row.id; }
+        });
+    }
+
+    // Sadə mətn -> bloklar: boş sətirlə ayrılmış hissələr; "## Başlıq", "- maddə", "1. maddə"
+    function textToBlocks(text) {
+        var out = [];
+        String(text).replace(/\r/g, '').split(/\n{2,}/).forEach(function (chunk) {
+            var lines = chunk.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+            while (lines.length && /^#{1,4}\s+\S/.test(lines[0])) out.push({ type: 'h', text: lines.shift().replace(/^#{1,4}\s+/, '') });
+            if (!lines.length) return;
+            if (lines.every(function (l) { return /^[-•*]\s+/.test(l); })) {
+                out.push({ type: 'list', items: lines.map(function (l) { return l.replace(/^[-•*]\s+/, ''); }) });
+            } else if (lines.every(function (l) { return /^\d+[.)]\s+/.test(l); })) {
+                out.push({ type: 'list', ordered: true, items: lines.map(function (l) { return l.replace(/^\d+[.)]\s+/, ''); }) });
+            } else out.push({ type: 'p', text: lines.join(' ') });
+        });
+        return out;
+    }
+    function blankBlock(type) {
+        return ({
+            p: { type: 'p', text: '' }, h: { type: 'h', text: '' },
+            list: { type: 'list', items: [] }, table: { type: 'table', headers: [], rows: [] },
+            image: { type: 'image', src: '', alt: '', caption: '' }, gallery: { type: 'gallery', images: [] }
+        })[type];
+    }
+    function splitCells(s) { return String(s).split('|').map(function (x) { return x.trim(); }); }
+
+    function renderArticleEditor(row, ctx) {
+        var d = row ? clone(row.data || {}) : {};
+        var blocks = (Array.isArray(d.blocks) ? d.blocks : []).filter(function (b) { return b && typeof b === 'object'; });
+        blocks.forEach(function (b) { if (!BLOCK_TYPES.some(function (t) { return t[0] === b.type; })) b.type = 'p'; });
+        if (!blocks.length && d.body) blocks = textToBlocks(d.body);
+
+        var tags = ctx.rows.map(function (x) { return (x.data || {}).tag; }).concat(ctx.statics.map(function (s) { return s.item.tag; }));
+        var f = {
+            id: inp(row ? row.id : '', 'məs. relyef-formalari'),
+            title: inp(d.title, 'Məqalənin başlığı'),
+            date: inp(d.date || todayStr(), '', 'date'),
+            read: inp(d.read != null ? d.read : '', 'oxuma dəqiqəsi', 'number'),
+            summary: area(d.summary, 3, 'Kartda görünən qısa təsvir (1-3 cümlə)'),
+            image: inp(d.image, 'https://… (kartın üz qabığı, istəyə görə)'),
+            alt: inp(d.alt, 'Şəklin təsviri (istəyə görə)')
+        };
+        f.id.disabled = !!row; f.id.classList.add('font-mono');
+        if (!row) f.title.addEventListener('blur', function () { if (!f.id.value.trim()) f.id.value = slugH(f.title.value).slice(0, 60); });
+        var tagW = tagInp(d.tag, tags, 'art-tags');
+        var color = selectEl(COLORS, COLORS.some(function (c) { return c[0] === d.color; }) ? d.color : 'geo');
+        var shown = checkbox(row ? (d.draft ? true : !d.hidden) : true);
+
+        // ----- blok redaktoru -----
+        var bBox = h('div', 'space-y-3');
+        function blockBody(b) {
+            var box = h('div', 'space-y-2');
+            var i;
+            if (b.type === 'p') {
+                i = area(b.text, 4, 'Abzasın mətni. **qalın** yazmaq üçün ulduzlardan istifadə edin.');
+                i.addEventListener('input', function () { b.text = i.value; });
+                box.append(i);
+            } else if (b.type === 'h') {
+                i = inp(b.text, 'Alt başlıq');
+                i.addEventListener('input', function () { b.text = i.value; });
+                box.append(i);
+            } else if (b.type === 'list') {
+                i = area((b.items || []).join('\n'), 4, 'Hər sətir bir maddə');
+                i.addEventListener('input', function () { b.items = i.value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean); });
+                var ord = checkbox(b.ordered);
+                ord.addEventListener('change', function () { b.ordered = ord.checked; });
+                var ol = h('label', 'flex items-center gap-2 text-sm'); ol.append(ord, h('span', '', 'Nömrələnmiş siyahı'));
+                box.append(i, ol);
+            } else if (b.type === 'table') {
+                var hd = inp((b.headers || []).join(' | '), 'Başlıqlar: Ad | Sahə | Əhali');
+                hd.addEventListener('input', function () { b.headers = splitCells(hd.value).filter(Boolean); });
+                var rw = area((b.rows || []).map(function (r) { return (Array.isArray(r) ? r : [r]).join(' | '); }).join('\n'), 5, 'Hər sətir bir cərgə, xanalar | ilə ayrılır');
+                rw.classList.add('font-mono', 'text-xs');
+                rw.addEventListener('input', function () {
+                    b.rows = rw.value.split('\n').filter(function (s) { return s.trim(); }).map(splitCells);
+                });
+                var cp = inp(b.caption, 'Cədvəlin alt yazısı (istəyə görə)');
+                cp.addEventListener('input', function () { b.caption = cp.value; });
+                box.append(field('Başlıq cərgəsi', hd), field('Cərgələr', rw), field('Alt yazı', cp));
+            } else if (b.type === 'image') {
+                var src = inp(b.src, 'https://… və ya images/sekil.jpg');
+                src.addEventListener('input', function () { b.src = src.value; });
+                var alt = inp(b.alt, 'Şəklin təsviri'); alt.addEventListener('input', function () { b.alt = alt.value; });
+                var cap = inp(b.caption, 'Alt yazı (istəyə görə)'); cap.addEventListener('input', function () { b.caption = cap.value; });
+                var al = selectEl([['', 'Mərkəzdə'], ['left', 'Solda (mətn ətrafında)'], ['right', 'Sağda (mətn ətrafında)']], b.align, function (v) { b.align = v; });
+                var sz = selectEl([['', 'Tam en'], ['sm', 'Kiçik'], ['md', 'Orta'], ['lg', 'Böyük']], b.size, function (v) { b.size = v; });
+                var g = h('div', 'grid sm:grid-cols-2 gap-3');
+                g.append(field('Şəklin ünvanı', src), field('Təsvir (alt)', alt), field('Alt yazı', cap), field('Yerləşmə', al), field('Ölçü', sz));
+                box.append(g);
+            } else if (b.type === 'gallery') {
+                i = area((b.images || []).map(function (x) { return (x.src || '') + (x.caption ? ' | ' + x.caption : ''); }).join('\n'), 4, 'Hər sətir bir şəkil: ünvan | alt yazı');
+                i.classList.add('font-mono', 'text-xs');
+                i.addEventListener('input', function () {
+                    b.images = i.value.split('\n').filter(function (s) { return s.trim(); }).map(function (s) {
+                        var p = splitCells(s); var o = { src: p[0] }; if (p.slice(1).join(' | ')) o.caption = p.slice(1).join(' | '); return o;
+                    });
+                });
+                box.append(i);
+            }
+            return box;
+        }
+        function paintBlocks() {
+            bBox.replaceChildren();
+            if (!blocks.length) bBox.append(h('p', 'text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-xl p-4', 'Hələ blok yoxdur. Aşağıdakı düymələrlə əlavə edin və ya mətni yapışdırıb bloklara çevirin.'));
+            blocks.forEach(function (b, bi) {
+                var card = h('div', 'bg-white border border-slate-200 rounded-xl p-3 space-y-2');
+                var top = h('div', 'flex flex-wrap items-center justify-between gap-2');
+                var typeSel = selectEl(BLOCK_TYPES, b.type, function (v) {
+                    var nb = blankBlock(v);
+                    if (b.text != null && 'text' in nb) nb.text = b.text;
+                    blocks[bi] = nb; paintBlocks();
+                });
+                typeSel.style.width = 'auto';
+                var tools = h('div', 'flex gap-1.5');
+                tools.append(
+                    btn('↑', BTN_LIGHT, function () { if (bi > 0) { blocks.splice(bi - 1, 0, blocks.splice(bi, 1)[0]); paintBlocks(); } }),
+                    btn('↓', BTN_LIGHT, function () { if (bi < blocks.length - 1) { blocks.splice(bi + 1, 0, blocks.splice(bi, 1)[0]); paintBlocks(); } }),
+                    btn('Sil', BTN_DANGER, function () { blocks.splice(bi, 1); paintBlocks(); }));
+                top.append(typeSel, tools);
+                card.append(top, blockBody(b));
+                bBox.append(card);
+            });
+        }
+        paintBlocks();
+        var addBar = h('div', 'flex flex-wrap gap-2');
+        BLOCK_TYPES.forEach(function (t) { addBar.append(btn('+ ' + t[1], BTN_LIGHT, function () { blocks.push(blankBlock(t[0])); paintBlocks(); })); });
+
+        // mətndən bloklar
+        var paste = area('', 6, 'Mətni buraya yapışdırın. Boş sətir = yeni abzas. "## Başlıq" = alt başlıq, "- maddə" = siyahı.');
+        var pasteBox = h('details', 'bg-white border border-slate-200 rounded-xl p-3');
+        var pasteIn = h('div', 'mt-3 space-y-2');
+        pasteIn.append(paste, btn('Bloklara çevir və əlavə et', BTN_LIGHT, function () {
+            var nb = textToBlocks(paste.value);
+            if (!nb.length) { say('Yapışdırılan mətn boşdur.', 'err'); return; }
+            nb.forEach(function (b) { blocks.push(b); });
+            paste.value = ''; paintBlocks();
+            say(nb.length + ' blok əlavə edildi. Yadda saxlamağı unutmayın.');
+        }));
+        pasteBox.append(h('summary', 'text-sm font-bold text-slate-700 cursor-pointer', 'Mətndən bloklar yarat (yapışdır)'), pasteIn);
+
+        // JSON görünüşü
+        var jsonArea = area('', 8); jsonArea.classList.add('font-mono', 'text-xs');
+        var jsonBox = h('details', 'bg-white border border-slate-200 rounded-xl p-3');
+        var jsonIn = h('div', 'mt-3 space-y-2');
+        jsonIn.append(jsonArea, btn('JSON-u tətbiq et', BTN_LIGHT, function () {
+            try {
+                var arr = JSON.parse(jsonArea.value);
+                if (!Array.isArray(arr) || !arr.every(function (x) { return x && typeof x === 'object'; })) throw new Error('obyektlərdən ibarət massiv olmalıdır');
+                arr.forEach(function (b) { if (!BLOCK_TYPES.some(function (t) { return t[0] === b.type; })) b.type = 'p'; });
+                blocks = arr; paintBlocks(); say('Bloklar yeniləndi.');
+            } catch (e) { say('JSON xətası: ' + e.message, 'err'); }
+        }));
+        jsonBox.append(h('summary', 'text-sm font-bold text-slate-700 cursor-pointer', 'Bloklara JSON kimi bax / redaktə et (əlavə)'), jsonIn);
+        jsonBox.addEventListener('toggle', function () { if (jsonBox.open) jsonArea.value = JSON.stringify(blocks, null, 2); });
+
+        function cleanBlocks(lenient) {
+            var out = [];
+            blocks.forEach(function (b, i) {
+                var n = 'Blok ' + (i + 1) + ': ', o = Object.assign({}, b), t;
+                if (b.type === 'p') {
+                    t = String(b.text || '').trim();
+                    if (!t && !b.image) return;
+                    if (t) o.text = t; else delete o.text;
+                } else if (b.type === 'h') {
+                    t = String(b.text || '').trim(); if (!t) return; o.text = t;
+                } else if (b.type === 'list') {
+                    o.items = (b.items || []).map(String).map(function (s) { return s.trim(); }).filter(Boolean);
+                    if (!o.items.length) return;
+                    if (b.ordered) o.ordered = true; else delete o.ordered;
+                } else if (b.type === 'table') {
+                    o.headers = (b.headers || []).map(String).map(function (s) { return s.trim(); }).filter(Boolean);
+                    o.rows = (b.rows || []).filter(function (r) { return Array.isArray(r) && r.some(function (c) { return String(c).trim(); }); });
+                    if (!o.rows.length) return;
+                    if (!o.headers.length) delete o.headers;
+                    if (!String(b.caption || '').trim()) delete o.caption; else o.caption = b.caption.trim();
+                } else if (b.type === 'image') {
+                    t = String(b.src || '').trim();
+                    if (!t) return;
+                    if (!lenient && !okSrc(t)) throw new Error(n + 'şəkil ünvanı https:// ilə başlamalı və ya saytdakı qovluq yolu olmalıdır.');
+                    o.src = t;
+                    ['alt', 'caption', 'align', 'size'].forEach(function (k) { if (!String(b[k] || '').trim()) delete o[k]; else o[k] = String(b[k]).trim(); });
+                } else if (b.type === 'gallery') {
+                    o.images = (b.images || []).filter(function (x) { return x && String(x.src || '').trim(); });
+                    o.images.forEach(function (x) { if (!lenient && !okSrc(String(x.src).trim())) throw new Error(n + 'qalereyada yanlış şəkil ünvanı: ' + x.src); x.src = String(x.src).trim(); });
+                    if (!o.images.length) return;
+                }
+                out.push(o);
+            });
+            return out;
+        }
+
+        function collect(draft) {
+            var id = f.id.value.trim();
+            if (!/^[A-Za-z0-9_-]{1,60}$/.test(id)) throw new Error('ID yalnız latın hərfləri, rəqəm, _ və - ola bilər (maks. 60).');
+            if (!row) {
+                if (ctx.rows.some(function (x) { return x.id === id; })) throw new Error('Bu ID artıq mövcuddur.');
+                if (ctx.statics.some(function (s) { return s.id === id; })) throw new Error('Bu ID saytdakı hazır məqalədə var. Onu redaktə etmək üçün siyahıda "Köçür və aç" istifadə edin.');
+            }
+            var title = f.title.value.trim();
+            if (!title) throw new Error('Başlıq boş ola bilməz.');
+            var dateOk = /^\d{4}-\d{2}-\d{2}$/.test(f.date.value);
+            if (!dateOk && !draft) throw new Error('Tarixi seçin.');
+            var read = f.read.value === '' ? 0 : parseInt(f.read.value, 10);
+            if (!(read >= 0 && read <= 300)) { if (!draft) throw new Error('Oxuma müddəti 0-300 dəqiqə arası olmalıdır.'); read = 0; }
+            var img = f.image.value.trim();
+            if (img && !draft && !/^https:\/\//i.test(img)) throw new Error('Üz qabığı şəkli https:// ilə başlamalıdır.');
+            var bl = cleanBlocks(draft);
+            if (!bl.length && !draft) throw new Error('Məqalənin ən azı bir məzmun bloku olmalıdır.');
+            var firstP = bl.filter(function (b) { return b.type === 'p' && b.text; })[0];
+            var data = Object.assign({}, d, {
+                date: dateOk ? f.date.value : todayStr(), tag: tagW.input.value.trim(), color: color.value, title: title,
+                summary: f.summary.value.trim(), body: firstP ? firstP.text : (f.summary.value.trim() || title), blocks: bl
+            });
+            if (read) data.read = read; else delete data.read;
+            if (img) data.image = img; else delete data.image;
+            if (f.alt.value.trim()) data.alt = f.alt.value.trim(); else delete data.alt;
+            if (draft) { data.hidden = true; data.draft = true; }
+            else { if (shown.checked) delete data.hidden; else data.hidden = true; delete data.draft; }
+            delete data.tombstone;
+            return { id: id, data: data };
+        }
+
+        var form = h('div', 'space-y-5');
+        var grid = h('div', 'grid sm:grid-cols-2 gap-4');
+        grid.append(
+            field('Başlıq', f.title),
+            field('ID (dəyişmir)', f.id, row ? (row.isCopy ? 'Hazır məqalə ilə eyni ID: yadda saxlasanız onu əvəz edir' : '') : 'Avtomatik başlıqdan yaranır. Saytda hit sayğacı üçün istifadə olunur.'),
+            field('Tarix', f.date), field('Oxuma müddəti (dəq)', f.read),
+            field('Mövzu / etiket', tagW), field('Rəng', color));
+        form.append(h('h2', 'text-lg font-black text-slate-900', row ? 'Redaktə: ' + (d.title || row.id) : 'Yeni məqalə'), grid,
+            field('Qısa təsvir', f.summary),
+            (function () { var g = h('div', 'grid sm:grid-cols-2 gap-4'); g.append(field('Üz qabığı şəkli (https)', f.image), field('Üz qabığı təsviri', f.alt)); return g; })());
+        var l = h('label', 'flex items-center gap-2 text-sm'); l.append(shown, h('span', '', 'Saytda göstərilsin'));
+        form.append(l, h('h3', 'text-base font-black text-slate-900 pt-2', 'Məqalənin məzmunu'), bBox, addBar, pasteBox, jsonBox);
+
+        var bar = h('div', 'flex flex-wrap gap-3 pt-2 sticky bottom-0 bg-slate-50/95 py-3 border-t border-slate-200');
+        bar.append(btn('Yadda saxla', BTN_PRIMARY, function () {
+            var c;
+            try { c = collect(); } catch (e) { say(e.message, 'err'); return; }
+            saveRow('article', c.id, c.data, true).then(function (x) {
+                if (x.error) { say(dbErr(x.error), 'err'); return; }
+                say('Yadda saxlandı. Dəyişiklik saytda dərhal görünür.');
+                tab = 'article'; render();
+            });
+        }), btn('Qaralama kimi saxla', BTN_LIGHT, function () {
+            var c;
+            try { c = collect(true); } catch (e) { say(e.message, 'err'); return; }
+            saveRow('article', c.id, c.data, true).then(function (x) {
+                if (x.error) { say(dbErr(x.error), 'err'); return; }
+                say('Qaralama saxlandı (saytda görünmür). Siyahıdan "Redaktə" ilə davam edə bilərsiniz.');
+                tab = 'article'; render();
+            });
+        }), btn('Ləğv et', BTN_LIGHT, function () { say(''); render(); }));
+        form.append(bar);
+        view.replaceChildren(form);
+        window.scrollTo({ top: 0 });
+    }
+
+    // ---------- videodərslər ----------
+    var ID_RE = /^[\w-]{11}$/, LIST_RE = /^[\w-]{10,64}$/;
+    function toUrl(s) { try { return new URL(s); } catch (e) { return null; } }
+    function ytVideoId(raw) {
+        var s = String(raw == null ? '' : raw).trim();
+        if (ID_RE.test(s)) return s;
+        var u = toUrl(s);
+        if (!u) return null;
+        var host = u.hostname.replace(/^(www|m)\./, ''), id = null, m;
+        if (host === 'youtu.be') id = u.pathname.slice(1).split('/')[0];
+        else if (host === 'youtube.com' || host === 'youtube-nocookie.com') {
+            if (u.pathname === '/watch') id = u.searchParams.get('v');
+            else { m = /^\/(?:embed|shorts|live|v)\/([\w-]{11})/.exec(u.pathname); if (m) id = m[1]; }
+        }
+        return id && ID_RE.test(id) ? id : null;
+    }
+    function ytListId(raw) {
+        var s = String(raw == null ? '' : raw).trim();
+        if (!s) return null;
+        if (LIST_RE.test(s)) return s;
+        var u = toUrl(s);
+        var id = u && /(^|\.)youtube\.com$/.test(u.hostname) ? u.searchParams.get('list') : null;
+        return id && LIST_RE.test(id) ? id : null;
+    }
+    // Eyni açar = eyni dərs (video ID, yalnız playlist olarsa pl-ID)
+    function lessonKey(l) {
+        var v = ytVideoId(l && l.youtube);
+        if (v) return v;
+        var p = ytListId(l && l.playlist) || ytListId(l && l.youtube);
+        return p ? 'pl-' + p : '';
+    }
+    function lessonRowId(l) { var k = lessonKey(l); return k ? ('l_' + k).slice(0, 60) : ''; }
+
+    function renderLessonList() {
+        renderContentList({
+            kind: 'lesson', file: 'lessons.json', title: 'Videodərslər', newLabel: '+ Yeni videodərs', viewHref: 'articles.html#dersler',
+            note: 'Burada əlavə etdiyiniz videodərslər data/lessons.json-dakı dərslərlə birlikdə, tarixə görə (ən yenisi əvvəldə) göstərilir. Eyni video iki dəfə çıxmır.',
+            emptyText: 'Hələ videodərs əlavə edilməyib. "Yeni videodərs" düyməsi ilə başlayın.',
+            staticTitle: 'Saytdakı hazır (JSON) videodərslər', edit: renderLessonEditor,
+            staticId: function (l) { return l && l.title ? lessonRowId(l) : ''; },
+            keep: function (l) { var o = { youtube: l.youtube }; if (l.playlist) o.playlist = l.playlist; return o; },
+            itemTitle: function (l) { return l.title; },
+            itemMeta: function (l) { return (l.date || '') + ' · ' + (l.tag || '') + (l.duration ? ' · ' + l.duration + ' dəq' : ''); },
+            rowMeta: function (row) { var d = row.data || {}; return (d.date || '') + ' · ' + (d.tag || '') + (d.duration ? ' · ' + d.duration + ' dəq' : ''); }
+        });
+    }
+
+    function renderLessonEditor(row, ctx) {
+        var d = row ? clone(row.data || {}) : {};
+        var tags = ctx.rows.map(function (x) { return (x.data || {}).tag; }).concat(ctx.statics.map(function (s) { return s.item.tag; }));
+        var f = {
+            title: inp(d.title, 'Videodərsin başlığı'),
+            youtube: inp(d.youtube, 'https://youtu.be/XXXXXXXXXXX və ya 11 simvollu video ID'),
+            playlist: inp(d.playlist, 'Playlist linki və ya ID (istəyə görə)'),
+            date: inp(d.date || todayStr(), '', 'date'),
+            duration: inp(d.duration != null ? d.duration : '', 'dəqiqə', 'number'),
+            start: inp(d.start != null ? d.start : '', 'saniyə (istəyə görə)', 'number'),
+            summary: area(d.summary, 3, 'Qısa təsvir (2-3 cümlə)')
+        };
+        var tagW = tagInp(d.tag, tags, 'les-tags');
+        var color = selectEl(COLORS, COLORS.some(function (c) { return c[0] === d.color; }) ? d.color : 'geo');
+        var shown = checkbox(row ? (d.draft ? true : !d.hidden) : true);
+        var hint = h('span', 'block text-[11px] mt-1');
+        function paintHint() {
+            var v = ytVideoId(f.youtube.value);
+            if (v) { hint.textContent = 'Video tapıldı: ' + v; hint.className = 'block text-[11px] mt-1 text-emerald-700'; }
+            else if (f.youtube.value.trim() || f.playlist.value.trim()) {
+                var p = ytListId(f.playlist.value) || ytListId(f.youtube.value);
+                hint.textContent = p ? 'Yalnız playlist tapıldı: ' + p : 'YouTube linki tanınmadı';
+                hint.className = 'block text-[11px] mt-1 ' + (p ? 'text-emerald-700' : 'text-rose-600');
+            } else hint.textContent = '';
+        }
+        f.youtube.addEventListener('input', paintHint); f.playlist.addEventListener('input', paintHint);
+        paintHint();
+
+        function collect(draft) {
+            var title = f.title.value.trim();
+            if (!title) throw new Error('Başlıq boş ola bilməz.');
+            var yt = f.youtube.value.trim(), pl = f.playlist.value.trim();
+            var probe = { youtube: yt, playlist: pl };
+            var key = lessonKey(probe);
+            if (!key && !draft) throw new Error('Düzgün YouTube video linki (və ya ID) yazın.');
+            if (!draft && yt && !ytVideoId(yt) && !ytListId(yt)) throw new Error('YouTube linki tanınmadı.');
+            if (!draft && pl && !ytListId(pl)) throw new Error('Playlist linki/ID-si tanınmadı.');
+            var dateOk = /^\d{4}-\d{2}-\d{2}$/.test(f.date.value);
+            if (!dateOk && !draft) throw new Error('Tarixi seçin.');
+            var dur = f.duration.value === '' ? 0 : parseInt(f.duration.value, 10);
+            if (!(dur >= 0 && dur <= 600)) { if (!draft) throw new Error('Müddət 0-600 dəqiqə arası olmalıdır.'); dur = 0; }
+            var st = f.start.value === '' ? 0 : parseInt(f.start.value, 10);
+            if (!(st >= 0 && st <= 86400)) { if (!draft) throw new Error('Başlanğıc saniyəsi yanlışdır.'); st = 0; }
+            var id = row ? row.id : (lessonRowId(probe) || 'd' + Date.now().toString(36));
+            if (!row) {
+                if (ctx.rows.some(function (x) { return x.id === id; })) throw new Error('Bu video artıq əlavə edilib.');
+                if (ctx.statics.some(function (s) { return s.id === id; })) throw new Error('Bu video saytdakı hazır siyahıda var. Onu redaktə etmək üçün siyahıda "Köçür və aç" istifadə edin.');
+            }
+            var data = Object.assign({}, d, {
+                date: dateOk ? f.date.value : todayStr(), tag: tagW.input.value.trim(), color: color.value, title: title,
+                summary: f.summary.value.trim(), youtube: yt || pl
+            });
+            if (pl && yt) data.playlist = pl; else delete data.playlist;
+            if (dur) data.duration = dur; else delete data.duration;
+            if (st) data.start = st; else delete data.start;
+            if (draft) { data.hidden = true; data.draft = true; }
+            else { if (shown.checked) delete data.hidden; else data.hidden = true; delete data.draft; }
+            delete data.tombstone;
+            return { id: id, data: data };
+        }
+
+        var form = h('div', 'space-y-5');
+        var grid = h('div', 'grid sm:grid-cols-2 gap-4');
+        var ytField = field('YouTube linki', f.youtube); ytField.append(hint);
+        grid.append(field('Başlıq', f.title), ytField,
+            field('Tarix', f.date), field('Müddət (dəq)', f.duration),
+            field('Mövzu / etiket', tagW), field('Rəng', color),
+            field('Playlist (istəyə görə)', f.playlist, 'Video və playlist birlikdə yazılarsa video playlist daxilində açılır.'),
+            field('Başlanğıc saniyə (istəyə görə)', f.start));
+        var l = h('label', 'flex items-center gap-2 text-sm'); l.append(shown, h('span', '', 'Saytda göstərilsin'));
+        form.append(h('h2', 'text-lg font-black text-slate-900', row ? 'Redaktə: ' + (d.title || row.id) : 'Yeni videodərs'), grid, field('Qısa təsvir', f.summary), l);
+
+        var bar = h('div', 'flex flex-wrap gap-3 pt-2 sticky bottom-0 bg-slate-50/95 py-3 border-t border-slate-200');
+        bar.append(btn('Yadda saxla', BTN_PRIMARY, function () {
+            var c;
+            try { c = collect(); } catch (e) { say(e.message, 'err'); return; }
+            saveRow('lesson', c.id, c.data, true).then(function (x) {
+                if (x.error) { say(dbErr(x.error), 'err'); return; }
+                say('Yadda saxlandı. Dəyişiklik saytda dərhal görünür.');
+                tab = 'lesson'; render();
+            });
+        }), btn('Qaralama kimi saxla', BTN_LIGHT, function () {
+            var c;
+            try { c = collect(true); } catch (e) { say(e.message, 'err'); return; }
+            saveRow('lesson', c.id, c.data, true).then(function (x) {
+                if (x.error) { say(dbErr(x.error), 'err'); return; }
+                say('Qaralama saxlandı (saytda görünmür). Siyahıdan "Redaktə" ilə davam edə bilərsiniz.');
+                tab = 'lesson'; render();
+            });
+        }), btn('Ləğv et', BTN_LIGHT, function () { say(''); render(); }));
+        form.append(bar);
+        view.replaceChildren(form);
+        window.scrollTo({ top: 0 });
     }
 
     boot();

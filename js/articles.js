@@ -1,6 +1,6 @@
 // Məqalələr: data/articles.json-dan oxunur, ən yeni məqalə əvvəldə göstərilir.
 // articles.html (bütün məqalələr + axtarış) və index.html (son 3 məqalə) bu faylı istifadə edir.
-// Yeni məqalə: data/articles.json-a bir blok əlavə edin (sıranın əhəmiyyəti yoxdur, `date` ilə sıralanır).
+// Yeni məqalə: admin.html -> "Məqalələr" bölməsi (və ya data/articles.json-a bir blok; `date` ilə sıralanır).
 (function () {
     'use strict';
     const grid = document.getElementById('articles-grid');
@@ -233,12 +233,26 @@
         if (input) input.addEventListener('input', search);
     });
 
-    fetch('data/articles.json?t=' + Date.now(), { cache: 'no-store' })
+    // data/articles.json + admin paneldən (Supabase, kind='article') əlavə edilənlər.
+    // Eyni id olarsa admin versiyası JSON-dakını əvəz edir; hidden=true olanlar göstərilmir.
+    const fromFile = fetch('data/articles.json?t=' + Date.now(), { cache: 'no-store' })
         .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-        .then(data => {
-            const items = (Array.isArray(data.items) ? data.items : []).filter(a => a && a.title)
+        .then(data => Array.isArray(data.items) ? data.items : []);
+    const fromAdmin = (window.siteContent ? window.siteContent.load('article') : Promise.resolve([])).catch(() => []);
+
+    Promise.allSettled([fromFile, fromAdmin])
+        .then(([f, d]) => {
+            if (f.status === 'rejected' && !(d.value && d.value.length)) throw f.reason;
+            const stat = f.status === 'fulfilled' ? f.value : [];
+            const dyn = d.status === 'fulfilled' ? d.value : [];
+            const hidden = new Set(dyn.filter(a => a.hidden).map(a => a.id));
+            const shown = dyn.filter(a => !a.hidden);
+            const over = new Set(shown.map(a => a.id));
+            // admin məqalələri əvvəldə: eyni tarixdə yeniləri öndə görünsün
+            const all = shown.concat(stat.filter(a => a && !hidden.has(a.id) && !over.has(a.id)));
+            const items = all.filter(a => a && a.title)
                 .map((a, i) => ({ a: a, i: i }))
-                // ən yeni əvvəldə; eyni tarixdə faylda əvvəl yazılan əvvəl gəlir
+                // ən yeni əvvəldə; eyni tarixdə siyahıda əvvəl gələn əvvəl göstərilir
                 .sort((x, y) => ((parseDate(y.a.date) || 0) - (parseDate(x.a.date) || 0)) || (x.i - y.i))
                 .map(x => x.a);
             if (!items.length) throw new Error('boş');

@@ -1,6 +1,6 @@
 // Videodərslər: data/lessons.json-dan oxunur, ən yeni dərs əvvəldə göstərilir.
 // articles.html-də "Məqalələr" / "Dərslər" bölmələri arasında keçidi də bu fayl idarə edir.
-// Yeni dərs: data/lessons.json-a bir blok əlavə edin. Mütləq sahələr: title və youtube
+// Yeni dərs: admin.html -> "Videodərslər" bölməsi (və ya data/lessons.json-a bir blok). Mütləq sahələr: title və youtube
 // (video linki, məs. https://youtu.be/XXXXXXXXXXX, və ya 11 simvollu video ID).
 (function () {
     'use strict';
@@ -315,12 +315,32 @@
         grid.replaceChildren(box);
     }
 
-    fetch('data/lessons.json?t=' + Date.now(), { cache: 'no-store' })
-        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-        .then(data => {
-            const items = (Array.isArray(data.items) ? data.items : []).map(normalize)
+    // Eyni dərsi göstərən açar: video ID, yalnız playlist olarsa pl-ID
+    function lessonKey(l) {
+        const v = videoId(l && l.youtube);
+        if (v) return v;
+        const p = playlistId(l && l.playlist) || playlistId(l && l.youtube);
+        return p ? 'pl-' + p : '';
+    }
+    // data/lessons.json + admin paneldən (Supabase, kind='lesson') əlavə edilənlər.
+    // Eyni video olarsa admin versiyası JSON-dakını əvəz edir; hidden=true olanlar göstərilmir.
+    const fromFile = fetch('data/lessons.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    const fromAdmin = (window.siteContent ? window.siteContent.load('lesson') : Promise.resolve([])).catch(() => []);
+
+    Promise.allSettled([fromFile, fromAdmin])
+        .then(([f, d]) => {
+            const dyn = d.status === 'fulfilled' ? d.value : [];
+            if (f.status === 'rejected' && !dyn.length) throw f.reason;
+            const data = f.status === 'fulfilled' && f.value ? f.value : {};
+            const stat = Array.isArray(data.items) ? data.items : [];
+            const hidden = new Set(dyn.filter(l => l.hidden).map(lessonKey).filter(Boolean));
+            const shown = dyn.filter(l => !l.hidden);
+            const over = new Set(shown.map(lessonKey).filter(Boolean));
+            const all = shown.concat(stat.filter(l => { const k = lessonKey(l); return !(k && (hidden.has(k) || over.has(k))); }));
+            const items = all.map(normalize)
                 .map((l, i) => ({ l: l, i: i })).filter(x => x.l)
-                // ən yeni əvvəldə; tarixsiz və ya eyni tarixli dərslər faylda yazıldığı sıra ilə
+                // ən yeni əvvəldə; tarixsiz və ya eyni tarixli dərslər siyahıdakı sıra ilə
                 .sort((x, y) => ((parseDate(y.l.date) || 0) - (parseDate(x.l.date) || 0)) || (x.i - y.i))
                 .map(x => x.l);
             const count = document.getElementById('count-dersler');
