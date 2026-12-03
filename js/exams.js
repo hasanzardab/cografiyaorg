@@ -549,4 +549,10 @@
     const params = new URLSearchParams(location.search);
     const wantExam = params.get('exam');
     if (wantExam && EXAMS[wantExam]) renderIntro(wantExam); else renderHub();
+
+    // js/dynamic.js: admin panelindən əlavə edilən imtahanlar yükləndikdə siyahını yenilə (cari imtahan açıqdırsa toxunma)
+    document.addEventListener('exams-dynamic', () => {
+        if (state || hub.classList.contains('hidden')) return;
+        if (wantExam && EXAMS[wantExam]) renderIntro(wantExam); else renderHub();
+    });
 })();

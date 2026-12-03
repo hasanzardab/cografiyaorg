@@ -99,7 +99,9 @@
             const res = await fetch(SOURCE + '?t=' + Date.now(), { cache: 'no-store' });
             if (!res.ok) throw new Error('HTTP ' + res.status);
             const data = await res.json();
-            const items = (Array.isArray(data.items) ? data.items : [])
+            let extra = [];
+            try { if (window.siteContent) extra = await window.siteContent.load('news'); } catch (e) { /* statik lent qalır */ }
+            const items = (Array.isArray(data.items) ? data.items : []).concat(extra)
                 .filter(it => it && it.title && it.date)
                 .sort((a, b) => String(b.date).localeCompare(String(a.date)))
                 .slice(0, MAX_ITEMS);

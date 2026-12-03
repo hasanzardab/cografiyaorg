@@ -100,6 +100,23 @@ Sayt statik olduğu üçün hesablar Supabase Auth ilə idarə olunur (pulsuz pl
 
 Menyudakı düymələr `#auth-menu` (masaüstü, 1280px və yuxarı) və `#auth-menu-mobile` (mobil menyu) bloklarına `js/auth.js` tərəfindən yazılır. Daha dar masaüstü ekranlarda "Giriş" və "Qeydiyyat" altlıq (footer) linklərindədir. Qeydiyyatda ad və sinif istifadəçinin hesab məlumatında (`user_metadata`) saxlanır.
 
+## İdarə paneli (admin.html)
+
+Kodu dəyişmədən və GitHub-a yükləmədən imtahan və xəbər əlavə etmək üçün `admin.html` səhifəsi var. Məzmun Supabase-dəki `site_content` cədvəlinə yazılır, sayt onu hər açılışda oxuyur (`js/dynamic.js`). Supabase əlçatmaz olsa sayt köhnə statik fayllarla (`exams-data.js`, `data/*.json`) olduğu kimi işləyir.
+
+**Bir dəfəlik quraşdırma**
+
+1. Supabase -> SQL Editor-də `supabase/admin.sql` faylını işə salın.
+2. Saytda öz hesabınızla qeydiyyatdan keçin, sonra SQL Editor-də faylın sonundakı `insert into public.admins ...` sətrini e-poçtunuzla işə salın.
+3. `https://cografiya.org/admin.html` ünvanından daxil olun.
+
+**İmkanlar**
+
+- **İmtahanlar:** yeni imtahan yaratmaq, sualları əlavə/silmək/sıralamaq, düzgün cavabı seçmək, şəkil yolu və izah yazmaq, JSON ilə kütləvi sual yükləmək, dərc etmək/gizlətmək, "önə çıxar", silmək. Saytdakı köhnə statik imtahanı "Köçür və aç" ilə bazaya köçürüb redaktə etmək olar (eyni id olduqda dərc edilmiş versiya statik olanı əvəz edir).
+- **Xəbər lenti:** əl ilə xəbər əlavə etmək; avtomatik toplanan `data/news.json` ilə birləşib tarixə görə sıralanır.
+- Admin imtahanları əsas səhifədəki "Son əlavə edilmiş testlər"də də avtomatik görünür (`data/tests.json`-a toxunmaq lazım deyil).
+- Yazma icazəsi yalnız `admins` cədvəlindəki hesablara verilir (RLS). Oxumaq hamıya açıqdır, ancaq dərc olunmuş sətirlər görünür.
+
 ## Oyunlar, xəritələr və simulyasiyalar
 
 GeoAtlas-dan köçürülən səhifələr saytın başlıq/altlıq qabığında və yaşıl-mavi temasında açılır, menyular dəyişməyib. Xəritə və simulyasiya kartları `data/maps.json`-dan oxunur (`xeriteler.html`).

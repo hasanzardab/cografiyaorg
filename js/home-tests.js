@@ -48,10 +48,24 @@
         return a;
     }
 
-    fetch('data/tests.json?t=' + Date.now(), { cache: 'no-store' })
-        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-        .then(data => {
-            const items = (Array.isArray(data.items) ? data.items : []).filter(t => t && t.title && t.cat).slice(0, 4);
+    // Admin panelindən əlavə edilən imtahanlar (js/dynamic.js) statik data/tests.json kartlarının önünə düşür
+    function dynamicCards() {
+        if (!window.siteContent) return Promise.resolve([]);
+        return window.siteContent.load('exam').then(list => list.filter(ex => ex.title).map(ex => ({
+            id: ex.id, title: ex.title, cat: 'imtahan', url: 'quizzes.html?exam=' + ex.id,
+            meta: (ex.questions ? ex.questions.length + ' sual' : '') + (ex.time ? ' · ' + Math.round(ex.time / 60) + ' dəq' : ''),
+            description: ex.desc || ''
+        }))).catch(() => []);
+    }
+
+    Promise.all([
+        fetch('data/tests.json?t=' + Date.now(), { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+        dynamicCards()
+    ])
+        .then(([data, dyn]) => {
+            const base = Array.isArray(data.items) ? data.items : [];
+            const seen = new Set(dyn.map(t => t.id));
+            const items = dyn.concat(base.filter(t => !seen.has(t.id))).filter(t => t && t.title && t.cat).slice(0, 4);
             if (!items.length) throw new Error('boş');
             list.replaceChildren(...items.map(buildCard));
         })
