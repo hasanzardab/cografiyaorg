@@ -115,6 +115,7 @@ Kodu dəyişmədən və GitHub-a yükləmədən imtahan və xəbər əlavə etm�
 - **İmtahanlar:** yeni imtahan yaratmaq, sualları əlavə/silmək/sıralamaq, düzgün cavabı seçmək, şəkil yolu və izah yazmaq, JSON ilə kütləvi sual yükləmək, dərc etmək/gizlətmək, "önə çıxar", silmək. Saytdakı köhnə statik imtahanı "Köçür və aç" ilə bazaya köçürüb redaktə etmək olar (eyni id olduqda dərc edilmiş versiya statik olanı əvəz edir).
 - **Xəbər lenti:** əl ilə xəbər əlavə etmək; avtomatik toplanan `data/news.json` ilə birləşib tarixə görə sıralanır.
 - Admin imtahanları əsas səhifədəki "Son əlavə edilmiş testlər"də də avtomatik görünür (`data/tests.json`-a toxunmaq lazım deyil).
+- **Günün faktı:** əsas səhifədəki "Günün coğrafi faktı" kartı (`js/daily-fact.js`) hər gün gecə yarısı avtomatik növbəti fakta keçir, heç bir server və ya cron lazım deyil. Siyahı `data/facts.json` (hazır faktlar) və admin paneldəki "Günün faktı" bölməsindəndir. Faktda konkret tarix seçsəniz, həmin gün məhz o göstərilir (məs. bayram və ya tarixi gün); tarixsiz faktlar ümumi növbəyə qoşulur. Mövcud quraşdırmada `supabase/admin.sql` faylını təkrar işə salın (təhlükəsizdir), çünki cədvələ yeni `fact` növü əlavə olunub.
 - Yazma icazəsi yalnız `admins` cədvəlindəki hesablara verilir (RLS). Oxumaq hamıya açıqdır, ancaq dərc olunmuş sətirlər görünür.
 
 ## Oyunlar, xəritələr və simulyasiyalar

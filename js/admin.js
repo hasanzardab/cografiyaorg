@@ -116,7 +116,7 @@
     function render() {
         paintTabs();
         view.replaceChildren(h('p', 'text-sm text-slate-500', 'Yüklənir…'));
-        (tab === 'exam' ? renderExamList : renderNewsList)();
+        ({ exam: renderExamList, news: renderNewsList, fact: renderFactList })[tab]();
     }
 
     // ---------- bazaya əməliyyatlar ----------
@@ -429,6 +429,71 @@
             var id = row ? row.id : 'n' + Date.now().toString(36);
             saveRow('news', id, { source: f.source.value.trim() || 'Xəbər', tag: tag.value, date: date, title: title, url: url }, published.checked)
                 .then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else { say('Yadda saxlandı.'); render(); } });
+        }), btn('Ləğv et', BTN_LIGHT, function () { say(''); render(); }));
+        view.replaceChildren(form);
+    }
+
+    // =====================  GÜNÜN FAKTI  =====================
+    var FACT_TAGS = ['Dünya', 'Azərbaycan', 'Kosmos', 'Coğrafiya'];
+
+    function renderFactList() {
+        listRows('fact').then(function (r) {
+            if (r.error) { view.replaceChildren(); say(dbErr(r.error), 'err'); return; }
+            var rows = r.data || [];
+            var wrap = h('div', 'space-y-4');
+            var head = h('div', 'flex flex-wrap items-center justify-between gap-3');
+            head.append(h('h2', 'text-lg font-black text-slate-900', 'Əlavə etdiyiniz faktlar (' + rows.length + ')'),
+                btn('+ Yeni fakt', BTN_PRIMARY, function () { renderFactEditor(null); }));
+            wrap.append(head, h('p', 'text-xs text-slate-500', 'Saytda hər gün bir fakt göstərilir. Hazır faktlar (data/facts.json) və buradakılar növbə ilə dəyişir. Faktda tarix seçsəniz, həmin gün məhz o göstərilir.'));
+            var list = h('div', 'space-y-2');
+            if (!rows.length) list.append(h('p', 'text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-xl p-4', 'Hələ fakt əlavə edilməyib. Hazır faktlar saytda işləməyə davam edir.'));
+            rows.forEach(function (row) {
+                var d = row.data || {};
+                var card = h('div', 'bg-white border border-slate-200 rounded-xl p-3 flex flex-wrap items-center gap-3');
+                var info = h('div', 'flex-1 min-w-[220px]');
+                info.append(h('div', 'text-sm text-slate-900', d.text || row.id),
+                    h('div', 'text-xs text-slate-500 mt-1', (d.tag || '') + (d.date ? ' · tarix: ' + d.date : ' · ümumi növbədə') + ' · ' + (row.published ? 'dərc olunub' : 'gizlidir')));
+                var acts = h('div', 'flex flex-wrap gap-2');
+                acts.append(btn('Redaktə', BTN_LIGHT, function () { renderFactEditor(row); }),
+                    btn(row.published ? 'Gizlət' : 'Dərc et', BTN_LIGHT, function () {
+                        setPublished('fact', row.id, !row.published).then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else render(); });
+                    }),
+                    btn('Sil', BTN_DANGER, function () {
+                        if (!confirm('Fakt silinsin?')) return;
+                        delRow('fact', row.id).then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else { say('Silindi.'); render(); } });
+                    }));
+                card.append(info, acts);
+                list.append(card);
+            });
+            wrap.append(list);
+            view.replaceChildren(wrap);
+        });
+    }
+
+    function renderFactEditor(row) {
+        var d = row ? row.data || {} : {};
+        var text = area(d.text, 4, 'Faktın mətni (1-2 cümlə)');
+        var tag = h('select', INPUT);
+        FACT_TAGS.forEach(function (t) { var o = h('option', '', t); o.value = t; tag.append(o); });
+        tag.value = d.tag || 'Dünya';
+        var date = inp(d.date || '', '', 'date');
+        var published = h('input'); published.type = 'checkbox'; published.checked = row ? !!row.published : true;
+        var form = h('div', 'space-y-4 max-w-2xl');
+        var l = h('label', 'flex items-center gap-2 text-sm'); l.append(published, h('span', '', 'Dərc olunsun'));
+        var actions = h('div', 'flex gap-3');
+        form.append(h('h2', 'text-lg font-black text-slate-900', row ? 'Faktı redaktə et' : 'Yeni fakt'),
+            field('Fakt', text), field('Kateqoriya', tag),
+            field('Konkret tarix (istəyə görə)', date, 'Boş buraxsanız fakt ümumi növbəyə qoşulur.'), l, actions);
+        actions.append(btn('Yadda saxla', BTN_PRIMARY, function () {
+            var t = text.value.trim();
+            if (t.length < 15) { say('Fakt çox qısadır.', 'err'); return; }
+            if (t.length > 400) { say('Fakt 400 simvoldan uzun olmasın.', 'err'); return; }
+            var id = row ? row.id : 'f' + Date.now().toString(36);
+            var data = { text: t, tag: tag.value };
+            if (date.value) data.date = date.value;
+            saveRow('fact', id, data, published.checked).then(function (x) {
+                if (x.error) say(dbErr(x.error), 'err'); else { say('Yadda saxlandı.'); render(); }
+            });
         }), btn('Ləğv et', BTN_LIGHT, function () { say(''); render(); }));
         view.replaceChildren(form);
     }
