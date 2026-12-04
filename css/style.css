@@ -121,17 +121,95 @@ body .max-w-7xl {
 }
 
 
-/* Auth menu buttons: explicit styles for links created dynamically by auth.js */
-#auth-menu a[href="giris.html"], #auth-menu-mobile a[href="giris.html"] {
-  color: #047857 !important; background: #fff !important; border: 2px solid #047857 !important;
-  border-radius: .75rem; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+/* ===== Giriş / Qeydiyyat düymələri (js/auth.js) =====
+   Açıq və tünd (html.dark) mövzu üçün ayrıca rəng dəyişənləri. Mətn/fon kontrastı hər iki mövzuda AA səviyyəsindədir. */
+.auth-btn {
+    --ab-text: #065f46;
+    --ab-bg: rgba(255, 255, 255, .72);
+    --ab-border: rgba(4, 120, 87, .32);
+    --ab-hover-bg: #ecfdf5;
+    --ab-hover-border: #059669;
+    --ab-shadow: 0 1px 2px rgba(15, 23, 42, .06);
+    position: relative; isolation: isolate; overflow: hidden;
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+    min-height: 2.75rem; padding: .6rem 1.15rem;
+    font: 700 .875rem/1 Inter, system-ui, sans-serif; letter-spacing: .01em;
+    white-space: nowrap; text-decoration: none; cursor: pointer;
+    color: var(--ab-text); background: var(--ab-bg);
+    border: 1px solid var(--ab-border); border-radius: .8rem;
+    box-shadow: var(--ab-shadow);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, background-color .18s ease, color .18s ease;
 }
-#auth-menu a[href="qeydiyyat.html"], #auth-menu-mobile a[href="qeydiyyat.html"] {
-  color: #fff !important; background: linear-gradient(90deg,#0284c7,#047857) !important;
-  border: 2px solid #047857 !important; border-radius: .75rem; text-decoration: none;
-  display: inline-flex; align-items: center; justify-content: center;
+.auth-btn svg { width: 1rem; height: 1rem; flex: none; }
+.auth-btn:hover { transform: translateY(-1px); background: var(--ab-hover-bg); border-color: var(--ab-hover-border); }
+.auth-btn:active { transform: translateY(0); }
+
+/* Əsas düymə: Qeydiyyat */
+.auth-btn--primary {
+    --ab-text: #fff;
+    --ab-border: rgba(255, 255, 255, .18);
+    --ab-shadow: 0 8px 20px -8px rgba(4, 120, 87, .65), 0 2px 4px rgba(3, 105, 161, .18), inset 0 1px 0 rgba(255, 255, 255, .28);
+    background: linear-gradient(135deg, #047857 0%, #0f766e 48%, #0369a1 100%);
 }
-#auth-menu a[href]:hover, #auth-menu-mobile a[href]:hover { filter: brightness(.96); }
+.auth-btn--primary:hover {
+    background: linear-gradient(135deg, #059669 0%, #0f766e 48%, #0284c7 100%);
+    border-color: rgba(255, 255, 255, .3);
+    box-shadow: 0 12px 26px -8px rgba(4, 120, 87, .75), 0 2px 6px rgba(3, 105, 161, .25), inset 0 1px 0 rgba(255, 255, 255, .35);
+}
+/* hover zamanı keçən parıltı (yalnız istifadəçi toxunanda) */
+.auth-btn--primary::after {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, .28) 50%, transparent 70%);
+    transform: translateX(-120%); transition: transform .7s ease;
+}
+.auth-btn--primary:hover::after { transform: translateX(120%); }
+
+/* Giriş olunduqda: ad nişanı */
+.auth-chip {
+    display: inline-flex; align-items: center; gap: .55rem; max-width: 11rem; min-height: 2.75rem;
+    padding: .3rem .85rem .3rem .35rem; border-radius: 999px;
+    font: 700 .875rem/1 Inter, system-ui, sans-serif; color: #065f46;
+    background: rgba(255, 255, 255, .72); border: 1px solid rgba(4, 120, 87, .28);
+}
+.auth-chip__avatar {
+    display: grid; place-items: center; flex: none; width: 2rem; height: 2rem; border-radius: 50%;
+    font-size: .8rem; color: #fff; text-transform: uppercase;
+    background: linear-gradient(135deg, #047857, #0369a1);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3);
+}
+.auth-chip__name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Mobil menyu: iki düymə yan-yana, tam en */
+#auth-menu-mobile .auth-btn { flex: 1; min-height: 3rem; }
+#auth-menu-mobile .auth-chip { flex: 1; max-width: none; }
+
+/* ----- Tünd mövzu ----- */
+.dark .auth-btn {
+    --ab-text: #e2e8f0;
+    --ab-bg: rgba(255, 255, 255, .05);
+    --ab-border: rgba(148, 163, 184, .28);
+    --ab-hover-bg: rgba(52, 211, 153, .1);
+    --ab-hover-border: rgba(52, 211, 153, .65);
+    --ab-shadow: inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+.dark .auth-btn:hover { color: #fff; }
+.dark .auth-btn--primary {
+    --ab-text: #fff;
+    --ab-border: rgba(110, 231, 183, .38);
+    --ab-shadow: 0 0 0 1px rgba(16, 185, 129, .12), 0 10px 28px -10px rgba(16, 185, 129, .55), inset 0 1px 0 rgba(255, 255, 255, .22);
+    background: linear-gradient(135deg, #047857 0%, #0f766e 48%, #0369a1 100%);
+}
+.dark .auth-btn--primary:hover {
+    background: linear-gradient(135deg, #059669 0%, #0d9488 48%, #0284c7 100%);
+    border-color: rgba(110, 231, 183, .7);
+    box-shadow: 0 0 0 1px rgba(52, 211, 153, .25), 0 14px 32px -10px rgba(16, 185, 129, .7), inset 0 1px 0 rgba(255, 255, 255, .3);
+}
+.dark .auth-chip { color: #e2e8f0; background: rgba(255, 255, 255, .05); border-color: rgba(148, 163, 184, .28); }
+
+@media (prefers-reduced-motion: reduce) {
+    .auth-btn:hover { transform: none; }
+    .auth-btn--primary::after { display: none; }
+}
 
 /* Menyuda aktiv səhifə (aria-current="page"): bg-geo-600 / text-white Tailwind-in "geo" rəngi
    yüklənməyəndə açıq temada ağ fonda ağ yazı qalırdı (mobil menyuda "Əsas Səhifə" görünmürdü).
