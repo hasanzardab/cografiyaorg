@@ -90,6 +90,17 @@ html.dark { color-scheme: dark; }
 .dark .text-rose-700, .dark .text-rose-800 { color: #fda4af; }
 .dark .text-purple-600, .dark .text-purple-700 { color: #c084fc; }
 
+/* Günün coğrafi faktı (#daily-fact): qutu from-geo-50 / to-ocean-50 qradiyentindədir,
+   yuxarıdakı bg-* qaydaları qradiyentə təsir etmir. Tünd rejimdə qradiyent, nişan və tarix uyğunlaşdırılır. */
+.dark #daily-fact {
+    background-image: linear-gradient(to right, rgba(16, 185, 129, .14), rgba(14, 165, 233, .14));
+    border-color: rgba(16, 185, 129, .3);
+}
+.dark #daily-fact [data-fact-tag] { background-color: rgba(16, 185, 129, .16); border-color: rgba(16, 185, 129, .35); color: #34d399; }
+.dark #daily-fact [data-fact-date] { color: #94a3b8; }
+.dark #daily-fact [data-fact-text] { color: #e2e8f0; }
+.dark #daily-fact > div[aria-hidden="true"] { background-color: rgba(16, 185, 129, .16); border-color: rgba(16, 185, 129, .35); }
+
 /* xüsusi komponentlər */
 .dark .tab-btn { color: #a5b1c4; }
 .dark .tab-btn:hover { background: #1b2740; color: #f1f5f9; }
