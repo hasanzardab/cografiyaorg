@@ -58,6 +58,37 @@ function el(tag, cls, text, attrs) {
     return node;
 }
 
+// Kiçik xətt ikonları (lucide ilə eyni üslub); düymə mətninin rəngini miras alır
+const ICON_PATHS = {
+    login: '<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/>',
+    userPlus: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/>',
+    logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/>'
+};
+function icon(name) {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '2');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.innerHTML = ICON_PATHS[name];
+    return svg;
+}
+function authBtn(tag, variant, iconName, label, attrs) {
+    const node = el(tag, 'auth-btn' + (variant ? ' auth-btn--' + variant : ''), null, attrs);
+    node.appendChild(icon(iconName));
+    node.appendChild(document.createTextNode(label));
+    return node;
+}
+function authChip(full, first) {
+    const chip = el('span', 'auth-chip', null, { title: full });
+    chip.appendChild(el('span', 'auth-chip__avatar', String(first).charAt(0)));
+    chip.appendChild(el('span', 'auth-chip__name', first));
+    return chip;
+}
+
 // Menyudakı #auth-menu (masaüstü) və #auth-menu-mobile (mobil) bloklarını doldurur
 async function renderAuthMenu() {
     const desk = document.getElementById('auth-menu');
@@ -84,27 +115,27 @@ async function renderAuthMenu() {
         };
 
         if (desk) {
-            desk.appendChild(el('span', 'max-w-[8rem] truncate px-3.5 py-2.5 text-sm font-bold text-geo-800 bg-geo-50 border border-geo-200 rounded-xl', first, { title: full }));
-            const out = el('button', 'px-4 py-2.5 text-sm font-bold text-slate-700 border-2 border-slate-300 hover:bg-slate-100 rounded-xl transition', 'Çıxış', { type: 'button' });
+            desk.appendChild(authChip(full, first));
+            const out = authBtn('button', '', 'logout', 'Çıxış', { type: 'button' });
             out.addEventListener('click', signOut);
             desk.appendChild(out);
         }
         if (mob) {
-            mob.className = 'flex items-center justify-between gap-2 pt-3 mt-2 border-t border-slate-200';
-            mob.appendChild(el('span', 'truncate text-sm font-semibold text-slate-700', full));
-            const out = el('button', 'px-3 py-2 text-sm font-semibold text-slate-700 border border-slate-300 hover:bg-slate-100 rounded-xl transition', 'Çıxış', { type: 'button' });
+            mob.className = 'flex items-center gap-2 pt-3 mt-2 border-t border-slate-200';
+            mob.appendChild(authChip(full, first));
+            const out = authBtn('button', '', 'logout', 'Çıxış', { type: 'button' });
             out.addEventListener('click', signOut);
             mob.appendChild(out);
         }
     } else {
         if (desk) {
-            desk.appendChild(el('a', 'px-4 py-2.5 text-sm font-bold text-geo-700 border-2 border-geo-600 hover:bg-geo-50 rounded-xl transition', 'Giriş', { href: 'giris.html' }));
-            desk.appendChild(el('a', 'px-4 py-2.5 text-sm font-bold text-white bg-gradient-to-r from-ocean-600 to-geo-600 hover:from-ocean-700 hover:to-geo-700 rounded-xl shadow-sm hover:shadow-md transition', 'Qeydiyyat', { href: 'qeydiyyat.html' }));
+            desk.appendChild(authBtn('a', '', 'login', 'Giriş', { href: 'giris.html' }));
+            desk.appendChild(authBtn('a', 'primary', 'userPlus', 'Qeydiyyat', { href: 'qeydiyyat.html' }));
         }
         if (mob) {
             mob.className = 'flex gap-2 pt-3 mt-2 border-t border-slate-200';
-            mob.appendChild(el('a', 'flex-1 text-center px-3 py-3 text-sm font-bold text-geo-700 border-2 border-geo-600 hover:bg-geo-50 rounded-xl transition', 'Giriş', { href: 'giris.html' }));
-            mob.appendChild(el('a', 'flex-1 text-center px-3 py-3 text-sm font-bold text-white bg-gradient-to-r from-ocean-600 to-geo-600 hover:from-ocean-700 hover:to-geo-700 rounded-xl shadow-sm transition', 'Qeydiyyat', { href: 'qeydiyyat.html' }));
+            mob.appendChild(authBtn('a', '', 'login', 'Giriş', { href: 'giris.html' }));
+            mob.appendChild(authBtn('a', 'primary', 'userPlus', 'Qeydiyyat', { href: 'qeydiyyat.html' }));
         }
     }
 }
