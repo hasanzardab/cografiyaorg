@@ -1,9 +1,10 @@
 /* Coğrafiya.org - Qış / Yeni il mövzusu.
-   Bütün səhifələrdə: qar yağışı, düymələrin və bəzi başlıqların üstündə yavaş-yavaş yığılan qar,
-   yanıb-sönən yeni il işıqları və kiçik təbrik. Heç bir asılılığı yoxdur.
-   - Düymə/keçidə kliklədikdə üstündəki qar "silkələnir".
+   Bütün səhifələrdə: qar yağışı, yanıb-sönən yeni il işıqları və kiçik təbrik.
+   Yağan qar dənəcikləri düymələrin, nav sözlərinin və iri başlıqların üst kənarına düşəndə
+   orada qalır və üst-üstə yığılır: yığın elə həmin dənəciklərdən ibarətdir.
+   - Düyməyə kliklədikdə üstündəki qar silkələnir (dənəciklər yenidən tökülür).
    - Sol-aşağıdakı ❄ düyməsi effektləri söndürür/yandırır (brauzerdə yadda qalır).
-   - prefers-reduced-motion aktivdirsə, qar yağmır, işıqlar yanıb-sönmür.
+   - prefers-reduced-motion aktivdirsə, qar yağmır, işıqlar yanıb-sönmür, yığınlar hazır dayanır.
    - Aşağıdakı WINDOW aralığından kənarda öz-özünə işləmir (?qar=1 ilə məcburi yandırmaq olar). */
 (function () {
     'use strict';
@@ -21,6 +22,7 @@
         '.auth-btn',
         'a[class*="bg-"][class*="rounded"][class*="px-"]'
     ].join(',');
+    var TEXT_SELECTOR = 'h1:not(.sr-only), h2, h3, header a[href="index.html"] > div > span:first-child';
 
     function inSeason() {
         var d = new Date(), m = d.getMonth() + 1, day = d.getDate();
@@ -45,24 +47,8 @@
 
     // ---- CSS -------------------------------------------------------------
     var css = '' +
-    '.wn-off #wn-canvas,.wn-off #wn-lights,.wn-off .wn::before{display:none!important}' +
+    '.wn-off #wn-canvas,.wn-off #wn-lights{display:none!important}' +
     '#wn-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:55}' +
-
-    /* düymə üstündə qar yığını (hər element üçün ayrıca, qeyri-bərabər forma; SVG --wi dəyişənindədir) */
-    '.wn::before{content:"";position:absolute;left:var(--bl,-1px);right:var(--br,-1px);' +
-        'top:calc(3px - (var(--wn,0) * 11px + 2px));height:calc(var(--wn,0) * 11px + 2px);' +
-        'background-image:var(--wi);background-size:100% 100%;background-repeat:no-repeat;' +
-        'filter:drop-shadow(0 1px 1px rgba(30,64,120,.4));' +
-        'opacity:calc(var(--wn,0) * 6);' +
-        'transition:height 1.4s ease,top 1.4s ease,opacity .8s ease;' +
-        'pointer-events:none;z-index:2}' +
-    /* overflow:hidden olan elementlərdə qar daxildən, üst kənarda yığılır */
-    '.wn.wn-in::before{top:0;height:calc(var(--wn,0) * 8px + 2px)}' +
-    /* yazıların (başlıq, loqo) üstündə qar topaları */
-    '.wn.wn-t::before{left:var(--wl,0px);right:auto;width:var(--ww,0px);' +
-        'top:calc(var(--wt,0px) - (var(--wn,0) * var(--wh,10px) + 1px));height:calc(var(--wn,0) * var(--wh,10px) + 1px);' +
-        'filter:drop-shadow(0 1px .5px rgba(30,64,120,.35))}' +
-    '.wn.wn-shake::before{transition:height .25s ease,top .25s ease,opacity .25s ease}' +
 
     /* işıqlar */
     '#wn-lights{position:fixed;left:0;top:0;width:100%;height:26px;pointer-events:none;z-index:56;overflow:hidden}' +
@@ -84,8 +70,8 @@
         'transition:opacity .5s,transform .5s;pointer-events:none}' +
     '#wn-toast.on{opacity:1;transform:none}' +
     'html.dark #wn-toggle{background:rgba(15,23,42,.92);color:#7dd3fc;border-color:rgba(100,116,139,.6)}' +
-    '@media print{#wn-canvas,#wn-lights,#wn-toggle,#wn-toast,.wn::before{display:none!important}}' +
-    '@media (prefers-reduced-motion:reduce){#wn-lights .b{animation:none}.wn::before{transition:none}}';
+    '@media print{#wn-canvas,#wn-lights,#wn-toggle,#wn-toast{display:none!important}}' +
+    '@media (prefers-reduced-motion:reduce){#wn-lights .b{animation:none}}';
 
     var style = document.createElement('style');
     style.id = 'wn-style';
@@ -95,6 +81,7 @@
     function ready(fn) {
         if (document.body) fn(); else document.addEventListener('DOMContentLoaded', fn);
     }
+    function R(a, b) { return a + Math.random() * (b - a); }
 
     ready(function () {
         if (!enabled) root.classList.add('wn-off');
@@ -106,8 +93,13 @@
         document.body.appendChild(canvas);
         var ctx = canvas.getContext('2d');
         var W = 0, H = 0, DPR = 1, flakes = [], raf = 0, wind = 0, windT = 0, last = 0;
+        var targets = [];                 // qarın düşə biləcəyi səthlər: düymə, nav sözü, başlıq
+        var piles = new WeakMap();        // element -> qar yığını (dənəciklərdən)
+        var info = new WeakMap();         // element -> { text, il, ir, H }
+        var seen = new WeakSet();
+        var settled = false;              // səhifə stilləri tam oturandan sonra true
+        var rt;
 
-        var targets = [];            // qarın üstünə düşə biləcəyi səthlər (düymə və söz kənarları)
         function size() {
             DPR = Math.min(window.devicePixelRatio || 1, 2);
             W = window.innerWidth; H = window.innerHeight;
@@ -130,34 +122,143 @@
                 a: 0.45 + Math.random() * 0.5
             };
         }
-        // Yağan dənəcik düymənin / sözün üst kənarını keçərsə, orada qalır (yoxa çıxır) və qarı qalınlaşdırır
-        function landed(f, py) {
-            if (!targets.length) return false;
+
+        // ---- Qar yığını: dənəciklərdən ibarət ---------------------------
+        // hm[i]  - i-ci piksel sütununda yığının hündürlüyü, lim[i] - icazə verilən maksimum
+        function buildPile(tg, old) {
+            var w = Math.max(14, Math.round(tg.x1 - tg.x0)), Hh = tg.H, i;
+            var p = { w: w, H: Hh, hm: new Float32Array(w + 1), lim: new Float32Array(w + 1),
+                      circles: [], area: 0, cap: 0, dirty: true, cv: null, cx: null, filled: false };
+            if (tg.text) {
+                // sözün üstündə: bəzi hərflərin üstündə qalın, bəzilərində az qar
+                for (i = 0; i <= w; i++) p.lim[i] = Hh * 0.22;
+                var nb = Math.max(2, Math.round(w / R(22, 34)));
+                for (var b = 0; b < nb; b++) {
+                    if (Math.random() < 0.15) continue;
+                    var cxb = R(0, w), bw = R(9, 24), bh = R(0.55, 1) * Hh;
+                    for (i = 0; i <= w; i++) {
+                        var q = (i - cxb) / bw;
+                        if (Math.abs(q) < 1) p.lim[i] = Math.max(p.lim[i], bh * Math.sqrt(1 - q * q));
+                    }
+                }
+                p.cap = w * Hh * 0.28;
+            } else {
+                // düymənin üstündə: kənarlara doğru alçalır, azca qeyri-bərabər
+                var ph = Math.random() * 6;
+                for (i = 0; i <= w; i++) {
+                    var d = Math.min(i, w - i);
+                    p.lim[i] = Hh * (0.3 + 0.7 * Math.min(1, d / 10)) * (0.9 + 0.1 * Math.sin(i * 0.23 + ph));
+                }
+                p.cap = w * Hh * 0.5;
+            }
+            var cv = document.createElement('canvas'), CH = Hh + 8;
+            cv.width = Math.ceil((w + 4) * DPR); cv.height = Math.ceil(CH * DPR);
+            p.cv = cv; p.cx = cv.getContext('2d'); p.cx.scale(DPR, DPR);
+            piles.set(tg.el, p);
+            if (old) {                                   // ölçü dəyişəndə eyni dənəcikləri yenidən düzürük
+                var k = w / old.w;
+                for (i = 0; i < old.circles.length; i++) place(p, old.circles[i][0] * k, old.circles[i][2]);
+                p.area = old.area * k;
+            }
+            return p;
+        }
+        function place(p, x, r) {
+            var w = p.w, hm = p.hm, lim = p.lim, i;
+            for (var tries = 0; tries < 3; tries++) {
+                var a = Math.max(0, Math.floor(x - r * 0.8)), b = Math.min(w, Math.ceil(x + r * 0.8)), s = 0;
+                for (i = a; i <= b; i++) if (hm[i] > s) s = hm[i];
+                var c = s + r * 0.7, top = c + r, xi = Math.max(0, Math.min(w, Math.round(x)));
+                if (top <= lim[xi] + 1.5) {              // yer var: dənəcik burada qalır
+                    var a2 = Math.max(0, Math.floor(x - r)), b2 = Math.min(w, Math.ceil(x + r));
+                    for (i = a2; i <= b2; i++) {
+                        var dx = (i - x) / r; if (Math.abs(dx) > 1) continue;
+                        var hh = Math.min(c + Math.sqrt(1 - dx * dx) * r, lim[i] + 1.5);
+                        if (hh > hm[i]) hm[i] = hh;
+                    }
+                    p.circles.push([x, c, r]);
+                    p.dirty = true;
+                    return true;
+                }
+                // yer yoxdur: dənəcik ən alçaq yaxın sütuna diyirlənir
+                var best = xi, bh = 1e9;
+                for (var j = Math.max(0, xi - 18); j <= Math.min(w, xi + 18); j++) if (hm[j] < bh) { bh = hm[j]; best = j; }
+                if (Math.abs(best - x) < 1) break;
+                x = best;
+            }
+            return false;
+        }
+        function renderPile(p) {
+            var c = p.cx, CH = p.H + 8, yb = CH - 4, i;
+            c.clearRect(0, 0, p.w + 4, CH);
+            var g = c.createLinearGradient(0, yb - p.H, 0, yb + 3);
+            g.addColorStop(0, '#ffffff'); g.addColorStop(0.6, '#f1f7fd'); g.addColorStop(1, '#cfe0f2');
+            c.beginPath();
+            c.moveTo(2, yb);
+            for (i = 0; i <= p.w; i++) c.lineTo(2 + i, yb - p.hm[i]);
+            for (i = p.w; i >= 0; i--) c.lineTo(2 + i, yb + Math.min(2, p.hm[i] * 1.2));
+            c.closePath(); c.fillStyle = g; c.fill();
+            c.beginPath();
+            var pen = false;
+            for (i = 0; i <= p.w; i++) {
+                if (p.hm[i] < 0.6) { pen = false; continue; }
+                var yy = yb - p.hm[i] - 0.2;
+                pen ? c.lineTo(2 + i, yy) : c.moveTo(2 + i, yy); pen = true;
+            }
+            c.strokeStyle = 'rgba(125,160,205,.5)'; c.lineWidth = 0.8; c.stroke();
+            for (i = 0; i < p.circles.length; i++) {      // dənəciklərin özü: üstdə qalanlar yumru görünür
+                var ci = p.circles[i], cx = 2 + ci[0], cy = yb - ci[1], xi = Math.max(0, Math.min(p.w, Math.round(ci[0])));
+                c.beginPath(); c.arc(cx, cy, ci[2], 0, 6.2832); c.fillStyle = '#fff'; c.fill();
+                if (ci[1] + ci[2] >= p.hm[xi] - 1.2) { c.strokeStyle = 'rgba(140,170,210,.45)'; c.lineWidth = 0.6; c.stroke(); }
+            }
+        }
+        function drawPiles() {
+            ctx.shadowBlur = 0;
+            for (var k = 0; k < targets.length; k++) {
+                var tg = targets[k], p = piles.get(tg.el);
+                if (!p || !p.circles.length) continue;
+                if (p.dirty) { renderPile(p); p.dirty = false; }
+                ctx.drawImage(p.cv, tg.x0 - 2, tg.y - (p.H + 4), p.w + 4, p.H + 8);
+            }
+        }
+
+        // Yağan dənəcik səthin üst kənarını keçərsə orada qalır
+        function landed(f, py, now) {
+            if (f.skip && now < f.skip) return false;
             var b0 = py + f.r * 0.5, b1 = f.y + f.r * 0.5;
             for (var k = 0; k < targets.length; k++) {
-                var t = targets[k];
-                if (b0 < t.y && b1 >= t.y && f.x >= t.x0 && f.x <= t.x1 && (levels.get(t.el) || 0) < 1) {
-                    pend.set(t.el, (pend.get(t.el) || 0) + (0.010 + f.r * 0.0075) * t.k);
+                var tg = targets[k];
+                if (b0 < tg.y && b1 >= tg.y && f.x >= tg.x0 && f.x <= tg.x1) {
+                    var p = piles.get(tg.el) || buildPile(tg);
+                    if (p.area >= p.cap) continue;       // dolub: dənəcik üstündən keçir
+                    var r = Math.max(1.2, f.r * 0.95);
+                    place(p, f.x - tg.x0, r);
+                    p.area += Math.PI * r * r * 0.8;
                     return true;
                 }
             }
             return false;
         }
-        function frame(t) {
+
+        function frame(now) {
             raf = requestAnimationFrame(frame);
-            if (!last) last = t;
-            var dt = Math.min(0.05, (t - last) / 1000); last = t;
+            if (!last) last = now;
+            var dt = Math.min(0.05, (now - last) / 1000); last = now;
             windT += dt * 0.25;
             wind = Math.sin(windT) * 18 + Math.sin(windT * 2.3) * 8;
             ctx.clearRect(0, 0, W, H);
+            drawPiles();
             for (var i = 0; i < flakes.length; i++) {
                 var f = flakes[i];
                 f.ph += dt * f.sp;
                 var py = f.y;
                 f.y += f.vy * dt;
                 f.x += (Math.sin(f.ph) * f.sw + wind * (f.r / 3)) * dt;
-                if (landed(f, py)) { flakes[i] = make(false); continue; }
+                if (landed(f, py, now)) {
+                    if (f.tmp) { flakes.splice(i, 1); i--; } else flakes[i] = make(false);
+                    continue;
+                }
                 if (f.y - f.r > H || f.x < -20 || f.x > W + 20) {
+                    if (f.tmp) { flakes.splice(i, 1); i--; continue; }
                     var n = make(false); n.x = Math.random() * W; flakes[i] = n; continue;
                 }
                 ctx.beginPath();
@@ -168,6 +269,12 @@
                 ctx.fill();
             }
         }
+        function drawStatic() {                            // hərəkət azaldılıbsa: bir dəfə çəkilir
+            ctx.clearRect(0, 0, W, H);
+            drawPiles();
+            ctx.fillStyle = 'rgba(255,255,255,.8)';
+            flakes.forEach(function (f) { ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832); ctx.fill(); });
+        }
         function start() {
             if (reduce || raf || !enabled || document.hidden) return;
             last = 0; raf = requestAnimationFrame(frame);
@@ -175,14 +282,7 @@
         function stop() { if (raf) cancelAnimationFrame(raf); raf = 0; ctx.clearRect(0, 0, W, H); }
 
         size();
-        if (reduce) {
-            // hərəkətsiz yüngül qar nöqtələri
-            ctx.fillStyle = 'rgba(255,255,255,.8)';
-            flakes.forEach(function (f) { ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832); ctx.fill(); });
-        }
-        var rt;
         document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
-        start();
 
         // ---- Yeni il işıqları -------------------------------------------
         var lights = document.createElement('div');
@@ -207,81 +307,52 @@
         }
         buildLights();
 
-        // ---- Qar yığını: düymələr və bəzi yazılar -----------------------
-        var levels = new WeakMap();   // 0..1 qalınlıq
-        var speeds = new WeakMap();   // yığılma sürəti əmsalı
-        var seen = new WeakSet();     // yazı üçün qərar bir dəfə verilir
-        var visible = new Set();
-        var pend = new WeakMap();     // dənəciklərdən yığılan, hələ yazılmamış qalınlıq
-        var insL = new WeakMap(), insR = new WeakMap();
-        var settled = false;          // səhifə stilləri tam oturandan sonra true
-        var TEXT_SELECTOR = 'h1:not(.sr-only), h2, h3, header a[href="index.html"] > div > span:first-child';
-        var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
-            entries.forEach(function (e) { e.isIntersecting ? visible.add(e.target) : visible.delete(e.target); });
-        }, { threshold: 0.1 }) : null;
-
-        function R(a, b) { return a + Math.random() * (b - a); }
-        function uri(svg) { return 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")'; }
-        var DEFS = '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">' +
-            '<stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f4f9fe"/>' +
-            '<stop offset="1" stop-color="#cfe1f3"/></linearGradient></defs>';
-
-        // Hamar əyri (Catmull-Rom -> Bezier)
-        function smooth(pts) {
-            var d = 'M' + pts[0][0].toFixed(1) + ',' + pts[0][1].toFixed(1);
-            for (var i = 0; i < pts.length - 1; i++) {
-                var p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
-                d += ' C' + (p1[0] + (p2[0] - p0[0]) / 6).toFixed(1) + ',' + (p1[1] + (p2[1] - p0[1]) / 6).toFixed(1) +
-                     ' ' + (p2[0] - (p3[0] - p1[0]) / 6).toFixed(1) + ',' + (p2[1] - (p3[1] - p1[1]) / 6).toFixed(1) +
-                     ' ' + p2[0].toFixed(1) + ',' + p2[1].toFixed(1);
-            }
-            return d;
+        // ---- Hansı elementlərə qar düşür --------------------------------
+        function alpha(c) {
+            if (!c || c === 'transparent') return 0;
+            var m = c.match(/rgba?\(([^)]+)\)/); if (!m) return 1;
+            var p = m[1].split(/[ ,\/]+/).filter(Boolean);
+            return p.length > 3 ? parseFloat(p[3]) : 1;
         }
-
-        // Düymə üçün qeyri-bərabər qar yığını: kənarlarda yamacla enir, ortada təpələr, altda yumru sallanmalar
-        function capSvg(w) {
-            w = Math.max(40, Math.round(w));
-            var pts = [[0, 21]], x = 0, n = 0;
-            while (x < w - 10) {
-                x += R(10, 24);
-                if (x >= w - 6) break;
-                var edge = Math.min(x, w - x);
-                var lim = Math.min(1, edge / 18);                  // kənarda alçaq
-                var y = 21 - lim * R(8, 19) - (n % 3 === 0 ? R(0, 2) : 0);
-                pts.push([x, Math.max(2, y)]); n++;
-            }
-            pts.push([w, 21]);
-            var d = smooth(pts);
-            // alt kənar: yumru sallanmalar (düymənin kənarından aşağı sarqan qar)
-            var bx = w;
-            d += ' L' + w + ',21';
-            while (bx > 0) {
-                var step = R(7, 14), nx = Math.max(0, bx - step), dip = R(2.2, 4.2);
-                d += ' Q' + ((bx + nx) / 2).toFixed(1) + ',' + (21 + dip * 2).toFixed(1) + ' ' + nx.toFixed(1) + ',21';
-                bx = nx;
-            }
-            d += ' Z';
-            // bir neçə parlaq nöqtə
-            var sp = '';
-            for (var i = 0; i < Math.round(w / 40); i++) sp += '<circle cx="' + R(8, w - 8).toFixed(1) + '" cy="' + R(8, 17).toFixed(1) + '" r=".7" fill="#fff"/>';
-            return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' 27" preserveAspectRatio="none">' + DEFS +
-                '<path d="' + d + '" fill="url(#g)" stroke="rgba(130,165,205,.55)" stroke-width=".7" vector-effect="non-scaling-stroke"/>' + sp + '</svg>';
+        // Düymələrə yalnız görünən "səthi" olanlar düşür: fon, qradiyent və ya haşiyə
+        function hasSurface(el) {
+            var cs = getComputedStyle(el);
+            if (alpha(cs.backgroundColor) > 0.12) return true;
+            if (cs.backgroundImage && cs.backgroundImage !== 'none') return true;
+            return parseFloat(cs.borderTopWidth) > 0 && alpha(cs.borderTopColor) > 0.12 && cs.borderTopStyle !== 'none';
         }
-
-        // Yazı üçün: hərflərin üstündə ayrı-ayrı qar topaları
-        function textSvg(w) {
-            w = Math.max(40, Math.round(w));
-            var cnt = Math.max(2, Math.round(w / R(42, 62))), slot = w / cnt, paths = '';
-            for (var i = 0; i < cnt; i++) {
-                if (Math.random() < 0.18) continue;                   // bəzi hərflərdə qar olmasın
-                var mw = R(14, 36), cx = slot * i + slot * R(0.25, 0.75), a = Math.max(0, cx - mw / 2), b = Math.min(w, cx + mw / 2);
-                var mh = R(8, 19), mx = (a + b) / 2;
-                paths += '<path d="M' + a.toFixed(1) + ',20 C' + (a + (b - a) * .22).toFixed(1) + ',20 ' + (mx - (b - a) * .22).toFixed(1) + ',' + (20 - mh).toFixed(1) + ' ' + mx.toFixed(1) + ',' + (20 - mh).toFixed(1) +
-                    ' C' + (mx + (b - a) * .22).toFixed(1) + ',' + (20 - mh).toFixed(1) + ' ' + (b - (b - a) * .22).toFixed(1) + ',20 ' + b.toFixed(1) + ',20 Z" fill="url(#g)" stroke="rgba(130,165,205,.5)" stroke-width=".6" vector-effect="non-scaling-stroke"/>';
-            }
-            return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' 20" preserveAspectRatio="none">' + DEFS + paths + '</svg>';
+        function eligibleBtn(el) {
+            if (info.has(el) || el.classList.contains('sr-only') || el.classList.contains('skip-link')) return false;
+            if (el.id === 'wn-toggle' || el.closest('#wn-toast,#wn-lights')) return false;
+            if (el.disabled) return false;
+            var r = el.getBoundingClientRect();
+            return r.width >= 36 && r.height >= 24 && hasSurface(el);
         }
-
+        // Yumru bucaqlı düymələrdə qar əyri küncün kənarında havada qalmasın: ucları radiusa görə içəri çəkilir
+        function cornerInset(raw, w, h) {
+            var r = parseFloat(raw) || 0;
+            if (/%/.test(raw)) r = r / 100 * Math.min(w, h);
+            r = Math.min(r, h / 2, w / 2);
+            if (r < 1.5) return 1;
+            var d = 2;
+            return Math.max(1, r - Math.sqrt(Math.max(0, 2 * r * d - d * d)) + 1);
+        }
+        function adoptBtn(el) {
+            if (!eligibleBtn(el)) { maybeNavText(el); return; }
+            var rect = el.getBoundingClientRect(), cs = getComputedStyle(el);
+            info.set(el, {
+                text: false, H: 9,
+                il: cornerInset(cs.borderTopLeftRadius, rect.width, rect.height),
+                ir: cornerInset(cs.borderTopRightRadius, rect.width, rect.height)
+            });
+            el.classList.add('wn');
+        }
+        // Fonsuz nav keçidləri (söz kimi): qar sözün hərflərinin üstündə yığılır
+        function maybeNavText(el) {
+            if (!settled || el.tagName !== 'A' || info.has(el) || !el.closest('header, nav')) return;
+            if (el.classList.contains('sr-only') || el.classList.contains('skip-link') || hasSurface(el)) return;
+            adoptText(el, true);
+        }
         function textGeom(el) {   // mətnin birinci sətri: sol, en, hərflərin üst xətti
             var rg = document.createRange(); rg.selectNodeContents(el);
             var rs = Array.prototype.filter.call(rg.getClientRects(), function (r) { return r.width > 1 && r.height > 4; });
@@ -289,79 +360,10 @@
             var t0 = rs[0].top, l = 1e9, r = -1e9;
             rs.forEach(function (q) { if (Math.abs(q.top - t0) < 4) { l = Math.min(l, q.left); r = Math.max(r, q.right); } });
             var host = el.getBoundingClientRect(), fs = parseFloat(getComputedStyle(el).fontSize) || 16;
-            return { left: l - host.left, width: r - l, top: t0 - host.top + fs * 0.36, fs: fs };
-        }
-        function paintText(el) {
-            var g = textGeom(el); if (!g || g.width < 28) return false;
-            el.style.setProperty('--wl', g.left.toFixed(1) + 'px');
-            el.style.setProperty('--ww', g.width.toFixed(1) + 'px');
-            el.style.setProperty('--wt', g.top.toFixed(1) + 'px');
-            el.style.setProperty('--wh', Math.max(8, Math.min(16, g.fs * 0.36)).toFixed(1) + 'px');
-            if (!el.__wnW || Math.abs(el.__wnW - g.width) > 12) { el.__wnW = g.width; el.style.setProperty('--wi', uri(textSvg(g.width))); }
-            return true;
-        }
-
-        function clipped(el) {
-            var cs = getComputedStyle(el), o = cs.overflowY;
-            return o === 'hidden' || o === 'clip' || o === 'auto' || o === 'scroll';
-        }
-        function eligibleBtn(el) {
-            if (el.classList.contains('wn') || el.classList.contains('sr-only') || el.classList.contains('skip-link')) return false;
-            if (el.id === 'wn-toggle' || el.closest('#wn-toast,#wn-lights')) return false;
-            if (el.disabled) return false;
-            var r = el.getBoundingClientRect();
-            return r.width >= 36 && r.height >= 24 && hasSurface(el);
-        }
-        // Qar yalnız görünən "səthi" olan düymələrə düşür: fon, qradiyent və ya haşiyə.
-        // Fonsuz mətn keçidlərində (nav menyusu, ikon düymələri) qar havada qalardı.
-        function alpha(c) {
-            if (!c || c === 'transparent') return 0;
-            var m = c.match(/rgba?\(([^)]+)\)/); if (!m) return 1;
-            var p = m[1].split(/[ ,\/]+/).filter(Boolean);
-            return p.length > 3 ? parseFloat(p[3]) : 1;
-        }
-        function hasSurface(el) {
-            var cs = getComputedStyle(el);
-            if (alpha(cs.backgroundColor) > 0.12) return true;
-            if (cs.backgroundImage && cs.backgroundImage !== 'none') return true;
-            return parseFloat(cs.borderTopWidth) > 0 && alpha(cs.borderTopColor) > 0.12 && cs.borderTopStyle !== 'none';
-        }
-        function watch(el, speed) {
-            if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
-            el.classList.add('wn');
-            levels.set(el, 0); speeds.set(el, speed);
-            el.style.setProperty('--wn', '0');
-            if (io) io.observe(el); else visible.add(el);
-        }
-        // Yumru bucaqlı düymələrdə qar əyri küncün kənarında havada qalmasın: ucları radiusa görə içəri çəkilir
-        function cornerInset(raw, w, h) {
-            var r = parseFloat(raw) || 0;
-            if (/%/.test(raw)) r = r / 100 * Math.min(w, h);
-            r = Math.min(r, h / 2, w / 2);
-            if (r < 1.5) return 0;
-            var d = 3;                                   // qarın alt kənarı düymənin üstündən təxminən 3px aşağıdadır
-            return Math.max(0, r - Math.sqrt(Math.max(0, 2 * r * d - d * d))) + 1;
-        }
-        // Fonsuz nav keçidləri (söz kimi): qar sözün hərflərinin üstündə yığılır
-        function maybeNavText(el) {
-            if (!settled || el.tagName !== 'A' || el.classList.contains('wn') || !el.closest('header, nav')) return;
-            if (el.classList.contains('sr-only') || el.classList.contains('skip-link') || hasSurface(el)) return;
-            adoptText(el, true);
-        }
-        function adoptBtn(el) {
-            if (!eligibleBtn(el)) { maybeNavText(el); return; }
-            var rect = el.getBoundingClientRect(), cs = getComputedStyle(el);
-            var il = cornerInset(cs.borderTopLeftRadius, rect.width, rect.height);
-            var ir = cornerInset(cs.borderTopRightRadius, rect.width, rect.height);
-            insL.set(el, il); insR.set(el, ir);
-            el.style.setProperty('--bl', (il ? il.toFixed(1) : -1) + 'px');
-            el.style.setProperty('--br', (ir ? ir.toFixed(1) : -1) + 'px');
-            el.style.setProperty('--wi', uri(capSvg(rect.width - Math.max(il, 0) - Math.max(ir, 0) + 2)));
-            if (clipped(el)) el.classList.add('wn-in');
-            watch(el, 1);
+            return { left: l - host.left, width: r - l, top: t0 - host.top + fs * 0.27, fs: fs };
         }
         function adoptText(el, force) {
-            if (seen.has(el) || el.classList.contains('wn')) return;
+            if (seen.has(el) || info.has(el)) return;
             var r = el.getBoundingClientRect();
             if (r.width < 28 || r.height < 10) return;               // gizlidir, sonra yoxlanacaq
             seen.add(el);
@@ -372,80 +374,95 @@
                 var chance = tag === 'H1' ? 1 : (tag === 'H2' ? 0.7 : (tag === 'H3' ? 0.45 : 1));
                 if (Math.random() > chance) return;
             }
-            if (clipped(el)) return;
-            if (!paintText(el)) { seen.delete(el); return; }
-            el.classList.add('wn-t');
-            watch(el, 0.9);
+            var g = textGeom(el);
+            if (!g || g.width < 28) { seen.delete(el); return; }
+            info.set(el, { text: true });
+            el.classList.add('wn');
+        }
+
+        // Səthlərin cari yeri (skrol, ölçü dəyişikliyi). Başqa element (menyu, modal, sticky başlıq) üstünü örtürsə - qar düşmür
+        function refreshTargets() {
+            var out = [], list = document.querySelectorAll('.wn');
+            for (var i = 0; i < list.length; i++) {
+                var el = list[i], inf = info.get(el);
+                if (!inf) continue;
+                var r = el.getBoundingClientRect();
+                if (r.width < 1 || r.bottom < -20 || r.top > H + 20) continue;
+                var tg = { el: el, text: inf.text, H: inf.H || 10 }, px, py;
+                if (inf.text) {
+                    var g = textGeom(el); if (!g) continue;
+                    tg.y = r.top + g.top; tg.x0 = r.left + g.left; tg.x1 = tg.x0 + g.width;
+                    tg.H = Math.max(8, Math.min(16, g.fs * 0.36));
+                    px = (tg.x0 + tg.x1) / 2; py = tg.y + g.fs * 0.3;
+                } else {
+                    tg.y = r.top + 2; tg.x0 = r.left + inf.il; tg.x1 = r.right - inf.ir;
+                    px = (tg.x0 + tg.x1) / 2; py = r.top + Math.min(r.height / 2, 6);
+                }
+                if (tg.x1 - tg.x0 < 14) continue;
+                if (px >= 0 && px < W && py >= 0 && py < H) {
+                    var hit = document.elementFromPoint(px, py);
+                    if (!hit || !el.contains(hit)) continue;
+                }
+                var p = piles.get(el), w = Math.round(tg.x1 - tg.x0);
+                if (p && (Math.abs(p.w - Math.max(14, w)) > 3 || p.H !== tg.H)) buildPile(tg, p);
+                out.push(tg);
+            }
+            targets = out;
+            if (reduce) {                                   // hərəkət yoxdur: yığınlar hazır dayanır
+                targets.forEach(function (tg) {
+                    var p = piles.get(tg.el) || buildPile(tg);
+                    if (p.filled) return;
+                    p.filled = true;
+                    for (var n = 0; n < 500 && p.area < p.cap * 0.7; n++) {
+                        var r = R(1.2, 3);
+                        place(p, R(0, p.w), r); p.area += Math.PI * r * r * 0.8;
+                    }
+                });
+                drawStatic();
+            }
         }
         function scan() {
             var i, list = document.querySelectorAll(SNOW_SELECTOR);
-            for (i = 0; i < list.length; i++) if (!levels.has(list[i])) adoptBtn(list[i]);
+            for (i = 0; i < list.length; i++) if (!info.has(list[i])) adoptBtn(list[i]);
             list = document.querySelectorAll(TEXT_SELECTOR);
             for (i = 0; i < list.length; i++) adoptText(list[i]);
             refreshTargets();
         }
-        function refreshTargets() {
-            var out = [], list = document.querySelectorAll('.wn');
-            for (var i = 0; i < list.length; i++) {
-                var el = list[i], r = el.getBoundingClientRect();
-                if (r.width < 1 || r.bottom < -20 || r.top > H) continue;
-                var t = { el: el, k: 1 };
-                if (el.classList.contains('wn-t')) {
-                    var g = textGeom(el); if (!g) continue;
-                    t.y = r.top + g.top; t.x0 = r.left + g.left; t.x1 = t.x0 + g.width; t.k = 0.9;
-                } else {
-                    t.y = r.top + 2; t.x0 = r.left + (insL.get(el) || 0); t.x1 = r.right - (insR.get(el) || 0);
-                }
-                // geniş səthə daha çox dənəcik düşür: yığılma sürətini eninə görə bərabərləşdiririk (~40 san)
-                t.k *= Math.max(0.25, Math.min(1, 140 / Math.max(1, t.x1 - t.x0)));
-                out.push(t);
-            }
-            targets = out;
-        }
-        var scrollTick = false;
-        window.addEventListener('scroll', function () {
-            if (scrollTick) return; scrollTick = true;
-            requestAnimationFrame(function () { scrollTick = false; refreshTargets(); });
-        }, { passive: true });
-        function refreshText() { document.querySelectorAll('.wn-t').forEach(paintText); }
+        function settle() { settled = true; scan(); }
+
         scan();
         var scanT;
         new MutationObserver(function () { clearTimeout(scanT); scanT = setTimeout(scan, 250); })
             .observe(document.body, { childList: true, subtree: true });
-        function settle() { settled = true; scan(); refreshText(); }
         if (document.readyState === 'complete') setTimeout(settle, 700);
         else window.addEventListener('load', function () { setTimeout(settle, 700); });
-        if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { refreshText(); });
-        window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { size(); buildLights(); refreshText(); }, 150); });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(refreshTargets);
+        window.addEventListener('scroll', function () { refreshTargets(); }, { passive: true });
+        window.addEventListener('resize', function () {
+            clearTimeout(rt); rt = setTimeout(function () { size(); buildLights(); refreshTargets(); }, 150);
+        });
+        setInterval(function () { if (!document.hidden && enabled) refreshTargets(); }, 700);
+        start();
 
-        function setLevel(el, v) { levels.set(el, v); el.style.setProperty('--wn', v.toFixed(3)); }
-
-        if (reduce) {
-            document.querySelectorAll('.wn').forEach(function (el) { setLevel(el, 0.7); });
-            new MutationObserver(function () {
-                document.querySelectorAll('.wn').forEach(function (el) { if (levels.get(el) === 0) setLevel(el, 0.7); });
-            }).observe(document.body, { childList: true, subtree: true });
-        } else {
-            // Qar artıq zamana görə yox, düşən dənəciklərdən yığılır: gecikmiş artımı 300 ms-dən bir yazırıq
-            setInterval(function () {
-                if (document.hidden || !enabled) return;
-                for (var k = 0; k < targets.length; k++) {
-                    var el = targets[k].el, add = pend.get(el);
-                    if (!add) continue;
-                    pend.set(el, 0);
-                    setLevel(el, Math.min(1, (levels.get(el) || 0) + add));
-                }
-            }, 300);
-            setInterval(function () { if (!document.hidden) refreshTargets(); }, 700);
-        }
-
-        // Düyməyə kliklədikdə qar silkələnir, sonra yenidən yığılmağa başlayır (yazılarda yox)
+        // Düyməyə kliklədikdə qar silkələnir: dənəciklər tökülür, sonra yenidən yığılmağa başlayır
         document.addEventListener('click', function (e) {
-            var el = e.target && e.target.closest ? e.target.closest('.wn:not(.wn-t)') : null;
-            if (!el || (levels.get(el) || 0) < 0.12) return;
-            el.classList.add('wn-shake');
-            setLevel(el, 0);
-            setTimeout(function () { el.classList.remove('wn-shake'); }, 300);
+            var el = e.target && e.target.closest ? e.target.closest('.wn') : null;
+            var inf = el && info.get(el), p = el && piles.get(el);
+            if (!inf || inf.text || !p || p.area < p.cap * 0.1) return;
+            if (!reduce) {
+                var tg = null, k;
+                for (k = 0; k < targets.length; k++) if (targets[k].el === el) { tg = targets[k]; break; }
+                if (tg) {
+                    var now = performance.now(), n = Math.min(18, p.circles.length);
+                    for (k = 0; k < n; k++) {
+                        var c = p.circles[Math.floor(Math.random() * p.circles.length)];
+                        flakes.push({ x: tg.x0 + c[0], y: tg.y - c[1], r: c[2], vy: R(30, 75), ph: Math.random() * 6.28,
+                                      sw: R(10, 30), sp: R(0.6, 1.6), a: 0.9, tmp: true, skip: now + 800 });
+                    }
+                }
+            }
+            p.hm.fill(0); p.circles = []; p.area = 0; p.dirty = true;
+            if (reduce) { p.filled = false; refreshTargets(); }
         }, true);
 
         // ---- Aç/bağla düyməsi və təbrik ---------------------------------
