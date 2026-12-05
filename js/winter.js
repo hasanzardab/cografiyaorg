@@ -291,7 +291,21 @@
             if (el.id === 'wn-toggle' || el.closest('#wn-toast,#wn-lights')) return false;
             if (el.disabled) return false;
             var r = el.getBoundingClientRect();
-            return r.width >= 36 && r.height >= 24;
+            return r.width >= 36 && r.height >= 24 && hasSurface(el);
+        }
+        // Qar yalnız görünən "səthi" olan düymələrə düşür: fon, qradiyent və ya haşiyə.
+        // Fonsuz mətn keçidlərində (nav menyusu, ikon düymələri) qar havada qalardı.
+        function alpha(c) {
+            if (!c || c === 'transparent') return 0;
+            var m = c.match(/rgba?\(([^)]+)\)/); if (!m) return 1;
+            var p = m[1].split(/[ ,\/]+/).filter(Boolean);
+            return p.length > 3 ? parseFloat(p[3]) : 1;
+        }
+        function hasSurface(el) {
+            var cs = getComputedStyle(el);
+            if (alpha(cs.backgroundColor) > 0.12) return true;
+            if (cs.backgroundImage && cs.backgroundImage !== 'none') return true;
+            return parseFloat(cs.borderTopWidth) > 0 && alpha(cs.borderTopColor) > 0.12 && cs.borderTopStyle !== 'none';
         }
         function watch(el, speed) {
             if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
