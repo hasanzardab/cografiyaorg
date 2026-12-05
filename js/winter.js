@@ -1,5 +1,5 @@
 /* Coğrafiya.org - Qış / Yeni il mövzusu.
-   Bütün səhifələrdə: qar yağışı, düymələrin üstündə yavaş-yavaş yığılan qar,
+   Bütün səhifələrdə: qar yağışı, düymələrin və bəzi başlıqların üstündə yavaş-yavaş yığılan qar,
    yanıb-sönən yeni il işıqları və kiçik təbrik. Heç bir asılılığı yoxdur.
    - Düymə/keçidə kliklədikdə üstündəki qar "silkələnir".
    - Sol-aşağıdakı ❄ düyməsi effektləri söndürür/yandırır (brauzerdə yadda qalır).
@@ -48,19 +48,20 @@
     '.wn-off #wn-canvas,.wn-off #wn-lights,.wn-off .wn::before{display:none!important}' +
     '#wn-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:55}' +
 
-    /* düymə üstündə qar papağı */
-    '.wn::before{content:"";position:absolute;left:7%;right:7%;' +
-        'top:calc(0px - var(--wn,0) * 6px);height:calc(1px + var(--wn,0) * 8px);' +
-        'border-radius:999px 999px 45% 45% / 100% 100% 70% 70%;' +
-        'background:' +
-            'radial-gradient(circle at 18% 100%,#fff 0 38%,transparent 40%),' +
-            'radial-gradient(circle at 52% 100%,#fff 0 46%,transparent 48%),' +
-            'radial-gradient(circle at 84% 100%,#fff 0 36%,transparent 38%),' +
-            'linear-gradient(#fff,#e6f0fb);' +
-        'box-shadow:0 1px 2px rgba(30,64,120,.38),0 0 0 .5px rgba(148,180,220,.7);' +
-        'opacity:calc(var(--wn,0) * 5);' +
-        'transition:height 1.2s ease,top 1.2s ease,opacity .8s ease;' +
+    /* düymə üstündə qar yığını (hər element üçün ayrıca, qeyri-bərabər forma; SVG --wi dəyişənindədir) */
+    '.wn::before{content:"";position:absolute;left:-1px;right:-1px;' +
+        'top:calc(3px - (var(--wn,0) * 11px + 2px));height:calc(var(--wn,0) * 11px + 2px);' +
+        'background-image:var(--wi);background-size:100% 100%;background-repeat:no-repeat;' +
+        'filter:drop-shadow(0 1px 1px rgba(30,64,120,.4));' +
+        'opacity:calc(var(--wn,0) * 6);' +
+        'transition:height 1.4s ease,top 1.4s ease,opacity .8s ease;' +
         'pointer-events:none;z-index:2}' +
+    /* overflow:hidden olan elementlərdə qar daxildən, üst kənarda yığılır */
+    '.wn.wn-in::before{top:0;height:calc(var(--wn,0) * 8px + 2px)}' +
+    /* yazıların (başlıq, loqo) üstündə qar topaları */
+    '.wn.wn-t::before{left:var(--wl,0px);right:auto;width:var(--ww,0px);' +
+        'top:calc(var(--wt,0px) - (var(--wn,0) * var(--wh,10px) + 1px));height:calc(var(--wn,0) * var(--wh,10px) + 1px);' +
+        'filter:drop-shadow(0 1px .5px rgba(30,64,120,.35))}' +
     '.wn.wn-shake::before{transition:height .25s ease,top .25s ease,opacity .25s ease}' +
 
     /* işıqlar */
@@ -164,9 +165,6 @@
             flakes.forEach(function (f) { ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832); ctx.fill(); });
         }
         var rt;
-        window.addEventListener('resize', function () {
-            clearTimeout(rt); rt = setTimeout(function () { size(); buildLights(); }, 150);
-        });
         document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
         start();
 
@@ -193,40 +191,148 @@
         }
         buildLights();
 
-        // ---- Düymələrin üstündə yığılan qar -----------------------------
-        var levels = new WeakMap();
+        // ---- Qar yığını: düymələr və bəzi yazılar -----------------------
+        var levels = new WeakMap();   // 0..1 qalınlıq
+        var speeds = new WeakMap();   // yığılma sürəti əmsalı
+        var seen = new WeakSet();     // yazı üçün qərar bir dəfə verilir
         var visible = new Set();
+        var TEXT_SELECTOR = 'h1:not(.sr-only), h2, h3, header a[href="index.html"] > div > span:first-child';
         var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
             entries.forEach(function (e) { e.isIntersecting ? visible.add(e.target) : visible.delete(e.target); });
         }, { threshold: 0.1 }) : null;
 
-        function eligible(el) {
+        function R(a, b) { return a + Math.random() * (b - a); }
+        function uri(svg) { return 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")'; }
+        var DEFS = '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">' +
+            '<stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f4f9fe"/>' +
+            '<stop offset="1" stop-color="#cfe1f3"/></linearGradient></defs>';
+
+        // Hamar əyri (Catmull-Rom -> Bezier)
+        function smooth(pts) {
+            var d = 'M' + pts[0][0].toFixed(1) + ',' + pts[0][1].toFixed(1);
+            for (var i = 0; i < pts.length - 1; i++) {
+                var p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+                d += ' C' + (p1[0] + (p2[0] - p0[0]) / 6).toFixed(1) + ',' + (p1[1] + (p2[1] - p0[1]) / 6).toFixed(1) +
+                     ' ' + (p2[0] - (p3[0] - p1[0]) / 6).toFixed(1) + ',' + (p2[1] - (p3[1] - p1[1]) / 6).toFixed(1) +
+                     ' ' + p2[0].toFixed(1) + ',' + p2[1].toFixed(1);
+            }
+            return d;
+        }
+
+        // Düymə üçün qeyri-bərabər qar yığını: kənarlarda yamacla enir, ortada təpələr, altda yumru sallanmalar
+        function capSvg(w) {
+            w = Math.max(40, Math.round(w));
+            var pts = [[0, 21]], x = 0, n = 0;
+            while (x < w - 10) {
+                x += R(10, 24);
+                if (x >= w - 6) break;
+                var edge = Math.min(x, w - x);
+                var lim = Math.min(1, edge / 18);                  // kənarda alçaq
+                var y = 21 - lim * R(8, 19) - (n % 3 === 0 ? R(0, 2) : 0);
+                pts.push([x, Math.max(2, y)]); n++;
+            }
+            pts.push([w, 21]);
+            var d = smooth(pts);
+            // alt kənar: yumru sallanmalar (düymənin kənarından aşağı sarqan qar)
+            var bx = w;
+            d += ' L' + w + ',21';
+            while (bx > 0) {
+                var step = R(7, 14), nx = Math.max(0, bx - step), dip = R(2.2, 4.2);
+                d += ' Q' + ((bx + nx) / 2).toFixed(1) + ',' + (21 + dip * 2).toFixed(1) + ' ' + nx.toFixed(1) + ',21';
+                bx = nx;
+            }
+            d += ' Z';
+            // bir neçə parlaq nöqtə
+            var sp = '';
+            for (var i = 0; i < Math.round(w / 40); i++) sp += '<circle cx="' + R(8, w - 8).toFixed(1) + '" cy="' + R(8, 17).toFixed(1) + '" r=".7" fill="#fff"/>';
+            return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' 27" preserveAspectRatio="none">' + DEFS +
+                '<path d="' + d + '" fill="url(#g)" stroke="rgba(130,165,205,.55)" stroke-width=".7" vector-effect="non-scaling-stroke"/>' + sp + '</svg>';
+        }
+
+        // Yazı üçün: hərflərin üstündə ayrı-ayrı qar topaları
+        function textSvg(w) {
+            w = Math.max(40, Math.round(w));
+            var cnt = Math.max(2, Math.round(w / R(42, 62))), slot = w / cnt, paths = '';
+            for (var i = 0; i < cnt; i++) {
+                if (Math.random() < 0.18) continue;                   // bəzi hərflərdə qar olmasın
+                var mw = R(14, 36), cx = slot * i + slot * R(0.25, 0.75), a = Math.max(0, cx - mw / 2), b = Math.min(w, cx + mw / 2);
+                var mh = R(8, 19), mx = (a + b) / 2;
+                paths += '<path d="M' + a.toFixed(1) + ',20 C' + (a + (b - a) * .22).toFixed(1) + ',20 ' + (mx - (b - a) * .22).toFixed(1) + ',' + (20 - mh).toFixed(1) + ' ' + mx.toFixed(1) + ',' + (20 - mh).toFixed(1) +
+                    ' C' + (mx + (b - a) * .22).toFixed(1) + ',' + (20 - mh).toFixed(1) + ' ' + (b - (b - a) * .22).toFixed(1) + ',20 ' + b.toFixed(1) + ',20 Z" fill="url(#g)" stroke="rgba(130,165,205,.5)" stroke-width=".6" vector-effect="non-scaling-stroke"/>';
+            }
+            return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' 20" preserveAspectRatio="none">' + DEFS + paths + '</svg>';
+        }
+
+        function textGeom(el) {   // mətnin birinci sətri: sol, en, hərflərin üst xətti
+            var rg = document.createRange(); rg.selectNodeContents(el);
+            var rs = Array.prototype.filter.call(rg.getClientRects(), function (r) { return r.width > 1 && r.height > 4; });
+            if (!rs.length) return null;
+            var t0 = rs[0].top, l = 1e9, r = -1e9;
+            rs.forEach(function (q) { if (Math.abs(q.top - t0) < 4) { l = Math.min(l, q.left); r = Math.max(r, q.right); } });
+            var host = el.getBoundingClientRect(), fs = parseFloat(getComputedStyle(el).fontSize) || 16;
+            return { left: l - host.left, width: r - l, top: t0 - host.top + fs * 0.32, fs: fs };
+        }
+        function paintText(el) {
+            var g = textGeom(el); if (!g || g.width < 50) return false;
+            el.style.setProperty('--wl', g.left.toFixed(1) + 'px');
+            el.style.setProperty('--ww', g.width.toFixed(1) + 'px');
+            el.style.setProperty('--wt', g.top.toFixed(1) + 'px');
+            el.style.setProperty('--wh', Math.max(6, Math.min(15, g.fs * 0.34)).toFixed(1) + 'px');
+            if (!el.__wnW || Math.abs(el.__wnW - g.width) > 12) { el.__wnW = g.width; el.style.setProperty('--wi', uri(textSvg(g.width))); }
+            return true;
+        }
+
+        function clipped(el) {
+            var cs = getComputedStyle(el), o = cs.overflowY;
+            return o === 'hidden' || o === 'clip' || o === 'auto' || o === 'scroll';
+        }
+        function eligibleBtn(el) {
             if (el.classList.contains('wn') || el.classList.contains('sr-only') || el.classList.contains('skip-link')) return false;
             if (el.id === 'wn-toggle' || el.closest('#wn-toast,#wn-lights')) return false;
             if (el.disabled) return false;
             var r = el.getBoundingClientRect();
             return r.width >= 36 && r.height >= 24;
         }
-        function adopt(el) {
-            if (!eligible(el)) return;
+        function watch(el, speed) {
             if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
             el.classList.add('wn');
-            levels.set(el, 0);
+            levels.set(el, 0); speeds.set(el, speed);
             el.style.setProperty('--wn', '0');
             if (io) io.observe(el); else visible.add(el);
         }
-        function scan() {
-            var list = document.querySelectorAll(SNOW_SELECTOR);
-            for (var i = 0; i < list.length; i++) {
-                var el = list[i];
-                if (!levels.has(el)) adopt(el);
-            }
+        function adoptBtn(el) {
+            if (!eligibleBtn(el)) return;
+            var w = el.getBoundingClientRect().width;
+            el.style.setProperty('--wi', uri(capSvg(w)));
+            if (clipped(el)) el.classList.add('wn-in');
+            watch(el, 1);
         }
+        function adoptText(el) {
+            if (seen.has(el) || el.classList.contains('wn')) return;
+            var r = el.getBoundingClientRect();
+            if (r.width < 50 || r.height < 10) return;               // gizlidir, sonra yoxlanacaq
+            seen.add(el);
+            var tag = el.tagName;
+            var chance = tag === 'H1' ? 1 : (tag === 'H2' ? 0.7 : (tag === 'H3' ? 0.45 : 1));
+            if (Math.random() > chance || clipped(el)) return;
+            if (!paintText(el)) { seen.delete(el); return; }
+            el.classList.add('wn-t');
+            watch(el, 0.55);
+        }
+        function scan() {
+            var i, list = document.querySelectorAll(SNOW_SELECTOR);
+            for (i = 0; i < list.length; i++) if (!levels.has(list[i])) adoptBtn(list[i]);
+            list = document.querySelectorAll(TEXT_SELECTOR);
+            for (i = 0; i < list.length; i++) adoptText(list[i]);
+        }
+        function refreshText() { document.querySelectorAll('.wn-t').forEach(paintText); }
         scan();
         var scanT;
         new MutationObserver(function () { clearTimeout(scanT); scanT = setTimeout(scan, 250); })
             .observe(document.body, { childList: true, subtree: true });
-        window.addEventListener('load', function () { setTimeout(scan, 400); });
+        window.addEventListener('load', function () { setTimeout(function () { scan(); refreshText(); }, 400); });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { refreshText(); });
+        window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { size(); buildLights(); refreshText(); }, 150); });
 
         function setLevel(el, v) { levels.set(el, v); el.style.setProperty('--wn', v.toFixed(3)); }
 
@@ -236,20 +342,20 @@
                 document.querySelectorAll('.wn').forEach(function (el) { if (levels.get(el) === 0) setLevel(el, 0.7); });
             }).observe(document.body, { childList: true, subtree: true });
         } else {
-            // Yavaş-yavaş yığılma: görünən düymələr hər saniyə bir az "qalınlaşır"
+            // Yavaş-yavaş yığılma: görünən elementlər hər saniyə bir az "qalınlaşır"
             setInterval(function () {
                 if (document.hidden || !enabled) return;
                 visible.forEach(function (el) {
                     if (!el.isConnected) { visible.delete(el); return; }
                     var v = levels.get(el) || 0;
-                    if (v < 1) setLevel(el, Math.min(1, v + 0.01 + Math.random() * 0.025));
+                    if (v < 1) setLevel(el, Math.min(1, v + (0.01 + Math.random() * 0.025) * (speeds.get(el) || 1)));
                 });
             }, 1000);
         }
 
-        // Klik edəndə qar silkələnir, sonra yenidən yığılmağa başlayır
+        // Düyməyə kliklədikdə qar silkələnir, sonra yenidən yığılmağa başlayır (yazılarda yox)
         document.addEventListener('click', function (e) {
-            var el = e.target && e.target.closest ? e.target.closest('.wn') : null;
+            var el = e.target && e.target.closest ? e.target.closest('.wn:not(.wn-t)') : null;
             if (!el || (levels.get(el) || 0) < 0.12) return;
             el.classList.add('wn-shake');
             setLevel(el, 0);
