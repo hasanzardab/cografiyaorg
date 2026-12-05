@@ -107,6 +107,7 @@
         var ctx = canvas.getContext('2d');
         var W = 0, H = 0, DPR = 1, flakes = [], raf = 0, wind = 0, windT = 0, last = 0;
 
+        var targets = [];            // qarın üstünə düşə biləcəyi səthlər (düymə və söz kənarları)
         function size() {
             DPR = Math.min(window.devicePixelRatio || 1, 2);
             W = window.innerWidth; H = window.innerHeight;
@@ -129,6 +130,19 @@
                 a: 0.45 + Math.random() * 0.5
             };
         }
+        // Yağan dənəcik düymənin / sözün üst kənarını keçərsə, orada qalır (yoxa çıxır) və qarı qalınlaşdırır
+        function landed(f, py) {
+            if (!targets.length) return false;
+            var b0 = py + f.r * 0.5, b1 = f.y + f.r * 0.5;
+            for (var k = 0; k < targets.length; k++) {
+                var t = targets[k];
+                if (b0 < t.y && b1 >= t.y && f.x >= t.x0 && f.x <= t.x1 && (levels.get(t.el) || 0) < 1) {
+                    pend.set(t.el, (pend.get(t.el) || 0) + (0.010 + f.r * 0.0075) * t.k);
+                    return true;
+                }
+            }
+            return false;
+        }
         function frame(t) {
             raf = requestAnimationFrame(frame);
             if (!last) last = t;
@@ -139,8 +153,10 @@
             for (var i = 0; i < flakes.length; i++) {
                 var f = flakes[i];
                 f.ph += dt * f.sp;
+                var py = f.y;
                 f.y += f.vy * dt;
                 f.x += (Math.sin(f.ph) * f.sw + wind * (f.r / 3)) * dt;
+                if (landed(f, py)) { flakes[i] = make(false); continue; }
                 if (f.y - f.r > H || f.x < -20 || f.x > W + 20) {
                     var n = make(false); n.x = Math.random() * W; flakes[i] = n; continue;
                 }
@@ -196,6 +212,9 @@
         var speeds = new WeakMap();   // yığılma sürəti əmsalı
         var seen = new WeakSet();     // yazı üçün qərar bir dəfə verilir
         var visible = new Set();
+        var pend = new WeakMap();     // dənəciklərdən yığılan, hələ yazılmamış qalınlıq
+        var insL = new WeakMap(), insR = new WeakMap();
+        var settled = false;          // səhifə stilləri tam oturandan sonra true
         var TEXT_SELECTOR = 'h1:not(.sr-only), h2, h3, header a[href="index.html"] > div > span:first-child';
         var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
             entries.forEach(function (e) { e.isIntersecting ? visible.add(e.target) : visible.delete(e.target); });
@@ -270,10 +289,10 @@
             var t0 = rs[0].top, l = 1e9, r = -1e9;
             rs.forEach(function (q) { if (Math.abs(q.top - t0) < 4) { l = Math.min(l, q.left); r = Math.max(r, q.right); } });
             var host = el.getBoundingClientRect(), fs = parseFloat(getComputedStyle(el).fontSize) || 16;
-            return { left: l - host.left, width: r - l, top: t0 - host.top + fs * 0.3, fs: fs };
+            return { left: l - host.left, width: r - l, top: t0 - host.top + fs * 0.36, fs: fs };
         }
         function paintText(el) {
-            var g = textGeom(el); if (!g || g.width < 50) return false;
+            var g = textGeom(el); if (!g || g.width < 28) return false;
             el.style.setProperty('--wl', g.left.toFixed(1) + 'px');
             el.style.setProperty('--ww', g.width.toFixed(1) + 'px');
             el.style.setProperty('--wt', g.top.toFixed(1) + 'px');
@@ -323,43 +342,79 @@
             var d = 3;                                   // qarın alt kənarı düymənin üstündən təxminən 3px aşağıdadır
             return Math.max(0, r - Math.sqrt(Math.max(0, 2 * r * d - d * d))) + 1;
         }
+        // Fonsuz nav keçidləri (söz kimi): qar sözün hərflərinin üstündə yığılır
+        function maybeNavText(el) {
+            if (!settled || el.tagName !== 'A' || el.classList.contains('wn') || !el.closest('header, nav')) return;
+            if (el.classList.contains('sr-only') || el.classList.contains('skip-link') || hasSurface(el)) return;
+            adoptText(el, true);
+        }
         function adoptBtn(el) {
-            if (!eligibleBtn(el)) return;
+            if (!eligibleBtn(el)) { maybeNavText(el); return; }
             var rect = el.getBoundingClientRect(), cs = getComputedStyle(el);
             var il = cornerInset(cs.borderTopLeftRadius, rect.width, rect.height);
             var ir = cornerInset(cs.borderTopRightRadius, rect.width, rect.height);
+            insL.set(el, il); insR.set(el, ir);
             el.style.setProperty('--bl', (il ? il.toFixed(1) : -1) + 'px');
             el.style.setProperty('--br', (ir ? ir.toFixed(1) : -1) + 'px');
             el.style.setProperty('--wi', uri(capSvg(rect.width - Math.max(il, 0) - Math.max(ir, 0) + 2)));
             if (clipped(el)) el.classList.add('wn-in');
             watch(el, 1);
         }
-        function adoptText(el) {
+        function adoptText(el, force) {
             if (seen.has(el) || el.classList.contains('wn')) return;
             var r = el.getBoundingClientRect();
-            if (r.width < 50 || r.height < 10) return;               // gizlidir, sonra yoxlanacaq
+            if (r.width < 28 || r.height < 10) return;               // gizlidir, sonra yoxlanacaq
             seen.add(el);
-            // kiçik yazılarda (kart başlıqları) topalar hərf üstü işarəyə oxşayır: yalnız iri başlıqlara qar düşsün
-            if ((parseFloat(getComputedStyle(el).fontSize) || 16) < 22) return;
-            var tag = el.tagName;
-            var chance = tag === 'H1' ? 1 : (tag === 'H2' ? 0.7 : (tag === 'H3' ? 0.45 : 1));
-            if (Math.random() > chance || clipped(el)) return;
+            if (!force) {
+                // kiçik yazılarda (kart başlıqları) topalar hərf üstü işarəyə oxşayır: yalnız iri başlıqlara qar düşsün
+                if ((parseFloat(getComputedStyle(el).fontSize) || 16) < 22) return;
+                var tag = el.tagName;
+                var chance = tag === 'H1' ? 1 : (tag === 'H2' ? 0.7 : (tag === 'H3' ? 0.45 : 1));
+                if (Math.random() > chance) return;
+            }
+            if (clipped(el)) return;
             if (!paintText(el)) { seen.delete(el); return; }
             el.classList.add('wn-t');
-            watch(el, 0.55);
+            watch(el, 0.9);
         }
         function scan() {
             var i, list = document.querySelectorAll(SNOW_SELECTOR);
             for (i = 0; i < list.length; i++) if (!levels.has(list[i])) adoptBtn(list[i]);
             list = document.querySelectorAll(TEXT_SELECTOR);
             for (i = 0; i < list.length; i++) adoptText(list[i]);
+            refreshTargets();
         }
+        function refreshTargets() {
+            var out = [], list = document.querySelectorAll('.wn');
+            for (var i = 0; i < list.length; i++) {
+                var el = list[i], r = el.getBoundingClientRect();
+                if (r.width < 1 || r.bottom < -20 || r.top > H) continue;
+                var t = { el: el, k: 1 };
+                if (el.classList.contains('wn-t')) {
+                    var g = textGeom(el); if (!g) continue;
+                    t.y = r.top + g.top; t.x0 = r.left + g.left; t.x1 = t.x0 + g.width; t.k = 0.9;
+                } else {
+                    t.y = r.top + 2; t.x0 = r.left + (insL.get(el) || 0); t.x1 = r.right - (insR.get(el) || 0);
+                }
+                // geniş səthə daha çox dənəcik düşür: yığılma sürətini eninə görə bərabərləşdiririk (~40 san)
+                t.k *= Math.max(0.25, Math.min(1, 140 / Math.max(1, t.x1 - t.x0)));
+                out.push(t);
+            }
+            targets = out;
+        }
+        var scrollTick = false;
+        window.addEventListener('scroll', function () {
+            if (scrollTick) return; scrollTick = true;
+            requestAnimationFrame(function () { scrollTick = false; refreshTargets(); });
+        }, { passive: true });
         function refreshText() { document.querySelectorAll('.wn-t').forEach(paintText); }
         scan();
         var scanT;
         new MutationObserver(function () { clearTimeout(scanT); scanT = setTimeout(scan, 250); })
             .observe(document.body, { childList: true, subtree: true });
-        window.addEventListener('load', function () { setTimeout(function () { scan(); refreshText(); }, 400); });
+        function settle() { settled = true; scan(); refreshText(); }
+        if (document.readyState === 'complete') setTimeout(settle, 700);
+        else window.addEventListener('load', function () { setTimeout(settle, 700); });
         if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { refreshText(); });
         window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { size(); buildLights(); refreshText(); }, 150); });
 
@@ -371,15 +426,17 @@
                 document.querySelectorAll('.wn').forEach(function (el) { if (levels.get(el) === 0) setLevel(el, 0.7); });
             }).observe(document.body, { childList: true, subtree: true });
         } else {
-            // Yavaş-yavaş yığılma: görünən elementlər hər saniyə bir az "qalınlaşır"
+            // Qar artıq zamana görə yox, düşən dənəciklərdən yığılır: gecikmiş artımı 300 ms-dən bir yazırıq
             setInterval(function () {
                 if (document.hidden || !enabled) return;
-                visible.forEach(function (el) {
-                    if (!el.isConnected) { visible.delete(el); return; }
-                    var v = levels.get(el) || 0;
-                    if (v < 1) setLevel(el, Math.min(1, v + (0.01 + Math.random() * 0.025) * (speeds.get(el) || 1)));
-                });
-            }, 1000);
+                for (var k = 0; k < targets.length; k++) {
+                    var el = targets[k].el, add = pend.get(el);
+                    if (!add) continue;
+                    pend.set(el, 0);
+                    setLevel(el, Math.min(1, (levels.get(el) || 0) + add));
+                }
+            }, 300);
+            setInterval(function () { if (!document.hidden) refreshTargets(); }, 700);
         }
 
         // Düyməyə kliklədikdə qar silkələnir, sonra yenidən yığılmağa başlayır (yazılarda yox)
