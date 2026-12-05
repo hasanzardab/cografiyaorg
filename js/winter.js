@@ -49,7 +49,7 @@
     '#wn-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:55}' +
 
     /* düymə üstündə qar yığını (hər element üçün ayrıca, qeyri-bərabər forma; SVG --wi dəyişənindədir) */
-    '.wn::before{content:"";position:absolute;left:-1px;right:-1px;' +
+    '.wn::before{content:"";position:absolute;left:var(--bl,-1px);right:var(--br,-1px);' +
         'top:calc(3px - (var(--wn,0) * 11px + 2px));height:calc(var(--wn,0) * 11px + 2px);' +
         'background-image:var(--wi);background-size:100% 100%;background-repeat:no-repeat;' +
         'filter:drop-shadow(0 1px 1px rgba(30,64,120,.4));' +
@@ -270,14 +270,14 @@
             var t0 = rs[0].top, l = 1e9, r = -1e9;
             rs.forEach(function (q) { if (Math.abs(q.top - t0) < 4) { l = Math.min(l, q.left); r = Math.max(r, q.right); } });
             var host = el.getBoundingClientRect(), fs = parseFloat(getComputedStyle(el).fontSize) || 16;
-            return { left: l - host.left, width: r - l, top: t0 - host.top + fs * 0.32, fs: fs };
+            return { left: l - host.left, width: r - l, top: t0 - host.top + fs * 0.3, fs: fs };
         }
         function paintText(el) {
             var g = textGeom(el); if (!g || g.width < 50) return false;
             el.style.setProperty('--wl', g.left.toFixed(1) + 'px');
             el.style.setProperty('--ww', g.width.toFixed(1) + 'px');
             el.style.setProperty('--wt', g.top.toFixed(1) + 'px');
-            el.style.setProperty('--wh', Math.max(6, Math.min(15, g.fs * 0.34)).toFixed(1) + 'px');
+            el.style.setProperty('--wh', Math.max(8, Math.min(16, g.fs * 0.36)).toFixed(1) + 'px');
             if (!el.__wnW || Math.abs(el.__wnW - g.width) > 12) { el.__wnW = g.width; el.style.setProperty('--wi', uri(textSvg(g.width))); }
             return true;
         }
@@ -300,10 +300,23 @@
             el.style.setProperty('--wn', '0');
             if (io) io.observe(el); else visible.add(el);
         }
+        // Yumru bucaqlı düymələrdə qar əyri küncün kənarında havada qalmasın: ucları radiusa görə içəri çəkilir
+        function cornerInset(raw, w, h) {
+            var r = parseFloat(raw) || 0;
+            if (/%/.test(raw)) r = r / 100 * Math.min(w, h);
+            r = Math.min(r, h / 2, w / 2);
+            if (r < 1.5) return 0;
+            var d = 3;                                   // qarın alt kənarı düymənin üstündən təxminən 3px aşağıdadır
+            return Math.max(0, r - Math.sqrt(Math.max(0, 2 * r * d - d * d))) + 1;
+        }
         function adoptBtn(el) {
             if (!eligibleBtn(el)) return;
-            var w = el.getBoundingClientRect().width;
-            el.style.setProperty('--wi', uri(capSvg(w)));
+            var rect = el.getBoundingClientRect(), cs = getComputedStyle(el);
+            var il = cornerInset(cs.borderTopLeftRadius, rect.width, rect.height);
+            var ir = cornerInset(cs.borderTopRightRadius, rect.width, rect.height);
+            el.style.setProperty('--bl', (il ? il.toFixed(1) : -1) + 'px');
+            el.style.setProperty('--br', (ir ? ir.toFixed(1) : -1) + 'px');
+            el.style.setProperty('--wi', uri(capSvg(rect.width - Math.max(il, 0) - Math.max(ir, 0) + 2)));
             if (clipped(el)) el.classList.add('wn-in');
             watch(el, 1);
         }
@@ -312,6 +325,8 @@
             var r = el.getBoundingClientRect();
             if (r.width < 50 || r.height < 10) return;               // gizlidir, sonra yoxlanacaq
             seen.add(el);
+            // kiçik yazılarda (kart başlıqları) topalar hərf üstü işarəyə oxşayır: yalnız iri başlıqlara qar düşsün
+            if ((parseFloat(getComputedStyle(el).fontSize) || 16) < 22) return;
             var tag = el.tagName;
             var chance = tag === 'H1' ? 1 : (tag === 'H2' ? 0.7 : (tag === 'H3' ? 0.45 : 1));
             if (Math.random() > chance || clipped(el)) return;
