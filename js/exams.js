@@ -246,7 +246,16 @@
         const r = shownResults()[id];
         if (r) box.appendChild(el('p', 'text-[11px] text-slate-400 mb-4', 'Əvvəlki ən yaxşı nəticən: ' + r.best + ' / ' + r.total + ' (' + r.attempts + ' cəhd)'));
         if (hasImg) box.appendChild(el('p', 'text-[11px] text-slate-500 mb-4', 'Qeyd: bəzi suallar xəritə, diaqram və ya şəkil əsasındadır.'));
-        box.appendChild(start);
+        const actions = el('div', 'flex flex-col sm:flex-row sm:items-center gap-3');
+        actions.appendChild(start);
+        if (typeof window.downloadExamDocx === 'function') {
+            const dl = el('button', 'w-full sm:w-auto px-6 py-3 bg-slate-700 hover:bg-slate-600 text-white font-bold text-sm rounded-xl transition border border-slate-600', '📄 Word-də yüklə (.docx)');
+            dl.type = 'button';
+            dl.title = 'Suallar, cavab kartı və cavab açarı ilə birlikdə Word faylı kimi yüklə';
+            dl.addEventListener('click', () => window.downloadExamDocx(ex));
+            actions.appendChild(dl);
+        }
+        box.appendChild(actions);
         runner.replaceChildren(box);
         box.scrollIntoView({ block: 'start', behavior: 'smooth' });
         icons();
