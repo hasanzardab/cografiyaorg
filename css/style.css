@@ -233,10 +233,10 @@ body .max-w-7xl {
 /* ===== İmtahan portalı (quizzes.html + js/exams.js): açıq mövzu =====
    Portal tünd siniflərlə (bg-slate-800, text-white...) yazılıb, ona görə də açıq rejimdə də tünd qalırdı.
    Tünd rejimdə heç nə dəyişmir; yalnız <html> üzərində "dark" sinfi yoxdursa açıq rənglər tətbiq olunur. */
-html:not(.dark) #page-quizzes { background-color: #e0f2fe; color: #1e293b; }
+html:not(.dark) #page-quizzes { background-color: #bae6fd; color: #1e293b; }
 
 /* fonlar */
-html:not(.dark) #page-quizzes .bg-slate-900 { background-color: #e0f2fe; }
+html:not(.dark) #page-quizzes .bg-slate-900 { background-color: #bae6fd; }
 html:not(.dark) #page-quizzes .bg-slate-800,
 html:not(.dark) #page-quizzes .bg-slate-800\/80,
 html:not(.dark) #page-quizzes .hover\:bg-slate-800\/80:hover { background-color: #fff; }
@@ -324,5 +324,5 @@ html.dark .ga .card, html.dark .ga .wheel-intro, html.dark .ga .wheel-stage-card
    Tünd rejimə (html.dark) toxunmur. */
 html:not(.dark),
 html:not(.dark) body,
-html:not(.dark) body.bg-slate-50 { background-color: #e0f2fe; }
-html:not(.dark) .bg-slate-50 { background-color: #e0f2fe; }
+html:not(.dark) body.bg-slate-50 { background-color: #bae6fd; }
+html:not(.dark) .bg-slate-50 { background-color: #bae6fd; }
