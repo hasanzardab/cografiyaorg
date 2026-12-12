@@ -5,42 +5,54 @@
       "title": "Faydalı Qazıntı Yataqları Xəritəsi",
       "description": "Azərbaycanın rayonlar üzrə faydalı qazıntı yataqları və Xəzərdəki neft-qaz yataqları.",
       "tag": "İnteraktiv xəritə",
-      "url": "xerite-az-faydali-qazinti.html"
+      "url": "xerite-az-faydali-qazinti.html",
+      "image": "img/maps/yataq.svg",
+      "icon": "pickaxe"
     },
     {
       "id": "iqtisadi-anamorfoz",
       "title": "İqtisadi Rayonların Anamorfoz Xəritəsi",
       "description": "14 iqtisadi rayon seçilmiş göstəriciyə görə böyüyür və ya kiçilir.",
       "tag": "İnteraktiv xəritə",
-      "url": "xerite-az-iqtisadi-anamorfoz.html"
+      "url": "xerite-az-iqtisadi-anamorfoz.html",
+      "image": "img/maps/anamorfoz.svg",
+      "icon": "chart-pie"
     },
     {
       "id": "azerbaycan-xerite",
       "title": "Azərbaycan - Rayonlar Xəritəsi",
       "description": "Rayonlara klikləyin: sahə, əhali və coğrafi məlumatlar.",
       "tag": "İnteraktiv xəritə",
-      "url": "xerite-azerbaycan.html"
+      "url": "xerite-azerbaycan.html",
+      "image": "img/maps/rayonlar.svg",
+      "icon": "map"
     },
     {
       "id": "fesiller",
       "title": "Fəsillər Simulyasiyası",
       "description": "Yerin Günəş ətrafında hərəkəti və fəsillərin dəyişməsi.",
       "tag": "Simulyasiya",
-      "url": "simulyasiya-fesiller.html"
+      "url": "simulyasiya-fesiller.html",
+      "image": "img/solar/earth.jpg",
+      "icon": "sun-snow"
     },
     {
       "id": "gunes-sistemi",
       "title": "Günəş Sistemi",
       "description": "Planetlərin interaktiv 3D modeli.",
       "tag": "Simulyasiya",
-      "url": "simulyasiya-gunes-sistemi.html"
+      "url": "simulyasiya-gunes-sistemi.html",
+      "image": "img/solar/saturn.jpg",
+      "icon": "orbit"
     },
     {
       "id": "tutulma",
       "title": "Günəş və Ay Tutulması",
       "description": "Tutulmaların necə baş verdiyini izləyin.",
       "tag": "Simulyasiya",
-      "url": "simulyasiya-tutulma.html"
+      "url": "simulyasiya-tutulma.html",
+      "image": "img/solar/moon.jpg",
+      "icon": "moon"
     }
   ]
 }
