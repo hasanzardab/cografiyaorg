@@ -51,7 +51,7 @@
             img.addEventListener('error', () => img.remove());
             box.appendChild(img);
         }
-        if (a.tag) box.appendChild(el('span', 'absolute top-3 left-3 ' + color(a).badge + ' text-white text-[10px] font-bold px-2.5 py-1 rounded-full', a.tag));
+        if (a.tag) box.appendChild(el('span', 'absolute bottom-3 left-3 max-w-[calc(100%-1.5rem)] truncate ' + color(a).badge + ' text-white text-[10px] font-bold px-2.5 py-1 rounded-full', a.tag));
         if (isNew(a.date)) box.appendChild(el('span', 'absolute top-3 right-3 bg-rose-600 text-white text-[10px] font-black px-2 py-1 rounded-full', 'YENİ'));
         return box;
     }
