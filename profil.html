@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="az" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profilim - Coğrafiya.org</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#047857">
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@0.469.0"></script>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icon/apple-touch-icon.png">
+    <script src="/js/pwa.js" defer></script>
+    <script src="js/theme.js"></script>
+    <script src="/js/layout.js" defer></script>
+    <script src="/js/winter.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-full selection:bg-geo-600 selection:text-white">
+    <a href="#main-content" class="skip-link sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-xl focus:shadow-lg">Əsas məzmuna keç</a>
+
+    <div id="site-header"></div>
+
+    <main id="main-content" tabindex="-1" class="flex-grow">
+        <section class="py-10 sm:py-14">
+            <div class="max-w-2xl mx-auto px-4 sm:px-6">
+                <div id="loading" class="text-center text-sm text-slate-500 py-16">Yüklənir…</div>
+                <div id="card" hidden class="bg-white border border-slate-200 rounded-2xl shadow-sm p-6 sm:p-8">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div id="avatar" class="w-16 h-16 shrink-0 rounded-full overflow-hidden bg-gradient-to-tr from-ocean-600 to-geo-600 flex items-center justify-center text-white text-2xl font-black uppercase shadow-md shadow-geo-600/20" aria-hidden="true"></div>
+                        <div class="min-w-0">
+                            <h1 class="text-2xl font-black text-slate-900">Profilim</h1>
+                            <p id="who" class="text-sm text-slate-500 truncate"></p>
+                            <div class="flex flex-wrap items-center gap-2 mt-2">
+                                <button type="button" id="av-pick" class="px-3 py-1.5 text-xs font-bold text-geo-700 bg-geo-50 hover:bg-geo-100 rounded-lg transition">Şəkil seç</button>
+                                <button type="button" id="av-del" hidden class="px-3 py-1.5 text-xs font-bold text-rose-700 bg-rose-50 hover:bg-rose-100 rounded-lg transition">Şəkli sil</button>
+                                <input id="av-file" type="file" accept="image/*" hidden>
+                            </div>
+                        </div>
+                    </div>
+                    <p id="av-hint" class="text-xs text-slate-500 -mt-3 mb-5">Şəkil kvadrat kəsilib kiçildilir. Dəyişiklik “Yadda saxla” düyməsindən sonra qüvvəyə minir.</p>
+                    <p class="text-sm text-slate-500 mb-6">Bütün xanalar istəyə bağlıdır (ad istisna olmaqla). Dolduranda məlumatlar hesabınıza yazılır, istədiyiniz vaxt dəyişə bilərsiniz.</p>
+                    <form id="f" novalidate>
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <div class="sm:col-span-2">
+                                <label for="full_name" class="block text-sm font-semibold text-slate-700 mb-1.5">Ad və soyad</label>
+                                <input id="full_name" type="text" maxlength="80" autocomplete="name" required class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-geo-600 focus:outline-none focus:ring-2 focus:ring-geo-600/30">
+                            </div>
+                            <div>
+                                <label for="birth_date" class="block text-sm font-semibold text-slate-700 mb-1.5">Doğum tarixi</label>
+                                <input id="birth_date" type="date" min="1920-01-01" autocomplete="bday" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-geo-600 focus:outline-none focus:ring-2 focus:ring-geo-600/30">
+                            </div>
+                            <div>
+                                <label for="status" class="block text-sm font-semibold text-slate-700 mb-1.5">Statusunuz</label>
+                                <select id="status" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-geo-600 focus:outline-none focus:ring-2 focus:ring-geo-600/30">
+                                <option value="">Seçin</option>
+                                <option>Şagird</option>
+                                <option>Müəllim</option>
+                                <option>Abituriyent</option>
+                                <option>Tələbə</option>
+                                <option>Həvəskar</option>
+                                <option>MİQ namizədi</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-sm font-semibold text-slate-700 mb-1.5">Fənn</label>
+                                <input id="subject" type="text" maxlength="60" list="subjects" placeholder="məs. Coğrafiya" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-geo-600 focus:outline-none focus:ring-2 focus:ring-geo-600/30">
+                                <datalist id="subjects">
+                                    <option value="Coğrafiya"></option><option value="Tarix"></option><option value="Riyaziyyat"></option><option value="Biologiya"></option><option value="Kimya"></option><option value="Fizika"></option><option value="Azərbaycan dili"></option><option value="İngilis dili"></option><option value="İnformatika"></option>
+                                </datalist>
+                            </div>
+                            <div>
+                                <label for="grade" class="block text-sm font-semibold text-slate-700 mb-1.5">Sinif</label>
+                                <select id="grade" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-geo-600 focus:outline-none focus:ring-2 focus:ring-geo-600/30">
+                                <option value="">Seçin</option>
+                                <option>1-ci sinif</option>
+                                <option>2-ci sinif</option>
+                                <option>3-cü sinif</option>
+                                <option>4-cü sinif</option>
+                                <option>5-ci sinif</option>
+                                <option>6-cı sinif</option>
+                                <option>7-ci sinif</option>
+                                <option>8-ci sinif</option>
+                                <option>9-cu sinif</option>
+                                <option>10-cu sinif</option>
+                                <option>11-ci sinif</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="exam_group" class="block text-sm font-semibold text-slate-700 mb-1.5">Hazırlaşdığı qrup</label>
+                                <select id="exam_group" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-geo-600 focus:outline-none focus:ring-2 focus:ring-geo-600/30">
+                                <option value="">Seçin</option>
+                                <option>I qrup</option>
+                                <option>II qrup</option>
+                                <option>III qrup</option>
+                                <option>IV qrup</option>
+                                <option>V qrup</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="region" class="block text-sm font-semibold text-slate-700 mb-1.5">Şəhər / rayon</label>
+                                <input id="region" type="text" maxlength="60" autocomplete="address-level2" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-geo-600 focus:outline-none focus:ring-2 focus:ring-geo-600/30">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label for="institution" class="block text-sm font-semibold text-slate-700 mb-1.5">Məktəb / universitet / iş yeri</label>
+                                <input id="institution" type="text" maxlength="100" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-geo-600 focus:outline-none focus:ring-2 focus:ring-geo-600/30">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label for="bio" class="block text-sm font-semibold text-slate-700 mb-1.5">Özünüz haqqında</label>
+                                <textarea id="bio" rows="3" maxlength="300" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-geo-600 focus:outline-none focus:ring-2 focus:ring-geo-600/30"></textarea>
+                                <p class="text-xs text-slate-500 mt-1.5"><span id="bio-count">0</span>/300</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col-reverse sm:flex-row gap-3 mt-6">
+                            <button type="button" id="undo" class="sm:w-auto px-4 py-3 text-sm font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-xl transition">Dəyişiklikləri ləğv et</button>
+                            <button type="submit" id="go" class="flex-1 px-4 py-3 text-sm font-bold text-white bg-gradient-to-r from-ocean-600 to-geo-600 hover:from-ocean-700 hover:to-geo-700 rounded-xl shadow-sm hover:shadow-md transition disabled:opacity-60 disabled:cursor-not-allowed">Yadda saxla</button>
+                        </div>
+                    </form>
+                    <div id="msg" role="status" aria-live="polite" hidden></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="global-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[85vh] overflow-y-auto">
+            <button onclick="closeModal()" aria-label="Bağla" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 p-2 rounded-xl">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <h3 id="modal-title" class="text-xl font-black text-slate-900 mb-3">Məqalə Başlığı</h3>
+            <div id="modal-body" class="text-slate-600 text-xs leading-relaxed space-y-3">
+                <!-- Injected JS Content -->
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200 text-right">
+                <button onclick="closeModal()" class="px-4 py-2 bg-slate-900 text-white rounded-xl text-xs font-bold">Bağla</button>
+            </div>
+        </div>
+    </div>
+<script src="js/stats.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/channel-stats.js" defer></script>
+    <script src="js/cografiya-ai.js" defer></script>
+    <div id="site-footer"></div>
+</body>
+</html>

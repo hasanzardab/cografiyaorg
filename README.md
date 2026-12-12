@@ -15,6 +15,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── giris.html        # Giriş
 ├── qeydiyyat.html    # Qeydiyyat
 ├── parol-yenile.html # Parolun yenilənməsi (e-poçtdakı linkdən açılır)
+├── profil.html       # İstifadəçi profili + profil şəkli (menyudakı ad nişanına klik; js/profile.js)
 ├── 404.html          # Tapılmadı səhifəsi
 ├── data/news.json    # Xəbər lentinin məlumat mənbəyi
 ├── data/tests.json   # Əsas səhifədəki "Son əlavə edilmiş testlər"
@@ -56,6 +57,18 @@ Sonra `http://localhost:8000` ünvanını açın.
 2. **Settings -> Pages -> Build and deployment** bölməsində *Deploy from a branch* seçin.
 3. Branch olaraq `main`, qovluq olaraq `/ (root)` seçib saxlayın.
 4. Bir neçə dəqiqədən sonra sayt `https://<istifadəçi>.github.io/<repo>/` ünvanında açılacaq.
+
+## Məqalələrdə şəkillər
+
+Məqalə bloklarında və üz qabığında şəkil ünvanı `https://...` və ya saytın öz qovluğundakı yol (`images/...`) ola bilər.
+Avrasiya məqalələri (§22–§29) `images/avrasiya/` yoluna bağlanıb; lazım olan fayl adlarının tam siyahısı
+`images/avrasiya/SEKIL-SIYAHISI.md` faylındadır. Şəkli həmin adla yükləyən kimi məqalədə görünür
+(fayl yoxdursa şəkil sadəcə göstərilmir).
+
+## Xəritələr
+
+Yalnız Azərbaycanın xəritələri saxlanılıb (rayonlar, faydalı qazıntılar, iqtisadi rayonların anamorfoz xəritəsi).
+Türkiyə, İran, Gürcüstan və Rusiya inzibati xəritələri silinib.
 
 ## Qeydlər
 
