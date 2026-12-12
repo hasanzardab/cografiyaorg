@@ -243,7 +243,7 @@
       "id": "f47",
       "tag": "Dövlət bayramları",
       "date": "09-20",
-      "text": "20 Sentyabr – Dövlət Suverenliyi Günüdür. Bu gün Azərbaycanın dövlət suverenliyinin tam bərpası ilə əlaqədar təsis edilmiş və 2024-cü ildən qeyd olunur."
+      "text": "20 Sentyabr – Dövlət Suverenliyi Günüdür. 2023-cü il sentyabrın 20-də Azərbaycanın dövlət suverenliyi tam bərpa olundu. Həmin tarix Xankəndi, Xocalı, Xocavənd və Ağdərə şəhərləri günü kimi də qeyd edilir."
     },
     {
       "id": "f48",
@@ -261,7 +261,7 @@
       "id": "f50",
       "tag": "Dövlət bayramları",
       "date": "11-08",
-      "text": "8 Noyabr – Zəfər Günüdür. 2020-ci ildə Azərbaycan Ordusunun Şuşa şəhərini azad etməsi Vətən müharibəsində tarixi dönüş yaratmışdır."
+      "text": "8 Noyabr – Zəfər Günüdür və Şuşa şəhəri günüdür. 2020-ci il noyabrın 8-də Şuşa şəhəri işğaldan azad edildi; bu hadisə Vətən müharibəsində tarixi qələbənin rəmzinə çevrildi."
     },
     {
       "id": "f51",
@@ -285,13 +285,182 @@
       "id": "f54",
       "tag": "Bayramlar",
       "date": "12-31",
-      "text": "31 Dekabr – Dünya Azərbaycanlılarının Həmrəyliyi Günüdür. Bu bayram 1991-ci ildə təsis edilmişdir."
+      "text": "31 Dekabr – Dünya Azərbaycanlılarının Həmrəyliyi Günüdür. Bu bayram 1991-ci ildə təsis edilmişdir. Həmçinin 1934-cü il dekabrın 31-də yazıçı-dramaturq Cəfər Cabbarlı vəfat etmişdir."
     },
     {
       "id": "f55",
       "tag": "Milli bayramlar",
       "date": "03-21",
-      "text": "21 Mart – Novruz bayramıdır. Yaz gecə-gündüz bərabərliyi ilə əlaqələndirilən Novruz Azərbaycanın qədim milli bayramıdır."
+      "text": "21 Mart – Novruz bayramı günlərindən biridir. Yaz gecə-gündüz bərabərliyi ilə əlaqələndirilən Novruz Azərbaycanın qədim milli bayramıdır. 1906-cı il martın 21-də Xalq şairi Səməd Vurğun anadan olmuşdur."
+    },
+    {
+      "id": "f56",
+      "tag": "Ədəbiyyat",
+      "text": "Nizami Gəncəvi 1141-ci ildə Gəncədə anadan olmuş, 1209-cu ildə həmin şəhərdə vəfat etmişdir. Onun doğum və vəfatının dəqiq ay-gün tarixi barədə etibarlı yekdil məlumat olmadığından bu fakt konkret təqvim gününə bağlanmır."
+    },
+    {
+      "id": "f57",
+      "tag": "Kino",
+      "text": "1916-cı ildə yazıçı İbrahim bəy Musabəyovun əsəri əsasında “Neft və milyonlar səltənətində” filmi çəkildi. Film Azərbaycan kinosunun ilk tammetrajlı bədii filmlərindən biri hesab olunur."
+    },
+    {
+      "id": "f58",
+      "tag": "Kino",
+      "text": "1917-ci ildə Üzeyir Hacıbəylinin operettası əsasında “Arşın mal alan” adlı qısametrajlı bədii film çəkildi."
+    },
+    {
+      "id": "f59",
+      "tag": "Kino",
+      "date": "08-02",
+      "text": "2 Avqust – Azərbaycan Kinosu Günüdür. 1898-ci il avqustun 2-də fotoqraf Aleksandr Mişon Bakıda lentə aldığı bir neçə xronikal və bədii süjeti nümayiş etdirmişdir. Bu tarix milli kinonun yaranma günü kimi qəbul edilir."
+    },
+    {
+      "id": "f60",
+      "tag": "Tarixi şəxsiyyətlər",
+      "date": "01-04",
+      "text": "4 Yanvar – yazıçı və dramaturq Cəlil Məmmədquluzadənin vəfat etdiyi gündür. O, 1932-ci il yanvarın 4-də Bakıda vəfat etmişdir."
+    },
+    {
+      "id": "f61",
+      "tag": "Alimlər",
+      "date": "02-04",
+      "text": "4 Fevral – dünyaşöhrətli alim Lütfi Zadənin doğum günüdür. O, 1921-ci il fevralın 4-də Bakıda anadan olmuş, qeyri-səlis məntiq nəzəriyyəsinin banisi kimi tanınmışdır."
+    },
+    {
+      "id": "f62",
+      "tag": "Ədəbiyyat",
+      "date": "02-22",
+      "text": "22 Fevral – görkəmli yazıçı və dramaturq Cəlil Məmmədquluzadənin doğum günüdür. O, 1869-cu il fevralın 22-də Naxçıvanda anadan olmuşdur."
+    },
+    {
+      "id": "f63",
+      "tag": "Ədəbiyyat",
+      "date": "03-10",
+      "text": "10 Mart – Mirzə Fətəli Axundzadənin yeni təqvimlə vəfat etdiyi gündür. O, 1878-ci il fevralın 27-də köhnə təqvimlə, martın 10-da isə yeni təqvimlə Tiflisdə vəfat etmişdir."
+    },
+    {
+      "id": "f64",
+      "tag": "Tarixi şəxsiyyətlər",
+      "date": "03-19",
+      "text": "19 Mart – görkəmli dövlət və ictimai xadim, yazıçı və maarifçi Nəriman Nərimanovun vəfat etdiyi gündür. O, 1925-ci il martın 19-da Moskvada vəfat etmişdir."
+    },
+    {
+      "id": "f65",
+      "tag": "Ədəbiyyat",
+      "date": "03-20",
+      "text": "20 Mart – yazıçı və dramaturq Cəfər Cabbarlının doğum günüdür. O, 1899-cu il martın 20-də Xızı kəndində anadan olmuşdur."
+    },
+    {
+      "id": "f66",
+      "tag": "Tarixi şəxsiyyətlər",
+      "date": "04-14",
+      "text": "14 Aprel – Nəriman Nərimanovun doğum günüdür. O, 1870-ci il aprelin 14-də Tiflisdə anadan olmuş, yazıçı, həkim, maarifçi və dövlət xadimi kimi tanınmışdır."
+    },
+    {
+      "id": "f67",
+      "tag": "Ədəbiyyat",
+      "date": "05-30",
+      "text": "30 May – Azərbaycanın görkəmli satirik şairi Mirzə Ələkbər Sabirin doğum günüdür. O, 1862-ci il mayın 30-da Şamaxıda anadan olmuşdur."
+    },
+    {
+      "id": "f68",
+      "tag": "Ədəbiyyat",
+      "date": "07-12",
+      "text": "12 İyul – satirik şair Mirzə Ələkbər Sabirin vəfat etdiyi gündür. Şair 1911-ci il iyulun 12-də vəfat etmiş və Şamaxıda dəfn olunmuşdur."
+    },
+    {
+      "id": "f69",
+      "tag": "Ədəbiyyat",
+      "date": "08-06",
+      "text": "6 Avqust – Azərbaycanın görkəmli şairəsi Xurşidbanu Natəvanın doğum günüdür. O, 1832-ci il avqustun 6-da Şuşada anadan olmuşdur."
+    },
+    {
+      "id": "f70",
+      "tag": "Ədəbiyyat",
+      "date": "08-16",
+      "text": "16 Avqust – Xalq şairi Bəxtiyar Vahabzadənin doğum günüdür. O, 1925-ci il avqustun 16-da Şəkidə anadan olmuşdur."
+    },
+    {
+      "id": "f71",
+      "tag": "Alimlər",
+      "date": "09-06",
+      "text": "6 Sentyabr – dünyaşöhrətli alim Lütfi Zadənin vəfat etdiyi gündür. O, 2017-ci il sentyabrın 6-da ABŞ-ın Kaliforniya ştatında vəfat etmişdir."
+    },
+    {
+      "id": "f72",
+      "tag": "Musiqi və mədəniyyət",
+      "date": "09-18",
+      "text": "18 Sentyabr – Üzeyir Musiqi Günüdür. Dahi bəstəkar, musiqişünas və dramaturq Üzeyir Hacıbəyli 1885-ci il sentyabrın 18-də anadan olmuşdur."
+    },
+    {
+      "id": "f73",
+      "tag": "Ədəbiyyat",
+      "date": "10-01",
+      "text": "1 Oktyabr – şairə Xurşidbanu Natəvanın vəfat etdiyi gündür. O, 1897-ci il oktyabrın 1-də Şuşada vəfat etmişdir."
+    },
+    {
+      "id": "f74",
+      "tag": "İşğaldan azad olunma tarixləri",
+      "date": "10-04",
+      "text": "4 Oktyabr – Cəbrayıl şəhəri günüdür. Cəbrayıl şəhəri 2020-ci il oktyabrın 4-də Azərbaycan Ordusu tərəfindən işğaldan azad edilmişdir."
+    },
+    {
+      "id": "f75",
+      "tag": "İşğaldan azad olunma tarixləri",
+      "date": "10-17",
+      "text": "17 Oktyabr – Füzuli şəhəri günüdür. Füzuli şəhəri 2020-ci il oktyabrın 17-də Azərbaycan Ordusu tərəfindən işğaldan tam azad edilmişdir."
+    },
+    {
+      "id": "f76",
+      "tag": "İşğaldan azad olunma tarixləri",
+      "date": "10-20",
+      "text": "20 Oktyabr – Zəngilan şəhəri günüdür. Zəngilan şəhəri 2020-ci il oktyabrın 20-də Azərbaycan Ordusu tərəfindən işğaldan azad edilmişdir."
+    },
+    {
+      "id": "f77",
+      "tag": "İşğaldan azad olunma tarixləri",
+      "date": "10-25",
+      "text": "25 Oktyabr – Qubadlı şəhəri günüdür. Qubadlı şəhəri 2020-ci il oktyabrın 25-də Azərbaycan Ordusu tərəfindən işğaldan azad edilmişdir."
+    },
+    {
+      "id": "f78",
+      "tag": "İşğaldan azad olunma tarixləri",
+      "date": "11-20",
+      "text": "20 Noyabr – Ağdam şəhəri günüdür. 2020-ci il noyabrın 20-də Ağdam rayonu üçtərəfli bəyanata uyğun olaraq Azərbaycana təhvil verilmişdir."
+    },
+    {
+      "id": "f79",
+      "tag": "İşğaldan azad olunma tarixləri",
+      "date": "11-25",
+      "text": "25 Noyabr – Kəlbəcər şəhəri günüdür. 2020-ci il noyabrın 25-də Kəlbəcər rayonu üçtərəfli bəyanata uyğun olaraq Azərbaycana təhvil verilmişdir."
+    },
+    {
+      "id": "f80",
+      "tag": "İşğaldan azad olunma tarixləri",
+      "date": "12-01",
+      "text": "1 Dekabr – Laçın rayonunun Azərbaycana qaytarıldığı gündür. 2020-ci il dekabrın 1-də Laçın rayonu üçtərəfli bəyanata uyğun olaraq Azərbaycana təhvil verilmişdir. Laçın şəhərinin günü isə 26 avqustda qeyd olunur."
+    },
+    {
+      "id": "f81",
+      "tag": "Alimlər",
+      "date": "12-15",
+      "text": "15 Dekabr – görkəmli kimyaçı alim, akademik Yusif Məmmədəliyevin vəfat etdiyi gündür. O, 1961-ci il dekabrın 15-də Bakıda vəfat etmişdir."
+    },
+    {
+      "id": "f82",
+      "tag": "İşğaldan azad olunma tarixləri",
+      "date": "08-26",
+      "text": "26 Avqust – Laçın şəhəri günüdür. Laçın şəhəri 2022-ci il avqustun 26-da Azərbaycan nəzarətinə keçmişdir; Laçın rayonu isə 2020-ci il dekabrın 1-də Azərbaycana qaytarılmışdır."
+    },
+    {
+      "id": "f84",
+      "tag": "Ədəbiyyat",
+      "text": "Mirzə Fətəli Axundzadə 1812-ci ildə Şəkidə anadan olmuşdur. O, Azərbaycan dramaturgiyasının banisi, yazıçı, filosof və maarifçi kimi tanınır."
+    },
+    {
+      "id": "f85",
+      "tag": "Alimlər",
+      "text": "Akademik Yusif Məmmədəliyev 1905-ci ildə Ordubadda anadan olmuşdur. O, Azərbaycanda kimya elmi üzrə ilk akademiklərdən biri və neft-kimya elminin inkişafında mühüm rol oynamış alimdir."
     }
   ]
-    }
+}
