@@ -9,7 +9,9 @@
     }
 
     function safeImg(u) {
-        return (typeof u === 'string' && /^[\w\-./]+\.(jpe?g|png|webp|svg)$/i.test(u)) ? u : null;
+        if (typeof u !== 'string') return null;
+        if (/^https:\/\/commons\.wikimedia\.org\/wiki\/Special:FilePath\/[^\s"'<>]+$/i.test(u)) return u;
+        return /^[\w\-./]+\.(jpe?g|png|webp|svg)$/i.test(u) ? u : null;
     }
 
     function card(m) {
@@ -22,7 +24,9 @@
             const wrap = document.createElement('div');
             wrap.className = 'relative h-36 overflow-hidden bg-slate-200';
             const im = document.createElement('img');
-            im.src = img; im.alt = ''; im.loading = 'lazy';
+            const fb = (typeof m.imageFallback === 'string' && /^[\w\-./]+\.(jpe?g|png|webp|svg)$/i.test(m.imageFallback)) ? m.imageFallback : null;
+            if (fb) im.addEventListener('error', function () { im.onerror = null; im.src = fb; }, { once: true });
+            im.src = img; im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer';
             im.className = 'w-full h-full object-cover group-hover:scale-105 transition duration-500';
             wrap.appendChild(im);
             wrap.insertAdjacentHTML('beforeend', '<div class="absolute inset-0 bg-gradient-to-t from-slate-900/50 to-transparent"></div>');
