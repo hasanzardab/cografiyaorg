@@ -8,7 +8,7 @@
       "color": "ocean",
       "title": "Avrasiya materikinin sahil xətləri, onu əhatə edən okean və dənizlər",
       "summary": "Avrasiyanın parçalanmış sahil xətti, onu əhatə edən Atlantik, Şimal Buzlu, Sakit və Hind okeanları, dənizlər, yarımadalar, okean cərəyanlarının iqlimə təsiri və tayfunlar.",
-      "image": "images/avrasiya/avrasiya-sahil-xetti-xerite.jpg",
+      "image": "https://img.cografiya.org/avrasiya/avrasiya-sahil-xetti-xerite.jpg",
       "body": "Materikin coğrafi mövqeyi nəzərdən keçirilərkən onun sahil xəttinin, onu əhatə edən okean və dənizlərin xüsusiyyətlərinin öyrənilməsi lazımdır. Materikin sahil xəttinin girintili-çıxıntılı olması çox parçalanması ilə əlaqədardır. Xəritədə Avrasyanı başqa materiklərlə müqayisə etsəniz, onun sahillərində daha çox ada və yarımadaların, dəniz, körfəz və boğazların olduğunu görərsiniz. Sahil xəttinin parçalanması, girintili və çıxıntılı olması materikin qərb və şərq sahillərində daha yaxşı müşahidə edilir. Bunun əsas səbəbləri onu əhatə edən okean və dənizlərin təsiri, geoloji inkişaf tarixinin, qədim buzlaşmaların, relyefin inkişafının xüsusiyyətləridir. Sahil xəttinin xarakteri sahil zonasının məskunlaşmasına, əhalinin təsərrüfat fəaliyyətinə, nəqliyyatın inkişafına böyük təsir göstərir.",
       "blocks": [
         {
@@ -21,7 +21,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-sahil-xetti-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-sahil-xetti-xerite.jpg",
           "alt": "Avrasiya materikinin sahil xətti: dənizlər, körfəzlər, boğazlar, yarımadalar və adalar",
           "caption": "Avrasiyanın sahil xətti, dənizləri, yarımadaları və adaları",
           "size": "lg"
@@ -52,7 +52,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-okean-cereyanlari-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-okean-cereyanlari-xerite.jpg",
           "alt": "Avrasiya sahillərində okean cərəyanları xəritəsi",
           "caption": "Avrasiya sahillərində okean cərəyanları (Şimali Atlantika, Kurosio və s.)",
           "size": "lg"
@@ -91,7 +91,7 @@
       "color": "ocean",
       "title": "Avrasiya materikinin tədqiqi",
       "summary": "Avrasiyanın qədim dövrdən öyrənilməsi, orta əsr ticarət ekspedisiyaları, Prjevalski və Semyonov-Tyanşanskinin Mərkəzi Asiya tədqiqatları, azərbaycanlı və türk dünyası səyyahları.",
-      "image": "images/avrasiya/avrasiya-seyyahlar-xerite.jpg",
+      "image": "https://img.cografiya.org/avrasiya/avrasiya-seyyahlar-xerite.jpg",
       "body": "Materiklərin öyrənilməsi zamanı siz onların coğrafi mövqeyi, sahil xətləri, onları əhatə edən okean və dənizlər haqqında məlumat aldıqdan sonra hər bir materikin tədqiqi və burada edilən kəşflər haqqında da biliklərə yiyələnməlisiniz. Bu məlumatlar materiklərdəki coğrafi obyektlərin öyrənilməsi, coğrafi terminlərin mənşəyi, əhali, ölkələr, təsərrüfat ilə bağlı məsələləri izah etməyə imkan verir.",
       "blocks": [
         {
@@ -112,7 +112,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/marko-polo-marsrutu-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/marko-polo-marsrutu-xerite.jpg",
           "alt": "Marko Polonun Avrasiya üzrə səyahət marşrutu",
           "caption": "Marko Polonun səyahət marşrutu",
           "size": "lg"
@@ -135,7 +135,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/prjevalski-ekspedisiya-marsrutlari-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/prjevalski-ekspedisiya-marsrutlari-xerite.jpg",
           "alt": "N.M.Prjevalskinin Mərkəzi Asiyaya ekspedisiya marşrutları",
           "caption": "N.M.Prjevalskinin Mərkəzi Asiyaya ekspedisiya marşrutları",
           "size": "lg"
@@ -146,7 +146,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-seyyahlar-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-seyyahlar-xerite.jpg",
           "alt": "Avrasiyanı tədqiq edən səyyah və coğrafiyaşünasların marşrutları",
           "caption": "Avrasiyanın tədqiqi: səyyah və coğrafiyaşünasların marşrutları",
           "size": "lg"
@@ -165,7 +165,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/haci-zeynalabdin-sirvani-portret.jpg",
+          "src": "https://img.cografiya.org/avrasiya/haci-zeynalabdin-sirvani-portret.jpg",
           "alt": "Hacı Zeynalabdin Şirvani",
           "caption": "Hacı Zeynalabdin Şirvani",
           "size": "sm"
@@ -180,7 +180,7 @@
       "color": "ocean",
       "title": "Avrasiyanın geoloji quruluşu",
       "summary": "Pangeyadan Avrasiyaya: üç iri platforma, litosfer tavalarının toqquşması, Alp-Himalay və Sakit okean seysmik qurşaqları, vulkanlar və qədim buzlaşmaların relyefə təsiri.",
-      "image": "images/avrasiya/avrasiya-platformalari-xerite.jpg",
+      "image": "https://img.cografiya.org/avrasiya/avrasiya-platformalari-xerite.jpg",
       "body": "Avrasya sahəsinə görə ən böyük materik olmaqla yanaşı, geoloji quruluşunun, relyefinin müxtəlif və mürəkkəb olması ilə də seçilir. Fiziki xəritədə Avrasya səbəbəkə relyefinin rəngarəngliyini müşahidə edə bilərik. Burada çox hündür sıra dağlar, geniş düzənliklər və yaylalar bir-birini əvəz edir. Relyefin həddən artıq müxtəlifliyi materikin geoloji quruluşunun və inkişaf tarixinin mürəkkəbliyi ilə izah olunur.",
       "blocks": [
         {
@@ -197,7 +197,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/pangeya-lavrasya-hondvana-sxem.jpg",
+          "src": "https://img.cografiya.org/avrasiya/pangeya-lavrasya-hondvana-sxem.jpg",
           "alt": "Pangeyanın Lavrasya və Hondvanaya, Lavrasyanın isə Şimali Amerika və Avrasiyaya parçalanması sxemi",
           "caption": "Pangeyanın parçalanması: Lavrasya və Hondvana",
           "size": "lg"
@@ -208,7 +208,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-platformalari-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-platformalari-xerite.jpg",
           "alt": "Avrasiya tavasının platformaları: Şərqi Avropa (Rus), Sibir və Çin platformaları",
           "caption": "Avrasiya tavasının platformaları",
           "size": "lg"
@@ -231,7 +231,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/litosfer-tavalari-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/litosfer-tavalari-xerite.jpg",
           "alt": "Avrasiya və ətraf litosfer tavalarının sərhədləri xəritəsi",
           "caption": "Litosfer tavalarının sərhədləri",
           "size": "lg"
@@ -250,7 +250,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/seysmik-qurshaqlar-vulkanlar-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/seysmik-qurshaqlar-vulkanlar-xerite.jpg",
           "alt": "Alp-Himalay və Sakit okean seysmik qurşaqları, vulkanlar və zəlzələ rayonları",
           "caption": "Seysmik qurşaqlar, vulkanlar və zəlzələ rayonları",
           "size": "lg"
@@ -265,7 +265,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-orten-buzlasmasi-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-orten-buzlasmasi-xerite.jpg",
           "alt": "Avrasiyada dördüncü dövr örtük buzlaşmasının yayılma sərhədi",
           "caption": "Avrasiyada qədim örtük buzlaşmasının sərhədi",
           "size": "lg"
@@ -284,7 +284,7 @@
       "color": "ocean",
       "title": "Avrasiyanın relyefi və faydalı qazıntıları",
       "summary": "Comolunqmadan Ölü dənizə relyef amplitudu, Alp-Himalay və Sakit okean dağ qurşaqları, qədim dağlar, düzənliklər, yanacaq və filiz faydalı qazıntıları, Xəzərin neft ehtiyatı.",
-      "image": "images/avrasiya/avrasiya-fiziki-xerite.jpg",
+      "image": "https://img.cografiya.org/avrasiya/avrasiya-fiziki-xerite.jpg",
       "body": "Materik çox geniş ərazini tutduğu kimi, relyef formalarının müxtəlifliyinə və rəngarəngliyinə görə də fərqlənir. Onun ərazisində planetimizin ən hündür zirvəsi (Comolunqma — 8848 m) və quruda ən alçaq çökəklik (Ölü dəniz — 405 m) yerləşmişdir. Avrasyada relyef amplitudu 9253 m-ə çatır.",
       "blocks": [
         {
@@ -301,7 +301,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-fiziki-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-fiziki-xerite.jpg",
           "alt": "Avrasiyanın fiziki xəritəsi: dağ sistemləri, düzənliklər və yaylalar",
           "caption": "Avrasiyanın fiziki xəritəsi",
           "size": "lg"
@@ -320,7 +320,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-47-asiya-relyef-profili.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-47-asiya-relyef-profili.jpg",
           "alt": "Şəkil 47. Asiya qitəsinin relyef profili: 8000 m, Okean səviyyəsi 0 m, 4500 m; Tar sahəsi, Himalay, Tibet, Böyük Çin düzənliyi, Sarı dəniz, Yapon dənizi, Xonsyu a., Sakit okean; uzunluğu 8000 km",
           "caption": "Şəkil 47. Asiya qitəsinin relyef profili",
           "size": "lg"
@@ -375,7 +375,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-faydali-qazintilar-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-faydali-qazintilar-xerite.jpg",
           "alt": "Avrasiyanın faydalı qazıntılar xəritəsi",
           "caption": "Avrasiyanın faydalı qazıntıları",
           "size": "lg"
@@ -402,7 +402,7 @@
       "color": "ocean",
       "title": "Avrasiyanın iqlimi",
       "summary": "Oymyakondan Çerrapunkaya iqlim müxtəlifliyi: coğrafi mövqe, okeanlar, musson küləkləri, okean cərəyanları, relyef, temperatur və yağıntıların paylanması.",
-      "image": "images/avrasiya/avrasiya-illik-yagintilar-xerite.jpg",
+      "image": "https://img.cografiya.org/avrasiya/avrasiya-illik-yagintilar-xerite.jpg",
       "body": "Avrasiya materiki Yer kürəsinin ən böyük quru sahəsi olub, bütün coğrafi qurşaqlarda yerləşir. Buna görə materik iqliminin daha çox rəngarəngliyi və müxtəlifliyi ilə başqa materiklərdən seçilir. Burada Şimal yarımkürəsinin ən soyuq məntəqəsi (Oymyakon, -71°C), planetin ən çox yağıntı alan sahələrindən biri (Çerrapunca) və ən kəskin kontinental iqlimi ilə seçilən sahələri yerləşmişdir.",
       "blocks": [
         {
@@ -443,7 +443,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-musson-kulekleri-sxem.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-musson-kulekleri-sxem.jpg",
           "alt": "Yay və qış mussonlarının Avrasiya üzərində istiqaməti sxemi",
           "caption": "Yay və qış mussonları",
           "size": "lg"
@@ -454,7 +454,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-48-daxili-hisselerin-okeandan-uzaqligi.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-48-daxili-hisselerin-okeandan-uzaqligi.jpg",
           "alt": "Şəkil 48. Avrasiyanın daxili hissələrinin okeandan uzaqlığı",
           "caption": "Şəkil 48. Avrasiyanın daxili hissələrinin okeandan uzaqlığı",
           "size": "lg"
@@ -489,7 +489,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-yanvar-izotermleri-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-yanvar-izotermleri-xerite.jpg",
           "alt": "Avrasiyada yanvar ayının orta temperaturu (izotermlər) xəritəsi",
           "caption": "Yanvar izotermləri",
           "size": "lg"
@@ -500,7 +500,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-iyul-izotermleri-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-iyul-izotermleri-xerite.jpg",
           "alt": "Avrasiyada iyul ayının orta temperaturu (izotermlər) xəritəsi",
           "caption": "İyul izotermləri",
           "size": "lg"
@@ -515,7 +515,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-illik-yagintilar-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-illik-yagintilar-xerite.jpg",
           "alt": "Avrasiyada illik yağıntıların paylanması xəritəsi",
           "caption": "İllik yağıntıların paylanması",
           "size": "lg"
@@ -530,7 +530,7 @@
       "color": "ocean",
       "title": "Avrasiyanın iqlim qurşaqları və iqlim tipləri",
       "summary": "Ekvatorial, subekvatorial, tropik, subtropik, mülayim, subarktika və Arktika qurşaqları; dəniz, kontinental, musson və Aralıq dənizi iqlim tipləri; iqlimin insan fəaliyyətinə təsiri.",
-      "image": "images/avrasiya/sekil-49-iqlim-qurshaqlari-ve-sahleri-xerite.jpg",
+      "image": "https://img.cografiya.org/avrasiya/sekil-49-iqlim-qurshaqlari-ve-sahleri-xerite.jpg",
       "body": "Avrasya materikində Şimal yarımkürəsindəki bütün iqlim qurşaqları mövcuddur. Üfüqi zonallıq qanunauyğunluğuna müvafiq olaraq, burada ekvatorial qurşaqdan qütb qurşağına qədər bütün qurşaqlar növbələşir. Lakin iqlim qurşaqlarının ərazi üzrə yerləşməsinin Avrasya üçün özünəməxsus xüsusiyyətləri vardır.",
       "blocks": [
         {
@@ -539,7 +539,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-49-iqlim-qurshaqlari-ve-sahleri-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-49-iqlim-qurshaqlari-ve-sahleri-xerite.jpg",
           "alt": "Şəkil 49. Avrasiyanın iqlim qurşaqları və sahələri: Arktika, Subarktika, Mülayim, Subtropik, Tropik, Subekvatorial və Ekvatorial qurşaqlar; iqlim tipləri və vilayətlərinin sərhədləri",
           "caption": "Şəkil 49. Avrasiyanın iqlim qurşaqları və sahələri",
           "size": "lg"
@@ -606,7 +606,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-50-iqlim-qrafikleri.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-50-iqlim-qrafikleri.jpg",
           "alt": "Şəkil 50. Avrasiyanın iqlim qrafikləri: Naryan-Mar, Moskva, Yakutsk, Tokio, Kazalinsk, Tehran, Bağdad, Ər-Riyad, Kalkutta, Banqkok, Mədrəs, Medan",
           "caption": "Şəkil 50. Avrasiyanın iqlim qrafikləri",
           "size": "lg"
@@ -621,7 +621,7 @@
       "color": "ocean",
       "title": "Avrasiyanın daxili suları",
       "summary": "Çay hövzələri (Ob, Yenisey, Volqa, Dunay, Yantszı, Qanq), göllər (Xəzər, Baykal, Balxaş), buzlaqlar, daimi donuşluq və daxili suların mühafizəsi.",
-      "image": "images/avrasiya/sekil-51-cay-hovzeleri-xerite.jpg",
+      "image": "https://img.cografiya.org/avrasiya/sekil-51-cay-hovzeleri-xerite.jpg",
       "body": "Daxili suların həcminə görə Avrasiya ən zəngin materik hesab olunur. Daxili suların istər ərazi üzrə paylanmasına, istərsə də qidalanmasına və rejiminə görə materikin ayrı-ayrı hissələri arasında xeyli fərq var. Dünyada uzunluğu 4 min km-dən çox olan 14 çaydan 7-si bu materikdə yerləşir. Ən uzun çay Yantszıdır (5800 km).",
       "blocks": [
         {
@@ -666,7 +666,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-51-cay-hovzeleri-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-51-cay-hovzeleri-xerite.jpg",
           "alt": "Şəkil 51. Avrasiya çaylarının hövzələr üzrə bölgüsü: Şimal Buzlu okeanı, Atlantik okeanı, Sakit okean, Hind okeanı, daxili hövzə və hövzələrin sərhədləri",
           "caption": "Şəkil 51. Avrasiya çaylarının hövzələr üzrə bölgüsü",
           "size": "lg"
@@ -709,7 +709,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-52-yantszi-su-rejimi.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-52-yantszi-su-rejimi.jpg",
           "alt": "Şəkil 52. Yantszı çayının aylar üzrə su rejimi qrafiki",
           "caption": "Şəkil 52. Yantszı çayının su rejimi",
           "size": "md"
@@ -728,7 +728,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/volqa-kanallari-su-yollari-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/volqa-kanallari-su-yollari-xerite.jpg",
           "alt": "Volqa çayı və onu birləşdirən kanallar: Volqa-Don, Moskva, Ağ dəniz-Baltik, Volqa-Baltik",
           "caption": "Volqa çayı və su yolları",
           "size": "lg"
@@ -755,7 +755,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/xezer-denizi-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/xezer-denizi-xerite.jpg",
           "alt": "Xəzər dənizinin xəritəsi: Azərbaycan sektoru və Bakı neft rayonu",
           "caption": "Xəzər dənizi",
           "size": "lg"
@@ -766,7 +766,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-53-balxas-golu.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-53-balxas-golu.jpg",
           "alt": "Şəkil 53. Balxaş gölü (Qazaxıstan)",
           "caption": "Şəkil 53. Balxaş gölü (Qazaxıstan)",
           "size": "md"
@@ -777,7 +777,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/baykal-golu-foto.jpg",
+          "src": "https://img.cografiya.org/avrasiya/baykal-golu-foto.jpg",
           "alt": "Baykal gölü",
           "caption": "Baykal gölü",
           "size": "md"
@@ -800,7 +800,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/avrasiya-daimi-donusluq-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/avrasiya-daimi-donusluq-xerite.jpg",
           "alt": "Avrasiyada daimi (çoxillik) donuşluğun yayılması və cənub sərhədi",
           "caption": "Daimi donuşluğun yayılması",
           "size": "lg"
@@ -827,7 +827,7 @@
       "color": "ocean",
       "title": "Avrasiyanın təbii zonaları",
       "summary": "Arktika səhralarından ekvatorial meşələrə: tundra, tayqa, qarışıq və enliyarpaqlı meşələr, çöllər, səhralar, subtropik zonalar, savanna, hündürlük qurşaqları və təbiətin qorunması.",
-      "image": "images/avrasiya/sekil-54-tebii-zonalar-xerite.jpg",
+      "image": "https://img.cografiya.org/avrasiya/sekil-54-tebii-zonalar-xerite.jpg",
       "body": "Avrasiya materikində Yer kürəsində mövcud olan bütün təbii zonalara rast gəlmək mümkündür. Bunun əsas səbəbi materikin bütün iqlim qurşaqlarında yerləşməsidir. Təbii zonalar xəritəsini nəzərdən keçirsək, materikdə Şimal yarımkürəsi üçün xarakterik olan təbii zonaların hamısını görə bilərik. Bu da onun ekvatordan qütbə, həmçinin şərqdən qərbə doğru böyük məsafədə uzanmasının nəticəsidir. Bununla belə, təbii zonaların yerləşməsində materikin özünəməxsus xüsusiyyətləri var.",
       "blocks": [
         {
@@ -860,7 +860,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-54-tebii-zonalar-xerite.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-54-tebii-zonalar-xerite.jpg",
           "alt": "Şəkil 54. Avrasiyanın təbii zonaları: arktik səhralar, tundra və meşətundra, tayqa, qarışıq və enliyarpaqlı meşələr, meşəçöl və çöllər, yarımsəhra və səhralar, savanna, codyarpaqlı həmişəyaşıl meşə və kolluqlar, musson meşələri, ekvatorial meşələr, yüksəklik qurşaqları",
           "caption": "Şəkil 54. Avrasiyanın təbii zonaları",
           "size": "lg"
@@ -887,7 +887,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-57-mese-heyvanlari.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-57-mese-heyvanlari.jpg",
           "alt": "Şəkil 57. Meşə heyvanları: samur, ququ quşu, burunduk, ayı, sığın, kabaçqa",
           "caption": "Şəkil 57. Meşə heyvanları",
           "size": "lg"
@@ -906,7 +906,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-58-col-heyvanlari.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-58-col-heyvanlari.jpg",
           "alt": "Şəkil 58. Çöl heyvanları: toğagay, bəzgək, dovdaq, baybak, dovşan, dağsiçanı, sünbülqıran",
           "caption": "Şəkil 58. Çöl heyvanları",
           "size": "lg"
@@ -961,7 +961,7 @@
         },
         {
           "type": "image",
-          "src": "images/avrasiya/sekil-59-hundurluk-qurshaqliqi-himalay-alp.jpg",
+          "src": "https://img.cografiya.org/avrasiya/sekil-59-hundurluk-qurshaqliqi-himalay-alp.jpg",
           "alt": "Şəkil 59. Himalay və Alp dağlarında hündürlük qurşaqlığı: Comolunqma d. 8848 m; Monblan d. 4810 m",
           "caption": "Şəkil 59. Himalay və Alp dağlarında hündürlük qurşaqlığı",
           "size": "lg"
