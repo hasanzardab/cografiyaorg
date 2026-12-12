@@ -53,14 +53,18 @@
     function runs(text, o) {
         o = o || {};
         const rpr = '<w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>' +
-            (o.b ? '<w:b/>' : '') + (o.i ? '<w:i/>' : '') + '<w:sz w:val="' + (o.sz || 24) + '"/></w:rPr>';
+            (o.b ? '<w:b/>' : '') + (o.i ? '<w:i/>' : '') + (o.color ? '<w:color w:val="' + o.color + '"/>' : '') + '<w:sz w:val="' + (o.sz || 24) + '"/></w:rPr>';
         return String(text).split('\n').map((line, i) =>
-            '<w:r>' + rpr + (i ? '<w:br/>' : '') + '<w:t xml:space="preserve">' + esc(line) + '</w:t></w:r>').join('');
+            line.split('\t').map((seg, j) =>
+                '<w:r>' + rpr + (i && !j ? '<w:br/>' : '') + (j ? '<w:tab/>' : '') + '<w:t xml:space="preserve">' + esc(seg) + '</w:t></w:r>').join('')).join('');
     }
     function p(text, o) {
         o = o || {};
-        const ppr = '<w:pPr>' + (o.keep ? '<w:keepNext/>' : '') + '<w:spacing w:before="' + (o.before || 0) + '" w:after="' + (o.after === undefined ? 80 : o.after) + '"/>' +
-            (o.ind ? '<w:ind w:left="' + o.ind + '"/>' : '') + (o.center ? '<w:jc w:val="center"/>' : '') + '</w:pPr>';
+        const ppr = '<w:pPr>' + (o.keep ? '<w:keepNext/>' : '') + (o.keepLines ? '<w:keepLines/>' : '') +
+            (o.line ? '<w:pBdr><w:bottom w:val="single" w:sz="6" w:space="4" w:color="000000"/></w:pBdr>' : '') +
+            (o.tabRight ? '<w:tabs><w:tab w:val="right" w:pos="' + o.tabRight + '"/></w:tabs>' : '') +
+            '<w:spacing w:before="' + (o.before || 0) + '" w:after="' + (o.after === undefined ? 80 : o.after) + '"/>' +
+            (o.ind ? '<w:ind w:left="' + o.ind + '"' + (o.hang ? ' w:hanging="' + o.hang + '"' : '') + '/>' : '') + (o.center ? '<w:jc w:val="center"/>' : '') + '</w:pPr>';
         return '<w:p>' + ppr + runs(text, o) + '</w:p>';
     }
     function pageBreak() { return '<w:p><w:r><w:br w:type="page"/></w:r></w:p>'; }
@@ -82,33 +86,96 @@
     function fmtTime(sec) { return sec ? Math.round(sec / 60) + ' dəqiqə' : 'məhdudiyyət yoxdur'; }
     function letter(i) { return String.fromCharCode(65 + i); }
 
-    function buildBody(ex) {
-        const n = ex.questions.length;
+    const TEXT_W = 9638;      // A4 - sol/sağ 1134 boşluq
+    const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'];
+    const CARD_COLS = 15;     // bir cədvəl blokunda maksimum sual sayı
+
+    // Başlıq məlumatları: ex.grade / ex.num varsa onlardan, yoxsa başlıq və koddan çıxarılır
+    function examMeta(ex) {
+        const gm = /(\d+)\s*-\s*(c[ıiuü])\s*sinif/i.exec(ex.title || '');
+        const gradeNum = ex.grade ? parseInt(ex.grade, 10) : (gm ? parseInt(gm[1], 10) : 0);
+        const gradeTxt = gradeNum ? (gm && +gm[1] === gradeNum ? gradeNum + '-' + gm[2].toLowerCase() : gradeNum + '-ci') + ' sinif' : '';
+        const code = String(ex.code || '');
+        const nm = /(\d+)\s*$/.exec(code);
+        const num = ex.num ? String(ex.num) : (nm ? nm[1] : '');
+        const base = code.replace(/\s*\d+\s*$/, '').trim() || code;
+        return { gradeNum, gradeTxt, num, base };
+    }
+
+    function shadedCell(text, w, o) {
+        o = o || {};
+        return '<w:tc><w:tcPr><w:tcW w:w="' + w + '" w:type="dxa"/>' +
+            (o.fill ? '<w:shd w:val="clear" w:color="auto" w:fill="' + o.fill + '"/>' : '') + '<w:vAlign w:val="center"/></w:tcPr>' +
+            '<w:p><w:pPr><w:spacing w:before="20" w:after="20"/><w:jc w:val="center"/></w:pPr>' +
+            (text === '' ? '' : runs(text, { b: o.b, color: o.color, sz: o.sz || 26 })) + '</w:p></w:tc>';
+    }
+    // Cavab kartı: Suallar | 1..N ; A..E sətirləri ; Bal sətri (15-dən çox sual olsa bloklara bölünür)
+    function answerCard(ex) {
+        const qs = ex.questions, n = qs.length;
+        const maxOpts = Math.max.apply(null, qs.map(q => q.opts.length));
+        const wFirst = 1100;
+        const bd = '<w:top w:val="single" w:sz="6" w:color="000000"/><w:left w:val="single" w:sz="6" w:color="000000"/><w:bottom w:val="single" w:sz="6" w:color="000000"/><w:right w:val="single" w:sz="6" w:color="000000"/><w:insideH w:val="single" w:sz="4" w:color="000000"/><w:insideV w:val="single" w:sz="4" w:color="000000"/>';
         let x = '';
-        x += p(ex.title.toLocaleUpperCase('az'), { b: true, center: true, sz: 28, after: 60 });
-        x += p(ex.kind + ' · ' + ex.code, { center: true, sz: 24, after: 200 });
-        x += p('Şagirdin soyadı, adı: ______________________________    Sinif: ________    Tarix: ____________', { sz: 22, after: 120 });
-        x += p('Sual sayı: ' + n + '   |   Vaxt: ' + fmtTime(ex.time) + '   |   Keçid balı: ' + ex.pass + ' / ' + n, { i: true, sz: 21, after: 240 });
+        for (let s0 = 0; s0 < n; s0 += CARD_COLS) {
+            const idx = []; for (let i = s0; i < Math.min(n, s0 + CARD_COLS); i++) idx.push(i);
+            const wCol = Math.min(800, Math.floor((TEXT_W - wFirst) / idx.length)); // az sual olanda cədvəl enə uzanır
+            const widths = [wFirst].concat(idx.map(() => wCol));
+            const row = cells => '<w:tr><w:trPr><w:cantSplit/></w:trPr>' + cells.join('') + '</w:tr>';
+            let rows = row([shadedCell('Suallar', wFirst, { fill: '0B1B4B', color: 'FFFFFF', b: true, sz: 28 })]
+                .concat(idx.map(i => shadedCell(String(i + 1), wCol, { fill: '0B1B4B', color: 'FFFFFF', b: true, sz: 28 }))));
+            for (let k = 0; k < maxOpts; k++) {
+                rows += row([shadedCell(letter(k), wFirst, { b: true, sz: 28 })]
+                    .concat(idx.map(i => shadedCell(k < qs[i].opts.length ? letter(k) : '', wCol, { color: '8EAADB', sz: 28 }))));
+            }
+            rows += row([shadedCell('Bal', wFirst, { b: true, sz: 28 })]
+                .concat(idx.map(i => shadedCell(String(qs[i].pts != null ? qs[i].pts : 1), wCol, { b: true, sz: 28 }))));
+            x += '<w:tbl><w:tblPr><w:tblW w:w="' + widths.reduce((a, v) => a + v, 0) + '" w:type="dxa"/><w:jc w:val="center"/><w:tblBorders>' + bd + '</w:tblBorders><w:tblLayout w:type="fixed"/></w:tblPr>' +
+                '<w:tblGrid>' + widths.map(w => '<w:gridCol w:w="' + w + '"/>').join('') + '</w:tblGrid>' + rows + '</w:tbl>';
+            x += '<w:p><w:pPr><w:spacing w:before="0" w:after="60"/></w:pPr></w:p>';
+        }
+        return x;
+    }
+
+    function sectPr(kind) { // kind: 'intro' (1 sütun) | 'questions' (2 sütun, davamlı) | 'key' (1 sütun, yeni səhifə)
+        const pg = '<w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="708" w:footer="708" w:gutter="0"/>';
+        const hdr = '<w:headerReference w:type="default" r:id="rId1"/>';
+        if (kind === 'intro') return '<w:sectPr>' + hdr + pg + '<w:cols w:num="1"/></w:sectPr>';
+        if (kind === 'questions') return '<w:sectPr>' + hdr + '<w:type w:val="continuous"/>' + pg + '<w:cols w:num="2" w:sep="1" w:space="567"/></w:sectPr>';
+        return '<w:sectPr>' + hdr + '<w:type w:val="nextPage"/>' + pg + '<w:cols w:num="1"/></w:sectPr>';
+    }
+
+    // Sonuncu sectPr sənəd gövdəsinin sonunda (buildDocx-də) əlavə olunur
+    function buildBody(ex) {
+        const m = examMeta(ex);
+        const codeLabel = m.base + (m.num ? ' № ' + m.num : '');
+        let x = '';
+        // 1) başlıq xətti
+        x += p(['Coğrafiya', m.gradeTxt, codeLabel].filter(Boolean).join(' • '), { b: true, center: true, sz: 28, after: 120, line: true });
+        // 2) əsas başlıq
+        const mainTitle = String(ex.kind || '').toLocaleUpperCase('az') + (m.num ? ' № ' + m.num : '') + ' - ' +
+            (m.gradeNum ? 'COĞRAFİYA ' + (ROMAN[m.gradeNum] || m.gradeNum) + ' SİNİF' : String(ex.title || 'Coğrafiya').toLocaleUpperCase('az'));
+        x += p(mainTitle, { b: true, center: true, sz: 28, before: 160, after: 200 });
+        // 3) KSQ № | Sinif  ...  Tarix
+        const isMiq = /^M[İI]Q/i.test(m.base);
+        const left = m.base + (m.num ? ' №: ' + m.num : '') + (isMiq ? '' : ' | Sinif : ' + (m.gradeTxt || '________'));
+        x += p(left + '\tTarix: ______________', { sz: 28, tabRight: TEXT_W, after: 100 });
+        // 4) şagird
+        x += p('Şagirdin soyadı, adı: ______________________________', { sz: 28, after: 200 });
+        // 5) cavab kartı və bal bölgüsü
+        x += p('CAVAB KARTI VƏ BAL BÖLGÜSÜ CƏDVƏLİ', { b: true, center: true, sz: 28, before: 60, after: 100 });
+        x += answerCard(ex);
+        // 1 sütunlu bölmənin sonu
+        x += '<w:p><w:pPr><w:spacing w:before="0" w:after="0"/>' + sectPr('intro') + '</w:pPr></w:p>';
+        // 6) suallar (2 sütun, sütun ayırıcı xətt ilə)
         ex.questions.forEach((q, i) => {
-            x += p((i + 1) + '. ' + q.q, { b: true, keep: true, before: 120, after: 60 });
-            if (q.img) x += p('(Bu sual şəkil/xəritə ilə bağlıdır; şəkli saytda görə bilərsiniz.)', { i: true, sz: 20, ind: 360 });
-            q.opts.forEach((o, k) => { x += p(letter(k) + ') ' + o, { ind: 360, after: 30 }); });
+            const num = (i + 1) + '.';
+            x += '<w:p><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:before="120" w:after="40"/><w:ind w:left="340" w:hanging="340"/></w:pPr>' +
+                runs(num + ' ', { b: true, sz: 24 }) + runs(q.q, { sz: 24 }) + '</w:p>';
+            if (q.img) x += p('(Bu sual şəkil/xəritə ilə bağlıdır; şəkli saytda görə bilərsiniz.)', { i: true, sz: 20, ind: 340, keep: true });
+            q.opts.forEach((o, k) => { x += p(letter(k) + ') ' + o, { ind: 680, hang: 340, after: 20, keep: k < q.opts.length - 1, keepLines: true }); });
         });
-        // Cavab kartı
-        x += pageBreak();
-        x += p('CAVAB KARTI', { b: true, center: true, sz: 28, after: 160 });
-        x += p('Düzgün cavabın hərfini dairəyə alın.', { i: true, center: true, sz: 21, after: 160 });
-        const maxOpts = Math.max.apply(null, ex.questions.map(q => q.opts.length));
-        const wN = 900, wL = 900;
-        const widths = [wN].concat(Array(maxOpts).fill(wL));
-        const hdr = [{ t: '№', b: true, center: true }].concat(Array.from({ length: maxOpts }, (_, k) => ({ t: letter(k), b: true, center: true })));
-        const rows = [hdr];
-        ex.questions.forEach((q, i) => {
-            rows.push([{ t: String(i + 1), center: true }].concat(Array.from({ length: maxOpts }, (_, k) => ({ t: k < q.opts.length ? '○' : '', center: true }))));
-        });
-        x += table(widths, rows);
-        // Cavab açarı
-        x += pageBreak();
+        x += '<w:p><w:pPr><w:spacing w:before="0" w:after="0"/>' + sectPr('questions') + '</w:pPr></w:p>';
+        // 7) Cavab açarı (ayrı səhifə, 1 sütun)
         x += p('CAVAB AÇARI (müəllim üçün)', { b: true, center: true, sz: 28, after: 160 });
         const kr = [[{ t: '№', b: true, center: true }, { t: 'Cavab', b: true, center: true }, { t: 'İzah', b: true }]];
         ex.questions.forEach((q, i) => kr.push([{ t: String(i + 1), center: true }, { t: letter(q.ans), center: true, b: true }, { t: q.exp || '' }]));
@@ -134,7 +201,7 @@
         const enc = new TextEncoder();
         const W = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
         const doc = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document ' + W + '><w:body>' + buildBody(ex) +
-            '<w:sectPr><w:headerReference w:type="default" r:id="rId1"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>';
+            sectPr('key') + '</w:body></w:document>';
         const types = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/header1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>';
         const rels = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>';
         const docRels = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/header" Target="header1.xml"/></Relationships>';
