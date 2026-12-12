@@ -1203,71 +1203,7 @@
 "Georgia",
 "Грузия"
 ],
-"Xəritədən istənilən inzibati əraziyə kliklə. Seçilmiş mxare, muxtar respublika və ya şəhər haqqında məlumat burada göstəriləcək.": [
-"Click any administrative area on the map. Information about the selected region, autonomous republic or city will be shown here.",
-"Нажмите на любую административную территорию на карте. Информация о выбранном крае, автономной республике или городе появится здесь."
-],
-"Qafqaz sıra dağlarını və Gürcüstanın yüksək zirvələrini araşdır.": [
-"Explore the Caucasus mountain range and Georgia's high peaks.",
-"Исследуйте Кавказский хребет и высокие вершины Грузии."
-],
-"Gürcüstanı": [
-"Georgia",
-"Грузия"
-],
-"🔎 Mxare/şəhər axtar...": [
-"🔎 Search region/city...",
-"🔎 Поиск края/города..."
-],
-"Mtkvari (Kür), Rioni və digər əsas çaylar haqqında məlumat əldə et.": [
-"Get information about the Mtkvari (Kura), Rioni and other major rivers.",
-"Узнайте о Мтквари (Кура), Риони и других крупных реках."
-],
-"Gürcüstanın müxtəlif iqlim xüsusiyyətlərini öyrən.": [
-"Learn about Georgia's various climate features.",
-"Изучите разные климатические особенности Грузии."
-],
-"İnteraktiv Xəritələr · Gürcüstan": [
-"Interactive Maps · Georgia",
-"Интерактивные карты · Грузия"
-],
-"Gürcüstanın 12 inzibati ərazisini (mxare, muxtar respublika və paytaxt şəhərini) interaktiv xəritə üzərindən araşdır. İstənilən əraziyə klikləyərək onun coğrafi xüsusiyyətləri haqqında məlumat əldə et.": [
-"Explore Georgia's 12 administrative areas (regions, autonomous republics and the capital city) on the interactive map. Click any area to learn about its geographic features.",
-"Исследуйте 12 административных территорий Грузии (края, автономные республики и столицу) на интерактивной карте. Нажмите на любую территорию, чтобы узнать о её географических особенностях."
-],
-"Xəzəryanı rütubətli iqlimdən mərkəzi səhra iqliminə qədər fərqləri öyrən.": [
-"Learn the differences from the humid Caspian climate to the central desert climate.",
-"Изучите различия от влажного прикаспийского климата до климата центральных пустынь."
-],
 "İran": [
-"Iran",
-"Иран"
-],
-"İranın 31 ostanını (əyalətini) interaktiv xəritə üzərindən araşdır. İstənilən ostana klikləyərək onun coğrafi xüsusiyyətləri, əhalisi və sahəsi haqqında məlumat əldə et.": [
-"Explore Iran's 31 ostans (provinces) on the interactive map. Click any ostan to learn about its geographic features, population and area.",
-"Исследуйте 31 остан (провинцию) Ирана на интерактивной карте. Нажмите на любой остан, чтобы узнать о его географических особенностях, населении и площади."
-],
-"İnteraktiv Xəritələr · İran": [
-"Interactive Maps · Iran",
-"Интерактивные карты · Иран"
-],
-"Xəritədən istənilən ostana kliklə. Seçilmiş ostan haqqında məlumat burada göstəriləcək.": [
-"Click any ostan on the map. Information about the selected ostan will be shown here.",
-"Нажмите на любой остан на карте. Информация о выбранном остане появится здесь."
-],
-"Karun çayı və Xəzər dənizinə tökülən çaylar haqqında məlumat əldə et.": [
-"Get information about the Karun River and rivers flowing into the Caspian Sea.",
-"Узнайте о реке Карун и реках, впадающих в Каспийское море."
-],
-"Zaqros və Əlborz dağ silsilələrini araşdır.": [
-"Explore the Zagros and Alborz mountain ranges.",
-"Исследуйте горные хребты Загрос и Эльбурс."
-],
-"🔎 Ostan axtar...": [
-"🔎 Search ostan...",
-"🔎 Поиск остана..."
-],
-"İranı": [
 "Iran",
 "Иран"
 ],
@@ -1275,77 +1211,9 @@
 "Russia",
 "Россия"
 ],
-"Volqa, Ob, Yenisey və Lena kimi dünyanın ən uzun çayları haqqında məlumat əldə et.": [
-"Get information about the world's longest rivers such as the Volga, Ob, Yenisey and Lena.",
-"Узнайте о самых длинных реках мира, таких как Волга, Обь, Енисей и Лена."
-],
-"Rusiyanın 83 federal subyektini (respublika, vilayət və diyarları) interaktiv xəritə üzərindən araşdır. İstənilən subyektə klikləyərək onun coğrafi xüsusiyyətləri, əhalisi və sahəsi haqqında məlumat əldə et.": [
-"Explore Russia's 83 federal subjects (republics, oblasts and krais) on the interactive map. Click any subject to learn about its geographic features, population and area.",
-"Исследуйте 83 субъекта РФ (республики, области и края) на интерактивной карте. Нажмите на любой субъект, чтобы узнать о его географических особенностях, населении и площади."
-],
-"Ural, Qafqaz və Altay dağ silsilələrini araşdır.": [
-"Explore the Ural, Caucasus and Altai mountain ranges.",
-"Исследуйте горные хребты Урал, Кавказ и Алтай."
-],
-"İnteraktiv Xəritələr · Rusiya": [
-"Interactive Maps · Russia",
-"Интерактивные карты · Россия"
-],
-"🔎 Subyekt axtar...": [
-"🔎 Search subject...",
-"🔎 Поиск субъекта..."
-],
-"Arktikadan subtropik Qara dəniz sahilinə qədər geniş iqlim müxtəlifliyini öyrən.": [
-"Learn about the wide climate diversity from the Arctic to the subtropical Black Sea coast.",
-"Изучите широкое климатическое разнообразие от Арктики до субтропического побережья Чёрного моря."
-],
-"Rusiyanı": [
-"Russia",
-"Россия"
-],
-"Federal dairə": [
-"Federal district",
-"Федеральный округ"
-],
-"Xəritədən istənilən federal subyektə kliklə. Seçilmiş subyekt haqqında məlumat burada göstəriləcək.": [
-"Click any federal subject on the map. Information about the selected subject will be shown here.",
-"Нажмите на любой субъект федерации на карте. Информация о выбранном субъекте появится здесь."
-],
-"Türkiyəni": [
-"Türkiye",
-"Турция"
-],
 "Türkiyə": [
 "Türkiye",
 "Турция"
-],
-"İnteraktiv Xəritələr · Türkiyə": [
-"Interactive Maps · Türkiye",
-"Интерактивные карты · Турция"
-],
-"Aralıq dənizindən dağlıq şərqə qədər müxtəlif iqlim qurşaqlarını öyrən.": [
-"Learn about the different climate zones from the Mediterranean to the mountainous east.",
-"Изучите разные климатические пояса от Средиземноморья до гористого востока."
-],
-"Xəritədən istənilən vilayətə kliklə. Seçilmiş vilayət haqqında məlumat burada göstəriləcək.": [
-"Click any province on the map. Information about the selected province will be shown here.",
-"Нажмите на любую провинцию на карте. Информация о выбранной провинции появится здесь."
-],
-"🔎 Vilayət axtar...": [
-"🔎 Search province...",
-"🔎 Поиск провинции..."
-],
-"Toros və Şərqi Anadolu dağ silsilələrini araşdır.": [
-"Explore the Taurus and Eastern Anatolian mountain ranges.",
-"Исследуйте горные хребты Тавр и Восточной Анатолии."
-],
-"Türkiyənin 81 vilayətini interaktiv xəritə üzərindən araşdır. İstənilən vilayətə klikləyərək onun coğrafi xüsusiyyətləri, əhalisi və sahəsi haqqında məlumat əldə et.": [
-"Explore Türkiye's 81 provinces on the interactive map. Click any province to learn about its geographic features, population and area.",
-"Исследуйте 81 провинцию Турции на интерактивной карте. Нажмите на любую провинцию, чтобы узнать о её географических особенностях, населении и площади."
-],
-"Fərat, Dəclə və Qızılırmaq kimi əsas çaylar haqqında məlumat əldə et.": [
-"Get information about major rivers such as the Euphrates, Tigris and Kızılırmak.",
-"Узнайте о крупных реках, таких как Евфрат, Тигр и Кызылырмак."
 ],
 "Coğrafiya.org-un interaktiv xəritələri, tapmacalar və tədris xəritələri.": [
 "Interactive maps, puzzles and educational maps of Coğrafiya.org.",

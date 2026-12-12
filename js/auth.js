@@ -82,9 +82,14 @@ function authBtn(tag, variant, iconName, label, attrs) {
     node.appendChild(document.createTextNode(label));
     return node;
 }
-function authChip(full, first) {
-    const chip = el('span', 'auth-chip', null, { title: full });
-    chip.appendChild(el('span', 'auth-chip__avatar', String(first).charAt(0)));
+function authChip(full, first, avatar) {
+    const chip = el('a', 'auth-chip', null, { href: 'profil.html', title: 'Profilim: ' + full, 'aria-label': 'Profilim: ' + full });
+    const av = el('span', 'auth-chip__avatar', String(first).charAt(0));
+    if (typeof avatar === 'string' && /^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+\/=]+$/.test(avatar)) {
+        av.textContent = '';
+        av.appendChild(el('img', null, null, { src: avatar, alt: '' }));
+    }
+    chip.appendChild(av);
     chip.appendChild(el('span', 'auth-chip__name', first));
     return chip;
 }
@@ -115,14 +120,14 @@ async function renderAuthMenu() {
         };
 
         if (desk) {
-            desk.appendChild(authChip(full, first));
+            desk.appendChild(authChip(full, first, meta.avatar));
             const out = authBtn('button', '', 'logout', 'Çıxış', { type: 'button' });
             out.addEventListener('click', signOut);
             desk.appendChild(out);
         }
         if (mob) {
             mob.className = 'flex items-center gap-2 pt-3 mt-2 border-t border-slate-200';
-            mob.appendChild(authChip(full, first));
+            mob.appendChild(authChip(full, first, meta.avatar));
             const out = authBtn('button', '', 'logout', 'Çıxış', { type: 'button' });
             out.addEventListener('click', signOut);
             mob.appendChild(out);

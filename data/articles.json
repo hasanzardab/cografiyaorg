@@ -1,244 +1,1332 @@
 {
   "items": [
     {
-  "id": "etnos-ve-etnogenez",
-  "date": "2026-11-25",
-  "read": 5,
-  "tag": "Əhali Coğrafiyası",
-  "color": "purple",
-  "title": "Etnos və Etnogenez",
-  "summary": "Etnos anlayışı, böyük və kiçik etnoslar, etnogenez, L.N.Qumilyovun passionarlıq nəzəriyyəsi, etnogenezin 4 mərhələsi və etnosların yaranma və məhvolma səbəbləri.",
-  "image": "https://hasanzardab.github.io/share/etnos.PNG",
-  "body": "**Etnos** mədəni irsin daşıyıcısı və yayılma arealından asılı olmayaraq eyni etnik mənsubiyyətli (dil, mədəniyyət, əxlaq və s.) insanların birliyidir. Etnoslar hər hansı coğrafi mühitdə və müəyyən tarixi dövr ərzində formalaşır, müəyyən müddət mövcud olur, sonra isə tarixdən silinə bilər.",
-  "blocks": [
-    {
-      "type": "p",
-      "text": "Tarixi dövrlər ərzində cəmiyyətin inkişaf səviyyəsi regionlar üzrə müxtəlif olmuşdur. Bu da regionlarda fərqli sivilizasiyaların yaranmasına, onların zaman keçdikcə bir-birini əvəz etməsinə, bəzi sivilizasiyaların isə assimilyasiyaya uğrayaraq tarixin səhifəsindən silinib getməsinə səbəb olmuşdur. Buna baxmayaraq onların müəyyən izləri, maddi mədəniyyət nümunələrinin bəzi qalıqları hələ də qalmışdır."
-    },
-    {
-      "type": "p",
-      "text": "**Açar sözlər:** etnos, etnogenez, assimilyasiya, landşaft, passionarlıq, passionar."
-    },
-    {
-      "type": "h",
-      "text": "Etnos anlayışı"
-    },
-    {
-      "type": "p",
-      "text": "**Etnos** – mədəni irsin daşıyıcısı və yayılma arealından asılı olmayaraq eyni etnik mənsubiyyətli (dil, mədəniyyət, əxlaq və s.) insanların birliyidir. Etnoslar hər hansı coğrafi mühitdə və müəyyən tarixi dövr ərzində formalaşır. Onlar yaranır, müəyyən dövr ərzində mövcud olurlar, sonra bəşər tarixindən silinirlər. Yeni yaranan etnoslarla birlikdə yeni ideologiyalar və fərqli dünyagörüşü də formalaşır."
-    },
-    {
-      "type": "h",
-      "text": "Etnosların sayı"
-    },
-    {
-      "type": "p",
-      "text": "Yer kürəsinin əhalisi irq, dil, din, maddi-mənəvi dəyərlər, mədəni irs və s. xüsusiyyətlərinə görə bir-birindən fərqlənir. Buna səbəb onların müxtəlif ərazilərdə məskunlaşması və həmin mühitə uyğunlaşmasıdır. Dünyada **4-5 min etnos** vardır."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Etnos qrupu",
-        "Xüsusiyyəti",
-        "Nümunələr"
-      ],
-      "rows": [
-        [
-          "Böyük etnoslar",
-          "Sayı 100 mln. nəfərdən çoxdur",
-          "Çinlilər, hindlilər, benqallar, ruslar, yaponlar"
-        ],
-        [
-          "Kiçik etnoslar",
-          "Sayca azdır",
-          "Şri-Lankada veddi, Braziliyada botokud, Azərbaycanda xınalıq və buduq"
-        ]
-      ],
-      "caption": "Etnosların say etibarilə qrupları"
-    },
-    {
-      "type": "p",
-      "text": "Qloballaşma prosesinin sürətlə getdiyi müasir dövrdə müxtəlif sivilizasiyaların assimilyasiyası baş verir ki, bu proses də çox vaxt milli dəyərlərin itirilməsi ilə müşayiət olunur. Buna baxmayaraq bəzi xalqlar hələ də özlərinəməxsus adət-ənənələrini (geyim, yemək, milli bayramlar və s.), əxlaqi davranış keyfiyyətlərini qorumağa çalışırlar. Hər bir insan bilik və bacarığı, mənəvi zənginliyi, daxili mədəniyyəti, digərlərinə olan hörmət və ehtiramı ilə yanaşı, həm də mənsub olduğu müəyyən bir etnosu təmsil edir."
-    },
-    {
-      "type": "h",
-      "text": "Etnogenez"
-    },
-    {
-      "type": "p",
-      "text": "Hər bir etnos yaranmasından yox olmasına qədər tarixi bir inkişaf dövrü keçir. Bu proses **etnogenez** adlanır. Etnogenez nəsildən-millətə qədər olan təkamül yolunu əhatə edir."
-    },
-    {
-      "type": "h",
-      "text": "Etnosların formalaşmasına təsir edən amillər"
-    },
-    {
-      "type": "p",
-      "text": "Etnosların formalaşmasına bir çox amillər təsir edir. Bu amillərdən ən mühümü **təbii mühitdir**. Tarixçi alim, etnoqraf **L.N.Qumilyov** etnosun yaranmasının onu əhatə edən landşaftla əlaqədar olduğunu əsaslandırmışdır. Tədqiqatçının fikrincə, yeni etnoslar eyni zamanda müxtəlif landşaftların sərhədlərində bir-birindən asılı olmayaraq yaranır. Məsələn, VI əsrdə yaranmış ərəb-hind-çin-koreya-yapon etnosları buna misal ola bilər."
-    },
-    {
-      "type": "p",
-      "text": "Avrasiya materikində etnogenez prosesi landşaftlarla belə əlaqədardır:"
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Avrasiyanın hissəsi",
-        "Landşaft"
-      ],
-      "rows": [
-        [
-          "Qərb",
-          "Meşə və meşə-çöl"
-        ],
-        [
-          "Canub-qərb",
-          "Səhra və vahə"
-        ],
-        [
-          "Mərkəzi hissə",
-          "Çöl"
-        ],
-        [
-          "Şimal",
-          "Tundra və meşə-tundra"
-        ]
-      ],
-      "caption": "Avrasiyada etnogenez və landşaftlar"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Eynicinsli landşaftlarda məskunlaşan xalqlar etnik və sosial baxımdan daha **dayanıqlı** olurlar.",
-        "Dağlıq ərazilərdə formalaşan etnoslar isə **dəyişkən və azsaylı** olurlar.",
-        "Ərazinin relyefi, iqlim şəraiti və landşaftı orada məskunlaşan xalqların adət-ənənəsinə, geyim tərzinə, əmək məşğuliyyətinə, hətta xarakterinə belə təsir göstərir."
+      "id": "avrasiya-sahil-xetleri-okean-ve-denizler",
+      "date": "2026-12-12",
+      "read": 3,
+      "tag": "Avrasiya materiki",
+      "color": "ocean",
+      "title": "Avrasiya materikinin sahil xətləri, onu əhatə edən okean və dənizlər",
+      "summary": "Avrasiyanın parçalanmış sahil xətti, onu əhatə edən Atlantik, Şimal Buzlu, Sakit və Hind okeanları, dənizlər, yarımadalar, okean cərəyanlarının iqlimə təsiri və tayfunlar.",
+      "image": "images/avrasiya/avrasiya-sahil-xetti-xerite.jpg",
+      "body": "Materikin coğrafi mövqeyi nəzərdən keçirilərkən onun sahil xəttinin, onu əhatə edən okean və dənizlərin xüsusiyyətlərinin öyrənilməsi lazımdır. Materikin sahil xəttinin girintili-çıxıntılı olması çox parçalanması ilə əlaqədardır. Xəritədə Avrasyanı başqa materiklərlə müqayisə etsəniz, onun sahillərində daha çox ada və yarımadaların, dəniz, körfəz və boğazların olduğunu görərsiniz. Sahil xəttinin parçalanması, girintili və çıxıntılı olması materikin qərb və şərq sahillərində daha yaxşı müşahidə edilir. Bunun əsas səbəbləri onu əhatə edən okean və dənizlərin təsiri, geoloji inkişaf tarixinin, qədim buzlaşmaların, relyefin inkişafının xüsusiyyətləridir. Sahil xəttinin xarakteri sahil zonasının məskunlaşmasına, əhalinin təsərrüfat fəaliyyətinə, nəqliyyatın inkişafına böyük təsir göstərir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Materikin coğrafi mövqeyi nəzərdən keçirilərkən onun sahil xəttinin, onu əhatə edən okean və dənizlərin xüsusiyyətlərinin öyrənilməsi lazımdır. Materikin sahil xəttinin girintili-çıxıntılı olması çox parçalanması ilə əlaqədardır. Xəritədə Avrasyanı başqa materiklərlə müqayisə etsəniz, onun sahillərində daha çox ada və yarımadaların, dəniz, körfəz və boğazların olduğunu görərsiniz. Sahil xəttinin parçalanması, girintili və çıxıntılı olması materikin qərb və şərq sahillərində daha yaxşı müşahidə edilir. Bunun əsas səbəbləri onu əhatə edən okean və dənizlərin təsiri, geoloji inkişaf tarixinin, qədim buzlaşmaların, relyefin inkişafının xüsusiyyətləridir. Sahil xəttinin xarakteri sahil zonasının məskunlaşmasına, əhalinin təsərrüfat fəaliyyətinə, nəqliyyatın inkişafına böyük təsir göstərir."
+        },
+        {
+          "type": "p",
+          "text": "Avrasya bütün okeanlar ilə əhatə olunmuşdur. Okeanlar materikin təbii şəraitinə böyük təsir göstərir. Buna görə materiki əhatə edən okeanlar və onların dənizləri haqqında bir qədər ətraflı məlumat verilir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-sahil-xetti-xerite.jpg",
+          "alt": "Avrasiya materikinin sahil xətti: dənizlər, körfəzlər, boğazlar, yarımadalar və adalar",
+          "caption": "Avrasiyanın sahil xətti, dənizləri, yarımadaları və adaları",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Atlantik okeanı"
+        },
+        {
+          "type": "p",
+          "text": "Atlantik okeanı materikin qərb hissəsinin təbiətinə çox təsir göstərir. Bu okean Avrasyanı qərbdən əhatə edir. Atlantik okeanı üzərindən materikə gələn rütubətli hava kütlələri özü ilə bol yağıntı gətirir və materikin bu hissəsinin iqlimini xeyli yumşaldır. Avropanın Atlantik okeanı sahilləri daha çox parçalanmışdır. Burada bir sıra kənar və daxili dənizlər, ada və yarımadalar əmələ gəlmişdir."
+        },
+        {
+          "type": "h",
+          "text": "Şimal Buzlu okeanı"
+        },
+        {
+          "type": "p",
+          "text": "Şimaldan materiki böyük məsafədə Şimal Buzlu okeanı və onun dənizləri əhatə edir. Sahil boyu geniş sahə tutan materik dayazlığında materik mənşəli adalar arasında kənar dənizlər yerləşmişdir. Okeanın çox hissəsi həmişə buzlarla örtülü olur və bu, materikin təbiətinə mənfi təsir göstərir. Materikin şimal sahili boyu dağ sistemləri olmadığına görə, Şimal Buzlu okeanı üzərində yaranan soyuq hava kütlələri materikin iqliminə təsirini gücləndirir."
+        },
+        {
+          "type": "h",
+          "text": "Okean cərəyanları"
+        },
+        {
+          "type": "p",
+          "text": "Avrasya materiki sahilləri boyu hərəkət edən okean cərəyanları da təbii şəraitə böyük təsir göstərir. Atlantik okeanından Avropa sahillərinə gələn Şimali Atlantika isti cərəyanı materikin qərb sahillərinin iqlimini xeyli yumşaldır. Skandinaviya yarımadası sahillərində bu cərəyan bir neçə qola ayrılaraq, Norveç və Barens dənizlərinin qışda donmamasına səbəb olur. Buna görə həmin dənizlərin limanları ilboyu gəmiçilik üçün əlverişlidir. Lakin onlardan cənubda yerləşən Ağ və Baltik dənizləri qışda bir müddət buz bağlayır."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-okean-cereyanlari-xerite.jpg",
+          "alt": "Avrasiya sahillərində okean cərəyanları xəritəsi",
+          "caption": "Avrasiya sahillərində okean cərəyanları (Şimali Atlantika, Kurosio və s.)",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Xəritəyə əsasən, materikin Atlantik və Şimal Buzlu okeanları sahillərində yerləşən dənizlərini, ada və yarımadalarını müəyyən edin. Bu okeanların cərəyanlarının Avrasya sahillərində haradan keçdiyini xəritədə göstərin."
+        },
+        {
+          "type": "h",
+          "text": "Sakit okean"
+        },
+        {
+          "type": "p",
+          "text": "Şərqdə materiki Sakit okeanın suları əhatə edir. Bu hissədə də materikin sahilləri çox girintili-çıxıntılıdır. Sahil zonasında yerləşən yarımadalar, iri və kiçik adalar qövsü kənar dənizləri okeandan ayırır. Burada da, Atlantik okeanında olduğu kimi, isti okean cərəyanı (Kurosio) materikin şərq sahillərinin iqlimini xeyli yumşaldır."
+        },
+        {
+          "type": "h",
+          "text": "Hind okeanı"
+        },
+        {
+          "type": "p",
+          "text": "Cənubda Hind okeanı sahillərində materikin üç böyük yarımadası (Ərəbistan, Hindistan, Hind-Çin) və onların arasında bu okeana aid olan dəniz və körfəzlər yerləşmişdir. Cənub-şərqdə Sakit və Hind okeanları arasında yerləşən Zond adaları Avrasyanı bir növ Avstraliya materikinə yaxınlaşdırır."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Sakit və Hind okeanının Avrasya sahillərindəki dənizlərini, ada və yarımadalarını, okean cərəyanlarını xəritədə göstərin."
+        },
+        {
+          "type": "h",
+          "text": "Tropik qasırğa və tayfunlar"
+        },
+        {
+          "type": "p",
+          "text": "Sakit və Hind okeanları güclü tropik qasırğa və tayfunların yarandığı ərazilərdir. Güclü tayfunlar sahil zonası əhalisinə və təsərrüfatına böyük ziyan vurur."
+        }
       ]
     },
     {
-      "type": "p",
-      "text": "Müasir dövrdə vəziyyət dəyişmişdir. Hazırda etnosların formalaşmasına yalnız təbii mühit deyil, siyasi, iqtisadi, sosial və digər amillər də təsir edir."
-    },
-    {
-      "type": "h",
-      "text": "Etnosların yaranması və məhvolması"
-    },
-    {
-      "type": "p",
-      "text": "Etnos istənilən vaxt yarana bilər. Onların məhvolma səbəbləri isə çoxdur:"
-    },
-    {
-      "type": "list",
-      "items": [
-        "geniş arealda yayılması nəticəsində bir-birindən uzaq düşmə;",
-        "hərbi müdaxilə;",
-        "ekoloji gərginlik;",
-        "iqtisadi gerilik və s."
+      "id": "avrasiya-materikinin-tedqiqi",
+      "date": "2026-12-12",
+      "read": 2,
+      "tag": "Avrasiya materiki",
+      "color": "ocean",
+      "title": "Avrasiya materikinin tədqiqi",
+      "summary": "Avrasiyanın qədim dövrdən öyrənilməsi, orta əsr ticarət ekspedisiyaları, Prjevalski və Semyonov-Tyanşanskinin Mərkəzi Asiya tədqiqatları, azərbaycanlı və türk dünyası səyyahları.",
+      "image": "images/avrasiya/avrasiya-seyyahlar-xerite.jpg",
+      "body": "Materiklərin öyrənilməsi zamanı siz onların coğrafi mövqeyi, sahil xətləri, onları əhatə edən okean və dənizlər haqqında məlumat aldıqdan sonra hər bir materikin tədqiqi və burada edilən kəşflər haqqında da biliklərə yiyələnməlisiniz. Bu məlumatlar materiklərdəki coğrafi obyektlərin öyrənilməsi, coğrafi terminlərin mənşəyi, əhali, ölkələr, təsərrüfat ilə bağlı məsələləri izah etməyə imkan verir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Materiklərin öyrənilməsi zamanı siz onların coğrafi mövqeyi, sahil xətləri, onları əhatə edən okean və dənizlər haqqında məlumat aldıqdan sonra hər bir materikin tədqiqi və burada edilən kəşflər haqqında da biliklərə yiyələnməlisiniz. Bu məlumatlar materiklərdəki coğrafi obyektlərin öyrənilməsi, coğrafi terminlərin mənşəyi, əhali, ölkələr, təsərrüfat ilə bağlı məsələləri izah etməyə imkan verir."
+        },
+        {
+          "type": "h",
+          "text": "Qədim dövr və orta əsrlər"
+        },
+        {
+          "type": "p",
+          "text": "İlk insan məskənlərinin, qədim sivilizasiyaların, ilk dövlətlərin mövcud olduğu Avrasya materiki insanlara lap qədimdən məlum idi. Qədim dövrdə tərtib edilmiş xəritələr (Eratosfenin, Ptolemeyin xəritələri), səyyah və coğrafiyaşünasların yazılı məlumatları göstərir ki, əvvəllər insanlara materikin daha kiçik hissələri — Avropanın cənubu, Asiyanın cənubu və cənub-qərbi məlum olmuşdur."
+        },
+        {
+          "type": "p",
+          "text": "Orta əsrlərdə coğrafi ekspedisiyalar başlıca olaraq ticarət məqsədi ilə təşkil edilirdi. Həmin ekspedisiyalar zamanı edilən yol qeydlərində ticarət yollarında yerləşən şəhərlər, ölkələr haqqında ətraflı məlumat verilirdi. Marko Polonun, Afanasi Nikitinin və başqalarının səyahətlər zamanı etdikləri qeydlər maraqlı coğrafi məlumat kimi bu gün də qiymətlidir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/marko-polo-marsrutu-xerite.jpg",
+          "alt": "Marko Polonun Avrasiya üzrə səyahət marşrutu",
+          "caption": "Marko Polonun səyahət marşrutu",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Mərkəzi Asiya, Sibir və Şimalın tədqiqi"
+        },
+        {
+          "type": "p",
+          "text": "Maraqlıdır ki, başqa materikləri Avrasyadan çıxan səyyah və alimlər kəşf edərək öyrənsələr də, Mərkəzi Asiya, Sibir, Uzaq Şərq və Şimal ərazilərinə aid hələ XVIII əsrin ortalarına qədər Avropada elmi məlumat yox idi. Bu yerlərin sərt iqlim şəraiti, relyef xüsusiyyətləri, ticarət yollarından bir qədər uzaqda yerləşməsi onların tədqiqini və mənimsənilməsini ləngitmişdir. Bununla belə, Mərkəzi Asiya haqqında ərəb və türk səyyah və alimləri hələ IX—X əsrlərdən başlamış ətraflı məlumat vermişlər. Lakin bu biliklər Avropa və Rusiya elminə məlum olmamışdır."
+        },
+        {
+          "type": "p",
+          "text": "Mərkəzi Asiyanın öyrənilməsində N.M.Prjevalskinin xidmətləri böyük olmuşdur. O, Mərkəzi Asiyaya dörd dəfə səyahət etmiş və tədqiq etdiyi ərazilərin xəritəsini tərtib etməklə bərabər, onların kompleks təsvirini vermişdir."
+        },
+        {
+          "type": "p",
+          "text": "Prjevalski ekspedisiyalar zamanı meteoroloji müşahidələr aparmış, zəngin kolleksiya toplamış, yerli əhalinin məişəti, həyat və şəraitini öyrənmiş, vəhşi Asiya dəvəsi, sonradan Prjevalski atı kimi tanınmış vəhşi atlar və s. heyvanlar haqqında ilk dəfə məlumat vermişdir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/prjevalski-ekspedisiya-marsrutlari-xerite.jpg",
+          "alt": "N.M.Prjevalskinin Mərkəzi Asiyaya ekspedisiya marşrutları",
+          "caption": "N.M.Prjevalskinin Mərkəzi Asiyaya ekspedisiya marşrutları",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Digər rus alimi P.P.Semyonov-Tyanşanskinin Mərkəzi Asiya dağlarının, xüsusilə də Tyanşan dağlarının öyrənilməsində xidmətləri böyükdür. Buna görə də həmin dağların adı onun soyadına əlavə edilmişdir. Ümumiyyətlə, Sibirin, şimal ərazilərinin öyrənilməsində və başqa səyyah və coğrafiyaşünasların xüsusi rolu olmuşdur (Barens, Berinq, Çerski, Vrangel)."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-seyyahlar-xerite.jpg",
+          "alt": "Avrasiyanı tədqiq edən səyyah və coğrafiyaşünasların marşrutları",
+          "caption": "Avrasiyanın tədqiqi: səyyah və coğrafiyaşünasların marşrutları",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Xəritədə səyyah və coğrafiyaşünasların adları ilə bağlı coğrafi adları seçin və göstərin."
+        },
+        {
+          "type": "p",
+          "text": "Maraqlıdır ki, Avrasyanın yuxarıda göstərilən əraziləri indiyə qədər tam mənimsənilməmişdir. Sərt iqlim şəraiti və relyefi bu yerlərin təbii ehtiyatlarından istifadəni çətinləşdirir."
+        },
+        {
+          "type": "h",
+          "text": "Azərbaycanlı və türk dünyası səyyahları"
+        },
+        {
+          "type": "p",
+          "text": "Avrasya materikinin öyrənilməsində azərbaycanlı və türk dünyasının səyyah və coğrafiyaçılarının da böyük xidmətləri olmuşdur. Onlardan Ə.Bakuvinin, Ə.Biruninin, Piri Rəisin, N.Tusinin, H.Z.Şirvaninin, M.Kaşqarinin və bir sıra başqalarının adları xüsusi qeyd edilməlidir. Azərbaycanlı səyyah və coğrafiyaşünas Hacı Zeynalabdin Şirvani ömrünün 40 ilini səyahətdə keçirmiş, bir sıra qiymətli əsərlər yazmışdır. O, Mərkəzi Asiyaya, Hindistana, İndoneziyaya, Şri-Lankaya, Ərəbistan yarımadasına, Yaxın və Orta Şərq ölkələrinə səyahətlərinə aid sanballı əsərlər yazmışdır."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/haci-zeynalabdin-sirvani-portret.jpg",
+          "alt": "Hacı Zeynalabdin Şirvani",
+          "caption": "Hacı Zeynalabdin Şirvani",
+          "size": "sm"
+        }
       ]
     },
     {
-      "type": "p",
-      "text": "Proses iki yolla baş verir:"
-    },
-    {
-      "type": "list",
-      "ordered": true,
-      "items": [
-        "dəyişilib parçalanma nəticəsində yeni etnosun əmələ gəlməsi ilə;",
-        "assimilyasiyaya uğraması və ya yox olması ilə."
+      "id": "avrasiyanin-geoloji-qurulushu",
+      "date": "2026-12-12",
+      "read": 3,
+      "tag": "Avrasiya materiki",
+      "color": "ocean",
+      "title": "Avrasiyanın geoloji quruluşu",
+      "summary": "Pangeyadan Avrasiyaya: üç iri platforma, litosfer tavalarının toqquşması, Alp-Himalay və Sakit okean seysmik qurşaqları, vulkanlar və qədim buzlaşmaların relyefə təsiri.",
+      "image": "images/avrasiya/avrasiya-platformalari-xerite.jpg",
+      "body": "Avrasya sahəsinə görə ən böyük materik olmaqla yanaşı, geoloji quruluşunun, relyefinin müxtəlif və mürəkkəb olması ilə də seçilir. Fiziki xəritədə Avrasya səbəbəkə relyefinin rəngarəngliyini müşahidə edə bilərik. Burada çox hündür sıra dağlar, geniş düzənliklər və yaylalar bir-birini əvəz edir. Relyefin həddən artıq müxtəlifliyi materikin geoloji quruluşunun və inkişaf tarixinin mürəkkəbliyi ilə izah olunur.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avrasya sahəsinə görə ən böyük materik olmaqla yanaşı, geoloji quruluşunun, relyefinin müxtəlif və mürəkkəb olması ilə də seçilir. Fiziki xəritədə Avrasya səbəbəkə relyefinin rəngarəngliyini müşahidə edə bilərik. Burada çox hündür sıra dağlar, geniş düzənliklər və yaylalar bir-birini əvəz edir. Relyefin həddən artıq müxtəlifliyi materikin geoloji quruluşunun və inkişaf tarixinin mürəkkəbliyi ilə izah olunur."
+        },
+        {
+          "type": "h",
+          "text": "Materikin inkişaf tarixi"
+        },
+        {
+          "type": "p",
+          "text": "Avrasya qurusunun inkişafı və formalaşması materik kimi yaranması başqa materiklərlə və xüsusilə Şimali Amerika materikinin inkişafı ilə sıx bağlı olmuşdur. Məlum olduğu kimi, vaxtilə Yer üzərində Pangeya adlanan vahid quru mövcud olmuşdur. Sonradan Pangeya Lavrasya və Hondvana adlandırılan iki quruya ayrılmış, daha sonra Lavrasya parçalanmış və iki müstəqil materik — Şimali Amerika və Avrasya əmələ gəlmişdir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/pangeya-lavrasya-hondvana-sxem.jpg",
+          "alt": "Pangeyanın Lavrasya və Hondvanaya, Lavrasyanın isə Şimali Amerika və Avrasiyaya parçalanması sxemi",
+          "caption": "Pangeyanın parçalanması: Lavrasya və Hondvana",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Materikin əsasını təşkil edən Avrasya tavası müxtəlif yaşlı üç iri platformadan — Şərqi Avropa (Rus), Sibir və Çin platformalarından ibarətdir. Müxtəlif geoloji dövrlərdə baş verən tektonik hərəkətlər həmin platformaların birləşməsinə və materikin müasir sahil xəttinin formalaşmasına səbəb olmuşdur."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-platformalari-xerite.jpg",
+          "alt": "Avrasiya tavasının platformaları: Şərqi Avropa (Rus), Sibir və Çin platformaları",
+          "caption": "Avrasiya tavasının platformaları",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Daha sonrakı dövrlərdə Avrasyaya qədim Hondvanadan ayrılan Ərəbistan və Hindistan yarımadaları birləşmişdir."
+        },
+        {
+          "type": "h",
+          "text": "Litosfer tavalarının hərəkəti"
+        },
+        {
+          "type": "p",
+          "text": "Materikin sahil xəttinin və müasir relyefinin yaranmasında litosfer tavalarının son geoloji dövrün axırlarında baş verən hərəkətlərinin rolu böyük olmuşdur. Məsələn, cənubda hündür Himalay dağ sisteminin yaranması Avrasya və Hind-Avstraliya tavalarının qarşılaşması nəticəsində əmələ gəlmişdir."
+        },
+        {
+          "type": "p",
+          "text": "Şərqdə isə materik və okean tavalarının toqquşması baş vermişdir. Həmin toqquşma zonasında Sakit okean tavası Avrasya tavası altına gömülmüş və bunun nəticəsində materikin sahilləri boyu uzanan dərin okean çökəklikləri (Kuril, Filippin, Mariya), fəal vulkanizm və seysmikliyi ilə seçilən adalar qövsü (Kuril, Yapon, Filippin və s.) yaranmışdır."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/litosfer-tavalari-xerite.jpg",
+          "alt": "Avrasiya və ətraf litosfer tavalarının sərhədləri xəritəsi",
+          "caption": "Litosfer tavalarının sərhədləri",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Atlasın «Yer qabığının quruluşu» xəritəsinə əsasən, litosfer tavalarının sərhədlərini müəyyən edin. Tavaların sərhədləri hansı coğrafi ərazilərə müvafiq gəlir? Ən iri platformaları göstərin."
+        },
+        {
+          "type": "h",
+          "text": "Seysmik qurşaqlar və vulkanlar"
+        },
+        {
+          "type": "p",
+          "text": "Bildiyimiz kimi, tavaların sərhədləri Yer kürəsinin daha fəal hərəkətdə olan geosinklinal — orogen (dağ əmələgəlmə) sahələrinə uyğun gəlir. Avrasya materikində bu sərhəd Alp-Himalay və Sakit okean seysmik qurşaqları üzrə keçir. Alp-Himalay seysmik qurşağı Avropanın cənubunda — Aralıq dənizindən başlayaraq Qafqaz dağlarını, Kiçik Asiya yarımadasını, İran yaylasını, Pamir, Himalay dağlarını keçərək Hind-Çinə, oradan da Zond adalarına qədər böyük bir məsafədə uzanır."
+        },
+        {
+          "type": "p",
+          "text": "Materikin şərq sahilləri boyu ilə Zond adalarından Kamçatka yarımadasına qədər Sakit okean seysmik qurşağı yerləşmişdir. Bu qurşaqda materikin ən iri vulkanları və qeyzerləri mövcuddur (Klyuçevskaya Sopka, Fudziyama). Materikin daxili hissələrində isə fəaliyyətdə olan vulkanlar azdır. Yalnız Aralıq dənizi sahillərində fəaliyyətdə olan vulkanlar mövcuddur (Etna, Vezuvi və s.)."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/seysmik-qurshaqlar-vulkanlar-xerite.jpg",
+          "alt": "Alp-Himalay və Sakit okean seysmik qurşaqları, vulkanlar və zəlzələ rayonları",
+          "caption": "Seysmik qurşaqlar, vulkanlar və zəlzələ rayonları",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Atlasın müvafiq xəritəsinə əsasən, ən fəal zəlzələ rayonlarını və ocaqlarını müəyyən edin. Ən iri vulkanları tapıb dəftərə köçürün."
+        },
+        {
+          "type": "h",
+          "text": "Qədim buzlaşmaların təsiri"
+        },
+        {
+          "type": "p",
+          "text": "Avrasyanın müasir relyefinin yaranmasına qədim buzlaşmaların da böyük təsiri olmuşdur. Kaynozoy erasının sonunda (IV dövrdə) baş verən örtük buzlaşması materikin şimal hissələrini örtmüş və xeyli cənuba irəliləyərək çox böyük əraziləri əhatə etmişdir. Buzlaşma mərkəzlərində buz örtüyünün qalınlığı 3,5—4,5 km-ə çatmışdır. Örtük buzlaqlar bir neçə dəfə cənuba irəliləmiş və geri çəkilmişdir. Buzlaqlar materikin müasir relyefində çox yaxşı müşahidə edilən moren tirələri və təpələri (əsasən düzənliklərdə), buzlaq dərələri və sirkəbənzər çökəkliklər (dağlarda) əmələ gətirmişdir. Avrasya materikinin şimal-qərb hissəsində yaranmış minlərlə göl çökəklikləri, yastılaşmış təpəliklər və tirələr, sahil xətlərinin girintili və çıxıntıları, əsasən qədim buzlaşmanın təsiri nəticəsində əmələ gəlmişdir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-orten-buzlasmasi-xerite.jpg",
+          "alt": "Avrasiyada dördüncü dövr örtük buzlaşmasının yayılma sərhədi",
+          "caption": "Avrasiyada qədim örtük buzlaşmasının sərhədi",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Qədim buzlaşmalar Alp, Qafqaz, Tyanşan, Pamir, Himalay və başqa dağ sistemlərində də baş vermişdir."
+        }
       ]
     },
     {
-      "type": "p",
-      "text": "Lakin məhvolma zamanı etnoslar yenidən inkişaf mərhələsinə başlaya və özlərini bərpa edə bilərlər."
-    },
-    {
-      "type": "h",
-      "text": "Passionarlıq"
-    },
-    {
-      "type": "p",
-      "text": "L.N.Qumilyov etnosun özünübərpasını **passionarlıqla** əlaqələndirir. **Passionarlıq** – etnosun ətraf mühitdən daha çox enerji qəbul edərək onu fəaliyyət şəklində istifadə etməsinə deyilir. Passionarlıq, adətən, güclü şəxsiyyətlərin – **passionarların** mövcudluğu ilə əlaqəli olur. Passionarlar isə özünəməxsus güclü enerjiyə malik olan və fəaliyyət göstərən insanlardır."
-    },
-    {
-      "type": "p",
-      "text": "Passionarların sayının az və yaxud çox olması etnos üçün eyni dərəcədə təhlükəlidir. Etnosun məhvolma ərəfəsində passionar insanların olmaması onun məhvini sürətləndirir. Passionarlar siyasət, incəsənət, elm və təhsil sahəsində də ola bilərlər. Tarixi şəxsiyyətlərdən Atilla, Makedoniyalı İsgəndər, Çingizxan, Napoleon, Hitler, elm sahəsində Eynşteyn, Nyuton və b. passionarlardır."
-    },
-    {
-      "type": "h",
-      "text": "Xəzər dənizi və türk xalqları"
-    },
-    {
-      "type": "p",
-      "text": "Lev Qumilyov (rus tarixçi və etnoloqu) Xəzər dənizi və Aral gölündə suyun səviyyəsinin tərəddüdü ilə türk xalqlarının güclənməsi və tənəzzülü arasında əlaqənin olduğunu iddia etmişdir. O, tədqiqatlar nəticəsində keçmişdə türk xalqlarının güclənməsi və ya zəifləməsi ilə Xəzər dənizinin səviyyəsinin artıb-azalması arasında əlaqənin olduğunu aşkarlamışdır."
-    },
-    {
-      "type": "p",
-      "text": "L.Qumilyov Xəzər dənizinin səviyyəsinin artdığı vaxtlarda türk xalqlarının güclənməsini və yeni ərazilər tutmasını etnosun təbiətdə baş verən dəyişikliklərdən enerji alması ilə əlaqələndirir. Bununla da zəif dövlətin qüdrətli imperiyaya çevrilə biləcəyini, enerji azalanda isə imperiyaların zəifləyəcəyini əsaslandırmışdır."
-    },
-    {
-      "type": "h",
-      "text": "Etnogenezin mərhələləri"
-    },
-    {
-      "type": "p",
-      "text": "Etnogenezin inkişaf prosesi bir neçə mərhələdən ibarətdir:"
-    },
-    {
-      "type": "table",
-      "headers": [
-        "№",
-        "Mərhələ",
-        "Xüsusiyyəti"
-      ],
-      "rows": [
-        [
-          "1",
-          "Uyğunlaşma",
-          "Etnos ətraf aləmə uyğunlaşır və sakit həyat tərzi keçirir. Əhalinin sayı çoxalır, artan tələbatı ödəmək üçün landşaftlardan intensiv istifadə olunur, təbii sərvətlərin çatışmazlığı hiss olunmağa başlayır."
-        ],
-        [
-          "2",
-          "Passionarların sıçrayışı",
-          "Passionar insanların sayı artır. Etnos mübarizəyə hazır olur, yüksək səviyyəli həyat uğrunda çalışır və yalnız qələbə haqqında düşünür."
-        ],
-        [
-          "3",
-          "Passionarlığın zirvəsi",
-          "Passionarlıq ən yüksək həddə çatır. Etnos ideya uğrunda yox olmağa belə hazır olur. Bu mərhələ uzun çəkmir."
-        ],
-        [
-          "4",
-          "Tənəzzül",
-          "Passionarlıq gücünü itirir, milli dəyərlər aşınır, landşaftlar məhv edilir."
-        ]
-      ],
-      "caption": "Etnogenezin mərhələləri"
-    },
-    {
-      "type": "p",
-      "text": "Sonuncu mərhələdən sonra bəzi etnoslar tarix səhnəsindən silinir, bəziləri isə yenidən ilkin mərhələsinə qayıdır; məsələn, monqol etnogenezi hazırda ilkin mərhələsini yaşayır."
-    },
-    {
-      "type": "h",
-      "text": "Azərbaycanda milli azlıqların hüquqları"
-    },
-    {
-      "type": "p",
-      "text": "Azərbaycan Respublikası hökuməti insan haqları və milli azlıqların müdafiəsi ilə bağlı 50-dən çox beynəlxalq konvensiyaya qoşulmuşdur. Ölkə prezidenti tərəfindən 1992-ci ildə “Azərbaycan Respublikasında yaşayan milli azlıq, azsaylı xalq və etnik qrupların hüquq və azadlıqlarının qorunması, dil və mədəniyyətlərinin inkişafı üçün dövlət yardımı haqqında” fərman imzalanmışdır. Bundan başqa, konstitusiyada milli siyasətin əsas müddəalarından biri kimi etnik mənsubiyyətindən və dinindən asılı olmayaraq bütün vətəndaşların bərabərliyinin təmin edildiyi qeyd olunmuşdur."
-    },
-    {
-      "type": "h",
-      "text": "Müzakirə edin və nəticə çıxarın"
-    },
-    {
-      "type": "list",
-      "items": [
-        "Etnosların yaranmasına və məhvinə nə səbəb ola bilər?",
-        "Qloballaşma şəraitində milli dəyərləri qorumaq üçün nə etmək olar?"
+      "id": "avrasiyanin-relyefi-ve-faydali-qazintilari",
+      "date": "2026-12-12",
+      "read": 4,
+      "tag": "Avrasiya materiki",
+      "color": "ocean",
+      "title": "Avrasiyanın relyefi və faydalı qazıntıları",
+      "summary": "Comolunqmadan Ölü dənizə relyef amplitudu, Alp-Himalay və Sakit okean dağ qurşaqları, qədim dağlar, düzənliklər, yanacaq və filiz faydalı qazıntıları, Xəzərin neft ehtiyatı.",
+      "image": "images/avrasiya/avrasiya-fiziki-xerite.jpg",
+      "body": "Materik çox geniş ərazini tutduğu kimi, relyef formalarının müxtəlifliyinə və rəngarəngliyinə görə də fərqlənir. Onun ərazisində planetimizin ən hündür zirvəsi (Comolunqma — 8848 m) və quruda ən alçaq çökəklik (Ölü dəniz — 405 m) yerləşmişdir. Avrasyada relyef amplitudu 9253 m-ə çatır.",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Relyefin ümumi xüsusiyyətləri"
+        },
+        {
+          "type": "p",
+          "text": "Materik çox geniş ərazini tutduğu kimi, relyef formalarının müxtəlifliyinə və rəngarəngliyinə görə də fərqlənir. Onun ərazisində planetimizin ən hündür zirvəsi (Comolunqma — 8848 m) və quruda ən alçaq çökəklik (Ölü dəniz — 405 m) yerləşmişdir. Avrasyada relyef amplitudu 9253 m-ə çatır."
+        },
+        {
+          "type": "p",
+          "text": "Relyefin geniş sahə tutan ən böyük formaları düzənliklərdən, min kilometrlərlə uzanan hündür dağ sistemlərindən və geniş dağlıq yaylalardan ibarətdir. Relyefin həddən çox müxtəlifliyi materikin təbii şəraitinin rəngarəngliyinə səbəb olmuşdur. Materikin qərbi (Avropa) hissəsində düzənliklər geniş sahə tutduğuna görə onun orta yüksəkliyi çox deyil. Burada ovalıqlar yüksəkliklər, yayla və çox da hündür olmayan dağlarla növbələşir. Avropanın yalnız cənub hissəsində Kaynozoy yaşlı dağlar vardır. Asiya qitəsinin orta yüksəkliyi Avropanın orta yüksəkliyindən 3 dəfə artıqdır. Burada, xüsusilə onun cənub və mərkəz hissələrində, dünyanın ən hündür dağ sistemləri və dağlıq yaylaları (Himalay, Pamir, Kunlun, Tyanşan, Tibet) yerləşmişdir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-fiziki-xerite.jpg",
+          "alt": "Avrasiyanın fiziki xəritəsi: dağ sistemləri, düzənliklər və yaylalar",
+          "caption": "Avrasiyanın fiziki xəritəsi",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Olduqca böyük sahəyə malik olan bu nəhəng materik Avrasya litosfer tavasından başqa, Hind-Avstraliya və Afrika-Ərəbistan tavalarının da bir hissəsini əhatə edir."
+        },
+        {
+          "type": "h",
+          "text": "Dağ qurşaqları"
+        },
+        {
+          "type": "p",
+          "text": "Alp-Himalay dağlıq qurşağı Atlantik okeanı sahillərindən Sakit okeana qədər uzanır. Bu qurşaqda materikin Kaynozoy yaşlı cavan dağları (Alp, Karpat, Qafqaz, Himalay, Pamir) yerləşmişdir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-47-asiya-relyef-profili.jpg",
+          "alt": "Şəkil 47. Asiya qitəsinin relyef profili: 8000 m, Okean səviyyəsi 0 m, 4500 m; Tar sahəsi, Himalay, Tibet, Böyük Çin düzənliyi, Sarı dəniz, Yapon dənizi, Xonsyu a., Sakit okean; uzunluğu 8000 km",
+          "caption": "Şəkil 47. Asiya qitəsinin relyef profili",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Fiziki xəritədə 2 əsas dağ qurşağını müşahidə etmək olar. Bunlar Alp və Pamir dağ qovşaqlarıdır. Alpdan və Pamir dağlarından radial istiqamətdə müxtəlif dağ sistemləri uzanır. Dağ sistemləri onların arasında yerləşən dağarası çökəklər və yaylalarla birlikdə geniş dağlıq ölkələr yaratmışdır."
+        },
+        {
+          "type": "p",
+          "text": "Sakit okean sahilinin geosinklinal qurşağında da materikin cavan dağları yerləşmişdir. Bu dağlar Kamçatkadən başlayaraq Böyük Zond adalarına qədər uzanan fəal seysmik və vulkanizm zonaya uyğun gəldiyindən dağ zirvələrinin əksəriyyəti fəaliyyətdə olan və ya sönmüş vulkanlardır."
+        },
+        {
+          "type": "p",
+          "text": "Qeyd edilən qurşaqlardan kənarda isə daha qədim dağlar (Skandinaviya, Ural, Tyanşan, Altay, Sayan) yerləşmişdir. Onlar qədim qırışıqlıqlar sahəsində əmələ gəlmiş platforma sahələrində yerləşmişlər. Qədim dağlar xarici proseslərin təsiri ilə, uzun illər ərzində güclü aşınmaya məruz qalmışdır."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Xəritədə Avrasya ərazisində olan böyük dağ sistemlərini müəyyən edin və onların ən yüksək zirvələrini göstərin."
+        },
+        {
+          "type": "h",
+          "text": "Düzənliklər"
+        },
+        {
+          "type": "p",
+          "text": "Avrasya ərazisində düzənliklər də böyük sahə tutur. Digər materiklərdən fərqli olaraq, burada düzənliklər daha genişdir və böyük məsafədə uzanır. Düzənliklər, əsasən materikin platforma sahələrində yerləşmişdir. Platformanın kristallik bünövrəsi çox yerdə səthə çıxmaqla yüksəkliklər və təpəliklər əmələ gətirir. Alp-Himalay dağlıq qurşağı materikdəki əsas düzənlikləri 2 hissəyə bölür. Bu qurşaqdan şimalda Şərqi Avropa, Qərbi Sibir düzənlikləri, Turan ovalığı, Qazaxıstan xırda təpəliyi, Orta Sibir yaylası, Qobi yaylası və Böyük Çin düzənliyi yerləşmişdir. Bu düzənliklər daha geniş və ardıcıl yerləşmələri ilə seçilir."
+        },
+        {
+          "type": "p",
+          "text": "Cənub düzənliklər sahəsinə görə şimaldakı düzənliklərdən kiçik olmaqla, bir-birindən dağ sistemləri və dənizlərlə ayrılır. Bura Ərəbistan, Dekan yaylaları, Mesopotomiya və Hind-Qanq ovalıqları daxildir."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Xəritədə düzənlikləri tapın. Onların yerləşmə xüsusiyyətlərini müəyyən edin."
+        },
+        {
+          "type": "h",
+          "text": "Faydalı qazıntılar"
+        },
+        {
+          "type": "p",
+          "text": "Asiyanın geoloji quruluşunun müxtəlifliyi ilə əlaqədar olaraq, burada bir çox faydalı qazıntı yataqları aşkar edilmişdir. Faydalı qazıntılar ərazi üzrə qeyri-bərabər yerləşmişdir. Onların yerləşməsində mövcud olan qanunauyğunluğa diqqət yetirmək lazımdır."
+        },
+        {
+          "type": "p",
+          "text": "Daş kömür, neft, təbii qaz, dəmir filizi, apatit, kalium duzu və s. kimi faydalı qazıntıların ehtiyatına görə Avrasya dünyada birinci yeri tutur."
+        },
+        {
+          "type": "h",
+          "text": "Yanacaq faydalı qazıntıları"
+        },
+        {
+          "type": "p",
+          "text": "Yanacaq faydalı qazıntıları (neft, qaz, daş kömür), xüsusilə böyük əhəmiyyətə malikdir. Bu qazıntılar çökəkmənşəli olub, bitki və heyvan qalıqlarının uzun geoloji dövrlərdə toplanması nəticəsində əmələ gəlmişdir. Odur ki, neft və qazın ən iri yataqları yer qabığının sınma və əyilmə zonalarına çökmə süxurlarla örtüldüyü düzənliklərdə, dənizlərdə, dağarası çökəkliklərdə və şelf sahələrində yerləşmişdir. Belə yataqlardan ən böyükləri İran körfəzində, Qərbi Sibirdə, Volqaboyu və Xəzər dənizində, Zond adalarında yerləşir. Xəzər dənizi və onun sahilləri, xüsusilə Azərbaycan Respublikasının Xəzərsahili zonası və bu dənizin Azərbaycan sektoru dünyanın ən zəngin neft ehtiyatına malik ərazilərindən hesab olunur."
+        },
+        {
+          "type": "p",
+          "text": "Daş kömürün ən iri yataqları Sibirdə, Qazaxıstan xırda təpəliyində, Şərqi Avropa düzənliyində, Qərbi Avropada yerləşmişdir. Çökmə mənşəli süxurlarda çox qiymətli xammallardan zəngin xörək duzunun, qlobulərin, kalium duzlarının yataqları geniş yayılmışdır."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** «Faydalı qazıntılar» xəritəsində neft, qaz və daş kömür qazıntılarının yayıldığı yerləri müəyyən edin."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-faydali-qazintilar-xerite.jpg",
+          "alt": "Avrasiyanın faydalı qazıntılar xəritəsi",
+          "caption": "Avrasiyanın faydalı qazıntıları",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Filiz faydalı qazıntıları"
+        },
+        {
+          "type": "p",
+          "text": "Filiz faydalı qazıntılarına istər platformanın kristallik bünövrəsində, istərsə də maqmatik mənşəli süxurların yayıldığı qırışıqlıq vilayətlərdə rast gəlinir. Bu filizlərin mənşəyi, əsasən maqmatik proseslərlə əlaqədar olduğuna görə, onların yataqları da keçmiş geoloji dövrlərdə tektonik hərəkətlərin və maqmatizmin baş verdiyi sahələrdə əmələ gəlmişdir. Dəmir filizinin ən mühüm yataqları Şərqi Avropa düzənliyində, Hindistanda, Çində, Skandinaviya yarımadasındadır."
+        },
+        {
+          "type": "p",
+          "text": "Avrasya materiki bir sıra nadir və qiymətli əlvan metallarla da zəngindir. Burada xüsusi sink-qalay-volfram qurşağı ayrılır. Bu materialların zəngin olduğu Cənub-Şərqi Asiyada Böyük Çin düzənliyindən, Hind-Çin yarımadasından Zond adalarına qədər uzanan ərazi «qalay-volfram» qurşağına daxildir. Materikdə, həmçinin almaz, qızıl, mis, boksit, manqan və s. metalların zəngin yataqları mövcuddur."
+        }
       ]
-    }
-  ]
-},
+    },
+    {
+      "id": "avrasiyanin-iqlimi",
+      "date": "2026-12-12",
+      "read": 4,
+      "tag": "Avrasiya materiki",
+      "color": "ocean",
+      "title": "Avrasiyanın iqlimi",
+      "summary": "Oymyakondan Çerrapunkaya iqlim müxtəlifliyi: coğrafi mövqe, okeanlar, musson küləkləri, okean cərəyanları, relyef, temperatur və yağıntıların paylanması.",
+      "image": "images/avrasiya/avrasiya-illik-yagintilar-xerite.jpg",
+      "body": "Avrasiya materiki Yer kürəsinin ən böyük quru sahəsi olub, bütün coğrafi qurşaqlarda yerləşir. Buna görə materik iqliminin daha çox rəngarəngliyi və müxtəlifliyi ilə başqa materiklərdən seçilir. Burada Şimal yarımkürəsinin ən soyuq məntəqəsi (Oymyakon, -71°C), planetin ən çox yağıntı alan sahələrindən biri (Çerrapunca) və ən kəskin kontinental iqlimi ilə seçilən sahələri yerləşmişdir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avrasiya materiki Yer kürəsinin ən böyük quru sahəsi olub, bütün coğrafi qurşaqlarda yerləşir. Buna görə materik iqliminin daha çox rəngarəngliyi və müxtəlifliyi ilə başqa materiklərdən seçilir. Burada Şimal yarımkürəsinin ən soyuq məntəqəsi (Oymyakon, -71°C), planetin ən çox yağıntı alan sahələrindən biri (Çerrapunca) və ən kəskin kontinental iqlimi ilə seçilən sahələri yerləşmişdir."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Avrasiyanın təbii şəraitindəki bu müxtəliflik necə izah oluna bilər, onun səbəblərini göstərin."
+        },
+        {
+          "type": "h",
+          "text": "İqlimə təsir edən amillər"
+        },
+        {
+          "type": "p",
+          "text": "Avrasiya materikinin iqlim xüsusiyyətlərinə təsir edən və onun müxtəlifliyini yaradan əsas amillərə materikin coğrafi mövqeyi, çox böyük ölçüləri, qərbdən şərqə, şimaldan cənuba xeyli məsafədə uzanması, sahillərində yerləşən okeanlar, böyük dağ sistemlərinin yerləşməsi və s. aiddir. Bu amillərin materikin iqliminə necə təsir etdiyini nəzərdən keçirək."
+        },
+        {
+          "type": "h",
+          "text": "Enlik və günəş radiasiyası"
+        },
+        {
+          "type": "p",
+          "text": "Materikin şimaldan cənuba böyük məsafədə uzanması onun səthində Günəşdən gələn radiasiyanın qeyri-bərabər paylanmasına səbəb olur. Cənub enliklərdə günəş şüaları yer səthinə daha böyük bucaq altında düşdüyünə görə, bura daha çox istilik alır. Şimala doğru günəş şüalarının düşmə bucağı azalır və səthin aldığı istiliyin miqdarı da aşağı düşür. Nəticədə materikin cənubu ilə şimalı arasında kəskin temperatur fərqi yaranır."
+        },
+        {
+          "type": "h",
+          "text": "Okeanların təsiri"
+        },
+        {
+          "type": "p",
+          "text": "Böyük iqlim fərqləri materikin kənar qərb və şərq, eləcə də daxili hissələri arasında da mövcuddur. Bunun səbəbi materikin daxili hissələrinin iqliminə okeanların təsirinin çox zəifləməsidir. Belə ki, Atlantik okeanı üzərindən gələn mülayim və rütubətli hava kütlələri qərbdə Avropaya bol yağıntı gətirir, iqlimi yumşaldır. Şərqə hərəkət etdikcə, bu hava kütlələrinin rütubəti azalır və iqlimin kontinentallığı artır."
+        },
+        {
+          "type": "p",
+          "text": "Materikin iqliminə Şimal Buzlu okeanın da təsiri böyükdür. Bu okeanın üzərində yaranan quru və soyuq hava kütlələri materikin geniş şimal ərazilərinə daxil olaraq qışda şaxtalı, yayda sərin hava şəraiti yaradır."
+        },
+        {
+          "type": "p",
+          "text": "Materikin şərq və cənub hissələrinin iqlimi ilin isti dövründə Sakit və Hind okeanından gələn musson küləklərinin təsiri altında formalaşır. Yay mussonları materikin kənar zonalarına bol yağıntı gətirdiyi halda, qış mussonları materikdən okeana əsdiyindən, qışda burada quru və aydın havalar hakim olur. Hind okeanından gələn isti və rütubətli hava kütlələri yalnız Cənubi Asiyanın iqliminə təsir edir. Hündürlüyü 7—8 km-dən artıq olan Himalay dağları rütubətli mussonları materikin daxili hissələrinə buraxmır. Nəticədə Himalay dağlarının cənub yamaclarına çox, şimal yamaclarına, Tibetə və Mərkəzi Asiyaya olduqca az yağıntı düşür."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-musson-kulekleri-sxem.jpg",
+          "alt": "Yay və qış mussonlarının Avrasiya üzərində istiqaməti sxemi",
+          "caption": "Yay və qış mussonları",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Materikin şərq hissəsinə qışda materikin daxili hissəsindən soyuq və quru hava kütlələri, yayda isə əksinə, okeandan materikə doğru istiqamətlənən rütubətli hava kütlələri daxil olur."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-48-daxili-hisselerin-okeandan-uzaqligi.jpg",
+          "alt": "Şəkil 48. Avrasiyanın daxili hissələrinin okeandan uzaqlığı",
+          "caption": "Şəkil 48. Avrasiyanın daxili hissələrinin okeandan uzaqlığı",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Hava kütlələrinin istiqamətinin dəyişdiyi yaz və payız aylarında isə okean üzərində və cənub-şərq sahil zonasında güclü küləklər — tayfunlar yaranır. Beləliklə, okeanların təsiri ilə materikin daxili və kənar hissələri arasında temperatur və rütubətin paylanmasında böyük fərqlər yaranır."
+        },
+        {
+          "type": "h",
+          "text": "Okean cərəyanlarının təsiri"
+        },
+        {
+          "type": "p",
+          "text": "Sahilboyu zonaların iqliminin formalaşmasına okean cərəyanlarının təsiri daha böyükdür. İsti cərəyanlar iqlimin yumşalmasına, soyuq cərəyanlar isə soyuqlaşmasına və yağıntıların azalmasına səbəb olur."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Okean cərəyanlarının materikin iqliminə yumşaldıcı təsirinə aid misallar göstərin."
+        },
+        {
+          "type": "h",
+          "text": "Relyefin təsiri"
+        },
+        {
+          "type": "p",
+          "text": "Avrasyanın müəyyən hissələri arasında iqlim fərqlərinin yaranmasında relyefin təsiri özünü göstərir. Fiziki xəritəyə diqqət versəniz, görərsiniz ki, əsas dağ sistemləri qərbdən şərqə doğru uzanır (Alp, Qafqaz, Himalay və s.). Bu dağlar istər şimaldan, istərsə də cənubdan gələn hava kütlələrinin qarşısını kəsdiyinə görə, onların yamaclarında müxtəlif iqlim şəraiti yaranır. Materikin şimal hissəsində düzənliklərin üstünlük təşkil etməsi və burada şimaldan gələn soyuq hava kütlələrinin qarşısını kəsən dağ sistemlərinin olmaması soyuq havanın materikin daxili hissələrinə irəliləməsinə şərait yaradır. Cənubdan gələn rütubətli hava kütlələrinin qarşısını isə Himalay dağları kəsdiyi üçün daxili hissələr daha az, cənub yamacları isə bol rütubət alır."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Alp, Qafqaz, Ural dağlarının iqlimə necə təsir edə biləcəyinə aid öz fikrinizi əsaslandırın."
+        },
+        {
+          "type": "h",
+          "text": "Temperatur və yağıntıların paylanması"
+        },
+        {
+          "type": "p",
+          "text": "İqlim xəritəsi materikdə temperatur və yağıntıların paylanması xüsusiyyətlərini aydınlaşdırmağa imkan verir. Qışda materikin çox hissəsində orta temperatur 0°C-dən aşağı olur. Yalnız Atlantik okeanı, Aralıq və Qara dəniz sahillərində qışda temperatur 0°C-dən yüksək olur. Cənubi Asiyada isə qış ayları mülayim və hətta isti olur. Qışda yanvar ayının orta temperaturunu göstərən izotermlər qərbdən şərqə meridiana doğru dəyişir və şimal-şərqə doğru temperaturun daha da aşağı düşməsi müşahidə olunur. Avrasyanın, eləcə də bütün Şimal yarımkürəsinin «Soyuqluq qütbünün» (Oymyakon -71°C) burada yerləşməsi təsadüfi deyil."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-yanvar-izotermleri-xerite.jpg",
+          "alt": "Avrasiyada yanvar ayının orta temperaturu (izotermlər) xəritəsi",
+          "caption": "Yanvar izotermləri",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Yay temperaturu materikdə bir qədər yüksəkdir. İyul izotermləri enlik istiqamətində gedir, yalnız daxili hissələrdə bir qədər şimal-şərqə doğru meyil edir. İyul ayının orta temperaturu şimal və şimal-şərq sahilləri istisna olmaqla, hər yerdə +10°C-dən yüksəkdir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-iyul-izotermleri-xerite.jpg",
+          "alt": "Avrasiyada iyul ayının orta temperaturu (izotermlər) xəritəsi",
+          "caption": "İyul izotermləri",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "İqlim xəritəsində yağıntıların da qeyri-bərabər paylandığını müşahidə edə bilərik. Atlantik okeanı sahilləri ilboyu bərabər miqdarda bol yağıntı alır. Materikin Sakit və Hind okeanlarının təsiri altında qalan şərq və cənub hissələri də bol yağıntı ilə təmin olunur. Lakin burada yağıntılar, əsasən yay aylarında düşür (səbəbini izah edin)."
+        },
+        {
+          "type": "p",
+          "text": "Materikin çox böyük hissəsi ildə 500 mm-dən az yağıntı alır. Daxili hissələrə — Mərkəzi Asiya, Ərəbistan yarımadasına, İran yaylasının bəzi yerlərinə, hətta 50 mm-dən az yağıntı düşür. Bunun səbəbi okeandan uzaqlaşdıqca hava kütlələrinin öz rütubətini itirməsi, sıra dağların rütubətli hava kütlələrinin qarşısını kəsməsi ilə izah edilir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-illik-yagintilar-xerite.jpg",
+          "alt": "Avrasiyada illik yağıntıların paylanması xəritəsi",
+          "caption": "İllik yağıntıların paylanması",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Yağıntı xəritəsinə əsasən, ən çox və ən az yağıntı düşən bölgələri müəyyən edin."
+        }
+      ]
+    },
+    {
+      "id": "avrasiyanin-iqlim-qurshaqlari-ve-iqlim-tipleri",
+      "date": "2026-12-12",
+      "read": 4,
+      "tag": "Avrasiya materiki",
+      "color": "ocean",
+      "title": "Avrasiyanın iqlim qurşaqları və iqlim tipləri",
+      "summary": "Ekvatorial, subekvatorial, tropik, subtropik, mülayim, subarktika və Arktika qurşaqları; dəniz, kontinental, musson və Aralıq dənizi iqlim tipləri; iqlimin insan fəaliyyətinə təsiri.",
+      "image": "images/avrasiya/sekil-49-iqlim-qurshaqlari-ve-sahleri-xerite.jpg",
+      "body": "Avrasya materikində Şimal yarımkürəsindəki bütün iqlim qurşaqları mövcuddur. Üfüqi zonallıq qanunauyğunluğuna müvafiq olaraq, burada ekvatorial qurşaqdan qütb qurşağına qədər bütün qurşaqlar növbələşir. Lakin iqlim qurşaqlarının ərazi üzrə yerləşməsinin Avrasya üçün özünəməxsus xüsusiyyətləri vardır.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avrasya materikində Şimal yarımkürəsindəki bütün iqlim qurşaqları mövcuddur. Üfüqi zonallıq qanunauyğunluğuna müvafiq olaraq, burada ekvatorial qurşaqdan qütb qurşağına qədər bütün qurşaqlar növbələşir. Lakin iqlim qurşaqlarının ərazi üzrə yerləşməsinin Avrasya üçün özünəməxsus xüsusiyyətləri vardır."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-49-iqlim-qurshaqlari-ve-sahleri-xerite.jpg",
+          "alt": "Şəkil 49. Avrasiyanın iqlim qurşaqları və sahələri: Arktika, Subarktika, Mülayim, Subtropik, Tropik, Subekvatorial və Ekvatorial qurşaqlar; iqlim tipləri və vilayətlərinin sərhədləri",
+          "caption": "Şəkil 49. Avrasiyanın iqlim qurşaqları və sahələri",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** İqlim qurşaqları xəritəsinə əsasən tutduğu sahəsinə görə ən geniş və ən ensiz iqlim qurşağını müəyyən edin. İqlim qurşaqları hansı istiqamətdə növbələşir və onun səbəbi nədir?"
+        },
+        {
+          "type": "h",
+          "text": "Ekvatorial qurşaq"
+        },
+        {
+          "type": "p",
+          "text": "Ekvatorial iqlim qurşağı materikdə Hind-Çin yarımadasının cənubunu və Zond adalarını əhatə edir. Qurşağın iqlimi ilboyu isti və rütubətli olması ilə seçilir. Sahəcə kiçik ərazi tutur."
+        },
+        {
+          "type": "h",
+          "text": "Subekvatorial və tropik qurşaqlar"
+        },
+        {
+          "type": "p",
+          "text": "Subekvatorial və tropik qurşaqlar tam zolaq təşkil etmir. Tropik qurşaq Ərəbistan yarımadasını, İran yaylasının cənubunu və Hind ovalığının bir hissəsini əhatə edir. Bu qurşaqda ilboyu quru və isti hava hakimdir. Hindistan və Hind-Çin yarımadalarında da tropik qurşağın yerini subekvatorial qurşaq tutur. Materikin bu hissəsində subekvatorial qurşağın sahəsi genişdir və şimalda bu qurşaq birbaşa subtropik qurşağa keçir. Bu iqlim qurşağının yerləşməsindəki fərq materikin şərq və cənub-şərq hissələri boyu musson küləklərinin təsiri ilə yaranır. Yay mussonlarının gətirdiyi bol rütubətli hava axınlarının təsiri altında tropik qurşağın yerini subekvatorial qurşaq tutur."
+        },
+        {
+          "type": "h",
+          "text": "Subtropik qurşaq"
+        },
+        {
+          "type": "p",
+          "text": "Subtropik iqlim qurşağı materikin Atlantik okeanı sahillərindən Sakit okeana qədər uzanır və qərbdə Aralıq dənizi sahillərində Pireney yarımadasından şərqdə Yapon adalarının cənubuna qədər ərazini əhatə edir. Qurşağın qərbdən şərqə böyük məsafədə uzanması burada müxtəlif iqlim tiplərinin yaranmasına səbəb olur. Qərb hissə, yəni Aralıq dənizi sahilləri, Kiçik Asiya yarımadası, Mesopotomiya ovalığı subtropik qurşağın Aralıq dənizi iqlimi tipinə aiddir. Bu iqlim tipi üçün yayın quraq və isti, qışın isə rütubətli və mülayim keçməsi xarakterikdir. Subtropik qurşağın Sakit okean sahillərində isə musson iqlimi hakimdir. Yapon adalarının cənubunu və Böyük Çin düzənliyini əhatə edən bu ərazilərin yayı isti və rütubətli, qışı quraq keçir. Subtropik qurşağın daxili hissələri — yayla və dağlıq ərazilər kontinental iqlimə malikdir."
+        },
+        {
+          "type": "h",
+          "text": "Mülayim qurşaq"
+        },
+        {
+          "type": "p",
+          "text": "Materikdə daha geniş sahəni mülayim iqlim qurşağı tutur. Bu qurşaq qərbdə Atlantik okeanı sahillərindən başlayaraq şərqdə Sakit okeana qədər enli zolaq şəklində materik boyu uzanmışdır. Mülayim iqlim qurşağı daxilində də müxtəlif iqlim tipləri mövcuddur. Atlantik okean sahillərində ensiz sahə boyu mülayim dəniz iqlimi hakimdir. Okeandan gələn rütubətli hava kütlələrinin təsiri ilə burada qış yumşaq, yay isə mülayim və rütubətli keçir. Şərqə tərəf, sonra isə bu qurşaq daxilində Avropanın daha geniş hissələri Ural dağlarına qədər mülayim kontinental iqlimə malikdir. Ural dağlarından Sakit okeanın ensiz sahil zolağına qədər olan ərazilərdə kontinental iqlim tipi, Sakit okean sahili boyu ərazilərdə isə musson iqlim tipi yaranmışdır. Kontinental iqlim tipi hakim olan ərazilərdə qış soyuq, yay ayları isti keçdiyi halda, mülayim-kontinental və musson iqlim tipləri ondan bir qədər fərqlənir."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Subtropik və mülayim qurşaqlarda qərbdən şərqə doğru müxtəlif iqlim tiplərinin yaranması səbəblərini izah edin."
+        },
+        {
+          "type": "h",
+          "text": "Subarktika qurşağı"
+        },
+        {
+          "type": "p",
+          "text": "Materikin şimalında İslandiya adasından başlayaraq sahilboyu ərazilər subarktika iqlim qurşağına daxildir. Bu qurşaq ensiz zolaq şəklində Skandinaviya yarımadasının şimalından başlayır və şərqə doğru genişlənir. Bu, həmin istiqamətdə kontinentallığın artması ilə bağlıdır."
+        },
+        {
+          "type": "h",
+          "text": "Arktika qurşağı"
+        },
+        {
+          "type": "p",
+          "text": "Şimal Buzlu okeanındakı adalar və şərq sahilboyu əraziləri Arktika iqlim qurşağında yerləşmişdir. Burada ilboyu havalar quru və soyuq, yay çox qısa, sərin, qış isə sərt keçir."
+        },
+        {
+          "type": "h",
+          "text": "İqlim və insan fəaliyyəti"
+        },
+        {
+          "type": "p",
+          "text": "İqlim şəraitindəki müxtəliflik əhalinin həyat və təsərrüfat fəaliyyətinə güclü təsir göstərir. Sərt, kontinental iqlim təbii sərvətlərdən istifadəni və ərazinin mənimsənilməsini çətinləşdirir. Daha əlverişli iqlimə malik ərazilərin bu ehtiyatları isə insanlar tərəfindən mənimsənilmiş və təbii şərait çox dəyişdirilmişdir."
+        },
+        {
+          "type": "p",
+          "text": "Avrasiya ərazisində təsərrüfat fəaliyyəti üçün əlverişli sahələr çoxdur. Rütubətli musson iqliminə malik olan Cənubi və Cənub-Şərqi Asiya, yumşaq və rütubətli qışa və isti yaya malik Aralıq dənizi sahillərinin iqlimi bir çox tropik və subtropik bitkilərin yetişdirilməsinə imkan verir. Musson yağışları daşqınlara, güclü küləklər isə çox halda qasırğalara səbəb olur. Son illərdə Avrasiyanın ayrı-ayrı təbii vilayətlərində çox güclü yağışların düşməsi böyük dağıntılara, yüzlərlə şəhər və kəndin daşqın suları altında qalmasına səbəb olmuşdur. Materikin böyük bir hissəsinin iqlimi çox quraqlıq, yaxud sərt olduğundan təsərrüfat üçün o qədər də əlverişli deyil."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** İqlimin insanların fəaliyyəti üçün əlverişli və qeyri-əlverişli cəhətləri haqqında fikirlərinizi bildirin."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-50-iqlim-qrafikleri.jpg",
+          "alt": "Şəkil 50. Avrasiyanın iqlim qrafikləri: Naryan-Mar, Moskva, Yakutsk, Tokio, Kazalinsk, Tehran, Bağdad, Ər-Riyad, Kalkutta, Banqkok, Mədrəs, Medan",
+          "caption": "Şəkil 50. Avrasiyanın iqlim qrafikləri",
+          "size": "lg"
+        }
+      ]
+    },
+    {
+      "id": "avrasiyanin-daxili-sulari",
+      "date": "2026-12-12",
+      "read": 8,
+      "tag": "Avrasiya materiki",
+      "color": "ocean",
+      "title": "Avrasiyanın daxili suları",
+      "summary": "Çay hövzələri (Ob, Yenisey, Volqa, Dunay, Yantszı, Qanq), göllər (Xəzər, Baykal, Balxaş), buzlaqlar, daimi donuşluq və daxili suların mühafizəsi.",
+      "image": "images/avrasiya/sekil-51-cay-hovzeleri-xerite.jpg",
+      "body": "Daxili suların həcminə görə Avrasiya ən zəngin materik hesab olunur. Daxili suların istər ərazi üzrə paylanmasına, istərsə də qidalanmasına və rejiminə görə materikin ayrı-ayrı hissələri arasında xeyli fərq var. Dünyada uzunluğu 4 min km-dən çox olan 14 çaydan 7-si bu materikdə yerləşir. Ən uzun çay Yantszıdır (5800 km).",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Daxili suların həcminə görə Avrasiya ən zəngin materik hesab olunur. Daxili suların istər ərazi üzrə paylanmasına, istərsə də qidalanmasına və rejiminə görə materikin ayrı-ayrı hissələri arasında xeyli fərq var. Dünyada uzunluğu 4 min km-dən çox olan 14 çaydan 7-si bu materikdə yerləşir. Ən uzun çay Yantszıdır (5800 km)."
+        },
+        {
+          "type": "p",
+          "text": "Dünyanın ən böyük gölü sahəsinə görə Xəzər dənizi, ən dərin şirinsulu gölü Baykal, ən duzlu gölü Ölü dəniz məhz Avrasiyadadır. Pamir dağlarında isə uzun dağ-dərə buzlağı — Fedçenko buzlağı yerləşir."
+        },
+        {
+          "type": "h",
+          "text": "Çaylar"
+        },
+        {
+          "type": "p",
+          "text": "Fiziki xəritəni nəzərdən keçirsək, materikin kənarlarında çay şəbəkəsinin daha sıx, cənub-qərb hissəsində və daxili rayonlarında isə seyrək olduğunu müşahidə edərik. Çaylar materikin daxilindəki dağlardan, yüksəklik və yaylalardan başlayaraq müxtəlif istiqamətlərdə axır."
+        },
+        {
+          "type": "p",
+          "text": "Töküldüyü yerdən asılı olaraq, Avrasiyanın çayları 5 hövzəyə bölünür. Burada dörd böyük okean hövzəsi ilə yanaşı, dünya okeanına çıxışı olmayan daxili (axarsız) hövzə də geniş sahə tutur. Daxili hövzə materikin 1/3 hissəsini əhatə edir (şəkil 51)."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Xəritədə okean hövzələrinin sərhədlərini göstərin. Daxili hövzənin tutduğu ərazilər hansılardır? Azərbaycan ərazisinin hansı hövzədə yerləşdiyini müəyyən edin."
+        },
+        {
+          "type": "h",
+          "text": "Şimal Buzlu okeanı hövzəsi"
+        },
+        {
+          "type": "p",
+          "text": "Şimal Buzlu okean hövzəsinə Ob, Yenisey, Lena, Peçora və s. çaylar aiddir. Onlardan Ob ən uzun, Yenisey isə ən bolsulu çay hesab olunur. Hövzənin çayları yuxarı axarda dağ çayları, orta və aşağı axarda isə tipik düzənlik çaylarıdır. Çayların böyük məsafədə cənubdan şimala və müxtəlif iqlimə malik olan ərazilərdən keçməsi onların rejiminin mürəkkəbliyinə səbəb olmuşdur. Bu çayların əksəriyyətinin qidalanmasında qar və yağış suları üstünlük təşkil edir. İlin çox hissəsini bu çaylar donur. Yazda buzdan azad olan çaylarda güclü daşqınlar əmələ gəlir. Daşqınların əmələ gəlməsinin səbəbi yazda çayların əvvəlcə yuxarı axarda buzdan azad olmasıdır. Şimalda, yəni orta və aşağı axarda, çayların buzu gec açıldığına görə, cənubdan gələn buzlar çayda tıxac yaradır və daşqınlara səbəb olur."
+        },
+        {
+          "type": "h",
+          "text": "Atlantik okeanı hövzəsi"
+        },
+        {
+          "type": "p",
+          "text": "Atlantik okeanı hövzəsinin çayları Avropanın yüksəkliklərindən, dağlarından başlayır. Burada çay şəbəkəsi daha sıx olsa da, uzun çaylar yoxdur. Bu hövzənin çaylarının bir hissəsi şimala axaraq Şimal və Baltik dənizlərinə, digər hissəsi isə cənuba — Aralıq və Qara dənizlərə tökülür. Ən böyük çay Dunay çayıdır. Bu çay uzunluğuna görə Avropada Volqadan sonra ikinci çaydır. Dunay çayı bir neçə dağı, yüksəkliyi, ovalığı keçərək Qara dənizə tökülür və mənsəbində delta əmələ gətirir. Dunay yuxarı axarda tipik dağ çayıdır, çoxlu xırda qollar qəbul edir. Dunay böyük məsafədə gəmiçilik üçün yararlıdır, bir çox dövlətlərin ərazisindən keçir və onların çoxu üçün dənizə yeganə çıxış yoludur."
+        },
+        {
+          "type": "p",
+          "text": "Digər mühüm çaylar Reyn, Elba, Visla, Oder çaylarıdır. Bunlar Şimal və Baltik dənizlərinə tökülür. Həmin çaylar bolsulu olmaqla ilboyu gəmiçilik üçün yararlıdır. Bu çayları birləşdirən kanalların çəkilməsi onların nəqliyyat əhəmiyyətini xeyli artırmışdır (Reyn—Elba, Reyn—Sena, Rona—Sena kanalları)."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-51-cay-hovzeleri-xerite.jpg",
+          "alt": "Şəkil 51. Avrasiya çaylarının hövzələr üzrə bölgüsü: Şimal Buzlu okeanı, Atlantik okeanı, Sakit okean, Hind okeanı, daxili hövzə və hövzələrin sərhədləri",
+          "caption": "Şəkil 51. Avrasiya çaylarının hövzələr üzrə bölgüsü",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Atlantik okeanına yaxın ərazilərdə çayların qidalanmasında yağış suları üstünlük təşkil edir. Bu çaylar donmur. Okeandan uzaqlaşdıqca çayların qidalanması və rejimi mürəkkəbləşir, onlar, əsasən yağış suları, qarların əriməsi və yeraltı sularla qidalanır. Reyn, Oder, Visla və digər çaylar müxtəlif müddətə donur. Yazda və payızda suyun səviyyəsi yüksəlir, qışda və yayda isə aşağı düşür."
+        },
+        {
+          "type": "p",
+          "text": "Cənubi Avropada Aralıq dənizinə (Rona, Po) və birbaşa Atlantik okeanına (Taxo, Qvadiana, Luara) tökülən çayların əksəriyyəti qısa və azsulu çaylardır, gəmiçilik üçün o qədər də yararlı deyildir. Bu çaylar qışda bolsulu olur, yayda isə olduqca dayazlaşır, bəziləri hətta quruyur. Cənubi Avropa çaylarının suvarma əhəmiyyəti böyükdür."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Xəritədə Şimal Buzlu və Atlantik okeanı hövzələrinə aid olan ən iri çayları tapın. Onların müqayisəsini aparın."
+        },
+        {
+          "type": "h",
+          "text": "Sakit okean hövzəsi"
+        },
+        {
+          "type": "p",
+          "text": "Sakit okean hövzəsi çayları mənbələrini yüksək dağlardan və yaylalardan götürməklə şərqə axır (Yantszı, Xuanxe, Mekonq, Amur və s.). Yuxarı axarda çaylar dağ çaylarıdır, sürətli axına malikdir, düzənliyə çıxdıqda özləri ilə gətirdikləri çoxlu miqdarda qırıntı və asılı materialları çökdürür. Əksər çaylar delta əmələ gətirir."
+        },
+        {
+          "type": "p",
+          "text": "Sakit okean hövzəsinə aid olan çayların qidalanmasında yağış suları üstünlük təşkil edir. Qidalanmada musson rejimi özünü aydın göstərir. Yay mussonlarının yaratdığı güclü yağışlar nəticəsində tez-tez daşqınlar əmələ gəlir. Başlanğıcını yüksək dağlardakı buzlaqlardan götürən çaylarda yay daşqınları buzlaqların əriməsi ilə daha da güclənir. Mülayim qurşaqda axan çaylar qışda donur. Buna görə onlarda qar və buzların əriməsi nəticəsində yazda daşqınlar baş verir."
+        },
+        {
+          "type": "p",
+          "text": "Yantszı çayı Şərqi Çin dənizinə tökülərkən böyük estuari yaratmışdır. Bu çay Avrasiyanın ən uzun çayıdır. Böyük məsafədə gəmiçilik üçün yararlıdır, suvarmada geniş istifadə edilir. Çinin əhalisinin dörddə bir hissəsi Yantszı çayının hövzəsində yaşayır. 52-ci şəkildə Yantszı çayının aylar üzrə su rejiminin qrafiki verilmişdir."
+        },
+        {
+          "type": "h",
+          "text": "Hind okeanı hövzəsi"
+        },
+        {
+          "type": "p",
+          "text": "Hind okeanı hövzəsi çaylarının (Hind, Qanq, İravadi, Brahmaputra) qidalanmasında və su rejimində də musson yağışları böyük rol oynayır. Cənub və cənub-şərq hissədə çaylar daha sıx şəbəkə əmələ gətirir. Bu zonada baş verən daşqınlar və tayfunlar regionun təsərrüfatına güclü ziyan vurur. Cənub-qərbdə Hind okeanına axan çaylar azdır (Dəclə, Fərat). Bu ərazi subtropik və tropik iqlim qurşaqlarında yerləşir və quraq iqlimə malikdir. Buna görə çaylar azsuludur."
+        },
+        {
+          "type": "p",
+          "text": "Qanq çayı sululuğuna görə yalnız Amazonka və Konqo çaylarından geri qalır. Öz mənbəyini Himalay dağlarından götürən bu çay və onun bir çox qolları materikin ən bol yağıntılı ərazisindən axır və Benqal körfəzində böyük delta yaradır."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-52-yantszi-su-rejimi.jpg",
+          "alt": "Şəkil 52. Yantszı çayının aylar üzrə su rejimi qrafiki",
+          "caption": "Şəkil 52. Yantszı çayının su rejimi",
+          "size": "md"
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Xəritədə Sakit və Hind okeanına aid olan iri çayları tapın. Bu çaylardan ikisini müqayisə edin."
+        },
+        {
+          "type": "h",
+          "text": "Daxili (axarsız) hövzənin çayları"
+        },
+        {
+          "type": "p",
+          "text": "Daxili hövzə materikin cənub-qərb və daxili hissələrində geniş ərazi əhatə edir. Bura Şərqi Avropa düzənliyi, Uralın cənubu, Mərkəzi Asiya, İran və Ərəbistan yaylaları daxildir. Şərqi Avropa düzənliyindən Xəzər dənizinə axan çayların qidalanmasında qar suları daha üstündür. Hövzənin digər hissələrində çay şəbəkəsi seyrəkdir. Səhra və yarımsəhralarda geniş ərazilər çay şəbəkəsindən məhrumdur. Buradan axan bəzi iri çaylar isə öz başlanğıcını qarlı-buzlu dağlardan götürdüyünə görə yayda bolsulu olur (Amudərya, Sırdərya, Tarim və s.)."
+        },
+        {
+          "type": "p",
+          "text": "Volqa çayı uzunluğuna görə Avropanın ən böyük çayıdır. Onun uzunluğu 3530 km-dir. Bir çox qolları var. Onlardan Oka və Kama ən böyük qollardır. Volqa Xəzər dənizinə tökülərkən böyük delta əmələ gətirir. Volqa çayı üzərində bir çox böyük su anbarları, hidrotexniki qurğular yaradılıb və iri SES-lər tikilib. Volqanı digər çay və göllərlə birləşdirən Volqa—Don, Moskva kanallarının, Ağ dəniz—Baltik və Volqa—Baltik su yolunun böyük nəqliyyat əhəmiyyəti vardır."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/volqa-kanallari-su-yollari-xerite.jpg",
+          "alt": "Volqa çayı və onu birləşdirən kanallar: Volqa-Don, Moskva, Ağ dəniz-Baltik, Volqa-Baltik",
+          "caption": "Volqa çayı və su yolları",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Mətndə göstərilən mühüm kanalları xəritədə tapın. Bu kanalların iqtisadi əhəmiyyətini izah edin. Bakıdan Dünya okeanına hansı kanallar vasitəsilə çıxış olduğunu göstərin."
+        },
+        {
+          "type": "h",
+          "text": "Göllər"
+        },
+        {
+          "type": "p",
+          "text": "Avrasiya ərazisində göllər çoxdur, lakin onların coğrafi yayılmasına görə materikin ayrı-ayrı hissələri arasında böyük fərqlər vardır. Şimal-qərbdə göllər daha çoxdur. Avropanın ən iri gölləri (Ladoqa, Oneqa, Balaton, Sayma, Venern, Vettern) burada yerləşir."
+        },
+        {
+          "type": "p",
+          "text": "İqlimin quraq və isti olduğu daxili axarsız hövzədə göllər azdır və onların əksəriyyəti duzlu göllərdir. Bu ərazidə yerləşən iri göllər (Xəzər, Balxaş, Aral) vaxtilə mövcud olmuş Tetis okeanının qalığı hesab edilir."
+        },
+        {
+          "type": "p",
+          "text": "Xəzər dünyada sahəsinə görə ən böyük göldür. Onun səthi dəniz səviyyəsindən 27 m aşağıdır. Maksimal dərinliyi 1025 m-dir. Xəzərin özünəməxsus qiymətli heyvanlar aləmi var. Bunlardan nərə, ağ balıq, siyənək, qızıl balıq, suf Xəzərin şöhrətidir."
+        },
+        {
+          "type": "p",
+          "text": "Xəzərin şelf sahəsində və dibinin təkində zəngin neft və qaz ehtiyatı var. Bakı neft rayonu kimi dünyada məşhurdur. Burada dənizdən yüksək keyfiyyətli neft və qaz çıxarılır."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/xezer-denizi-xerite.jpg",
+          "alt": "Xəzər dənizinin xəritəsi: Azərbaycan sektoru və Bakı neft rayonu",
+          "caption": "Xəzər dənizi",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Dağlıq ərazilərdə yerləşən iri göllərin bir çoxu tektonik mənşəlidir. Onlar yer qabığında yaranmış tektonik çökəklərdə (Baykal, Cenevrə, Boden, Urmiya, İssık-Kul və s.) yerləşir."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-53-balxas-golu.jpg",
+          "alt": "Şəkil 53. Balxaş gölü (Qazaxıstan)",
+          "caption": "Şəkil 53. Balxaş gölü (Qazaxıstan)",
+          "size": "md"
+        },
+        {
+          "type": "p",
+          "text": "Baykal gölü 600 km-dən artıq məsafədə uzanan çökəkliyi tutur. Gölün eni 25 km-dən 80 km-ə qədərdir. Baykal dünyada ən dərin göldür (1620 m). Baykal Avrasiyada ən böyük şirin su «anbarıdır». Baykala 360-a qədər çay tökülür. Yalnız Anqara çayı öz başlanğıcını Baykal gölündən götürür."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/baykal-golu-foto.jpg",
+          "alt": "Baykal gölü",
+          "caption": "Baykal gölü",
+          "size": "md"
+        },
+        {
+          "type": "p",
+          "text": "Göllərin böyük təsərrüfat əhəmiyyəti vardır. Onlar mühüm istirahət, turizm, kurort əhəmiyyətinə malik olmaqla, suvarmada, məişətdə, gəmiçiliyin inkişafında böyük rol oynayır."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Xəritədə materikin ən iri göllərini tapın. Onları mənşəyinə və aid olduğu hövzəyə görə qruplaşdırın. Xəzər, Ladoqa və Oneqa göllərinin nəqliyyat əhəmiyyətini izah edin."
+        },
+        {
+          "type": "h",
+          "text": "Buzlaqlar və daimi donuşluq"
+        },
+        {
+          "type": "p",
+          "text": "Avrasiyanın Arktika qurşağında yerləşən ərazilərin çox hissəsi və uca dağlar müasir buzlaqlarla örtülüdür. Şimalda yerləşən adaların çoxunda örtük (səth) buzlaqları geniş sahə tutur (Şpisbergen, İslandiya, Novaya Zemlya). Yüksək dağlarda isə dağ buzlaqları yaranmışdır. Dağ buzlaqları çayların qidalanmasında böyük rol oynayır. Quraq ərazilərdən keçən bir sıra çayların yayda bolsululuğunun səbəbi onların öz mənbəyini bu buzlaqlardan götürməsidir. Suvarma və içməli su mənbəyi kimi bu çayların əhəmiyyəti olduqca böyükdür."
+        },
+        {
+          "type": "p",
+          "text": "Avrasiyanın (xüsusilə Asiyanın) şimal hissəsində çox böyük ərazi daimi (çoxillik) donuşluğa məruz qalmışdır. Daimi donuşluğun cənub sərhədi Monqolustan ərazisinə qədər sahəni əhatə edir. Burada yer qabığı bir neçə metrdən 1500 m dərinliklərə qədər donmuş haldadır. Yayda yalnız 40—150 sm dərinə qədər üst qatın donu açılır."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/avrasiya-daimi-donusluq-xerite.jpg",
+          "alt": "Avrasiyada daimi (çoxillik) donuşluğun yayılması və cənub sərhədi",
+          "caption": "Daimi donuşluğun yayılması",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Daimi donuşluq qışın az qarlı və uzun sürən sərt şaxtalı keçməsi ilə əlaqədar yaranmışdır. Daimi donuşluq sahələrinin mənimsənilməsi çox çətindir. Donuşluq tikinti və yol çəkilişinə mane olur, təbii ehtiyatların istifadəsinə əngəl törədir. Belə yerlərdə bataqlıqların əmələ gəlməsinə şərait yaranır. Daimi donuşluqdan axan çayların suyu dərinə hopmur, yer səthində bataqlıqlar yaradır."
+        },
+        {
+          "type": "h",
+          "text": "Daxili suların əhəmiyyəti və mühafizəsi"
+        },
+        {
+          "type": "p",
+          "text": "Daxili suların böyük təsərrüfat əhəmiyyəti vardır. Bununla bərabər, materikin, xüsusilə Avropanın çay və gölləri həddindən artıq çirklənmişdir. Bu, insanın təsərrüfat fəaliyyəti, xüsusilə sənayenin inkişafı ilə əlaqədardır. Daxili su hövzələrinin mühafizəsi çox mühüm problem kimi insanların qarşısında durur."
+        }
+      ]
+    },
+    {
+      "id": "avrasiyanin-tebii-zonalari",
+      "date": "2026-12-12",
+      "read": 7,
+      "tag": "Avrasiya materiki",
+      "color": "ocean",
+      "title": "Avrasiyanın təbii zonaları",
+      "summary": "Arktika səhralarından ekvatorial meşələrə: tundra, tayqa, qarışıq və enliyarpaqlı meşələr, çöllər, səhralar, subtropik zonalar, savanna, hündürlük qurşaqları və təbiətin qorunması.",
+      "image": "images/avrasiya/sekil-54-tebii-zonalar-xerite.jpg",
+      "body": "Avrasiya materikində Yer kürəsində mövcud olan bütün təbii zonalara rast gəlmək mümkündür. Bunun əsas səbəbi materikin bütün iqlim qurşaqlarında yerləşməsidir. Təbii zonalar xəritəsini nəzərdən keçirsək, materikdə Şimal yarımkürəsi üçün xarakterik olan təbii zonaların hamısını görə bilərik. Bu da onun ekvatordan qütbə, həmçinin şərqdən qərbə doğru böyük məsafədə uzanmasının nəticəsidir. Bununla belə, təbii zonaların yerləşməsində materikin özünəməxsus xüsusiyyətləri var.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avrasiya materikində Yer kürəsində mövcud olan bütün təbii zonalara rast gəlmək mümkündür. Bunun əsas səbəbi materikin bütün iqlim qurşaqlarında yerləşməsidir. Təbii zonalar xəritəsini nəzərdən keçirsək, materikdə Şimal yarımkürəsi üçün xarakterik olan təbii zonaların hamısını görə bilərik. Bu da onun ekvatordan qütbə, həmçinin şərqdən qərbə doğru böyük məsafədə uzanmasının nəticəsidir. Bununla belə, təbii zonaların yerləşməsində materikin özünəməxsus xüsusiyyətləri var."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Materikdə iqlim qurşaqlarının yerləşməsindəki xüsusiyyətləri yada salın. Subtropik və mülayim qurşaqların iqlim tiplərini və onların hansı əraziləri əhatə etməsini xəritə üzrə müəyyən edin."
+        },
+        {
+          "type": "p",
+          "text": "Həmin xüsusiyyətlər Avrasiyanın təbii şəraitinin həddən çox zənginliyi və iqlim qurşaqlarının yerləşməsi, qərbdən şərqə iqlim tiplərinin dəyişməsi, kontinentallığın artması və ərazinin mürəkkəb relyef quruluşu ilə əlaqədardır."
+        },
+        {
+          "type": "h",
+          "text": "Arktika səhraları və tundra"
+        },
+        {
+          "type": "p",
+          "text": "Arktika səhraları zonası Şimal Buzlu okeanında yerləşən adaları əhatə edir. Tamamilə Arktika iqlim qurşağında yerləşmişdir. Ondan cənuba doğru tundra və meşə-tundra zonaları uzanır."
+        },
+        {
+          "type": "p",
+          "text": "Avropa sahillərində tundra zonası ensiz dar zolaq şəklində başlayır və şərqə tərəf onun sərhədi xeyli cənuba meyil edir. Bu xüsusiyyət qərbdən şərqə getdikcə iqlimdə kontinentallığın artması ilə əlaqədardır. Göstərilən təbii zonaların hamısı uzunsürən şaxtalı qışı, çox qısa yayı, daimi donuşluğu, buzlaq və bataqlıqların geniş yayılması ilə səciyyələnir. Torpaq örtüyü yaxşı inkişaf etməmişdir, bitki örtüyü növcə olduqca azdır."
+        },
+        {
+          "type": "p",
+          "text": "Xarakterik torpaqları qleyli, torflu bataqlıq torpaqlarıdır. Əsas bitkiləri mamır, şibyə, bataqlıq otları, tozağacı, alçaq söyüd və s.-dən ibarətdir. Tipik heyvanları şimal maralı, qütb tülküsü, ağ kəklik, qütb bayquşu, morj, suiti və s.-dir."
+        },
+        {
+          "type": "p",
+          "text": "Arktika səhraları və tundra zonalarının təbiəti insanın təsərrüfat fəaliyyəti nəticəsində hələlik az dəyişilib."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Arktika və tundra zonalarının sərhədlərini xəritədə göstərin. İqlim xəritəsinə əsasən iyul və yanvar aylarının orta temperaturunu, illik yağıntıların miqdarını müəyyən edin. İqlimin qərbdən şərqə doğru dəyişməsi ilə təbii zonanın sərhədlərinin uyğunluğunu müqayisə edin."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-54-tebii-zonalar-xerite.jpg",
+          "alt": "Şəkil 54. Avrasiyanın təbii zonaları: arktik səhralar, tundra və meşətundra, tayqa, qarışıq və enliyarpaqlı meşələr, meşəçöl və çöllər, yarımsəhra və səhralar, savanna, codyarpaqlı həmişəyaşıl meşə və kolluqlar, musson meşələri, ekvatorial meşələr, yüksəklik qurşaqları",
+          "caption": "Şəkil 54. Avrasiyanın təbii zonaları",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Meşə zonaları"
+        },
+        {
+          "type": "p",
+          "text": "Avrasiyada meşə zonası geniş sahə tutur. Meşə zonası burada üç yarımzonadan ibarətdir. Şimalda sahəcə daha böyük ərazi əhatə edən tayqa meşələri zonası uzanır. Tundra və meşə-tundraya nisbətən bu zonada yay daha isti və davamlı olduğundan, ağac bitkiləri geniş sahə tutur. Tayqa zonası da tundra zonası kimi şərqə doğru getdikcə çox genişlənir. Avropanın ensiz tayqa meşələri şərqə tərəf genişlənir və böyük bir ərazi tutur. Bu da şərq istiqamətində iqlimin kontinentallığının artması ilə əlaqədardır. Tayqa zonasında əsas ağac növləri soyuğadavamlı iynəyarpaqlardan — küknar və şam ağaclarından ibarətdir. Tayqada podzol torpaqlar inkişaf etmişdir."
+        },
+        {
+          "type": "p",
+          "text": "Qarışıq və enliyarpaqlı meşələrin yerləşməsində bunun əksi müşahidə edilir. Avropa ərazisində geniş sahə tutan qarışıq və enliyarpaqlı meşələr zonası şərqə getdikcə ensizləşir və tamamilə yox olur. Onlar yenidən yalnız şərqdə — Sakit okean sahillərində enliyarpaqlı və qarışıq meşələr zonası yaradır. Enliyarpaqlı ağac növlərinin materikin daxili hissələrində yayılmamasına səbəb qışın sərt və şaxtalı keçməsidir."
+        },
+        {
+          "type": "p",
+          "text": "Qarışıq meşələrdə çimli-podzol (küləçalan) torpaqlar yayılmışdır. Burada soyuğadavamlı ağac növləri bitir. Enliyarpaqlı meşələr isə istisevən ağac növlərindən (palıd, vələs, cökə, fıstıq və s.) ibarətdir. Enliyarpaqlı meşələrdə qonur və qəhvəyi meşə torpaqları yayılmışdır. Enliyarpaqlı və qarışıq meşələr zonası insan tərəfindən çox qırılmışdır. İnsan fəaliyyətinin təsiri az olan tayqa meşələri materikin şərq hissəsində və dağlıq ərazilərdə geniş sahə tutur."
+        },
+        {
+          "type": "p",
+          "text": "Meşələrin heyvanlar aləmi də ciddi dəyişikliyə məruz qalmışdır. Heyvanlar aləmi tayqada daha yaxşı saxlanılmışdır (canavar, ayı, sığın, tülkü, vaşaq). Bir çox heyvan növləri xeyli azaldığına, bəziləri isə kökü kəsilmə təhlükəsi qarşısında qaldığına görə qorunur (məsələn, ussuri pələngi, zubr və s.)."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Tayqa və enliyarpaqlı meşələr zonalarının tutduqları ərazilərin materik daxilində çox genişlənməsini xəritəyə əsasən izləyin. Bitki və heyvanlar aləminin iqlimə uyğunlaşmasını izah edin."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-57-mese-heyvanlari.jpg",
+          "alt": "Şəkil 57. Meşə heyvanları: samur, ququ quşu, burunduk, ayı, sığın, kabaçqa",
+          "caption": "Şəkil 57. Meşə heyvanları",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Çöl və meşə-çöl zonaları"
+        },
+        {
+          "type": "p",
+          "text": "Çöl və meşə-çöl zonaları insan fəaliyyəti nəticəsində daha çox dəyişikliyə məruz qalmışdır. Bu zonalar da materik daxilində tam zolaq əmələ gətirmir. Lakin əvvəlki zonalardan fərqli olaraq, çöllər materikin daxili hissələrində yerləşir, onun qərb və şərqində isə meşələrlə əvəz olunur. Çöllər qərbdə Karpat dağları ətəklərindən və Qara dəniz sahillərindən başlayaraq, şərqdə Altay və Böyük Xinqan dağlarına qədər geniş bir ərazidə yayılmışdır."
+        },
+        {
+          "type": "p",
+          "text": "Çöl zonası üçün ot bitkiləri, heyvanlardan gəmiricilər, sürünənlər, quşlar xarakterikdir. Məhsuldar qara torpaqlar bu zonada əkinçiliyin inkişafına səbəb olmuşdur. Burada dənli bitkilər, şəkər çuğunduru, günəbaxan və s. bitkilər becərilir. Heyvandarlığın inkişafı üçün də zonanın təbii şəraiti əlverişlidir."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Çöl və meşə-çöl zonalarında yağıntıların və temperaturun gedişini iqlim xəritəsinə əsasən müəyyən edin."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-58-col-heyvanlari.jpg",
+          "alt": "Şəkil 58. Çöl heyvanları: toğagay, bəzgək, dovdaq, baybak, dovşan, dağsiçanı, sünbülqıran",
+          "caption": "Şəkil 58. Çöl heyvanları",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Səhra və yarımsəhralar"
+        },
+        {
+          "type": "p",
+          "text": "Səhra və yarımsəhra təbii zonaları materikdə həm mülayim qurşaqda, həm də tropik və subtropik qurşaqlarda yerləşir. Quru və isti yay öz təsirini torpaq, bitki örtüyü və heyvanlar aləmində göstərir. Bitki və heyvanlar aləminin kasadlığı, az məhsuldar torpaqların, bəzi hallarda isə şoranlıqların inkişafı bu zonaların quru kontinental iqlimi ilə bağlıdır. Okeanlardan Avrasiya materikinə daxil olan mülayim və rütubətli hava kütlələri daxili regionlara irəlilədikcə öz rütubətinin əksər hissəsini itirir. Buna görə daxili səhra və yarımsəhralar az miqdarda yağıntı alır. Bunun ən başlıca səbəblərindən biri də Avrasiyanın daxili hissələrinin okeanlardan çox uzaqda yerləşməsi, səhra və yarımsəhraların (Qobi, Təklə-Məkan, Qaraqum, Qızılqum və s. səhralarının) yerləşdiyi daxili bölgələrin hər tərəfdən dağlarla əhatə olunmasıdır. Tropik zonada Rub əl-Xali, Nəfud və Tar səhraları yerləşir."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Xəritədə səhraların yerləşdiyi əraziləri müəyyən edin. Tropik və mülayim qurşaqların müqayisəsini aparın."
+        },
+        {
+          "type": "h",
+          "text": "Subtropik zonalar"
+        },
+        {
+          "type": "p",
+          "text": "Subtropik codyarpaqlı həmişəyaşıl meşə və kolluqlar zonası Aralıq dənizi sahillərini əhatə edir. Bu zonada qış ayları mülayim və rütubətli, yay ayları quru və isti keçir. Məhsuldar qəhvəyi torpaqlar inkişaf etmişdir. Meşələri həmişəyaşıl palıd, mantar palıdı, dəfnə ağacı, oleandr, sərv ağacı, çətirşəkilli şam (piniya) və başqa ağaclardan ibarətdir. Həmin zona üçün codyarpaqlı həmişəyaşıl kolluqlar xarakterikdir. Bu bitkilər quru və isti yaya yaxşı uyğunlaşmışdır. Ağac və kolların sıx, parlaq, ensiz və tüklü yarpaqları buxarlanmanı azaldır."
+        },
+        {
+          "type": "p",
+          "text": "Zonanın bitki örtüyü insanın təsərrüfat fəaliyyətinin təsiri ilə xeyli dəyişmişdir. Meşələr qırılmış, yerində əkin sahələri və plantasiyalar salınmışdır (üzüm, sitrus bitkiləri, zeytun)."
+        },
+        {
+          "type": "p",
+          "text": "Subtropik qurşağın şərqində musson meşələri geniş yer tutur. Aralıq dənizi sahillərindən fərqli olaraq, burada yay rütubətli, qış isə quru və sərin keçir (səbəbini izah edin). Bu zona da insanlar tərəfindən ta qədimdən mənimsənilmişdir. Meşələrin yerində çay, sitrus bitkiləri becərilir. Dağ meşələrində bambuk ayısı panda, qara himalay ayısı, leoparda rast gəlinir."
+        },
+        {
+          "type": "h",
+          "text": "Savanna və ekvatorial meşələr"
+        },
+        {
+          "type": "p",
+          "text": "Savanna, subekvatorial və ekvatorial meşə zonaları materikin cənub və cənub-şərq hissələrini və buradakı adaları əhatə edir. Savanna zonası subekvatorial qurşağın düzənlik sahələrində, mövsümi rütubətli meşələr zonası isə Hindistan və Hind-Çin yarımadalarının sahilboyu hissələrində və dağlıq ərazilərində yayılmışdır. Savannada hündür ot bitkiləri ilə yanaşı ağaclar da bitir ki, onların əksəriyyəti çox qiymətli oduncağa malikdir. Onlardan tikintidə geniş istifadə edilir. Hər iki zonanın heyvanlar aləmi öz zənginliyi ilə seçilir. Fil, meymun, pələng, kərgədan, antilop, maral və s. bu zonaların xarakterik heyvanlarıdır."
+        },
+        {
+          "type": "p",
+          "text": "Ekvatorial meşələr başlıca olaraq Böyük və Kiçik Zond adalarının ekvatorboyu qurşağında yerləşir. Bu meşələr daim rütubətli, həmişəyaşıl və çox zəngin tərkibli olması ilə seçilir. Meşələrdə insanabənzər meymun növlərindən oranqutan, çoxsaylı hibbonlar, yarımneymun lori, vəhşi öküz, kərgədan və s. heyvanlar yaşayır."
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Təbii zonaların xəritədə sərhədlərini göstərin. Onları digər materiklərdə yerləşən eyni zonalarla müqayisə edin."
+        },
+        {
+          "type": "h",
+          "text": "Hündürlük qurşaqları"
+        },
+        {
+          "type": "p",
+          "text": "Avrasiyada geniş yer tutan dağlıq ərazilərdə hündürlük qurşaqları özünü aydın göstərir."
+        },
+        {
+          "type": "p",
+          "text": "Alp dağlarında (cənub yamac timsalında) hündürlük qurşaqlarını nəzərdən keçirək. Okean səviyyəsindən 800 m hündürlüyə qədər subtropik zona üçün xarakterik bitkilər yayılmışdır. 800—1800 m hündürlükdə enliyarpaqlı və iynəyarpaqlı ağaclardan ibarət olan meşələr bir-birini əvəz edir. Daha sonra meşələr kolluqlara keçir. 2000—2500 m-də Alp çəmənlikləri yerləşir və bunlar yüksəklik artdıqca çılpaq qayalıqlar, daimi qar və buzlaqlarla əvəz olunur. Himalay dağları daha cənubda yerləşdiyinə görə onun cənub yamacında meşə zonası 3500 metr yüksəkliyə qədər qalxır."
+        },
+        {
+          "type": "image",
+          "src": "images/avrasiya/sekil-59-hundurluk-qurshaqliqi-himalay-alp.jpg",
+          "alt": "Şəkil 59. Himalay və Alp dağlarında hündürlük qurşaqlığı: Comolunqma d. 8848 m; Monblan d. 4810 m",
+          "caption": "Şəkil 59. Himalay və Alp dağlarında hündürlük qurşaqlığı",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "**Tapşırıq:** Sxemə əsasən, Himalay dağlarında hündürlük qurşaqlarını göstərin. Alp və Himalay dağlarında hündürlük qurşaqlarının yerləşmə xüsusiyyətlərini müqayisə edin."
+        },
+        {
+          "type": "h",
+          "text": "İnsan təsiri və təbiətin qorunması"
+        },
+        {
+          "type": "p",
+          "text": "Materikin ərazisinin bəzi yerlərində, xüsusilə əhalinin sıx yerləşdiyi, sənayenin güclü inkişaf etdiyi sahələrdə təbiətin xeyli çirklənməsi baş vermişdir. İnsan özünün olduqca müxtəlif təsərrüfat fəaliyyəti ilə təbiətə böyük ziyan vurur. Nəticədə təbii zonaların komponentləri arasındakı əlaqə pozulur."
+        },
+        {
+          "type": "p",
+          "text": "Avropanın təbiətini olduğu kimi qoruyub saxlamaq yalnız qoruq və milli parklarda mümkün olmuşdur."
+        }
+      ]
+    },
+    {
+      "id": "etnos-ve-etnogenez",
+      "date": "2026-11-25",
+      "read": 5,
+      "tag": "Əhali Coğrafiyası",
+      "color": "purple",
+      "title": "Etnos və Etnogenez",
+      "summary": "Etnos anlayışı, böyük və kiçik etnoslar, etnogenez, L.N.Qumilyovun passionarlıq nəzəriyyəsi, etnogenezin 4 mərhələsi və etnosların yaranma və məhvolma səbəbləri.",
+      "image": "https://hasanzardab.github.io/share/etnos.PNG",
+      "body": "**Etnos** mədəni irsin daşıyıcısı və yayılma arealından asılı olmayaraq eyni etnik mənsubiyyətli (dil, mədəniyyət, əxlaq və s.) insanların birliyidir. Etnoslar hər hansı coğrafi mühitdə və müəyyən tarixi dövr ərzində formalaşır, müəyyən müddət mövcud olur, sonra isə tarixdən silinə bilər.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tarixi dövrlər ərzində cəmiyyətin inkişaf səviyyəsi regionlar üzrə müxtəlif olmuşdur. Bu da regionlarda fərqli sivilizasiyaların yaranmasına, onların zaman keçdikcə bir-birini əvəz etməsinə, bəzi sivilizasiyaların isə assimilyasiyaya uğrayaraq tarixin səhifəsindən silinib getməsinə səbəb olmuşdur. Buna baxmayaraq onların müəyyən izləri, maddi mədəniyyət nümunələrinin bəzi qalıqları hələ də qalmışdır."
+        },
+        {
+          "type": "p",
+          "text": "**Açar sözlər:** etnos, etnogenez, assimilyasiya, landşaft, passionarlıq, passionar."
+        },
+        {
+          "type": "h",
+          "text": "Etnos anlayışı"
+        },
+        {
+          "type": "p",
+          "text": "**Etnos** – mədəni irsin daşıyıcısı və yayılma arealından asılı olmayaraq eyni etnik mənsubiyyətli (dil, mədəniyyət, əxlaq və s.) insanların birliyidir. Etnoslar hər hansı coğrafi mühitdə və müəyyən tarixi dövr ərzində formalaşır. Onlar yaranır, müəyyən dövr ərzində mövcud olurlar, sonra bəşər tarixindən silinirlər. Yeni yaranan etnoslarla birlikdə yeni ideologiyalar və fərqli dünyagörüşü də formalaşır."
+        },
+        {
+          "type": "h",
+          "text": "Etnosların sayı"
+        },
+        {
+          "type": "p",
+          "text": "Yer kürəsinin əhalisi irq, dil, din, maddi-mənəvi dəyərlər, mədəni irs və s. xüsusiyyətlərinə görə bir-birindən fərqlənir. Buna səbəb onların müxtəlif ərazilərdə məskunlaşması və həmin mühitə uyğunlaşmasıdır. Dünyada **4-5 min etnos** vardır."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Etnos qrupu",
+            "Xüsusiyyəti",
+            "Nümunələr"
+          ],
+          "rows": [
+            [
+              "Böyük etnoslar",
+              "Sayı 100 mln. nəfərdən çoxdur",
+              "Çinlilər, hindlilər, benqallar, ruslar, yaponlar"
+            ],
+            [
+              "Kiçik etnoslar",
+              "Sayca azdır",
+              "Şri-Lankada veddi, Braziliyada botokud, Azərbaycanda xınalıq və buduq"
+            ]
+          ],
+          "caption": "Etnosların say etibarilə qrupları"
+        },
+        {
+          "type": "p",
+          "text": "Qloballaşma prosesinin sürətlə getdiyi müasir dövrdə müxtəlif sivilizasiyaların assimilyasiyası baş verir ki, bu proses də çox vaxt milli dəyərlərin itirilməsi ilə müşayiət olunur. Buna baxmayaraq bəzi xalqlar hələ də özlərinəməxsus adət-ənənələrini (geyim, yemək, milli bayramlar və s.), əxlaqi davranış keyfiyyətlərini qorumağa çalışırlar. Hər bir insan bilik və bacarığı, mənəvi zənginliyi, daxili mədəniyyəti, digərlərinə olan hörmət və ehtiramı ilə yanaşı, həm də mənsub olduğu müəyyən bir etnosu təmsil edir."
+        },
+        {
+          "type": "h",
+          "text": "Etnogenez"
+        },
+        {
+          "type": "p",
+          "text": "Hər bir etnos yaranmasından yox olmasına qədər tarixi bir inkişaf dövrü keçir. Bu proses **etnogenez** adlanır. Etnogenez nəsildən-millətə qədər olan təkamül yolunu əhatə edir."
+        },
+        {
+          "type": "h",
+          "text": "Etnosların formalaşmasına təsir edən amillər"
+        },
+        {
+          "type": "p",
+          "text": "Etnosların formalaşmasına bir çox amillər təsir edir. Bu amillərdən ən mühümü **təbii mühitdir**. Tarixçi alim, etnoqraf **L.N.Qumilyov** etnosun yaranmasının onu əhatə edən landşaftla əlaqədar olduğunu əsaslandırmışdır. Tədqiqatçının fikrincə, yeni etnoslar eyni zamanda müxtəlif landşaftların sərhədlərində bir-birindən asılı olmayaraq yaranır. Məsələn, VI əsrdə yaranmış ərəb-hind-çin-koreya-yapon etnosları buna misal ola bilər."
+        },
+        {
+          "type": "p",
+          "text": "Avrasiya materikində etnogenez prosesi landşaftlarla belə əlaqədardır:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Avrasiyanın hissəsi",
+            "Landşaft"
+          ],
+          "rows": [
+            [
+              "Qərb",
+              "Meşə və meşə-çöl"
+            ],
+            [
+              "Canub-qərb",
+              "Səhra və vahə"
+            ],
+            [
+              "Mərkəzi hissə",
+              "Çöl"
+            ],
+            [
+              "Şimal",
+              "Tundra və meşə-tundra"
+            ]
+          ],
+          "caption": "Avrasiyada etnogenez və landşaftlar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Eynicinsli landşaftlarda məskunlaşan xalqlar etnik və sosial baxımdan daha **dayanıqlı** olurlar.",
+            "Dağlıq ərazilərdə formalaşan etnoslar isə **dəyişkən və azsaylı** olurlar.",
+            "Ərazinin relyefi, iqlim şəraiti və landşaftı orada məskunlaşan xalqların adət-ənənəsinə, geyim tərzinə, əmək məşğuliyyətinə, hətta xarakterinə belə təsir göstərir."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Müasir dövrdə vəziyyət dəyişmişdir. Hazırda etnosların formalaşmasına yalnız təbii mühit deyil, siyasi, iqtisadi, sosial və digər amillər də təsir edir."
+        },
+        {
+          "type": "h",
+          "text": "Etnosların yaranması və məhvolması"
+        },
+        {
+          "type": "p",
+          "text": "Etnos istənilən vaxt yarana bilər. Onların məhvolma səbəbləri isə çoxdur:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "geniş arealda yayılması nəticəsində bir-birindən uzaq düşmə;",
+            "hərbi müdaxilə;",
+            "ekoloji gərginlik;",
+            "iqtisadi gerilik və s."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Proses iki yolla baş verir:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "dəyişilib parçalanma nəticəsində yeni etnosun əmələ gəlməsi ilə;",
+            "assimilyasiyaya uğraması və ya yox olması ilə."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Lakin məhvolma zamanı etnoslar yenidən inkişaf mərhələsinə başlaya və özlərini bərpa edə bilərlər."
+        },
+        {
+          "type": "h",
+          "text": "Passionarlıq"
+        },
+        {
+          "type": "p",
+          "text": "L.N.Qumilyov etnosun özünübərpasını **passionarlıqla** əlaqələndirir. **Passionarlıq** – etnosun ətraf mühitdən daha çox enerji qəbul edərək onu fəaliyyət şəklində istifadə etməsinə deyilir. Passionarlıq, adətən, güclü şəxsiyyətlərin – **passionarların** mövcudluğu ilə əlaqəli olur. Passionarlar isə özünəməxsus güclü enerjiyə malik olan və fəaliyyət göstərən insanlardır."
+        },
+        {
+          "type": "p",
+          "text": "Passionarların sayının az və yaxud çox olması etnos üçün eyni dərəcədə təhlükəlidir. Etnosun məhvolma ərəfəsində passionar insanların olmaması onun məhvini sürətləndirir. Passionarlar siyasət, incəsənət, elm və təhsil sahəsində də ola bilərlər. Tarixi şəxsiyyətlərdən Atilla, Makedoniyalı İsgəndər, Çingizxan, Napoleon, Hitler, elm sahəsində Eynşteyn, Nyuton və b. passionarlardır."
+        },
+        {
+          "type": "h",
+          "text": "Xəzər dənizi və türk xalqları"
+        },
+        {
+          "type": "p",
+          "text": "Lev Qumilyov (rus tarixçi və etnoloqu) Xəzər dənizi və Aral gölündə suyun səviyyəsinin tərəddüdü ilə türk xalqlarının güclənməsi və tənəzzülü arasında əlaqənin olduğunu iddia etmişdir. O, tədqiqatlar nəticəsində keçmişdə türk xalqlarının güclənməsi və ya zəifləməsi ilə Xəzər dənizinin səviyyəsinin artıb-azalması arasında əlaqənin olduğunu aşkarlamışdır."
+        },
+        {
+          "type": "p",
+          "text": "L.Qumilyov Xəzər dənizinin səviyyəsinin artdığı vaxtlarda türk xalqlarının güclənməsini və yeni ərazilər tutmasını etnosun təbiətdə baş verən dəyişikliklərdən enerji alması ilə əlaqələndirir. Bununla da zəif dövlətin qüdrətli imperiyaya çevrilə biləcəyini, enerji azalanda isə imperiyaların zəifləyəcəyini əsaslandırmışdır."
+        },
+        {
+          "type": "h",
+          "text": "Etnogenezin mərhələləri"
+        },
+        {
+          "type": "p",
+          "text": "Etnogenezin inkişaf prosesi bir neçə mərhələdən ibarətdir:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "№",
+            "Mərhələ",
+            "Xüsusiyyəti"
+          ],
+          "rows": [
+            [
+              "1",
+              "Uyğunlaşma",
+              "Etnos ətraf aləmə uyğunlaşır və sakit həyat tərzi keçirir. Əhalinin sayı çoxalır, artan tələbatı ödəmək üçün landşaftlardan intensiv istifadə olunur, təbii sərvətlərin çatışmazlığı hiss olunmağa başlayır."
+            ],
+            [
+              "2",
+              "Passionarların sıçrayışı",
+              "Passionar insanların sayı artır. Etnos mübarizəyə hazır olur, yüksək səviyyəli həyat uğrunda çalışır və yalnız qələbə haqqında düşünür."
+            ],
+            [
+              "3",
+              "Passionarlığın zirvəsi",
+              "Passionarlıq ən yüksək həddə çatır. Etnos ideya uğrunda yox olmağa belə hazır olur. Bu mərhələ uzun çəkmir."
+            ],
+            [
+              "4",
+              "Tənəzzül",
+              "Passionarlıq gücünü itirir, milli dəyərlər aşınır, landşaftlar məhv edilir."
+            ]
+          ],
+          "caption": "Etnogenezin mərhələləri"
+        },
+        {
+          "type": "p",
+          "text": "Sonuncu mərhələdən sonra bəzi etnoslar tarix səhnəsindən silinir, bəziləri isə yenidən ilkin mərhələsinə qayıdır; məsələn, monqol etnogenezi hazırda ilkin mərhələsini yaşayır."
+        },
+        {
+          "type": "h",
+          "text": "Azərbaycanda milli azlıqların hüquqları"
+        },
+        {
+          "type": "p",
+          "text": "Azərbaycan Respublikası hökuməti insan haqları və milli azlıqların müdafiəsi ilə bağlı 50-dən çox beynəlxalq konvensiyaya qoşulmuşdur. Ölkə prezidenti tərəfindən 1992-ci ildə “Azərbaycan Respublikasında yaşayan milli azlıq, azsaylı xalq və etnik qrupların hüquq və azadlıqlarının qorunması, dil və mədəniyyətlərinin inkişafı üçün dövlət yardımı haqqında” fərman imzalanmışdır. Bundan başqa, konstitusiyada milli siyasətin əsas müddəalarından biri kimi etnik mənsubiyyətindən və dinindən asılı olmayaraq bütün vətəndaşların bərabərliyinin təmin edildiyi qeyd olunmuşdur."
+        },
+        {
+          "type": "h",
+          "text": "Müzakirə edin və nəticə çıxarın"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Etnosların yaranmasına və məhvinə nə səbəb ola bilər?",
+            "Qloballaşma şəraitində milli dəyərləri qorumaq üçün nə etmək olar?"
+          ]
+        }
+      ]
+    },
     {
       "id": "ufuqun-cehetleri-azimut",
       "date": "2026-11-05",
@@ -354,7 +1442,7 @@
       "color": "geo",
       "title": "Relyefin Kartoqrafik Təsviri. Horizontallar",
       "summary": "Nisbi və mütləq hündürlük, horizontal (izohips), kəsmə yüksəklik, berqştrix, izobat və relyef profilinin qurulması.",
-           "image": "https://hasanzardab.github.io/share/horizontal.jpg",
+      "image": "https://hasanzardab.github.io/share/horizontal.jpg",
       "body": "Yerin səthi dağlardan, dərələrdən və düzənliklərdən ibarətdir. Bu qeyri-hamarlıqların məcmusuna **relyef** deyilir. Plan və xəritə tərtib edərkən relyef formalarının hündürlüyünü və dərinliyini bilmək lazımdır.",
       "blocks": [
         {

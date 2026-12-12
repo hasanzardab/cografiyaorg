@@ -698,7 +698,7 @@
             date: inp(d.date || todayStr(), '', 'date'),
             read: inp(d.read != null ? d.read : '', 'oxuma dəqiqəsi', 'number'),
             summary: area(d.summary, 3, 'Kartda görünən qısa təsvir (1-3 cümlə)'),
-            image: inp(d.image, 'https://… (kartın üz qabığı, istəyə görə)'),
+            image: inp(d.image, 'https://… və ya images/sekil.jpg (kartın üz qabığı, istəyə görə)'),
             alt: inp(d.alt, 'Şəklin təsviri (istəyə görə)')
         };
         f.id.disabled = !!row; f.id.classList.add('font-mono');
@@ -864,7 +864,7 @@
             var read = f.read.value === '' ? 0 : parseInt(f.read.value, 10);
             if (!(read >= 0 && read <= 300)) { if (!draft) throw new Error('Oxuma müddəti 0-300 dəqiqə arası olmalıdır.'); read = 0; }
             var img = f.image.value.trim();
-            if (img && !draft && !/^https:\/\//i.test(img)) throw new Error('Üz qabığı şəkli https:// ilə başlamalıdır.');
+            if (img && !draft && !okSrc(img)) throw new Error('Üz qabığı şəkli https:// ilə başlamalı və ya saytdakı qovluq yolu olmalıdır (məs. images/avrasiya/sekil.jpg).');
             var bl = cleanBlocks(draft);
             if (!bl.length && !draft) throw new Error('Məqalənin ən azı bir məzmun bloku olmalıdır.');
             var firstP = bl.filter(function (b) { return b.type === 'p' && b.text; })[0];
@@ -890,7 +890,7 @@
             field('Mövzu / etiket', tagW), field('Rəng', color));
         form.append(h('h2', 'text-lg font-black text-slate-900', row ? 'Redaktə: ' + (d.title || row.id) : 'Yeni məqalə'), grid,
             field('Qısa təsvir', f.summary),
-            (function () { var g = h('div', 'grid sm:grid-cols-2 gap-4'); g.append(field('Üz qabığı şəkli (https)', f.image), field('Üz qabığı təsviri', f.alt)); return g; })());
+            (function () { var g = h('div', 'grid sm:grid-cols-2 gap-4'); g.append(field('Üz qabığı şəkli (https və ya images/...)', f.image), field('Üz qabığı təsviri', f.alt)); return g; })());
         var l = h('label', 'flex items-center gap-2 text-sm'); l.append(shown, h('span', '', 'Saytda göstərilsin'));
         form.append(l, h('h3', 'text-base font-black text-slate-900 pt-2', 'Məqalənin məzmunu'), bBox, addBar, pasteBox, jsonBox);
 

@@ -177,6 +177,11 @@ body .max-w-7xl {
     background: linear-gradient(135deg, #047857, #0369a1);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3);
 }
+.auth-chip { text-decoration: none; cursor: pointer; transition: border-color .18s ease, background-color .18s ease; }
+.auth-chip:hover { border-color: #059669; background: #ecfdf5; }
+.dark .auth-chip:hover { border-color: rgba(52, 211, 153, .65); background: rgba(52, 211, 153, .1); }
+.auth-chip__avatar { overflow: hidden; }
+.auth-chip__avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .auth-chip__name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* Mobil menyu: iki düymə yan-yana, tam en */

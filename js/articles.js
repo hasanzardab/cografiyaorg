@@ -37,7 +37,8 @@
         const age = (Date.now() - d.getTime()) / 86400000;
         return age >= -1 && age <= NEW_DAYS;
     }
-    function safeImg(u) { return (typeof u === 'string' && /^https:\/\//i.test(u)) ? u : null; }
+    // üz qabığı: https:// və ya saytın öz qovluğundakı yol (məs. images/avrasiya/sekil.jpg)
+    function safeImg(u) { return safeSrc(u); }
     function color(a) { return COLORS[a.color] || COLORS.geo; }
     function metaLine(a) { return fmtDate(a.date) + (a.read ? ' • ' + a.read + ' dəq' + (home ? ' oxuma' : '') : ''); }
 

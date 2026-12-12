@@ -22,34 +22,6 @@
       "url": "xerite-azerbaycan.html"
     },
     {
-      "id": "turkiye-xerite",
-      "title": "Türkiyə - İnzibati Xəritə",
-      "description": "Türkiyənin əyalətləri üzrə interaktiv xəritə.",
-      "tag": "İnteraktiv xəritə",
-      "url": "xerite-turkiye.html"
-    },
-    {
-      "id": "iran-xerite",
-      "title": "İran - İnzibati Xəritə",
-      "description": "İranın ostanları üzrə interaktiv xəritə.",
-      "tag": "İnteraktiv xəritə",
-      "url": "xerite-iran.html"
-    },
-    {
-      "id": "gurcustan-xerite",
-      "title": "Gürcüstan - İnzibati Xəritə",
-      "description": "Gürcüstanın 12 inzibati ərazisi üzrə interaktiv xəritə.",
-      "tag": "İnteraktiv xəritə",
-      "url": "xerite-gurcustan.html"
-    },
-    {
-      "id": "rusiya-xerite",
-      "title": "Rusiya - İnzibati Xəritə",
-      "description": "Rusiyanın subyektləri üzrə interaktiv xəritə.",
-      "tag": "İnteraktiv xəritə",
-      "url": "xerite-rusiya.html"
-    },
-    {
       "id": "fesiller",
       "title": "Fəsillər Simulyasiyası",
       "description": "Yerin Günəş ətrafında hərəkəti və fəsillərin dəyişməsi.",
