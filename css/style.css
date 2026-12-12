@@ -326,3 +326,10 @@ html:not(.dark),
 html:not(.dark) body,
 html:not(.dark) body.bg-slate-50 { background-color: #bae6fd; }
 html:not(.dark) .bg-slate-50 { background-color: #bae6fd; }
+
+/* Alətlər, Xəritə/Simulyasiya və Xəbər səhifələrinin ağ fonu da mavi; kartlar ağ qalır */
+html:not(.dark) #page-tools,
+html:not(.dark) #page-maps,
+html:not(.dark) #page-news { background-color: #bae6fd; }
+html:not(.dark) #page-maps #maps-grid > a,
+html:not(.dark) #page-tools .bg-slate-50 { background-color: #fff; }
