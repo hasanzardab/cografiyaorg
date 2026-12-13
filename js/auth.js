@@ -6,8 +6,14 @@ const SUPABASE_ANON_KEY = 'sb_publishable_GLEkQjz6m-XjYBF4u6lySA_feJMRsU8';
 
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-// Cari qovluğun tam ünvanı (e-poçt linklərinin qayıdacağı yer üçün)
-const BASE_URL = location.origin + location.pathname.replace(/[^/]*$/, '');
+// E-poçt linklərinin (təsdiq, parol yeniləmə) qayıdacağı ünvan.
+// Real saytda həmişə https://cografiya.org olur (workers.dev və s. ünvanlardan qeydiyyat olsa da),
+// yalnız lokal sınaqda cari ünvan götürülür. Bu ünvan Supabase-də Redirect URLs siyahısında olmalıdır.
+const SITE_URL = 'https://cografiya.org/';
+const IS_LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+const BASE_URL = IS_LOCAL
+    ? location.origin + location.pathname.replace(/[^/]*$/, '')
+    : SITE_URL;
 
 // Xəta mətnlərini Azərbaycan dilinə çevirir
 function authErr(error) {
