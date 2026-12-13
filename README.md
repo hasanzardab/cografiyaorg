@@ -111,6 +111,12 @@ Sayt statik olduğu üçün hesablar Supabase Auth ilə idarə olunur (pulsuz pl
 4. *Confirm email* seçimini açıq saxlayın, minimum parol uzunluğunu 8 edin.
 5. Real istifadədən əvvəl **Authentication -> SMTP** bölməsində öz e-poçt xidmətinizi (məsələn, Resend və ya Brevo) qoşun. Supabase-in daxili göndərməsi yalnız sınaq üçündür və çox məhdud limitlə işləyir.
 
+   **Məktubların `cografiya.org` adından getməsi üçün:**
+   - SMTP xidmətində `cografiya.org` domenini təsdiqləyin (DNS-də SPF, DKIM və DMARC qeydləri əlavə edin).
+   - Supabase -> **Authentication -> Emails -> SMTP Settings** -> *Enable Custom SMTP*: *Sender email* `noreply@cografiya.org`, *Sender name* `Coğrafiya.org`, host/port/istifadəçi/parol xidmətdən.
+   - **Authentication -> Emails -> Templates** bölməsində `supabase/email-templates/` qovluğundakı HTML-i uyğun şablona yapışdırın: `confirm-signup.html` -> *Confirm sign up* (mövzu: `Coğrafiya.org - Hesabınızı təsdiqləyin`), `reset-password.html` -> *Reset password* (mövzu: `Coğrafiya.org - Parolun yenilənməsi`). `{{ .ConfirmationURL }}` dəyişənini silməyin.
+   - Saytdakı e-poçt linkləri həmişə `https://cografiya.org/` ünvanına qayıdır (`js/auth.js` -> `SITE_URL`), ona görə Supabase-də *Redirect URLs* siyahısında `https://cografiya.org/**` mütləq olmalıdır.
+
 Menyudakı düymələr `#auth-menu` (masaüstü, 1280px və yuxarı) və `#auth-menu-mobile` (mobil menyu) bloklarına `js/auth.js` tərəfindən yazılır. Daha dar masaüstü ekranlarda "Giriş" və "Qeydiyyat" altlıq (footer) linklərindədir. Qeydiyyatda ad və sinif istifadəçinin hesab məlumatında (`user_metadata`) saxlanır.
 
 ## İdarə paneli (admin.html)

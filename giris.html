@@ -78,6 +78,11 @@
         const msg = document.getElementById('msg');
         const go = document.getElementById('go');
 
+        // E-poçtdakı təsdiq linkindən qayıdanda xoş xəbər göstər
+        if (/type=signup/.test(location.hash) || /type=signup|confirmed=1/.test(location.search)) {
+            showMsg(msg, 'E-poçtunuz təsdiqləndi. İndi daxil ola bilərsiniz.', 'ok');
+        }
+
         f.addEventListener('submit', async (e) => {
             e.preventDefault();
             const email = f.email.value.trim();
