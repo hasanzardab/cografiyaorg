@@ -1,6 +1,502 @@
 {
   "items": [
     {
+      "id": "avropanin-cografi-movqeyi-ve-sahil-xetleri",
+      "date": "2026-12-13",
+      "read": 5,
+      "tag": "Avropa",
+      "color": "ocean",
+      "title": "Avropanın coğrafi mövqeyi və sahil xətləri",
+      "summary": "Avropa qitəsinin ucqar nöqtələri, əlverişli coğrafi mövqeyi, parçalanmış sahil xətti, yarımadalar, dənizlər, boğazlar və Aralıq dənizinin xüsusiyyətləri.",
+      "image": "https://img.cografiya.org/avropa/avropa-cografi-movqe-xerite.jpg",
+      "body": "Avropa qitəsi Avrasiya materikinin qərb hissəsini təşkil edir. Onun sahəsi 10,5 mln. km²-ə bərabərdir. Qitənin ucqar nöqtələri şimalda Nordkin burnu, cənubda Mərakeş burnu, qərbdə Roka burnu, şərqdə isə Ural dağlarının şərq ətəyi hesab olunur.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avropa qitəsi Avrasiya materikinin qərb hissəsini təşkil edir. Onun sahəsi 10,5 mln. km²-ə bərabərdir. Qitənin ucqar nöqtələri şimalda Nordkin burnu, cənubda Mərakeş burnu, qərbdə Roka burnu, şərqdə isə Ural dağlarının şərq ətəyi hesab olunur."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/avropa-cografi-movqe-xerite.jpg",
+          "alt": "Avropa qitəsinin coğrafi mövqeyi və ucqar nöqtələri: Nordkin, Mərakeş, Roka burnları və Ural dağları",
+          "caption": "Avropanın coğrafi mövqeyi və ucqar nöqtələri",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Coğrafi mövqeyi"
+        },
+        {
+          "type": "p",
+          "text": "Avropa olduqca əlverişli coğrafi mövqeyə malikdir. Bu qitə ekvator xəttindən xeyli şimalda yerləşmişdir. Onun az bir hissəsi şimal qütb sahəsinə daxildir. O, Antarktidadan başqa, yeganə qitədir ki, tropik qurşağa daxil olmur. Qərb hissəsindən başlanğıc meridian keçir. Bu meridian Londondakı Qrinviç rəsədxanasından başlandığı üçün çox vaxt onu Qrinviç meridianı da adlandırırlar."
+        },
+        {
+          "type": "p",
+          "text": "Digər materiklərə görə də Avropanın mövqeyi tarixən əlverişli olması ilə seçilmişdir. Avropalılar hələ qədim dövrlərdən cənubda Aralıq dənizi vasitəsi ilə Cənub-Qərbi Asiya və Şimali Afrika ilə əlaqə saxlamışlar. Qərbdə isə Şimali Amerika və başqa materiklərə gedən dəniz yolları Avropadan başlanır."
+        },
+        {
+          "type": "h",
+          "text": "Sahil xətti"
+        },
+        {
+          "type": "p",
+          "text": "Avropa sahillərinin çox parçalanması, yəni girintili-çıxıntılı olması artıq qeyd edilmişdir. Sahillərdəki buxta və körfəzlər gəmiçiliyin inkişaf etməsinə, əlverişli dəniz limanlarının meydana gəlməsinə imkan yaratmışdır. Dənizdən xeyli aralıda, Temza çayı sahilində yerləşən London mühüm liman şəhərlərindəndir. Dənizdə qabarma baş verən zaman böyük okean gəmiləri London limanına keçə bilir."
+        },
+        {
+          "type": "p",
+          "text": "Qitənin sahil xəttinin güclü parçalanması bir çox ada və yarımadaların yaranmasına səbəb olmuşdur. Qitə ərazisinin 25%-ni ada və yarımadalar tutur. Qərbi Avropanın daxili hissələri dənizlərdən cəmi 600 km, Şərqi Avropanın daxili hissələri isə 1600 km məsafədə yerləşir."
+        },
+        {
+          "type": "h",
+          "text": "Okeanlar, dənizlər və adalar"
+        },
+        {
+          "type": "p",
+          "text": "Şimaldan Avropa sahillərini Şimal Buzlu okeanın Norveç, Barens və Ağ dənizlərinin suları əhatə edir. Barens və Ağ dəniz arasında Kola yarımadası yerləşmişdir. Şimaldakı Novaya Zemlya, Frans-İosif Torpağı, Şpisbergen və s. adalar Avropaya aiddir."
+        },
+        {
+          "type": "p",
+          "text": "Atlantik okeanı və onun dənizləri Avropanı qərb və cənubdan əhatə etmişdir. Şimal, Baltik, Aralıq, Qara, Azov dənizlərinin sahillərində bir sıra körfəz və buxtalar yaranmışdır. Bunlardan Biskay, Fin, Botnik, Riqa körfəzlərini göstərmək olar."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/avropa-sahil-xetti-xerite.jpg",
+          "alt": "Avropanın sahil xətti: dənizlər, körfəzlər, boğazlar, yarımadalar və adalar",
+          "caption": "Avropanın sahil xətti, dənizləri, yarımadaları və adaları",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Yarımadalar və boğazlar"
+        },
+        {
+          "type": "p",
+          "text": "Baltik və Norveç dənizləri arasında Avropanın ən böyük yarımadası — Skandinaviya yarımadası yerləşmişdir. Baltik dənizi Şimal dənizi ilə Katteqat, Skagerrak, Böyük və Kiçik Belt boğazları vasitəsilə birləşmişdir. Bu boğazlar həmçinin Skandinaviyanı Yutlandiya yarımadasından ayırır. Yutlandiya yarımadasının cənubundan çəkilmiş Kil kanalı (Almaniyada) Baltik dənizindən Şimal dənizinə gedən su yolunu xeyli qısaldır. Pireney, Apennin, Balkan, Krım və s. Avropanın digər iri yarımadalarıdır."
+        },
+        {
+          "type": "p",
+          "text": "Avropa sahillərindəki Böyük Britaniya, İrlandiya, Korsika, Siciliya, Sardiniya və s. adalar da Atlantik okeanına aiddir. İslandiya adası şərti olaraq Avropaya aid edilir."
+        },
+        {
+          "type": "h",
+          "text": "Aralıq dənizi"
+        },
+        {
+          "type": "p",
+          "text": "Aralıq dənizi Avropa sahillərində ən böyük və ən dərin dənizdir. Bu dənizin suyu həmişə istidir. Buna səbəb dayaz və ensiz Cəbəllüttariq boğazından nisbətən soyuq okean sularının bu dənizə daxil ola bilməməsidir. Onun ətraf ərazilərinin təbiətinə təsiri böyükdür."
+        },
+        {
+          "type": "h",
+          "text": "Nəticə"
+        },
+        {
+          "type": "p",
+          "text": "Gördüyünüz kimi, Avropa qitəsi özünəməxsus əlverişli coğrafi mövqeyə malik olan bir qitədir. Tarixən Avropa ərazisində insanlar daha çox məskunlaşmış və təsərrüfat cəhətdən yüksək inkişaf səviyyəsinə çatmışlar."
+        },
+        {
+          "type": "p",
+          "text": "Əlverişli coğrafi mövqe, tarixi inkişafın nəticələri bu gün Avropanı dünyanın siyasi, ictimai və iqtisadi həyatında həlledici rol oynamasına gətirib çıxarmışdır."
+        },
+        {
+          "type": "p",
+          "text": "Təbiətinin ümumi xüsusiyyətlərinə görə bu qitə Qərbi və Şərqi Avropaya bölünür. Qərbi Avropada Şimali, Orta və Cənubi Avropa regionları ayrılır. Bu regionların hər birinin qısa səciyyəsi ilə tanış olacağıq."
+        }
+      ]
+    },
+    {
+      "id": "simali-avropa",
+      "date": "2026-12-13",
+      "read": 4,
+      "tag": "Avropa",
+      "color": "ocean",
+      "title": "Qərbi Avropa: Şimali Avropa regionu",
+      "summary": "Qərbi Avropanın üç regionu, Şimali Avropanın fiordları, Skandinaviya dağları, İslandiyanın «od» və «buz» təbiəti, iqlimi və faydalı qazıntıları.",
+      "image": "https://img.cografiya.org/avropa/simali-avropa-fiordlar-foto.jpg",
+      "body": "Avropa qitəsinin təbiəti ilə ümumi tanışlıq nəticəsində bizə məlum oldu ki, müxtəlif təbii komponentlərin təsiri ilə qitənin istər qərb, istərsə də şimal və cənub hissələri arasında müəyyən təbii fərqlər mövcuddur. Qərbi Avropa regionu da öz növbəsində üç yerə — Şimali, Orta və Cənubi Avropaya bölünür.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avropa qitəsinin təbiəti ilə ümumi tanışlıq nəticəsində bizə məlum oldu ki, müxtəlif təbii komponentlərin təsiri ilə qitənin istər qərb, istərsə də şimal və cənub hissələri arasında müəyyən təbii fərqlər mövcuddur. Qərbi Avropa regionu da öz növbəsində üç yerə — Şimali, Orta və Cənubi Avropaya bölünür."
+        },
+        {
+          "type": "h",
+          "text": "Şimali Avropanın ümumi səciyyəsi"
+        },
+        {
+          "type": "p",
+          "text": "Şimali Avropa regionu dik yamaclı qayalı dağlar, çoxsaylı göllər, gursulu çaylar, geniş bataqlıqlar və meşələr diyarıdır."
+        },
+        {
+          "type": "p",
+          "text": "Bu, onun şimalda özünəməxsus dəniz mövqeyi, relyef və iqlim xüsusiyyətləri ilə izah olunur. Dəniz mövqeyi onun təbii şəraitinə və əhalinin təsərrüfat fəaliyyətinə böyük təsir göstərir. Sahillərin girintili-çıxıntılı olması, hündür sahillərə malik dərin fiordlar (ensiz və sıldırımlı körfəzlər) sahil zonasının gəmiçilik üçün daha əlverişli olmasına müsbət təsir göstərir."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/simali-avropa-fiordlar-foto.jpg",
+          "alt": "Norveç sahillərində fiordlar",
+          "caption": "Şimali Avropa sahillərində fiordlar",
+          "size": "md"
+        },
+        {
+          "type": "h",
+          "text": "Relyef"
+        },
+        {
+          "type": "p",
+          "text": "Şimali Avropanın relyefinin ən böyük formasını Skandinaviya dağları təşkil edir. Dağlar şərqə doğru tədricən alçalır, Atlantik və Şimal Buzlu okeanına tərəf kəskin enir. Finlandiya və Skandinaviya dağlarının alçaq şərq yamacları qədim platformanın kristallik süxurlarından təşkil olunmuşdur."
+        },
+        {
+          "type": "h",
+          "text": "İslandiya"
+        },
+        {
+          "type": "p",
+          "text": "Özünəməxsusluğu ilə fərqlənən İslandiya təbiəti «od» və «buzun» vəhdətindən ibarətdir. Burada fəaliyyətdə olan vulkanlar, Hekla vulkanı və çoxlu qeyzerlər mövcuddur. İslandiya ərazisinin 12%-ni buzlaqlar tutur."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/islandiya-vulkan-qeyzer-foto.jpg",
+          "alt": "İslandiyada Hekla vulkanı və qeyzerlər",
+          "caption": "İslandiya: vulkanlar və qeyzerlər",
+          "size": "md"
+        },
+        {
+          "type": "h",
+          "text": "İqlim"
+        },
+        {
+          "type": "p",
+          "text": "Skandinaviyanın qərb dəniz sahili zonasında dəniz iqlimi hakimdir — yay sərin, qış isə mülayim keçir. Dağların şərq yamacı və Finlandiya mülayim kontinental iqlimə malikdir. Bu ərazilər qışın soyuq, yayın isə bir qədər isti keçməsi ilə seçilir."
+        },
+        {
+          "type": "h",
+          "text": "Göllər, meşələr və təbii sərvətlər"
+        },
+        {
+          "type": "p",
+          "text": "Şimali Avropa çoxlu göl və bataqlıqları ilə qitənin başqa regionlarından fərqlənir. Dağların dik qərb yamacından və dağ tundra zonasından başqa, qalan ərazilər başdan-başa meşələrlə örtülüdür."
+        },
+        {
+          "type": "p",
+          "text": "Şimali Avropa ölkələrinin ərazisi təsərrüfatın inkişafı üçün lazım olan bir çox faydalı qazıntılarla (dəmir filizi, mis, neft, uran və s.) zəngindir. Çayların hidroenerji ehtiyatları, zəngin meşələr, dəniz və okeanların balıq və quş sərvətləri də mühüm əhəmiyyətə malikdir."
+        }
+      ]
+    },
+    {
+      "id": "orta-avropa",
+      "date": "2026-12-13",
+      "read": 5,
+      "tag": "Avropa",
+      "color": "ocean",
+      "title": "Qərbi Avropa: Orta Avropa regionu",
+      "summary": "Orta Avropanın düzənlikləri və dağları, polderlər, Alp və Karpat dağları, çay şəbəkəsi, təbii zonaları; Böyük Britaniya, Fransa və Almaniya.",
+      "image": "https://img.cografiya.org/avropa/orta-avropa-xerite.jpg",
+      "body": "Orta Avropa özünün təbii şəraitinə, ölkələrin inkişaf səviyyəsinə görə Avropanın digər hissələrindən fərqlənir, Baltik və Şimal dənizi sahillərindən Aralıq dənizi sahillərinə qədər ərazini əhatə edir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Orta Avropa özünün təbii şəraitinə, ölkələrin inkişaf səviyyəsinə görə Avropanın digər hissələrindən fərqlənir, Baltik və Şimal dənizi sahillərindən Aralıq dənizi sahillərinə qədər ərazini əhatə edir."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/orta-avropa-xerite.jpg",
+          "alt": "Orta Avropanın fiziki xəritəsi",
+          "caption": "Orta Avropanın fiziki xəritəsi",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Relyef"
+        },
+        {
+          "type": "p",
+          "text": "Regionun şimal hissəsində düzənliklər, bir qədər cənubda orta hündürlüklü dağlar üstünlük təşkil edir. Səthi əsasən hamar olan düzənliklər cavan çökmə süxurlardan təşkil olunmuşdur. Şimal dənizi sahilləri çökməyə məruz qaldığından, geniş sahələrin dəniz altında qalmaq təhlükəsi vardır. Bu ərazilər əhali tərəfindən çoxlu bəndlər, kanallar çəkilməsi yolu ilə dəniz sularından mühafizə edilir. Belə ərazilər polderlər adlanır. Niderland ərazisinin 40%-ə qədəri dəniz səviyyəsindən aşağıda yerləşir."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/polderlar-niderland-foto.jpg",
+          "alt": "Niderlandda polderlər, bəndlər və kanallar",
+          "caption": "Niderlandda polderlər",
+          "size": "md"
+        },
+        {
+          "type": "p",
+          "text": "Orta hündürlüyə malik olan dağlar da öz relyefinin müxtəlifliyi ilə seçilir. Burada böyük relyef formaları Mərkəzi Fransa massivindən, Paris hövzəsi düzənliklərindən, Reyn Şist dağlarından, Filizli dağlardan, Sudet dağlarından və s. ibarətdir. Bu zona müxtəlif filiz yataqları ilə zəngindir. Burada dəmir filizi, polimetal, daş kömür və s. kimi faydalı qazıntıların böyük ehtiyatları var."
+        },
+        {
+          "type": "h",
+          "text": "Alp və Karpat dağları"
+        },
+        {
+          "type": "p",
+          "text": "Cənubda Alp dağları yerləşmişdir. Buradakı Monblan zirvəsi (4807 m) Avropanın ən yüksək zirvəsidir. Alp dağlarındakı çoxlu sayda silsilələr və massivlər çay vadiləri ilə parçalanmışdır. Burada dağlardan çəkilmiş tunellər müxtəlif əraziləri birləşdirmişdir. Yüksək dağlıqda buzlaq relyefi formaları üstünlük təşkil edir. Tez-tez qar uçqunları baş verir. Alp dağları geoloqlar tərəfindən daha tez və yaxşı öyrənildiyindən «Alp qırışıqlığı», «Alp relyef forması», «Alp çəmənlikləri» kimi anlayışlar ümumi terminlər kimi qəbul edilmiş və onlardan digər dağlıq ərazilərin xarakteristikasında da istifadə olunur."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/alp-daglari-monblan-foto.jpg",
+          "alt": "Alp dağları və Monblan zirvəsi",
+          "caption": "Alp dağları və Monblan zirvəsi (4807 m)",
+          "size": "md"
+        },
+        {
+          "type": "p",
+          "text": "Alp dağları mülayim qurşaqla subtropik qurşağın Aralıq dənizi iqlim tipi arasında yerləşdiyindən onun şimal və cənub yamaclarının təbii şəraiti kəskin fərqlənir."
+        },
+        {
+          "type": "p",
+          "text": "Alp dağlarından şərqdə qövsşəkilli Karpat dağları yerləşir. Karpat dağları Alp dağlarına nisbətən daha alçaq olduğundan xarici görünüşünə görə ondan çox fərqlənir. Karpat dağları qövsü daxilində pat Dunay düzənliyi yerləşir."
+        },
+        {
+          "type": "h",
+          "text": "İqlim, çaylar və təbii zona"
+        },
+        {
+          "type": "p",
+          "text": "Orta Avropa mülayim qurşağın dəniz və mülayim kontinental iqliminə malikdir. Regionda çay şəbəkəsi çox sıxdır. Çaylar dağlardan başlayaraq müxtəlif istiqamətdə axır, çox uzun deyil (Reyn, Sena, Elba, Oder, Visla, Luara, Dunay). Demək olar ki, çayların əksəriyyəti gəmiçilik üçün yararlıdır, kanallarla bir-biri ilə birləşdirilmişdir. Bu da müxtəlif dənizlərə və çaylara çıxmağa imkan verir."
+        },
+        {
+          "type": "p",
+          "text": "Orta Avropa tamamilə enliyarpaqlı, qismən qarışıq meşələr zonasındadır. Hazırda onun təbiəti xeyli dəyişdirilmişdir. Burada antropogen komplekslər üstünlük təşkil edir."
+        },
+        {
+          "type": "h",
+          "text": "Orta Avropa ölkələri"
+        },
+        {
+          "type": "p",
+          "text": "Böyük Britaniya materikin şimal-qərbində — adalarda yerləşmiş dövlətdir. Onun rəsmi adı Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığıdır. Lakin o, qısaca olaraq buradakı ən böyük adanın adı ilə Böyük Britaniya, yaxud da onun əsas tarixi hissəsinin adı ilə İngiltərə adlandırılır. Paytaxtı London şəhəridir."
+        },
+        {
+          "type": "p",
+          "text": "Fransa materikin qərb kənarında yerləşmişdir. Sahəsinə görə Qərbi Avropada ən böyük dövlətdir. Paytaxtı Paris şəhəridir."
+        },
+        {
+          "type": "p",
+          "text": "Almaniya Qərbi Avropada mərkəzi mövqe tutur. İqtisadi cəhətdən inkişaf etmiş ölkədir. Paytaxtı Berlin şəhəridir."
+        }
+      ]
+    },
+    {
+      "id": "cenubi-avropa",
+      "date": "2026-12-13",
+      "read": 5,
+      "tag": "Avropa",
+      "color": "ocean",
+      "title": "Qərbi Avropa: Cənubi Avropa regionu",
+      "summary": "Cənubi Avropanın üç böyük yarımadası, dənizləri, relyefi, vulkan və seysmik rayonları, Aralıq dənizi iqlimi, bitki örtüyü və ölkələri.",
+      "image": "https://img.cografiya.org/avropa/cenubi-avropa-yarimadalar-xerite.jpg",
+      "body": "Cənubi Avropa burada yerləşən üç böyük yarımadanı (Pireney, Apennin, Balkan) və çoxlu adaları əhatə edir. Yarımadalar Aralıq dənizini bir-birindən sahillərinin xarakterinə, dib relyefinə, suyunun və üzvi aləminin xüsusiyyətlərinə görə fərqlənən hissələrə — dənizlərə ayırır (Tirren, Adriatik, İoni, Egey). Dardanel boğazı Egey dənizini Mərmərə dənizi ilə, Bosfor boğazı isə Mərmərə dənizini Qara dənizlə birləşdirir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cənubi Avropa burada yerləşən üç böyük yarımadanı (Pireney, Apennin, Balkan) və çoxlu adaları əhatə edir. Yarımadalar Aralıq dənizini bir-birindən sahillərinin xarakterinə, dib relyefinə, suyunun və üzvi aləminin xüsusiyyətlərinə görə fərqlənən hissələrə — dənizlərə ayırır (Tirren, Adriatik, İoni, Egey). Dardanel boğazı Egey dənizini Mərmərə dənizi ilə, Bosfor boğazı isə Mərmərə dənizini Qara dənizlə birləşdirir."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/cenubi-avropa-yarimadalar-xerite.jpg",
+          "alt": "Cənubi Avropa: Pireney, Apennin və Balkan yarımadaları, Tirren, Adriatik, İoni və Egey dənizləri",
+          "caption": "Cənubi Avropanın yarımadaları və dənizləri",
+          "size": "lg"
+        },
+        {
+          "type": "h",
+          "text": "Relyef və faydalı qazıntılar"
+        },
+        {
+          "type": "p",
+          "text": "Cənubi Avropanın səth quruluşunda orta hündürlüklü dağlar üstün yer tutur və yerləşdikləri yarımadaların adı ilə adlanır. Düzənliklər yalnız ensiz sahilboyu ərazilərdədir. Onlardan ən böyüyü Alp dağlarının cənubundakı Padan düzənliyidir. Cənubi Avropa həm də qitənin ən fəal vulkanik və seysmik rayonudur. Fəaliyyətdə olan Vezuvi və Etna vulkanları burada yerləşir."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/vezuvi-etna-vulkan-foto.jpg",
+          "alt": "Vezuvi və Etna vulkanları",
+          "caption": "Vezuvi və Etna vulkanları",
+          "size": "md"
+        },
+        {
+          "type": "p",
+          "text": "Balkan yarımadasının özünəməxsus relyefi vardır. Çox yerdə əhəngdaşı süxurları səthdə yerləşdiyindən, karst relyef formaları geniş yayılmışdır."
+        },
+        {
+          "type": "p",
+          "text": "Region filiz faydalı qazıntıları ilə zəngindir. Tikinti materialları böyük əhəmiyyət kəsb edir. Məşhur İtaliya mərmərindən hələ qədim dövrlərdən istifadə edilir."
+        },
+        {
+          "type": "h",
+          "text": "İqlim, çaylar və bitki örtüyü"
+        },
+        {
+          "type": "p",
+          "text": "Cənubi Avropada subtropik iqlim qurşağının Aralıq dənizi iqlimi hakimdir. Yay quraq və isti, qış isə rütubətli və mülayim keçir. Region səth sularından kasaddır. Qısa və gursulu çayları yayda dayazlaşır, gəmiçilik üçün yararlı deyil. Po çayı buranın ən iri çayıdır."
+        },
+        {
+          "type": "p",
+          "text": "Codyarpaqlı həmişəyaşıl meşə və kolluqlar Cənubi Avropanın tipik bitki örtüyüdür. Bitkilərin ensiz yarpaqları yayda onları çox buxarlanmadan qoruyur, uzun kökləri isə yeraltı sulardan istifadə etməyə imkan verir. Təbii bitki örtüyü xeyli dəyişdirilmişdir. Əkin sahələri, bağ və plantasiyalar, kurort-turizm kompleksləri xeyli sahə tutur."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/araliq-denizi-bitki-ortuyu-foto.jpg",
+          "alt": "Aralıq dənizi sahillərində codyarpaqlı həmişəyaşıl kolluqlar, zeytun və sitrus bağları",
+          "caption": "Aralıq dənizi sahillərinin bitki örtüyü",
+          "size": "md"
+        },
+        {
+          "type": "h",
+          "text": "Cənubi Avropa ölkələri"
+        },
+        {
+          "type": "p",
+          "text": "Pireney yarımadasında İspaniya və Portuqaliya dövlətləri, feodal xüsusiyyətlərini saxlamış kiçik Andorra knyazlığı yerləşir. Siyasi xəritədə uzunboğaz çəkməni xatırladan Apennin yarımadasında isə qədim İtaliya dövləti yerləşir. Burada da mikrodövlətlər — San-Marino və Roma şəhərinin bir məhəlləsini tutan Vatikan vardır. Balkan yarımadasında Yunanıstanla Bosniya və Herseqovina, Makedoniya, Serbiya, Çernoqoriya, Sloveniya, Xorvatiya, Albaniya və Bolqarıstan dövlətləri yerləşir. Asiyada yerləşən Türkiyə dövlətinin bir hissəsi bu yarımadadadır."
+        }
+      ]
+    },
+    {
+      "id": "serqi-avropa",
+      "date": "2026-12-13",
+      "read": 7,
+      "tag": "Avropa",
+      "color": "ocean",
+      "title": "Şərqi Avropa",
+      "summary": "Şərqi Avropa platforması, relyefi, faydalı qazıntıları, iqlimi, çay və gölləri, təbii zonaları; Rusiya Federasiyası və Ukrayna.",
+      "image": "https://img.cografiya.org/avropa/serqi-avropa-platformasi-xerite.jpg",
+      "body": "Şərqi Avropa regionu qitənin çox böyük hissəsini tutur, Şimal Buzlu okeanı sahillərindən və Baltik dənizindən başlayaraq cənubda Qara, Xəzər dənizlərinə qədər, şərqdə isə Ural dağlarına qədər ərazini əhatə edir. Səthinin çox hissəsi ovalıq və yüksəkliklərdən ibarətdir. Dağlar regionun şərq və cənub hissəsini tutur, təbiətinin xüsusiyyətlərinə görə Avropanın digər regionlarından fərqlənir. Şərqə doğru iqlimin kontinentallığı artır, yağıntıların miqdarı azalır, enlik coğrafi zonallığı özünü daha aydın göstərir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Şərqi Avropa regionu qitənin çox böyük hissəsini tutur, Şimal Buzlu okeanı sahillərindən və Baltik dənizindən başlayaraq cənubda Qara, Xəzər dənizlərinə qədər, şərqdə isə Ural dağlarına qədər ərazini əhatə edir. Səthinin çox hissəsi ovalıq və yüksəkliklərdən ibarətdir. Dağlar regionun şərq və cənub hissəsini tutur, təbiətinin xüsusiyyətlərinə görə Avropanın digər regionlarından fərqlənir. Şərqə doğru iqlimin kontinentallığı artır, yağıntıların miqdarı azalır, enlik coğrafi zonallığı özünü daha aydın göstərir."
+        },
+        {
+          "type": "h",
+          "text": "Relyef"
+        },
+        {
+          "type": "p",
+          "text": "Düzən relyef, münbit çöllər və geniş meşələr Şərqi Avropanın ərazisinin hələ qədim vaxtlardan mənimsənilməsinə imkan yaratmışdır. Ərazinin səthinin düzənlik xarakteri onun platforma quruluşlu olması ilə şərtlənir."
+        },
+        {
+          "type": "p",
+          "text": "Şərqi Avropa platformasının bünövrəsini metamorfik süxurlar təşkil edir. Platformanın kristallik bünövrəsinin nahamar səthində çökmə süxurlarla örtülmədiyi yerlərdə Baltik və Ukrayna qalxanları üzə çıxır."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/serqi-avropa-platformasi-xerite.jpg",
+          "alt": "Şərqi Avropa platforması, Baltik və Ukrayna qalxanları",
+          "caption": "Şərqi Avropa platforması",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Şərqi Avropanın mürəkkəb oroqrafiyası platformanın tektonik xüsusiyyətləri, strukturunun müxtəlifliyi ilə əlaqədardır."
+        },
+        {
+          "type": "p",
+          "text": "Səthinin ümumi düzənlik xarakterdə olmasına baxmayaraq, relyefinə görə Şərqi Avropanın ərazisini yeknəsəq adlandırmaq olmaz. Burada həm yüksəkliklər, həm də ovalıqlar vardır. Orta Rusiya, Volqaboyu, Dnepryanı və s. yüksəkliklərin hündürlükləri 350–400 m-ə çatır. Kristallik bünövrənin endiyi yerlərdə Xəzərsahili, Qara dəniz sahili, Oka–Don və s. ovalıqlar yerləşir."
+        },
+        {
+          "type": "p",
+          "text": "Şimal hissədə relyefin formalaşmasında dördüncü dövr buzlaşması böyük rol oynamışdır. Burada buzlağın yaratdığı morən tirələri, təpələri, çöküntüləri, göl çökəklikləri qalmışdır."
+        },
+        {
+          "type": "h",
+          "text": "Faydalı qazıntılar"
+        },
+        {
+          "type": "p",
+          "text": "Platformanın bünövrəsinin süxurlarında böyük faydalı qazıntı ehtiyatları vardır."
+        },
+        {
+          "type": "p",
+          "text": "Şərqi Avropa dəmir filizi, apatit, əlvan metallar, nefelin və s. ilə zəngindir. Çökmə süxur qatları altında boksit, kömür, neft, qaz yataqları vardır."
+        },
+        {
+          "type": "h",
+          "text": "İqlim"
+        },
+        {
+          "type": "p",
+          "text": "Şərqi Avropanın ərazisi mülayim kontinental iqlim şəraitində yerləşmişdir. Şimaldan cənuba doğru temperatur yüksəlir. Qərbdən şərqə doğru isə kontinentallıq artır. Atlantik okeanından gələn mülayim dəniz havası qərb hissədə rütubəti artırır, qış sərt keçmir, yay sərin olur. Arktik hava isə bəzən cənuba qədər gəlib çatır, temperaturu aşağı salır."
+        },
+        {
+          "type": "h",
+          "text": "Çaylar və göllər"
+        },
+        {
+          "type": "p",
+          "text": "Region çay və göl şəbəkəsinin sıxlığı ilə də seçilir. Burada Volqa, Dnepr, Don, Dnestr, Peçora, Şimali Dvina çayları, Ladoqa, Oneqa, Çud gölləri daha çox nəzəri cəlb edir. Volqa Avropanın ən uzun və bolsulu çayıdır. Ladoqa isə Avropada ən böyük göl hesab olunur. Müxtəlif çay və gölləri birləşdirən kanalların (Volqa–Don, Volqa–Baltik, Ağ dəniz–Baltik) mühüm nəqliyyat əhəmiyyəti vardır. Lakin su obyektlərinin insanların təsərrüfat fəaliyyəti nəticəsində çirklənməsi də özünü göstərir."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/volqa-ladoqa-xerite.jpg",
+          "alt": "Şərqi Avropanın çayları və gölləri: Volqa, Dnepr, Don, Ladoqa, Oneqa",
+          "caption": "Şərqi Avropanın çay və gölləri",
+          "size": "md"
+        },
+        {
+          "type": "h",
+          "text": "Təbii zonalar"
+        },
+        {
+          "type": "p",
+          "text": "Şərqi Avropanın geniş ərazi tutması cənubda yarımsəhradan şimalda tundrayadək təbii zonaların bir-birini əvəz etməsinə səbəb olmuşdur."
+        },
+        {
+          "type": "p",
+          "text": "Xəzər dənizi sahillərindən Barens dənizi sahillərinə qədər yarımsəhra, çöl, meşə-çöl, enliyarpaqlı meşələr, tayqa, tundra zonaları yerləşmişdir."
+        },
+        {
+          "type": "image",
+          "src": "https://img.cografiya.org/avropa/serqi-avropa-tebii-zonalar-xerite.jpg",
+          "alt": "Şərqi Avropanın təbii zonaları: yarımsəhra, çöl, meşə-çöl, enliyarpaqlı meşə, tayqa, tundra",
+          "caption": "Şərqi Avropanın təbii zonaları",
+          "size": "lg"
+        },
+        {
+          "type": "p",
+          "text": "Geniş sahə tutan tayqa meşələrinin çox qiymətli ağacları (şam, küknar) mühüm təbii sərvət hesab olunur. Lakin antropogen təsir meşələri, xüsusilə qarışıq və enliyarpaqlı meşələri çox dəyişmişdir."
+        },
+        {
+          "type": "h",
+          "text": "Əhali"
+        },
+        {
+          "type": "p",
+          "text": "Regionun əhalisi çoxmillətli olması ilə seçilir. Burada dil və dini tərkibinə görə, bir çox xalqlar məskunlaşmışlar. Regiona daxil olan ölkələr siyasi-iqtisadi cəhətdən də müəyyən fərqlərə malikdir."
+        },
+        {
+          "type": "h",
+          "text": "Rusiya Federasiyası"
+        },
+        {
+          "type": "p",
+          "text": "Rusiya Federasiyası. Ərazisinə görə dünyada ən böyük ölkədir. Onun sahəsi 17,1 mln km²-dir. Bu da bütün Avropanın sahəsindən xeyli böyükdür. Doğrudur, Rusiyanın çox hissəsi Ural dağlarından şərqdə—Asiya qitəsində qalır."
+        },
+        {
+          "type": "p",
+          "text": "Rusiya özünün zəngin təbii sərvətləri ilə fərqlənir. Burada neft və qazın, daş kömürün, dəmir filizinin, əlvan metalların və s. mineralların iri yataqları var. Geniş sahə tutan meşələr, çayların böyük hidroenerji ehtiyatları, zəngin bitki və heyvanlar aləmi, əlverişli torpaq sahələri iqtisadiyyatın inkişafı üçün böyük imkan yaradır."
+        },
+        {
+          "type": "p",
+          "text": "Rusiya ərazisinin Şərqi Avropada az hissəsi qalsa da, əhalinin, şəhərlərin və təsərrüfatın çox böyük hissəsi burada yerləşmişdir. Rusiya Federasiyası inkişaf etmiş sənayeyə və kənd təsərrüfatına malikdir."
+        },
+        {
+          "type": "p",
+          "text": "Rusiya Federasiyası çoxmillətli dövlətdir. Sayca ruslar üstünlük təşkil edir. Bura bir çox türkdilli xalqların da tarixi vətənidir (tatarlar, başqırdlar, yakutlar, çuvaşlar, tuvalılar, xakaslar, haltaylar)."
+        },
+        {
+          "type": "p",
+          "text": "Azərbaycan Respublikasının Rusiya ilə tarixi əlaqələri müasir dövrdə də dövlətlərimiz arasındakı iqtisadi, siyasi və mədəni əlaqələrin inkişafı baxımından əhəmiyyətlidir."
+        },
+        {
+          "type": "h",
+          "text": "Ukrayna Respublikası"
+        },
+        {
+          "type": "p",
+          "text": "Ukrayna Respublikası əlverişli coğrafi mövqeyi ilə diqqəti cəlb edir. Qara dəniz, Dunay və Dnepr çayları ona dünyanın bir sıra ölkələri ilə əlaqə saxlamağa imkan verir. Ukrayna ərazisindən Qafqaza, Rusiyaya və Qərbi Avropaya mühüm avtomobil və dəmir yol xətləri, boru kəmərləri keçir. Zəngin təbii ehtiyatları, əlverişli torpaq-iqlim şəraiti təsərrüfatın inkişafı üçün geniş imkanlar yaratmışdır."
+        }
+      ]
+    },
+    {
       "id": "avrasiya-sahil-xetleri-okean-ve-denizler",
       "date": "2026-12-12",
       "read": 3,
