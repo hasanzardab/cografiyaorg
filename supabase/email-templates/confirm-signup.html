@@ -1,0 +1,22 @@
+<!-- Supabase: Authentication -> Emails -> Templates -> "Confirm sign up"
+     Mövzu (Subject): Coğrafiya.org - Hesabınızı təsdiqləyin -->
+<div style="background:#f1f5f9;padding:32px 16px;font-family:Arial,Helvetica,sans-serif;">
+  <div style="max-width:520px;margin:0 auto;background:#ffffff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;">
+    <div style="background:#047857;padding:24px 28px;">
+      <span style="color:#ffffff;font-size:22px;font-weight:800;letter-spacing:.2px;">Coğrafiya.org</span>
+    </div>
+    <div style="padding:28px;color:#1e293b;font-size:15px;line-height:1.6;">
+      <h1 style="margin:0 0 12px;font-size:20px;color:#0f172a;">Hesabınızı təsdiqləyin</h1>
+      <p style="margin:0 0 20px;">Salam! Coğrafiya.org saytında qeydiyyatdan keçdiyiniz üçün təşəkkür edirik. Hesabınızı aktivləşdirmək üçün aşağıdakı düyməyə basın.</p>
+      <p style="margin:0 0 24px;">
+        <a href="{{ .ConfirmationURL }}" style="display:inline-block;background:#047857;color:#ffffff;text-decoration:none;font-weight:700;padding:12px 24px;border-radius:12px;">E-poçtu təsdiqlə</a>
+      </p>
+      <p style="margin:0 0 8px;font-size:13px;color:#64748b;">Düymə işləmirsə, bu ünvanı brauzerə yapışdırın:</p>
+      <p style="margin:0 0 20px;font-size:12px;word-break:break-all;color:#047857;">{{ .ConfirmationURL }}</p>
+      <p style="margin:0;font-size:13px;color:#64748b;">Əgər bu qeydiyyatı siz etməmisinizsə, bu məktubu nəzərə almayın.</p>
+    </div>
+    <div style="padding:16px 28px;background:#f8fafc;border-top:1px solid #e2e8f0;font-size:12px;color:#94a3b8;">
+      © Coğrafiya.org · <a href="https://cografiya.org" style="color:#94a3b8;">cografiya.org</a>
+    </div>
+  </div>
+</div>
