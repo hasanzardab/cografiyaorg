@@ -80,6 +80,12 @@ html.dark { color-scheme: dark; }
 .dark .bg-rose-100 { background-color: rgba(244, 63, 94, .18); }
 .dark .bg-amber-100 { background-color: rgba(245, 158, 11, .18); }
 .dark .border-geo-200 { border-color: rgba(16, 185, 129, .3); }
+/* Giriş/qeydiyyat/parol səhifələrindəki uğur və xəta mesajları (js/auth.js, profil.html, admin.js) */
+.dark .bg-emerald-50 { background-color: rgba(16, 185, 129, .12); }
+.dark .bg-rose-50 { background-color: rgba(244, 63, 94, .12); }
+.dark .hover\:bg-rose-100:hover { background-color: rgba(244, 63, 94, .22); }
+.dark .border-emerald-200 { border-color: rgba(16, 185, 129, .35); }
+.dark .border-rose-200, .dark .border-rose-300 { border-color: rgba(244, 63, 94, .4); }
 .dark .border-ocean-200 { border-color: rgba(14, 165, 233, .3); }
 .dark .border-rose-200 { border-color: rgba(244, 63, 94, .3); }
 .dark .border-amber-200 { border-color: rgba(245, 158, 11, .3); }
