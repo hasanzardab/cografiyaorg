@@ -18,6 +18,9 @@ const BASE_URL = IS_LOCAL
 // Xəta mətnlərini Azərbaycan dilinə çevirir
 function authErr(error) {
     const m = ((error && error.message) || '').toLowerCase();
+    // Real xətanı brauzer konsolunda (F12) göstər, səbəbi tapmaq üçün
+    if (typeof console !== 'undefined') console.warn('[auth]', error && error.status, error && error.message);
+    if (m.includes('error sending') || m.includes('sending confirmation') || m.includes('sending recovery')) return 'Təsdiq məktubu göndərilə bilmədi. Bir az sonra yenidən yoxlayın.';
     if (m.includes('invalid login credentials')) return 'E-poçt və ya parol yanlışdır.';
     if (m.includes('email not confirmed')) return 'E-poçt hələ təsdiqlənməyib. Gələn qutudakı təsdiq linkinə keçin.';
     if (m.includes('already registered')) return 'Bu e-poçt ilə artıq qeydiyyatdan keçilib.';
