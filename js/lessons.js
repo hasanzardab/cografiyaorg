@@ -178,7 +178,6 @@
 
         const body = el('div', 'p-5 pb-3');
         const metaBox = el('div', 'text-[11px] text-slate-400 mb-2', fmtDate(l.date));
-        if (window.CgStats && statKey(l)) metaBox.append(metaBox.textContent ? ' • ' : '', window.CgStats.badge('video', statKey(l), 'baxış'));
         if (metaBox.textContent || metaBox.childNodes.length) body.appendChild(metaBox);
         body.appendChild(el('h3', 'text-base font-bold text-slate-900 mb-2', l.title));
         if (l.summary) body.appendChild(el('p', 'text-xs text-slate-600 line-clamp-3', l.summary));

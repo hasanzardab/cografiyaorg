@@ -179,7 +179,6 @@
         const top = el('div');
         const body = el('div', 'p-5');
         const meta = el('div', 'text-[11px] text-slate-400 mb-2', metaLine(a));
-        if (window.CgStats && a.id) meta.append(' • ', window.CgStats.badge('article', a.id, 'oxunma'));
         body.append(meta,
             el('h3', 'text-base font-bold text-slate-900 mb-2 article-title', a.title),
             el('p', 'text-xs text-slate-600 line-clamp-3', a.summary || ''));
@@ -195,7 +194,6 @@
         const art = el('article', 'bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-md transition flex flex-col sm:flex-row gap-5 items-center');
         const info = el('div', 'flex-grow space-y-2');
         const meta = el('div', 'text-[11px] font-medium text-slate-400', metaLine(a));
-        if (window.CgStats && a.id) meta.append(' • ', window.CgStats.badge('article', a.id, 'oxunma'));
         info.append(meta,
             el('h3', 'text-base font-bold text-slate-900 ' + c.title + ' transition', a.title),
             el('p', 'text-xs text-slate-600 line-clamp-2', a.summary || ''),

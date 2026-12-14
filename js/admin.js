@@ -1,5 +1,5 @@
 // Coğrafiya.org - idarə paneli (admin.html). Məzmun Supabase-dəki site_content cədvəlinə yazılır.
-// İmtahan, məqalə, videodərs, xəbər və günün faktı idarə olunur.
+// İmtahan, məqalə, videodərs, xəbər və günün faktı idarə olunur; sayt statistikası (site_stats) yalnız burada görünür.
 // Əvvəlcə supabase/admin.sql faylını SQL Editor-də işə salın və özünüzü admins cədvəlinə əlavə edin.
 (function () {
     'use strict';
@@ -118,7 +118,7 @@
     function render() {
         paintTabs();
         view.replaceChildren(h('p', 'text-sm text-slate-500', 'Yüklənir…'));
-        ({ exam: renderExamList, article: renderArticleList, lesson: renderLessonList, news: renderNewsList, fact: renderFactList })[tab]();
+        ({ exam: renderExamList, article: renderArticleList, lesson: renderLessonList, news: renderNewsList, fact: renderFactList, stats: renderStats })[tab]();
     }
 
     // ---------- bazaya əməliyyatlar ----------
@@ -462,6 +462,68 @@
 
     // =====================  GÜNÜN FAKTI  =====================
     var FACT_TAGS = ['Dünya', 'Azərbaycan', 'Kosmos', 'Coğrafiya'];
+
+
+    // ---------- statistika (yalnız adminlər oxuya bilir: site_stats RLS) ----------
+    function fmtN(n) { return Number(n || 0).toLocaleString('az'); }
+    function renderStats() {
+        Promise.all([
+            sb.from('site_stats').select('kind,key,count'),
+            sb.from('site_content').select('kind,id,data').in('kind', ['article', 'lesson']),
+            fetch('data/articles.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+            fetch('data/lessons.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+        ]).then(function (res) {
+            var st = res[0];
+            if (st.error) { view.replaceChildren(); say(dbErr(st.error) + ' (Statistika üçün supabase/stats.sql faylını da işə salın.)', 'err'); return; }
+            var titles = { article: {}, video: {} };
+            ((res[2] && res[2].items) || []).forEach(function (a) { if (a.id) titles.article[a.id] = a.title; });
+            ((res[3] && res[3].items) || []).forEach(function (l) { if (l.id) titles.video[l.id] = l.title; });
+            (res[1].data || []).forEach(function (r) {
+                var t = r.data && r.data.title;
+                if (t) titles[r.kind === 'lesson' ? 'video' : 'article'][r.id] = t;
+            });
+            var rows = st.data || [];
+            var visits = 0;
+            rows.forEach(function (r) { if (r.kind === 'site' && r.key === 'visits') visits += Number(r.count) || 0; });
+            function list(kind) {
+                return rows.filter(function (r) { return r.kind === kind; })
+                    .sort(function (a, b) { return Number(b.count) - Number(a.count); });
+            }
+            var arts = list('article'), vids = list('video');
+            function sum(a) { return a.reduce(function (t, r) { return t + (Number(r.count) || 0); }, 0); }
+
+            var wrap = h('div', 'space-y-5');
+            wrap.append(h('h2', 'text-lg font-black text-slate-900', 'Sayt statistikası'),
+                h('p', 'text-xs text-slate-500', 'Bu rəqəmlər saytda göstərilmir, yalnız admin hesabı görür. Eyni brauzerdən təkrar giriş 30 dəq, məqalə/video 24 saat ərzində bir dəfə sayılır.'));
+            var cards = h('div', 'grid grid-cols-1 sm:grid-cols-3 gap-3');
+            [['Sayta giriş', visits], ['Məqalə oxunması', sum(arts)], ['Video baxışı', sum(vids)]].forEach(function (x) {
+                var c = h('div', 'bg-white border border-slate-200 rounded-xl p-4 text-center');
+                c.append(h('div', 'text-2xl font-black text-slate-900', fmtN(x[1])), h('div', 'text-xs text-slate-500 mt-1', x[0]));
+                cards.append(c);
+            });
+            wrap.append(cards);
+
+            function table(title, kind, data) {
+                var box = h('div', 'bg-white border border-slate-200 rounded-xl overflow-hidden');
+                box.append(h('div', 'px-4 py-3 border-b border-slate-200 text-sm font-bold text-slate-900', title + ' (' + data.length + ')'));
+                if (!data.length) { box.append(h('p', 'px-4 py-3 text-sm text-slate-500', 'Hələ məlumat yoxdur.')); return box; }
+                var ul = h('ul', 'divide-y divide-slate-100');
+                data.forEach(function (r) {
+                    var li = h('li', 'px-4 py-2 flex items-center justify-between gap-3 text-sm');
+                    var left = h('div', 'min-w-0');
+                    left.append(h('div', 'text-slate-900 truncate', titles[kind][r.key] || r.key));
+                    if (titles[kind][r.key]) left.append(h('div', 'text-[11px] text-slate-400 truncate', r.key));
+                    li.append(left, h('span', 'font-black text-slate-900 shrink-0', fmtN(r.count)));
+                    ul.append(li);
+                });
+                box.append(ul);
+                return box;
+            }
+            wrap.append(table('Məqalələr üzrə oxunma', 'article', arts), table('Videolar üzrə baxış', 'video', vids));
+            wrap.append(btn('Yenilə', BTN_LIGHT, render));
+            view.replaceChildren(wrap);
+        });
+    }
 
     function renderFactList() {
         listRows('fact').then(function (r) {
