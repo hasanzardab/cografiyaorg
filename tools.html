@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İnteraktiv Alətlər | Coğrafiya.org</title>
-    <meta name="description" content="Miqyas, meridian-vaxt və azimut kalkulyatorları, Azərbaycan iqtisadi rayonları faktları, xəritə tapmacaları, quiz və milyonçu oyunları.">
+    <title>Oyunlar | Coğrafiya.org</title>
+    <meta name="description" content="Xəritə tapmacaları, quiz və milyonçu oyunları.">
     <meta name="theme-color" content="#047857">
-    <meta property="og:title" content="İnteraktiv Alətlər | Coğrafiya.org">
-    <meta property="og:description" content="Miqyas, meridian-vaxt və azimut kalkulyatorları, Azərbaycan iqtisadi rayonları faktları, xəritə tapmacaları, quiz və milyonçu oyunları.">
+    <meta property="og:title" content="Oyunlar | Coğrafiya.org">
+    <meta property="og:description" content="Xəritə tapmacaları, quiz və milyonçu oyunları.">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/png" sizes="32x32" href="/icon/favicon.png">
     <link rel="shortcut icon" href="/favicon.ico">
@@ -33,146 +33,8 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-10">
                     <span class="text-xs font-black uppercase tracking-widest text-geo-600">Praktik Coğrafiya</span>
-                    <h1 class="text-3xl font-black text-slate-900 mt-1">İnteraktiv Coğrafiya Alətləri</h1>
-                    <p class="text-slate-500 text-sm mt-1">Xəritə miqyası, saat qurşaqları və azimut hesablamaları üçün kalkulyatorlar, həmçinin coğrafiya oyunları.</p>
-                    <nav aria-label="Bölmələr" class="flex flex-wrap justify-center gap-2 mt-5">
-                        <a href="#kalkulyatorlar" class="px-4 py-2 text-xs font-bold rounded-xl bg-geo-600 text-white shadow-md">🧮 Kalkulyatorlar</a>
-                        <a href="#oyunlar" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 transition">🎮 Oyunlar</a>
-                    </nav>
-                </div>
-
-                <div id="kalkulyatorlar" class="grid grid-cols-1 lg:grid-cols-3 gap-8 scroll-mt-24">
-                    
-                    <!-- Tool 1: Miqyas Kalkulyatoru -->
-                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center gap-3 mb-4">
-                                <div class="w-10 h-10 rounded-xl bg-geo-600 text-white flex items-center justify-center shrink-0">
-                                    <i data-lucide="ruler" class="w-5 h-5"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-base font-bold text-slate-900">1. Miqyas Kalkulyatoru</h3>
-                                    <p class="text-[11px] text-slate-500">Xəritədən həqiqi ərazi məsafəsinə keçid</p>
-                                </div>
-                            </div>
-
-                            <div class="space-y-3 text-xs">
-                                <div>
-                                    <label class="block font-semibold text-slate-700 mb-1">Xəritə Miqyası (1: X)</label>
-                                    <div class="flex items-center gap-2">
-                                        <span class="font-bold text-slate-500">1 :</span>
-                                        <input type="number" id="scale-input" value="1000000" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl font-mono text-xs focus:ring-2 focus:ring-geo-500 focus:outline-none">
-                                    </div>
-                                    <span class="text-[10px] text-slate-400 mt-1 block">Məs: 1000000 (1 sm = 10 km)</span>
-                                </div>
-
-                                <div>
-                                    <label class="block font-semibold text-slate-700 mb-1">Xəritədə Məsafə (Santimetr)</label>
-                                    <input type="number" id="map-dist-input" value="6.5" step="0.1" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl font-mono text-xs focus:ring-2 focus:ring-geo-500 focus:outline-none">
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-6 pt-4 border-t border-slate-200">
-                            <button onclick="calculateScale()" class="w-full py-2.5 bg-geo-600 hover:bg-geo-500 text-white font-bold text-xs rounded-xl transition shadow-sm mb-3">
-                                Həqiqi Məsafəni Hesabla
-                            </button>
-                            <div class="p-3 bg-geo-50 border border-geo-200 rounded-xl flex items-center justify-between">
-                                <span class="text-xs text-slate-600 font-medium">Həqiqi Ərazi Məsafəsi:</span>
-                                <span id="scale-result-val" class="text-base font-black text-geo-800">65 km</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tool 2: Saat Qurşaqları və Meridian Hesablayıcısı -->
-                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center gap-3 mb-4">
-                                <div class="w-10 h-10 rounded-xl bg-ocean-600 text-white flex items-center justify-center shrink-0">
-                                    <i data-lucide="clock" class="w-5 h-5"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-base font-bold text-slate-900">2. Meridian & Vaxt Kalkulyatoru</h3>
-                                    <p class="text-[11px] text-slate-500">İki uzunluq dərəcəsi arasındakı yerli vaxt</p>
-                                </div>
-                            </div>
-
-                            <div class="space-y-3 text-xs">
-                                <div class="grid grid-cols-2 gap-2">
-                                    <div>
-                                        <label class="block font-semibold text-slate-700 mb-1">1-ci Meridian (°)</label>
-                                        <input type="number" id="meridian1-input" value="50" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl font-mono text-xs focus:ring-2 focus:ring-ocean-500 focus:outline-none">
-                                    </div>
-                                    <div>
-                                        <label class="block font-semibold text-slate-700 mb-1">Yarımkürə</label>
-                                        <select id="dir1-input" class="w-full px-2 py-2 bg-white border border-slate-300 rounded-xl text-xs">
-                                            <option value="E">Şərq (E)</option>
-                                            <option value="W">Qərb (W)</option>
-                                        </select>
-                                    </div>
-                                </div>
-
-                                <div class="grid grid-cols-2 gap-2">
-                                    <div>
-                                        <label class="block font-semibold text-slate-700 mb-1">2-ci Meridian (°)</label>
-                                        <input type="number" id="meridian2-input" value="0" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl font-mono text-xs focus:ring-2 focus:ring-ocean-500 focus:outline-none">
-                                    </div>
-                                    <div>
-                                        <label class="block font-semibold text-slate-700 mb-1">Yarımkürə</label>
-                                        <select id="dir2-input" class="w-full px-2 py-2 bg-white border border-slate-300 rounded-xl text-xs">
-                                            <option value="E">Şərq (E)</option>
-                                            <option value="W" selected>Qərb / Qrinviç (W)</option>
-                                        </select>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-6 pt-4 border-t border-slate-200">
-                            <button onclick="calculateMeridianTime()" class="w-full py-2.5 bg-ocean-600 hover:bg-ocean-500 text-white font-bold text-xs rounded-xl transition shadow-sm mb-3">
-                                Vaxt Fərqini Hesabla
-                            </button>
-                            <div class="p-3 bg-ocean-50 border border-ocean-200 rounded-xl flex items-center justify-between">
-                                <span class="text-xs text-slate-600 font-medium">Vaxt Fərqi:</span>
-                                <span id="time-result-val" class="text-base font-black text-ocean-800">3 saat 20 dəq</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tool 3: Azimut və İstiqamət Kalkulyatoru -->
-                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center gap-3 mb-4">
-                                <div class="w-10 h-10 rounded-xl bg-amber-600 text-white flex items-center justify-center shrink-0">
-                                    <i data-lucide="compass" class="w-5 h-5"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-base font-bold text-slate-900">3. Azimut Kalkulyatoru</h3>
-                                    <p class="text-[11px] text-slate-500">Dərəcəyə uyğun üfüqün cəhətini müəyyən edin</p>
-                                </div>
-                            </div>
-
-                            <div class="space-y-3 text-xs">
-                                <div>
-                                    <label class="block font-semibold text-slate-700 mb-1">Azimut Dərəcəsi (0° - 360°)</label>
-                                    <input type="number" id="azimuth-input" min="0" max="360" value="135" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl font-mono text-xs focus:ring-2 focus:ring-amber-500 focus:outline-none">
-                                </div>
-                                <div class="p-3 bg-white rounded-xl border border-slate-200 text-slate-500 text-[11px] leading-relaxed">
-                                    Azimut - Şimal istiqaməti ilə verilmiş obyektə olan istiqamət arasında qalan saat əqrəbi istiqamətində ölçülən bucaqdır.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-6 pt-4 border-t border-slate-200">
-                            <button onclick="calculateAzimuth()" class="w-full py-2.5 bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs rounded-xl transition shadow-sm mb-3">
-                                Cəhəti Müəyyən Et
-                            </button>
-                            <div class="p-3 bg-amber-50 border border-amber-200 rounded-xl flex items-center justify-between">
-                                <span class="text-xs text-slate-600 font-medium">Üfüqün Cəhəti:</span>
-                                <span id="azimuth-result-val" class="text-base font-black text-amber-800">Cənub-Şərq (SE)</span>
-                            </div>
-                        </div>
-                    </div>
+                    <h1 class="text-3xl font-black text-slate-900 mt-1">Oyunlar</h1>
+                    <p class="text-slate-500 text-sm mt-1">Xəritə tapmacaları, quiz və milyonçu oyunları ilə coğrafiyanı əyləncəli öyrənin.</p>
 
                 </div>
 
@@ -180,7 +42,7 @@
                 <section id="oyunlar" class="mt-16 scroll-mt-24" aria-labelledby="oyunlar-title">
                     <div class="text-center max-w-2xl mx-auto mb-8">
                         <span class="text-xs font-black uppercase tracking-widest text-geo-600">Əylənərək Öyrən</span>
-                        <h2 id="oyunlar-title" class="text-2xl font-black text-slate-900 mt-1">İnteraktiv Coğrafiya Oyunları</h2>
+                        <h2 id="oyunlar-title" class="text-2xl font-black text-slate-900 mt-1">Coğrafiya Oyunları</h2>
                         <p class="text-slate-500 text-sm mt-1">Xəritə tapmacaları, quiz və milyonçu oyunları: sürət, təsadüfilik və xal sistemi ilə öyrənin. Rəsmi formatlı testlər üçün <a href="quizzes.html" class="font-bold text-ocean-600 hover:underline">İmtahanlar</a> bölməsinə baxın.</p>
                     </div>
                     <div id="game-filters" class="flex flex-wrap gap-2 justify-center mb-6" role="group" aria-label="Oyun kateqoriyaları"></div>
@@ -208,7 +70,6 @@
     </div>
 <script src="js/stats.js" defer></script>
     <script src="js/main.js" defer></script>
-    <script src="js/tools.js" defer></script>
     <script src="js/games.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
     <script src="js/auth.js" defer></script>
