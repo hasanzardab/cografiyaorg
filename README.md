@@ -1,13 +1,13 @@
 # Coğrafiya.org - Təhsil Portalı
 
-Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarları üçün statik təhsil portalı: sınaq imtahanları, interaktiv kalkulyatorlar, məqalələr və təhsil xəbərləri.
+Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarları üçün statik təhsil portalı: sınaq imtahanları, məqalələr və təhsil xəbərləri.
 
 ## Struktur
 
 ```
 ├── index.html        # Əsas səhifə
 ├── quizzes.html      # Sınaq imtahanları (KSQ/BSQ/MİQ)
-├── tools.html        # İnteraktiv alətlər (kalkulyatorlar + oyunlar)
+├── tools.html        # Oyunlar
 ├── articles.html     # Məqalələr
 ├── news.html         # Təhsil xəbərləri (menyuda yoxdur; lentdən və "Təhsil xəbərləri" yazısından açılır)
 ├── xeriteler.html    # Xəritələr
@@ -22,7 +22,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── data/articles.json # Məqalələr (articles.html və əsas səhifədəki "Son Məqalələr")
 ├── data/lessons.json  # Videodərslər (articles.html → "Dərslər" bölməsi)
 ├── data/maps.json    # Xəritələr səhifəsindəki kartlar (xəritələr və simulyasiyalar)
-├── data/games.json   # İnteraktiv Alətlər səhifəsindəki oyun kartları
+├── data/games.json   # Oyunlar səhifəsindəki oyun kartları
 ├── sitemap.xml, robots.txt
 ├── css/style.css     # Ümumi üslublar
 └── js/
@@ -32,7 +32,6 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
     ├── exams.js            # KSQ/BSQ/MİQ imtahan mühərriki (taymer, nömrə lövhəsi, təhlil)
     ├── exams-data.js       # İmtahan sualları (window.EXAMS)
     ├── games.js            # Oyun kartları (data/games.json)
-    ├── tools.js            # Kalkulyatorlar, region faktları
     ├── articles.js         # Məqalələrin siyahısı və axtarışı (data/articles.json)
     ├── lessons.js          # Məqalələr/Dərslər bölmə keçidi, videodərslər və YouTube pleyeri (data/lessons.json)
     ├── ticker.js           # Əsas səhifədəki hərəkətli xəbər lenti
