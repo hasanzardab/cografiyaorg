@@ -8,10 +8,12 @@
         return (typeof u === 'string' && (/^https?:\/\//i.test(u) || /^[\w\-./]+\.html(#.*)?$/.test(u))) ? u : null;
     }
 
+    const R2_IMG = /^https:\/\/img\.cografiya\.org\/[\w\-./]+\.(jpe?g|png|webp|svg)$/i;
+
     function safeImg(u) {
         if (typeof u !== 'string') return null;
         if (/^https:\/\/commons\.wikimedia\.org\/wiki\/Special:FilePath\/[^\s"'<>]+$/i.test(u)) return u;
-        return /^[\w\-./]+\.(jpe?g|png|webp|svg)$/i.test(u) ? u : null;
+        return (R2_IMG.test(u) || /^[\w\-./]+\.(jpe?g|png|webp|svg)$/i.test(u)) ? u : null;
     }
 
     function card(m) {
@@ -24,7 +26,7 @@
             const wrap = document.createElement('div');
             wrap.className = 'relative h-36 overflow-hidden bg-slate-200';
             const im = document.createElement('img');
-            const fb = (typeof m.imageFallback === 'string' && /^[\w\-./]+\.(jpe?g|png|webp|svg)$/i.test(m.imageFallback)) ? m.imageFallback : null;
+            const fb = safeImg(m.imageFallback);
             if (fb) im.addEventListener('error', function () { im.onerror = null; im.src = fb; }, { once: true });
             im.src = img; im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer';
             im.className = 'w-full h-full object-cover group-hover:scale-105 transition duration-500';
