@@ -54,6 +54,17 @@
 .ga .card{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:14px 16px}
 .ga .card h2{font-size:18px;margin:0 0 8px;font-weight:700}
 .ga .card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0 0 8px;font-size:14px}
+.ga .row button.on,.ga #chips button.on{background:#047857;border-color:#047857;color:#fff}
+.ga #chips button{background:#fff;padding:7px 12px}
+@media(max-width:640px){.ga #regions{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.ga #regions button{flex:none}}
+html.dark .ga{--fg:#f1f5f9;--mu:#a3a3a3;--bd:rgb(255 255 255/.18)}
+html.dark .ga #chips button,html.dark .ga .row button,html.dark .ga select{background:#141414;color:var(--fg);border-color:var(--bd)}
+html.dark .ga #chips button.on,html.dark .ga .row button.on{background:#047857;border-color:#34d399;color:#fff}
+html.dark .ga #map{background:#0c1c27}
+html.dark .ga #map .land{fill:#26302b;stroke:#5d7268}
+html.dark .ga #map .grid{stroke:#1c3444}
+html.dark .ga #map .v path{stroke:#fff}
+html.dark .ga #map .v text{fill:#f8fafc;stroke:#0b0f12}
 .ga .card dt{color:var(--mu)}</style>
 <div class="ga" id="ga">
 <main>
