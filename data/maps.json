@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "vulkanlar",
+      "title": "Dünyanın Vulkanları",
+      "description": "Fəaliyyətdə olan və sönmüş vulkanlar: üzərinə klikləyib məlumat alın.",
+      "tag": "İnteraktiv xəritə",
+      "url": "xerite-vulkanlar.html",
+      "image": "img/maps/vulkan.svg",
+      "icon": "mountain"
+    },
+    {
       "id": "yataq-xeritesi",
       "title": "Faydalı Qazıntı Yataqları Xəritəsi",
       "description": "Azərbaycanın rayonlar üzrə faydalı qazıntı yataqları və Xəzərdəki neft-qaz yataqları.",
@@ -38,7 +47,7 @@
       "url": "simulyasiya-fesiller.html",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/North_season.jpg?width=800",
       "icon": "sun-snow",
-      "imageFallback": "img/solar/earth.jpg"
+      "imageFallback": "https://img.cografiya.org/xerite/img/solar/earth.jpg"
     },
     {
       "id": "gunes-sistemi",
@@ -48,7 +57,7 @@
       "url": "simulyasiya-gunes-sistemi.html",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Montage_of_Our_Solar_System.jpg?width=800",
       "icon": "orbit",
-      "imageFallback": "img/solar/saturn.jpg"
+      "imageFallback": "https://img.cografiya.org/xerite/img/solar/saturn.jpg"
     },
     {
       "id": "tutulma",
@@ -58,7 +67,7 @@
       "url": "simulyasiya-tutulma.html",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024_Total_Solar_Eclipse_Corona.jpg?width=800",
       "icon": "moon",
-      "imageFallback": "img/solar/moon.jpg"
+      "imageFallback": "https://img.cografiya.org/xerite/img/solar/moon.jpg"
     }
   ]
 }
