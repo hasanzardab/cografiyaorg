@@ -1,4 +1,4 @@
-// İnteraktiv Alətlər > Oyunlar bölməsi (tools.html): kartlar data/games.json-dan oxunur
+// Oyunlar səhifəsi (tools.html): kartlar data/games.json-dan oxunur
 (function () {
     'use strict';
     const grid = document.getElementById('games-grid');
