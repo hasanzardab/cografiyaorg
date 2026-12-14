@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="az" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dünyanın vulkanları | Coğrafiya.org</title>
+    <meta name="description" content="Dünyanın fəaliyyətdə olan və sönmüş vulkanları — interaktiv xəritə: hündürlük, son püskürmə və maraqlı məlumatlar.">
+    <meta name="theme-color" content="#047857">
+    <meta property="og:title" content="Dünyanın vulkanları | Coğrafiya.org">
+    <meta property="og:description" content="Dünyanın fəaliyyətdə olan və sönmüş vulkanları — interaktiv xəritə: hündürlük, son püskürmə və maraqlı məlumatlar.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@0.469.0"></script>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icon/apple-touch-icon.png">
+    <script src="/js/pwa.js" defer></script>
+    <script src="js/theme.js"></script>
+    <script src="/js/layout.js" defer></script>
+    <script src="/js/winter.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-full selection:bg-geo-600 selection:text-white">
+    <a href="#main-content" class="skip-link sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-xl focus:shadow-lg">Əsas məzmuna keç</a>
+
+    <div id="site-header"></div>
+
+    <main id="main-content" tabindex="-1" class="flex-grow">
+<div class="ga-back"><a href="xeriteler.html">← Xəritə və Simulyasiya</a></div>
+<style>.ga{--bg:#f4f6fa;--fg:#14203a;--mu:#5d6b86;--bd:#d5dbe6;--mp:#e3e8f0;--hv:#cdd6e6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.ga{scroll-padding-top:env(safe-area-inset-top,0px)}
+.ga{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.ga main{max-width:760px;margin:0 auto;padding:16px}
+.ga h1{font-size:20px;margin:0 0 4px}
+.ga p{margin:0;color:var(--mu)}
+.ga #chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.ga #chips button{font:inherit;font-size:13px;color:var(--fg);background:var(--bg);border:1px solid var(--bd);border-radius:16px;padding:5px 10px;cursor:pointer;display:flex;align-items:center;gap:5px}
+.ga #chips button.on{border-color:var(--fg);font-weight:600}
+.ga #chips i{width:10px;height:10px;border-radius:50%;display:block}
+.ga #info{min-height:60px;margin:8px 0}
+.ga .note{margin-top:12px;font-size:12px}
+.ga main{max-width:980px}
+.ga .row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px;align-items:center}
+.ga .row button,.ga select{font:inherit;font-size:13px;color:var(--fg);background:#fff;border:1px solid var(--bd);border-radius:10px;padding:6px 10px;cursor:pointer}
+.ga .row button.on{border-color:var(--fg);font-weight:600}
+.ga #map{width:100%;aspect-ratio:2/1;display:block;background:#cfe8f3;border-radius:14px;touch-action:none;cursor:grab}
+.ga #map .land{fill:#fbfaf6;stroke:#8aa0ad;stroke-width:.8;vector-effect:non-scaling-stroke}
+.ga #map .grid{stroke:#b4d4e3;stroke-width:1;fill:none;vector-effect:non-scaling-stroke}
+.ga #map .v{cursor:pointer;outline:none}
+.ga #map .v text{font-size:11px;fill:var(--fg);paint-order:stroke;stroke:#fff;stroke-width:3px}
+.ga .card{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:14px 16px}
+.ga .card h2{font-size:18px;margin:0 0 8px;font-weight:700}
+.ga .card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0 0 8px;font-size:14px}
+.ga .card dt{color:var(--mu)}</style>
+<div class="ga" id="ga">
+<main>
+<h1>Dünyanın vulkanları</h1>
+<p>Vulkanın üzərinə toxun və haqqında məlumat al. Sıx yerləri böyütmək üçün bölgə düymələrindən istifadə et.</p>
+<div id="chips"></div>
+<div class="row" id="regions"></div>
+<svg id="map" viewBox="0 0 1000 500" role="group" aria-label="Dünyanın vulkanlar xəritəsi"></svg>
+<div class="row" style="margin-top:8px"><button id="zin" aria-label="Böyüt">＋</button><button id="zout" aria-label="Kiçilt">－</button><select id="pick" aria-label="Vulkan seç"></select></div>
+<div id="info" aria-live="polite"></div>
+<p class="note">Vulkanların siyahısı: dərslik xəritəsi. Hündürlüklər təqribidir; püskürmə məlumatları 2026-cı ilin ortasına qədərdir. Təsnifat dərslik xəritəsinə uyğundur.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>(function(){
+const V=[["Denali", "ABŞ (Alyaska)", 63.07, -151.01, 6190, "s", "s", "Dərslikdə sönmüş vulkan; geoloji olaraq qranit massivi", "püskürmə qeydə alınmayıb", "Şimali Amerikanın ən yüksək zirvəsidir. Dərslikdə sönmüş vulkan kimi verilir, lakin geoloji tədqiqatlara görə yerin dərinliyində soyumuş qranitdən ibarətdir."], ["Şişaldin", "ABŞ (Alyaska, Aleut adaları)", 54.76, -163.97, 2857, "f", "f", "Stratovulkan", "2023", "Demək olar simmetrik konusu ilə tanınır, Aleut adalarının ən fəal vulkanlarındandır."], ["Reynir", "ABŞ (Vaşinqton)", 46.85, -121.76, 4392, "f", "f", "Stratovulkan", "XIX əsr (zəif)", "Kaskad dağlarının ən yüksək zirvəsidir. Buzlaqlarla örtüldüyündən palçıq axınları (laharlar) təhlükəlidir."], ["Şasta", "ABŞ (Kaliforniya)", 41.41, -122.19, 4317, "f", "f", "Stratovulkan", "təqr. XIII əsr", "Kaskad vulkan qurşağının iri vulkanlarından biridir."], ["Kolima", "Meksika", 19.51, -103.62, 3850, "f", "f", "Stratovulkan", "2019", "Meksikanın ən fəal vulkanlarından biridir."], ["Popokatepetl", "Meksika", 19.02, -98.62, 5393, "f", "f", "Stratovulkan", "2020-ci illərdə davamlı fəaliyyət", "Adı «tüstülənən dağ» deməkdir. Mexiko şəhərinin yaxınlığında yerləşir."], ["Orisaba", "Meksika", 19.03, -97.27, 5636, "f", "f", "Stratovulkan", "1846", "Meksikanın ən yüksək zirvəsidir."], ["Taxumulko", "Qvatemala", 15.04, -91.9, 4202, "f", "f", "Stratovulkan", "dəqiq tarixi püskürmə yoxdur", "Mərkəzi Amerikanın ən yüksək zirvəsidir."], ["Momotombo", "Nikaraqua", 12.42, -86.54, 1297, "f", "f", "Stratovulkan", "2016", "Manaqua gölünün sahilində yerləşir."], ["Montan-Pele", "Martinika adası", 14.81, -61.17, 1397, "f", "f", "Stratovulkan", "1932", "1902-ci il püskürməsi Sen-Pyer şəhərini dağıtdı, təqribən 28 min insan həlak oldu."], ["Ruis", "Kolumbiya", 4.89, -75.32, 5321, "f", "f", "Stratovulkan", "2010-cu illərdən davam edən fəaliyyət", "1985-ci ildə püskürmə nəticəsində yaranan lahar Armero şəhərini basdı."], ["Kotopaxi", "Ekvador", -0.68, -78.44, 5897, "f", "f", "Stratovulkan", "2023", "Dünyanın ən yüksək fəal vulkanlarından biridir."], ["Çimboraso", "Ekvador", -1.47, -78.82, 6263, "s", "s", "Stratovulkan", "təqr. VI əsr", "Zirvəsi Yerin mərkəzindən ən uzaq nöqtədir (ekvator qabarıqlığına görə)."], ["San-Pedro", "Çili", -21.89, -68.39, 6145, "f", "f", "Stratovulkan", "1960", "And dağlarının yüksək fəal vulkanlarındandır."], ["Lyulyayyako", "Çili / Argentina", -24.72, -68.54, 6739, "f", "f", "Stratovulkan", "1877", "Dünyanın ən yüksək tarixi fəal vulkanı sayılır."], ["Erebus", "Antarktida (Ross adası)", -77.53, 167.15, 3794, "f", "f", "Stratovulkan", "davamlı fəaliyyət", "Yer üzündə ən cənubda yerləşən fəal vulkandır, kraterində lava gölü var."], ["Terror", "Antarktida (Ross adası)", -77.52, 168.53, 3262, "f", "f", "Qalxanvari vulkan", "yüz minlərlə il əvvəl", "Erebusun qonşuluğunda yerləşir."], ["Bardarbunqa", "İslandiya", 64.63, -17.53, 2009, "f", "f", "Stratovulkan", "2014–2015", "Vatnayökudl buzlağının altında yerləşir."], ["Hekla", "İslandiya", 63.99, -19.67, 1491, "f", "f", "Stratovulkan", "2000", "İslandiyanın ən məşhur vulkanlarından biridir."], ["Katla", "İslandiya", 63.63, -19.05, 1512, "f", "f", "Buzlaqaltı vulkan", "1918", "Mirdalsyökudl buzlağının altındadır, püskürmələri güclü daşqınlar yaradır."], ["Eyyafyatlayökudl", "İslandiya", 63.63, -19.62, 1651, "f", "f", "Stratovulkan", "2010", "2010-cu ildə külü Avropada hava nəqliyyatını iflic etdi."], ["Tayde", "İspaniya (Kanar adaları)", 28.27, -16.64, 3715, "f", "f", "Stratovulkan", "1909 (Tenerife adasında)", "İspaniyanın ən yüksək zirvəsidir."], ["Stromboli", "İtaliya (Lipar adaları)", 38.79, 15.21, 924, "f", "f", "Stratovulkan", "davamlı fəaliyyət", "«Aralıq dənizinin mayakı» adlanır."], ["Etna", "İtaliya (Siciliya)", 37.75, 14.99, 3350, "f", "f", "Stratovulkan", "tez-tez püskürür (2020-ci illər)", "Avropanın ən yüksək fəal vulkanıdır. Hündürlüyü püskürmələrlə dəyişir."], ["Vezuvi", "İtaliya", 40.82, 14.43, 1281, "f", "f", "Stratovulkan", "1944", "79-cu ildəki püskürmə Pompey və Herkulanum şəhərlərini məhv etdi."], ["Elbrus", "Rusiya (Böyük Qafqaz)", 43.35, 42.44, 5642, "s", "s", "Stratovulkan", "təqr. I əsr", "Qafqazın ən yüksək zirvəsidir."], ["Kazbek", "Gürcüstan / Rusiya", 42.7, 44.52, 5054, "s", "s", "Stratovulkan", "təqr. e.ə. VIII əsr", "Böyük Qafqazın buzlaqlarla örtülü zirvələrindən biridir."], ["Ağrı", "Türkiyə", 39.7, 44.3, 5137, "s", "s", "Stratovulkan", "dəqiq təsdiqlənməyib (1840 ehtimal olunur)", "Türkiyənin ən yüksək zirvəsidir."], ["Savalan", "İran", 38.27, 47.84, 4811, "s", "s", "Stratovulkan", "minlərlə il əvvəl", "Zirvə kraterində göl var."], ["Səhənd", "İran", 37.73, 46.44, 3707, "s", "s", "Stratovulkan", "Dördüncü dövr (tarixdən əvvəl)", "Təbriz şəhərinin cənubunda yerləşir."], ["Dəmavənd", "İran", 35.95, 52.11, 5610, "s", "s", "Stratovulkan", "təqr. 7 min il əvvəl", "İranın və Yaxın Şərqin ən yüksək zirvəsidir."], ["Kamerun", "Kamerun", 4.2, 9.17, 4040, "f", "f", "Stratovulkan", "2012", "Qərbi Afrikanın ən yüksək zirvəsidir."], ["Karisimbi", "Ruanda / Konqo DR", -1.51, 29.45, 4507, "f", "f", "Stratovulkan", "tarixi püskürmə məlum deyil", "Virunqa vulkan silsiləsinin ən yüksək zirvəsidir."], ["Keniya", "Keniya", -0.15, 37.31, 5199, "s", "s", "Stratovulkan (aşınmış)", "milyon illər əvvəl", "Afrikanın hündürlüyünə görə ikinci zirvəsidir."], ["Kilimancaro", "Tanzaniya", -3.07, 37.35, 5895, "f", "f", "Stratovulkan", "tarixi püskürmə məlum deyil", "Afrikanın ən yüksək zirvəsidir."], ["Klyuçi Sopkası", "Rusiya (Kamçatka)", 56.06, 160.64, 4750, "f", "f", "Stratovulkan", "2020-ci illərdə tez-tez", "Avrasiyanın ən yüksək fəal vulkanıdır."], ["Fudziyama", "Yaponiya (Honsü)", 35.36, 138.73, 3776, "f", "f", "Stratovulkan", "1707", "Yaponiyanın ən yüksək zirvəsi və milli simvoludur."], ["Aso", "Yaponiya (Küsü)", 32.88, 131.1, 1592, "f", "f", "Kalderalı vulkan", "2021", "Dünyanın iri kalderalarından birinə malikdir."], ["Pinatubo", "Filippin (Luson)", 15.13, 120.35, 1486, "f", "f", "Stratovulkan", "1991 (sonra zəif fəallıq)", "1991-ci il püskürməsi Yerdə orta temperaturu müvəqqəti təqribən 0,5 °C aşağı saldı."], ["Apo", "Filippin (Mindanao)", 6.99, 125.27, 2954, "f", "f", "Stratovulkan", "tarixi püskürmə məlum deyil", "Filippinin ən yüksək zirvəsidir."], ["Krakatau", "İndoneziya (Zond boğazı)", -6.1, 105.42, 0, "f", "f", "Kaldera", "2020-ci illər (Anak-Krakatau)", "1883-cü il partlayışı tarixdə ən güclülərdən biridir. Hazırda fəal konus Anak-Krakataudur."], ["Semeru", "İndoneziya (Yava)", -8.11, 112.92, 3676, "f", "f", "Stratovulkan", "2020-ci illərdə davamlı", "Yava adasının ən yüksək zirvəsidir."], ["Mauna-Loa", "ABŞ (Havay)", 19.48, -155.61, 4169, "f", "f", "Qalxanvari vulkan", "2022", "Həcminə görə Yerin ən böyük fəal vulkanlarındandır."], ["Mauna-Kea", "ABŞ (Havay)", 19.82, -155.47, 4207, "f", "f", "Qalxanvari vulkan", "təqr. 4500 il əvvəl", "Okean dibindən ölçüldükdə hündürlüyü 10 000 m-dən çoxdur."], ["Kilauea", "ABŞ (Havay)", 19.41, -155.29, 1247, "f", "f", "Qalxanvari vulkan", "2020-ci illərdə tez-tez", "Dünyanın ən fəal vulkanlarından biridir."], ["Ruapexu", "Yeni Zelandiya", -39.28, 175.57, 2797, "f", "f", "Stratovulkan", "2007", "Şimal adasının ən yüksək zirvəsidir."]];
+const ST={f:['Fəaliyyətdə olan','#e5383b'],s:['Sönmüş','#1c6dd0']};
+const RG=[['Dünya',0,0,1000],['Avropa',420,55,180],['İslandiya',420,55,50],['Qafqaz–İran',595,115,75],['Şərqi Afrika',555,220,80],['Mərkəzi və Cənubi Amerika',140,160,240],['Cənub-Şərqi Asiya',760,180,160]];
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id),svg=$('map'),info=$('info');
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
+const X=lo=>(lo+180)/360*1000,Y=la=>(90-la)/180*500;
+let vb=[0,0,1000,500],flt='',sel=null,region=0;
+const gridG=el('g',{},svg),landG=el('g',{},svg),marks=el('g',{},svg);
+for(let lo=-150;lo<=150;lo+=30)el('path',{class:'grid',d:'M'+X(lo)+' 0V500'},gridG);
+for(let la=-60;la<=60;la+=30)el('path',{class:'grid',d:'M0 '+Y(la)+'H1000'},gridG);
+fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/land-50m.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(t=>{
+  const g=topojson.feature(t,t.objects.land),fs=g.features||[g];let d='';
+  fs.forEach(f=>{const c=f.geometry.coordinates;(f.geometry.type==='Polygon'?[c]:c).forEach(poly=>poly.forEach(r=>{d+='M'+r.map(p=>X(p[0]).toFixed(2)+' '+Y(p[1]).toFixed(2)).join('L')+'Z'}))});
+  el('path',{class:'land',d:d},landG);
+}).catch(()=>{$('info').insertAdjacentHTML('afterbegin','<p>Qitələrin konturu yüklənmədi. İnternet bağlantısını yoxlayıb səhifəni yeniləyin.</p>')});
+const nodes=V.map((v,i)=>{const g=el('g',{class:'v',tabindex:0,role:'button','aria-label':v[0]+', '+ST[v[5]][0]},marks);
+  el('title',{},g).textContent=v[0];el('circle',{r:9,fill:'transparent'},g);
+  el('path',{d:'M0-7L6.5 5H-6.5Z',fill:ST[v[5]][1],stroke:'#fff','stroke-width':1.2},g);
+  el('text',{x:8,y:4},g).textContent=v[0];
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i)}});return g});
+function draw(){
+  svg.setAttribute('viewBox',vb.join(' '));
+  const w=svg.clientWidth||900,k=vb[2]/w,boxes=[];
+  const order=V.map((v,i)=>i).sort((a,b)=>(b===sel)-(a===sel));
+  order.forEach(i=>{const v=V[i],g=nodes[i],on=!flt||v[5]===flt,x=X(v[3]),y=Y(v[2]);
+    g.style.display=on?'':'none';if(!on)return;
+    g.setAttribute('transform','translate('+x+' '+y+') scale('+k*(i===sel?1.5:1)+')');
+    const t=g.querySelector('text'),px=(x-vb[0])/k,py=(y-vb[1])/k,bx=[px+8,py-7,px+10+v[0].length*6.2,py+7];
+    const fits=vb[2]<600&&!boxes.some(b=>bx[0]<b[2]&&bx[2]>b[0]&&bx[1]<b[3]&&bx[3]>b[1]);
+    t.style.display=(fits||i===sel)?'':'none';if(fits)boxes.push(bx)});
+  if(sel!==null)marks.appendChild(nodes[sel]);
+}
+function clamp(){vb[2]=Math.min(1000,Math.max(30,vb[2]));vb[3]=vb[2]/2;vb[0]=Math.min(1000-vb[2],Math.max(0,vb[0]));vb[1]=Math.min(500-vb[3],Math.max(0,vb[1]))}
+function zoom(f){const cx=vb[0]+vb[2]/2,cy=vb[1]+vb[3]/2;vb[2]*=f;vb[2]=Math.min(1000,Math.max(30,vb[2]));vb=[cx-vb[2]/2,cy-vb[2]/4,vb[2],vb[2]/2];clamp();region=-1;regions();draw()}
+function show(i){sel=i;const v=V[i];
+  const rows=[['Ölkə',v[1]],['Vəziyyəti',ST[v[5]][0]],['Hündürlük',v[4]?String(v[4]).replace(/\B(?=(\d{3})+$)/,' ')+' m':'püskürmələrlə dəyişir'],['Tipi',v[7]],['Son püskürmə',v[8]],['Koordinat',Math.abs(v[2])+'° '+(v[2]<0?'c.e.':'şm.e.')+', '+Math.abs(v[3])+'° '+(v[3]<0?'q.u.':'ş.u.')]];
+  info.innerHTML='<div class="card" style="border-top:4px solid '+ST[v[5]][1]+'"><h2>'+v[0]+'</h2><dl>'+rows.map(r=>'<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>').join('')+'</dl><p>'+v[9]+'</p></div>';
+  $('pick').value=i;draw()}
+function chips(){const c=$('chips');c.innerHTML='';[['','Hamısı'],['f','Fəaliyyətdə olan'],['s','Sönmüş']].forEach(a=>{const k=a[0],b=document.createElement('button');b.className=flt===k?'on':'';
+  b.innerHTML=(k?'<i style="background:'+ST[k][1]+'"></i>':'')+a[1]+' ('+V.filter(v=>!k||v[5]===k).length+')';
+  b.onclick=()=>{flt=k;if(sel!==null&&k&&V[sel][5]!==k){sel=null;info.innerHTML='';$('pick').value=''}chips();draw()};c.appendChild(b)})}
+function regions(){const c=$('regions');c.innerHTML='';RG.forEach((r,n)=>{const b=document.createElement('button');b.textContent=r[0];b.className=region===n?'on':'';
+  b.onclick=()=>{region=n;vb=[r[1],r[2],r[3],r[3]/2];clamp();regions();draw()};c.appendChild(b)})}
+const pick=$('pick');pick.add(new Option('Vulkan seç…',''));
+V.map((v,i)=>[v[0],i]).sort((a,b)=>a[0].localeCompare(b[0],'az')).forEach(a=>pick.add(new Option(a[0],a[1])));
+pick.onchange=()=>{if(pick.value==='')return;const i=+pick.value,v=V[i];if(flt&&v[5]!==flt){flt='';chips()}vb=[X(v[3])-60,Y(v[2])-30,120,60];clamp();region=-1;regions();show(i)};
+let drag=null,moved=false;
+svg.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,vb[0],vb[1]];moved=false});
+addEventListener('pointermove',e=>{if(!drag)return;const k=vb[2]/svg.clientWidth,dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(Math.abs(dx)+Math.abs(dy)>5)moved=true;if(moved){vb[0]=drag[2]-dx*k;vb[1]=drag[3]-dy*k;clamp();draw()}});
+addEventListener('pointerup',()=>drag=null);addEventListener('pointercancel',()=>drag=null);
+svg.addEventListener('click',e=>{const g=e.target.closest('.v');if(g&&!moved)show(nodes.indexOf(g))});
+$('zin').onclick=()=>zoom(.6);$('zout').onclick=()=>zoom(1/.6);
+addEventListener('resize',draw);
+chips();regions();draw();
+})();</script>
+</div>
+</main>
+
+    <div id="global-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[85vh] overflow-y-auto">
+            <button onclick="closeModal()" aria-label="Bağla" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 p-2 rounded-xl">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <h3 id="modal-title" class="text-xl font-black text-slate-900 mb-3">Məqalə Başlığı</h3>
+            <div id="modal-body" class="text-slate-600 text-xs leading-relaxed space-y-3">
+                <!-- Injected JS Content -->
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200 text-right">
+                <button onclick="closeModal()" class="px-4 py-2 bg-slate-900 text-white rounded-xl text-xs font-bold">Bağla</button>
+            </div>
+        </div>
+    </div>
+<script src="js/stats.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/maps.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/channel-stats.js" defer></script>
+    <script src="js/cografiya-ai.js" defer></script>
+    <div id="site-footer"></div>
+</body>
+</html>
