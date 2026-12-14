@@ -43,9 +43,9 @@
 "Videos",
 "Видео"
 ],
-"İnteraktiv Alətlər": [
-"Interactive Tools",
-"Интерактивные инструменты"
+"Oyunlar": [
+"Games",
+"Игры"
 ],
 "© 2026 Coğrafiya.org — Bütün hüquqlar qorunur.": [
 "© 2026 Coğrafiya.org — All rights reserved.",
@@ -115,9 +115,9 @@
 "← Maps & Simulations",
 "← Карты и симуляции"
 ],
-"← İnteraktiv Alətlər / Oyunlar": [
-"← Interactive Tools / Games",
-"← Интерактивные инструменты / Игры"
+"← Oyunlar": [
+"← Games",
+"← Игры"
 ],
 "İqlim": [
 "Climate",
@@ -1043,9 +1043,9 @@
 "3. Azimuth Calculator",
 "3. Калькулятор азимута"
 ],
-"İnteraktiv Coğrafiya Oyunları": [
-"Interactive Geography Games",
-"Интерактивные игры по географии"
+"Coğrafiya Oyunları": [
+"Geography Games",
+"Игры по географии"
 ],
 "Oyunlar yüklənir...": [
 "Loading games...",
@@ -1087,9 +1087,9 @@
 "Map puzzles, quiz and millionaire games: learn with speed, randomness and a scoring system. For official-format tests see",
 "Карты-головоломки, викторины и «Миллионер»: учитесь со скоростью, случайностью и системой баллов. Для тестов в официальном формате см."
 ],
-"Xəritə miqyası, saat qurşaqları və azimut hesablamaları üçün kalkulyatorlar, həmçinin coğrafiya oyunları.": [
-"Calculators for map scale, time zones and azimuth, plus geography games.",
-"Калькуляторы для масштаба карты, часовых поясов и азимута, а также игры по географии."
+"Xəritə tapmacaları, quiz və milyonçu oyunları ilə coğrafiyanı əyləncəli öyrənin.": [
+"Learn geography the fun way with map puzzles, quiz and millionaire games.",
+"Изучайте географию с удовольствием: карты-головоломки, викторины и «Миллионер»."
 ],
 "Yarımkürə": [
 "Hemisphere",
@@ -1099,10 +1099,7 @@
 "West (W)",
 "Запад (W)"
 ],
-"İnteraktiv Coğrafiya Alətləri": [
-"Interactive Geography Tools",
-"Интерактивные инструменты по географии"
-],
+
 "Azimut Dərəcəsi (0° - 360°)": [
 "Azimuth Degree (0° - 360°)",
 "Азимут в градусах (0° - 360°)"
@@ -1111,9 +1108,9 @@
 "Interactive Mode",
 "Интерактивный режим"
 ],
-"Miqyas, meridian-vaxt və azimut kalkulyatorları, Azərbaycan iqtisadi rayonları faktları, xəritə tapmacaları, quiz və milyonçu oyunları.": [
-"Scale, meridian-time and azimuth calculators, facts about Azerbaijan's economic regions, map puzzles, quiz and millionaire games.",
-"Калькуляторы масштаба, меридианов-времени и азимута, факты об экономических районах Азербайджана, карты-головоломки, викторины и «Миллионер»."
+"Xəritə tapmacaları, quiz və milyonçu oyunları.": [
+"Map puzzles, quiz and millionaire games.",
+"Карты-головоломки, викторины и «Миллионер»."
 ],
 "Həqiqi Məsafəni Hesabla": [
 "Calculate the Real Distance",
