@@ -269,7 +269,7 @@
                 card.append(h('div', 'text-[11px] text-slate-400', 'Düzgün cavabı dairəcik ilə seçin.'), optsBox,
                     btn('+ Variant', BTN_LIGHT, function () { if (q.opts.length < 8) { q.opts.push(''); paintQuestions(); } }));
 
-                var img = inp(q.img, 'img/miq/sual1.png (istəyə görə)');
+                var img = inp(q.img, 'https://img.cografiya.org/miq1/sual1.png (istəyə görə)');
                 img.addEventListener('input', function () { q.img = img.value; });
                 var exp = area(q.exp, 2, 'İzah (nəticə səhifəsində göstərilir, istəyə görə)');
                 exp.addEventListener('input', function () { q.exp = exp.value; });
