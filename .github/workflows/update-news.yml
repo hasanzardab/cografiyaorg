@@ -1,45 +1,81 @@
+
 name: Təhsil xəbərlərini yenilə
+
 on:
   schedule:
-    - cron: '0 */3 * * *'   # 3 saatdan bir (UTC)
-  workflow_dispatch: {}      # əl ilə işə salmaq üçün
+    - cron: '0 */3 * * *'
+  workflow_dispatch: {}
+
 permissions:
   contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: node scripts/update-news.mjs
+      - name: Repozitoriyanı yüklə
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Node.js quraşdır
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Xəbərləri yenilə
+        run: node scripts/update-news.mjs
 
       - name: Dəyişiklik varsa commit et
         id: commit
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
+
           git add data/news.json
+
           if git diff --staged --quiet; then
-            echo "changed=false" >> $GITHUB_OUTPUT
-          else
-            git commit -m "Xəbərlər yeniləndi"
-            git push
-            echo "changed=true" >> $GITHUB_OUTPUT
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Yeni dəyişiklik yoxdur."
+            exit 0
           fi
+
+          git commit -m "Xəbərlər yeniləndi"
+
+          git fetch origin main
+          git rebase origin/main
+
+          git push origin HEAD:main
+
+          echo "changed=true" >> "$GITHUB_OUTPUT"
 
       - name: Yeni xəbər bildirişi
         if: steps.commit.outputs.changed == 'true'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           TITLE=$(git diff HEAD~1 HEAD -U0 data/news.json | grep '^+ *"title"' | sed 's/^+ *"title": *"//; s/",\?$//' | head -3)
-          TEXT="📰 Yeni xəbər:"$'\n'"$TITLE"
-          curl -s -X POST "https://api.telegram.org/bot${{ secrets.TELEGRAM_TOKEN }}/sendMessage" \
-            --data-urlencode chat_id="${{ secrets.TELEGRAM_CHAT_ID }}" \
-            --data-urlencode text="$TEXT"
+
+          TEXT="📰 Yeni xəbər:"
+          TEXT="$TEXT"$'\n'"$TITLE"
+
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=${TEXT}"
 
       - name: Xəta bildirişi
         if: failure()
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          curl -s -X POST "https://api.telegram.org/bot${{ secrets.TELEGRAM_TOKEN }}/sendMessage" \
-            -d chat_id="${{ secrets.TELEGRAM_CHAT_ID }}" \
-            -d text="❌ cografiya.org: xəbər workflow-u xəta verdi"
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=❌ cografiya.org: xəbər workflow-u xəta verdi"
+
