@@ -466,6 +466,60 @@
 
     // ---------- statistika (yalnız adminlər oxuya bilir: site_stats RLS) ----------
     function fmtN(n) { return Number(n || 0).toLocaleString('az'); }
+    // ---------- Android tətbiq statistikası (kind = 'app'; tətbiq hit_stat ilə yazır) ----------
+    function dayKey(d) {
+        var m = d.getMonth() + 1, day = d.getDate();
+        return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day;
+    }
+    function dataTable(title, heads, body) {
+        var box = h('div', 'bg-white border border-slate-200 rounded-xl overflow-hidden');
+        box.append(h('div', 'px-4 py-3 border-b border-slate-200 text-sm font-bold text-slate-900', title));
+        var scroll = h('div', 'overflow-x-auto');
+        var t = h('table', 'w-full text-sm');
+        var tr = h('tr', 'text-left text-xs text-slate-500 bg-slate-50');
+        heads.forEach(function (x, i) { tr.append(h('th', 'px-4 py-2 font-bold' + (i ? ' text-right' : ''), x)); });
+        var th = h('thead'); th.append(tr); t.append(th);
+        var tb = h('tbody', 'divide-y divide-slate-100');
+        body.forEach(function (r) {
+            var row = h('tr');
+            r.forEach(function (c, i) { row.append(h('td', 'px-4 py-2 ' + (i ? 'text-right font-black text-slate-900' : 'text-slate-700'), c)); });
+            tb.append(row);
+        });
+        t.append(tb); scroll.append(t); box.append(scroll);
+        return box;
+    }
+    function appSection(appRows) {
+        var map = {};
+        appRows.forEach(function (r) { map[r.key] = Number(r.count) || 0; });
+        var sec = h('div', 'space-y-3');
+        sec.append(h('h2', 'text-lg font-black text-slate-900 pt-2', 'Android tətbiqi'),
+            h('p', 'text-xs text-slate-500', 'Hər cihaz gündə bir dəfə sayılır (anonim, cihaz identifikatoru yoxdur). Debug quraşdırmalar sayılmır. Ətraflı demoqrafik məlumat üçün Firebase Console-a baxın.'));
+        if (!appRows.length) {
+            sec.append(h('p', 'text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-xl p-4', 'Hələ məlumat yoxdur. Yeni APK-nı quraşdırıb açın, sonra yeniləyin.'));
+            return sec;
+        }
+        var days = [], total7 = 0, i, d;
+        for (i = 0; i < 14; i++) {
+            d = new Date(); d.setDate(d.getDate() - i);
+            var k = dayKey(d), n = map['dau-' + k] || 0;
+            days.push([k, fmtN(n)]);
+            if (i < 7) total7 += n;
+        }
+        var cards = h('div', 'grid grid-cols-2 sm:grid-cols-4 gap-3');
+        [['Bu gün aktiv cihaz', map['dau-' + dayKey(new Date())] || 0], ['Son 7 gün (günlük cəmi)', total7],
+         ['Cəmi cihaz', map['first-seen'] || 0], ['Bitirilən test', map['test-done'] || 0]].forEach(function (x) {
+            var c = h('div', 'bg-white border border-slate-200 rounded-xl p-4 text-center');
+            c.append(h('div', 'text-2xl font-black text-slate-900', fmtN(x[1])), h('div', 'text-xs text-slate-500 mt-1', x[0]));
+            cards.append(c);
+        });
+        var vers = appRows.filter(function (r) { return r.key.indexOf('ver-') === 0; })
+            .sort(function (a, b) { return Number(b.count) - Number(a.count); })
+            .map(function (r) { return [r.key.slice(4).replace(/-/g, '.'), fmtN(r.count)]; });
+        sec.append(cards, dataTable('Son 14 gün: aktiv cihazlar', ['Tarix', 'Cihaz'], days));
+        if (vers.length) sec.append(dataTable('Versiyalar üzrə cihazlar', ['Versiya', 'Cihaz'], vers));
+        return sec;
+    }
+
     function renderStats() {
         Promise.all([
             sb.from('site_stats').select('kind,key,count'),
@@ -520,6 +574,7 @@
                 return box;
             }
             wrap.append(table('Məqalələr üzrə oxunma', 'article', arts), table('Videolar üzrə baxış', 'video', vids));
+            wrap.append(appSection(list('app')));
             wrap.append(btn('Yenilə', BTN_LIGHT, render));
             view.replaceChildren(wrap);
         });
