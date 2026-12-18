@@ -493,7 +493,7 @@
         appRows.forEach(function (r) { map[r.key] = Number(r.count) || 0; });
         var sec = h('div', 'space-y-3');
         sec.append(h('h2', 'text-lg font-black text-slate-900 pt-2', 'Android tətbiqi'),
-            h('p', 'text-xs text-slate-500', 'Hər cihaz gündə bir dəfə sayılır (anonim, cihaz identifikatoru yoxdur). Debug quraşdırmalar sayılmır. Ətraflı demoqrafik məlumat üçün Firebase Console-a baxın.'));
+            h('p', 'text-xs text-slate-500', 'Hər cihaz gündə bir dəfə sayılır (anonim, cihaz identifikatoru yoxdur). Ətraflı demoqrafik məlumat üçün Firebase Console-a baxın.'));
         if (!appRows.length) {
             sec.append(h('p', 'text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-xl p-4', 'Hələ məlumat yoxdur. Yeni APK-nı quraşdırıb açın, sonra yeniləyin.'));
             return sec;
