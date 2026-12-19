@@ -218,3 +218,13 @@ Yeni kart əlavə etmək:
 3. Kartı gizlətmək üçün blokda `"hidden": true` yazın.
 
 "Yüklə" düyməsinin işləməsi üçün R2 bucket-ının CORS qaydasında `https://cografiya.org` üçün `GET` icazəsi olmalıdır; olmasa, düymə şəkli yeni tabda açır.
+
+### Admin paneldən kart əlavə etmək
+
+`admin.html` → **Yaddaş kartları** tabı. "Yeni kart" ilə şəkli kompüterdən yükləyin (PNG/JPG/WEBP/GIF, maks. 10 MB) və ya R2 ünvanını/fayl adını yazın; "Çoxlu şəkil yüklə" ilə bir neçə şəkli bir dəfəyə qaralama kimi yükləyib sonra adlandırıb dərc edə bilərsiniz. Admin kartları `data/cards.json`-dakılarla birlikdə göstərilir; eyni `id` olarsa admin versiyası JSON-dakını əvəz edir, "Gizlət" və ya "Saytdan gizlət" isə kartı saytdan çıxarır. Kartı siləndə Supabase-ə yüklənmiş şəkil də silinir (R2 şəkillərinə toxunulmur).
+
+Bir dəfəlik quraşdırma (Supabase → SQL Editor): əvvəlcə `supabase/admin.sql`, sonra `supabase/cards.sql` işə salın (yeni `card` növü və `cards` şəkil anbarı yaranır).
+
+### Kart qrupları (üz qabığı + altında açılan kartlar)
+
+Bir neçə kartı bir üz qabığının altında toplamaq üçün `data/cards.json`-da üz qabığına `"group": "qrup-adi", "cover": true`, onun altındakı kartlara yalnız `"group": "qrup-adi"` yazın. Saytda üz qabığı adi kart kimi görünür, üzərinə klikləyəndə qrupun kartları altında açılır; üz qabığının özünü böyütmək üçün şəklin sağ üst küncündəki böyütmə düyməsi var. Admin paneldə eyni şey kart formasındakı "Qrup" sahəsi və "Bu, qrupun üz qabığıdır" xanası ilədir. Hazırda "ekzogen-relyef" qrupu belədir.
