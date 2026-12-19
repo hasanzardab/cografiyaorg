@@ -91,6 +91,10 @@
 "Skip to main content",
 "Перейти к основному содержимому"
 ],
+"Yaddaş kartları": [
+"Memory cards",
+"Карточки для запоминания"
+],
 "Məqalə və dərslər": [
 "Articles & Lessons",
 "Статьи и уроки"
