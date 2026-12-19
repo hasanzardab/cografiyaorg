@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="az" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaddaş kartları | Coğrafiya.org</title>
+    <meta name="description" content="Coğrafiya üzrə yaddaş kartları: şəkilli xəritə və xülasə kartları, böyüdüb baxın, yükləyin və paylaşın.">
+    <meta name="theme-color" content="#047857">
+    <meta property="og:title" content="Yaddaş kartları | Coğrafiya.org">
+    <meta property="og:description" content="Coğrafiya üzrə yaddaş kartları: şəkilli xəritə və xülasə kartları, böyüdüb baxın, yükləyin və paylaşın.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@0.469.0"></script>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icon/apple-touch-icon.png">
+    <script src="/js/pwa.js" defer></script>
+    <script src="js/theme.js"></script>
+    <script src="/js/layout.js" defer></script>
+    <script src="/js/winter.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-full selection:bg-geo-600 selection:text-white">
+    <a href="#main-content" class="skip-link sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-xl focus:shadow-lg">Əsas məzmuna keç</a>
+
+    <div id="site-header"></div>
+
+    <main id="main-content" tabindex="-1" class="flex-grow">
+        <div id="page-cards" class="py-12 bg-slate-50 min-h-[80vh]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                    <div>
+                        <span class="text-xs font-black uppercase tracking-widest text-geo-600">Öyrən və yadda saxla</span>
+                        <h1 class="text-3xl font-black text-slate-900 mt-1">Yaddaş kartları <span id="cards-count" class="align-middle text-xs font-bold text-slate-500 bg-slate-200 rounded-full px-2 py-0.5"></span></h1>
+                        <p class="text-sm text-slate-500 mt-2 max-w-2xl">Mövzuları tez yadda saxlamaq üçün şəkilli kartlar. Kartı böyüdüb baxın, telefonunuza yükləyin və dostlarınızla paylaşın.</p>
+                    </div>
+                    <div class="relative w-full md:w-72">
+                        <input type="text" id="cards-search" aria-label="Kart axtar" placeholder="Kart və ya mövzu axtar..." class="w-full pl-9 pr-4 py-2.5 bg-white border border-slate-300 rounded-xl text-xs focus:ring-2 focus:ring-geo-500 focus:outline-none">
+                        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-3"></i>
+                    </div>
+                </div>
+
+                <div id="cards-chips" class="flex flex-wrap gap-2 mb-6" role="group" aria-label="Mövzuya görə süz" hidden></div>
+
+                <div id="cards-grid" class="columns-1 sm:columns-2 lg:columns-3 gap-5" aria-live="polite"></div>
+
+                <div id="cards-empty" class="text-center py-16 text-slate-500" aria-live="polite">
+                    <p class="text-sm">Kartlar yüklənir...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Kartı böyütmə pəncərəsi -->
+    <div id="card-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" class="fixed inset-0 z-50 hidden flex-col bg-slate-950/90 backdrop-blur-sm">
+        <div class="flex items-start justify-between gap-4 px-4 sm:px-6 pt-3 pb-2" style="padding-top: max(0.75rem, env(safe-area-inset-top))">
+            <div class="min-w-0">
+                <h2 id="lb-title" class="text-sm sm:text-base font-bold text-white leading-snug"></h2>
+                <p class="text-xs text-slate-300 mt-0.5"><span id="lb-meta"></span> <span id="lb-pos" class="ml-2 text-slate-400"></span></p>
+            </div>
+            <button type="button" id="lb-close" aria-label="Bağla" class="shrink-0 -mr-2 p-2 rounded-xl text-slate-200 hover:text-white hover:bg-white/10">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <div id="lb-stage" class="relative flex-1 min-h-0 flex items-center justify-center px-2 sm:px-16">
+            <button type="button" id="lb-prev" aria-label="Əvvəlki kart" class="absolute left-1 sm:left-4 top-1/2 -translate-y-1/2 p-2 sm:p-3 rounded-full bg-black/40 text-white hover:bg-black/60 z-10">
+                <i data-lucide="chevron-left" class="w-6 h-6"></i>
+            </button>
+            <img id="lb-img" alt="" class="max-w-full max-h-full object-contain rounded-lg shadow-2xl transition-opacity duration-150">
+            <button type="button" id="lb-next" aria-label="Növbəti kart" class="absolute right-1 sm:right-4 top-1/2 -translate-y-1/2 p-2 sm:p-3 rounded-full bg-black/40 text-white hover:bg-black/60 z-10">
+                <i data-lucide="chevron-right" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <div class="relative flex flex-wrap items-center justify-center gap-2 px-4 pt-3" style="padding-bottom: max(0.75rem, env(safe-area-inset-bottom))">
+            <button type="button" id="lb-download" class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-geo-600 hover:bg-geo-700 px-3.5 py-2 rounded-xl">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i> Yüklə
+            </button>
+            <button type="button" id="lb-share" class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-white/10 hover:bg-white/20 px-3.5 py-2 rounded-xl">
+                <i data-lucide="share-2" class="w-3.5 h-3.5"></i> Paylaş
+            </button>
+            <a id="lb-open" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-white/10 hover:bg-white/20 px-3.5 py-2 rounded-xl">
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Tam ölçüdə aç
+            </a>
+            <div id="lb-toast" role="status" hidden class="absolute -top-9 left-1/2 -translate-x-1/2 bg-white text-slate-900 text-xs font-bold px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap"></div>
+        </div>
+    </div>
+
+    <div id="global-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[85vh] overflow-y-auto">
+            <button onclick="closeModal()" aria-label="Bağla" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 p-2 rounded-xl">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <h3 id="modal-title" class="text-xl font-black text-slate-900 mb-3"></h3>
+            <div id="modal-body" class="text-slate-600 text-xs leading-relaxed space-y-3"></div>
+        </div>
+    </div>
+
+    <script src="js/stats.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/dynamic.js" defer></script>
+    <script src="js/cards.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/channel-stats.js" defer></script>
+    <script src="js/cografiya-ai.js" defer></script>
+    <div id="site-footer"></div>
+</body>
+</html>

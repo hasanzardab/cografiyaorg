@@ -9,6 +9,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── quizzes.html      # Sınaq imtahanları (KSQ/BSQ/MİQ)
 ├── tools.html        # Oyunlar
 ├── articles.html     # Məqalələr
+├── yaddas-kartlari.html # Yaddaş kartları (şəkilli kartlar, data/cards.json)
 ├── news.html         # Təhsil xəbərləri (menyuda yoxdur; lentdən və "Təhsil xəbərləri" yazısından açılır)
 ├── xeriteler.html    # Xəritələr
 ├── contact.html      # Əlaqə
@@ -205,3 +206,15 @@ npm run build
 ```
 
 Build bütün HTML/JS fayllarını skan edir, `css/tailwind.css` yaradır və Service Worker keş versiyasını mənbə fayllarının heşindən avtomatik yeniləyir. Build uğurla tamamlandıqdan sonra CDN əvəzinə lokal CSS istifadə olunur.
+
+
+## Yaddaş kartları
+
+`yaddas-kartlari.html` səhifəsi (menyuda "Yaddaş kartları") şəkilli kartları `data/cards.json` faylından oxuyur (`js/cards.js`). Kartı böyütmək, yükləmək, paylaşmaq, mövzuya görə süzmək və axtarmaq olur; qonşu karta ox düymələri və ya telefonda sürüşdürmə ilə keçilir. Birbaşa keçid: `yaddas-kartlari.html#kartin-id`.
+
+Yeni kart əlavə etmək:
+1. Şəkli Cloudflare R2-də `kartlar/` qovluğuna yükləyin (`https://img.cografiya.org/kartlar/fayl-adi.png`).
+2. `data/cards.json`-da `items` siyahısına blok əlavə edin: `id` (unikal, ingilis hərfləri və defis), `date` (`YYYY-MM-DD`), `tag` (mövzu; süzgəc düymələri bundan yaranır), `title`, `image` (fayl adı və ya tam https ünvanı), `alt`, istəyə görə `w` və `h` (şəklin piksel ölçüsü, səhifənin atlamasının qarşısını alır). Ən yeni kart əvvəldə görünür, son 7 gündə əlavə olunanlarda "YENİ" nişanı olur.
+3. Kartı gizlətmək üçün blokda `"hidden": true` yazın.
+
+"Yüklə" düyməsinin işləməsi üçün R2 bucket-ının CORS qaydasında `https://cografiya.org` üçün `GET` icazəsi olmalıdır; olmasa, düymə şəkli yeni tabda açır.
