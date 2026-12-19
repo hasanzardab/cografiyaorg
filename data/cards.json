@@ -1,0 +1,95 @@
+{
+  "base": "https://img.cografiya.org/kartlar/",
+  "items": [
+    {
+      "id": "geographic-envelope-rhythmicity-poster",
+      "date": "2026-12-20",
+      "tag": "Coğrafi təbəqə",
+      "title": "Ritmiklik",
+      "image": "geographic-envelope-rhythmicity-poster.jpg",
+      "w": 3060,
+      "h": 4080,
+      "alt": "Coğrafi təbəqənin qanunauyğunluqları: sutkalıq, illik və çoxillik ritmik hadisələr."
+    },
+    {
+      "id": "azerbaijan-exogenous-landforms-notes-cover-v2",
+      "date": "2026-12-20",
+      "tag": "Azərbaycanın relyefi",
+      "title": "Azərbaycanın ekzogen relyef formaları ilə bağlı vacib qeydlər",
+      "image": "azerbaijan-exogenous-landforms-notes-cover-v2.png",
+      "w": 1086,
+      "h": 1448,
+      "alt": "II və III qruplar üçün qeydlərin üz qabığı."
+    },
+    {
+      "id": "v-shaped-river-valleys-map",
+      "date": "2026-12-20",
+      "tag": "Azərbaycanın relyefi",
+      "title": "V şəkilli çay dərələri",
+      "image": "v-shaped-river-valleys-map.png",
+      "w": 2400,
+      "h": 1800,
+      "alt": "Azərbaycan xəritəsində V şəkilli çay dərələrinin yayıldığı ərazilər."
+    },
+    {
+      "id": "exaration-nival-glacial-landforms-map",
+      "date": "2026-12-20",
+      "tag": "Azərbaycanın relyefi",
+      "title": "Ekzarasiya-nival buzlaq relyef formaları",
+      "image": "exaration-nival-glacial-landforms-map.png",
+      "w": 2400,
+      "h": 1800,
+      "alt": "Azərbaycan xəritəsində ekzarasiya-nival buzlaq relyef formalarının yayılması."
+    },
+    {
+      "id": "landslide-surushme-map",
+      "date": "2026-12-20",
+      "tag": "Azərbaycanın relyefi",
+      "title": "Sürüşmə",
+      "image": "landslide-surushme-map.png",
+      "w": 2400,
+      "h": 1800,
+      "alt": "Azərbaycan xəritəsində sürüşmə hadisələrinin yayıldığı ərazilər."
+    },
+    {
+      "id": "alluvial-proluvial-plains-map",
+      "date": "2026-12-20",
+      "tag": "Azərbaycanın relyefi",
+      "title": "Allüvial-prolüvial düzənliklər",
+      "image": "alluvial-proluvial-plains-map.png",
+      "w": 2400,
+      "h": 1800,
+      "alt": "Azərbaycan xəritəsində allüvial-prolüvial düzənliklər."
+    },
+    {
+      "id": "arid-denudation-landforms-map",
+      "date": "2026-12-20",
+      "tag": "Azərbaycanın relyefi",
+      "title": "Arid denudasion relyef formaları",
+      "image": "arid-denudation-landforms-map.png",
+      "w": 2400,
+      "h": 1800,
+      "alt": "Azərbaycan xəritəsində arid denudasion relyef formaları."
+    },
+    {
+      "id": "alluvial-cones-map",
+      "date": "2026-12-20",
+      "tag": "Azərbaycanın relyefi",
+      "title": "Gətirmə konusları",
+      "image": "alluvial-cones-map.png",
+      "w": 2400,
+      "h": 1800,
+      "alt": "Azərbaycan xəritəsində gətirmə konuslarının yayıldığı ərazilər."
+    },
+    {
+      "id": "abrasion-plains-map",
+      "date": "2026-12-20",
+      "tag": "Azərbaycanın relyefi",
+      "title": "Abrazion düzənliklər",
+      "image": "abrasion-plains-map.png",
+      "w": 2400,
+      "h": 1800,
+      "alt": "Azərbaycan xəritəsində abrazion düzənliklər."
+    }
+  ]
+}
