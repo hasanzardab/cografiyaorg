@@ -1,5 +1,6 @@
-// Yaddaş kartları: data/cards.json-dan oxunur (şəkillər Cloudflare R2-də saxlanılır).
+// Yaddaş kartları: data/cards.json + admin paneldən əlavə edilənlər (Supabase, kind='card'). Şəkillər Cloudflare R2-də və ya Supabase Storage-də saxlanılır.
 // Yeni kart: şəkli R2-də "kartlar/" qovluğuna yükləyin, data/cards.json-un "items" siyahısına blok əlavə edin:
+// Qrup: üz qabığı kartına "group": "qrup-adi", "cover": true; altındakı kartlara yalnız "group": "qrup-adi" yazın. Üz qabığına klikləyəndə qrupun kartları altında açılır.
 // { "id": "unikal-ad", "date": "YYYY-MM-DD", "tag": "Mövzu", "title": "Başlıq", "image": "fayl-adi.png", "w": 2400, "h": 1800, "alt": "təsvir" }
 // "image" tam https ünvanı da ola bilər; yoxsa "base" + fayl adı götürülür. "w"/"h" (piksel) istəyə görədir, səhifənin atlamasının qarşısını alır.
 (function () {
@@ -29,7 +30,13 @@
     var ALL = 'Hamısı';
 
     var cards = [];      // bütün kartlar (tarixə görə)
-    var visible = [];    // filtrdən keçənlər
+    var byId = {};
+    var childrenOf = {}; // qrup -> alt kartlar
+    var tops = [];       // əsas siyahı: üz qabıqları və qrupsuz kartlar (filtrdən keçənlər)
+    var coverOf = {};    // qrup -> üz qabığı kartı
+    var openGroups = {}; // açıq qruplar
+    var shownIds = {};   // hazırda göstərilən kartlar
+    var visible = [];    // böyütmə pəncərəsində gəzilən siyahı
     var activeTag = ALL;
     var current = -1;    // visible massivindəki indeks
     var lastFocus = null;
@@ -79,11 +86,16 @@
         chipsBox.hidden = tags.length <= 2;
     }
 
-    function cardEl(c, idx) {
-        var btn = el('button', 'cards-item group mb-5 block w-full break-inside-avoid text-left bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-0.5 transition focus:outline-none focus:ring-2 focus:ring-geo-500');
+    function cardEl(c, kidCount) {
+        var btn = el('button', 'cards-item group block w-full text-left bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition focus:outline-none focus:ring-2 focus:ring-geo-500');
         btn.type = 'button';
-        btn.setAttribute('aria-label', c.title + ' kartını böyüt');
-        btn.dataset.index = String(idx);
+        btn.dataset.id = c.id;
+        if (kidCount) {
+            btn.setAttribute('aria-expanded', 'false');
+            btn.setAttribute('aria-label', c.title + ': ' + kidCount + ' kartı aç');
+        } else {
+            btn.setAttribute('aria-label', c.title + ' kartını böyüt');
+        }
 
         var wrap = el('div', 'relative bg-slate-100');
         var img = el('img', 'w-full h-auto block');
@@ -98,10 +110,12 @@
         });
         wrap.appendChild(img);
         if (isNew(c.date)) wrap.appendChild(el('span', 'absolute top-3 left-3 bg-amber-500 text-white text-[10px] font-black tracking-wider px-2 py-1 rounded-lg shadow', 'YENİ'));
-        var zoom = el('span', 'absolute bottom-3 right-3 bg-slate-900/70 text-white rounded-xl p-2 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition');
-        var zi = document.createElement('i'); zi.setAttribute('data-lucide', 'zoom-in'); zi.className = 'w-4 h-4';
-        zoom.appendChild(zi);
-        wrap.appendChild(zoom);
+        if (!kidCount) {
+            var zoom = el('span', 'absolute bottom-3 right-3 bg-slate-900/70 text-white rounded-xl p-2 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition');
+            var zi = document.createElement('i'); zi.setAttribute('data-lucide', 'zoom-in'); zi.className = 'w-4 h-4';
+            zoom.appendChild(zi);
+            wrap.appendChild(zoom);
+        }
         btn.appendChild(wrap);
 
         var info = el('div', 'p-4');
@@ -109,21 +123,87 @@
         info.appendChild(el('h3', 'text-sm font-extrabold text-slate-900 leading-snug', c.title));
         var d = fmtDate(c.date);
         if (d) info.appendChild(el('p', 'text-[11px] text-slate-400 mt-1', d));
+        if (kidCount) {
+            var bar = el('div', 'mt-3 flex items-center justify-between gap-2 text-xs font-bold text-geo-700 bg-geo-50 rounded-xl px-3 py-2');
+            var lbl = el('span', 'cards-grp-label', kidCount + ' kartı göstər');
+            var ch = el('span', 'cards-grp-chev inline-block transition-transform', '▾');
+            bar.append(lbl, ch);
+            info.appendChild(bar);
+        }
         btn.appendChild(info);
         return btn;
     }
 
+    // Üz qabığı + qrupun kartları (klikləyəndə açılan panel)
+    function groupEl(c, kids) {
+        var box = el('div', 'relative');
+        var cover = cardEl(c, kids.length);
+        var panel = el('div', 'cards-panel mt-3 ml-2 pl-3 border-l-2 border-geo-200 space-y-4');
+        panel.id = 'grp-' + c.group;
+        panel.hidden = true;
+        cover.setAttribute('aria-controls', panel.id);
+        kids.forEach(function (k) { panel.appendChild(cardEl(k, 0)); });
+        box.append(cover, panel);
+        // Üz qabığının özünü böyütmək üçün ayrıca düymə
+        var z = el('button', 'absolute top-3 right-3 z-10 bg-slate-900/70 hover:bg-slate-900 text-white rounded-xl p-2');
+        z.type = 'button'; z.dataset.zoom = c.id; z.setAttribute('aria-label', c.title + ' üz qabığını böyüt');
+        var zi = document.createElement('i'); zi.setAttribute('data-lucide', 'zoom-in'); zi.className = 'w-4 h-4';
+        z.appendChild(zi);
+        box.appendChild(z);
+        setGroupOpen(box, !!openGroups[c.group]);
+        return box;
+    }
+    function setGroupOpen(box, open) {
+        var cover = box.querySelector('.cards-item'), panel = box.querySelector('.cards-panel');
+        if (!cover || !panel) return;
+        cover.setAttribute('aria-expanded', open ? 'true' : 'false');
+        panel.hidden = !open;
+        var n = panel.querySelectorAll('.cards-item').length;
+        cover.querySelector('.cards-grp-label').textContent = open ? 'Bağla' : n + ' kartı göstər';
+        cover.querySelector('.cards-grp-chev').style.transform = open ? 'rotate(180deg)' : '';
+    }
+
+    function matchesQ(c, q) {
+        return !q || norm(c.title).indexOf(q) !== -1 || norm(c.tag).indexOf(q) !== -1 || norm(c.alt).indexOf(q) !== -1;
+    }
+    function matches(c, q) { return (activeTag === ALL || c.tag === activeTag) && matchesQ(c, q); }
+
     function render() {
         var q = norm(search.value);
-        visible = cards.filter(function (c) {
-            if (activeTag !== ALL && c.tag !== activeTag) return false;
-            return !q || norm(c.title).indexOf(q) !== -1 || norm(c.tag).indexOf(q) !== -1 || norm(c.alt).indexOf(q) !== -1;
+        var filtering = !!q || activeTag !== ALL;
+        tops = [];
+        shownIds = {};
+        var frag = document.createDocumentFragment();
+        var matched = 0;
+        cards.forEach(function (c) {
+            if (isChild(c)) return;
+            var el_ = null;
+            if (c.cover && childrenOf[c.group] && childrenOf[c.group].length) {
+                var all = childrenOf[c.group];
+                var kids = all.filter(function (k) { return matches(k, q); });
+                var self = matches(c, q);
+                if (!self && !kids.length) return;
+                if (!kids.length) kids = all;       // üz qabığı uyğundur, alt kartlar yox: hamısını göstər
+                if (filtering && !openGroups[c.group] && (kids.length < all.length || !self)) openGroups[c.group] = true;
+                el_ = groupEl(c, kids);
+                kids.forEach(function (k) { shownIds[k.id] = true; });
+                matched += kids.length;
+            } else {
+                if (!matches(c, q)) return;
+                el_ = cardEl(c, 0);
+            }
+            tops.push(c);
+            shownIds[c.id] = true;
+            matched++;
+            var wrap = el('div', 'mb-5 break-inside-avoid');
+            wrap.appendChild(el_);
+            frag.appendChild(wrap);
         });
         grid.textContent = '';
-        visible.forEach(function (c, i) { grid.appendChild(cardEl(c, i)); });
-        emptyEl.hidden = visible.length > 0;
-        grid.hidden = visible.length === 0;
-        if (countEl) countEl.textContent = cards.length ? String(visible.length) : '';
+        grid.appendChild(frag);
+        emptyEl.hidden = tops.length > 0;
+        grid.hidden = tops.length === 0;
+        if (countEl) countEl.textContent = cards.length ? String(matched) : '';
         icons();
     }
 
@@ -157,7 +237,10 @@
         if (multi) [1, -1].forEach(function (d) { new Image().src = visible[(current + d + visible.length) % visible.length].src; });
     }
 
-    function openBox(i) {
+    // list: gəzilən kartlar siyahısı, id: ilk açılan kart
+    function openBox(list, id) {
+        visible = list;
+        var i = Math.max(0, list.findIndex(function (c) { return c.id === id; }));
         lastFocus = document.activeElement;
         lb.classList.remove('hidden');
         lb.classList.add('flex');
@@ -165,13 +248,13 @@
         show(i);
         lbClose.focus();
     }
-    function closeBox() {
+    function closeBox(keepHash) {
         if (lb.classList.contains('hidden')) return;
         lb.classList.add('hidden');
         lb.classList.remove('flex');
         document.body.style.overflow = '';
         lbImg.removeAttribute('src');
-        if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+        if (keepHash !== true && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
         if (lastFocus && lastFocus.focus) lastFocus.focus();
     }
     function isOpen() { return !lb.classList.contains('hidden'); }
@@ -211,9 +294,24 @@
     }
 
     // ---------- Hadisələr ----------
+    function listFor(c) {
+        return isChild(c) ? (childrenOf[c.group] || []).filter(function (k) { return shownIds[k.id]; }) : tops;
+    }
     grid.addEventListener('click', function (e) {
+        var z = e.target.closest('[data-zoom]');
+        if (z) { var zc = byId[z.dataset.zoom]; if (zc) openBox(listFor(zc), zc.id); return; }
         var b = e.target.closest('.cards-item');
-        if (b) openBox(parseInt(b.dataset.index, 10));
+        if (!b) return;
+        var c = byId[b.dataset.id];
+        if (!c) return;
+        if (b.hasAttribute('aria-expanded')) {
+            var box = b.parentNode;
+            var open = b.getAttribute('aria-expanded') !== 'true';
+            openGroups[c.group] = open;
+            setGroupOpen(box, open);
+            return;
+        }
+        openBox(listFor(c), c.id);
     });
     chipsBox.addEventListener('click', function (e) {
         var b = e.target.closest('.cards-chip');
@@ -226,7 +324,7 @@
     });
     search.addEventListener('input', render);
 
-    lbClose.addEventListener('click', closeBox);
+    lbClose.addEventListener('click', function () { closeBox(); });
     lbPrev.addEventListener('click', function () { show(current - 1); });
     lbNext.addEventListener('click', function () { show(current + 1); });
     lbDl.addEventListener('click', download);
@@ -258,14 +356,12 @@
 
     function openFromHash() {
         var id = decodeURIComponent((location.hash || '').slice(1));
-        if (!id) return;
-        var i = visible.findIndex(function (c) { return c.id === id; });
-        if (i === -1) {
-            // filtr/axtarış gizlədibsə, sıfırla
-            activeTag = ALL; search.value = ''; buildChips(); render();
-            i = visible.findIndex(function (c) { return c.id === id; });
-        }
-        if (i !== -1) openBox(i);
+        var c = byId[id];
+        if (!c) return;
+        if (!shownIds[id]) { activeTag = ALL; search.value = ''; buildChips(); }
+        if (isChild(c)) openGroups[c.group] = true;
+        render();
+        openBox(listFor(c), c.id);
     }
 
     // Səhifə açıq ikən keçid (#id) dəyişərsə, həmin kartı aç
@@ -274,21 +370,48 @@
         if (!cards.length) return;
         if (!id) { closeBox(); return; }
         if (isOpen() && visible[current] && visible[current].id === id) return;
+        if (isOpen()) closeBox(true);
         openFromHash();
     });
 
     // ---------- Yükləmə ----------
-    fetch('data/cards.json', { cache: 'no-cache' }).then(function (r) {
+    // data/cards.json + admin paneldən (Supabase, kind='card') əlavə edilənlər.
+    // Eyni id olarsa admin versiyası JSON-dakını əvəz edir; hidden=true olanlar (qaralama daxil) göstərilmir.
+    var fromFile = fetch('data/cards.json', { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('http ' + r.status);
         return r.json();
-    }).then(function (data) {
+    });
+    var fromAdmin = (window.siteContent ? window.siteContent.load('card') : Promise.resolve([])).catch(function () { return []; });
+
+    function normalizeCard(x, base) {
+        if (!x || !x.id || !x.image || !x.title) return null;
+        return {
+            id: String(x.id), date: x.date || '', tag: x.tag || '', title: String(x.title),
+            alt: x.alt || '', w: +x.w || 0, h: +x.h || 0, src: srcOf(x, base),
+            group: x.group ? String(x.group) : '', cover: !!x.cover
+        };
+    }
+    function isChild(c) { return !!c.group && !c.cover && !!coverOf[c.group]; }
+
+    Promise.allSettled([fromFile, fromAdmin]).then(function (res) {
+        var f = res[0], a = res[1];
+        var dyn = a.status === 'fulfilled' ? a.value : [];
+        if (f.status === 'rejected' && !dyn.length) throw f.reason;
+        var data = f.status === 'fulfilled' && f.value ? f.value : {};
         var base = data.base || '';
-        cards = (data.items || []).filter(function (x) { return x && x.id && x.image && x.title && !x.hidden; }).map(function (x) {
-            return {
-                id: String(x.id), date: x.date || '', tag: x.tag || '', title: x.title,
-                alt: x.alt || '', w: +x.w || 0, h: +x.h || 0, src: srcOf(x, base)
-            };
-        }).sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
+        var stat = Array.isArray(data.items) ? data.items : [];
+        var dynIds = {};
+        dyn.forEach(function (x) { dynIds[String(x.id)] = true; });
+        var list = dyn.filter(function (x) { return !x.hidden; })
+            .concat(stat.filter(function (x) { return x && !x.hidden && !dynIds[String(x.id)]; }));
+        var seen = {};
+        cards = list.map(function (x) { return normalizeCard(x, base); }).filter(function (c) {
+            if (!c || seen[c.id]) return false;
+            seen[c.id] = true;
+            return true;
+        }).sort(function (x, y) { return (y.date || '').localeCompare(x.date || ''); });
+        cards.forEach(function (c) { byId[c.id] = c; if (c.cover && c.group && !coverOf[c.group]) coverOf[c.group] = c; });
+        cards.forEach(function (c) { if (isChild(c)) (childrenOf[c.group] = childrenOf[c.group] || []).push(c); });
         buildChips();
         render();
         openFromHash();

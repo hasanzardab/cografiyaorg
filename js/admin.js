@@ -62,7 +62,10 @@
     function dbErr(e) {
         var m = ((e && e.message) || '').toLowerCase();
         if (m.includes('relation') && m.includes('does not exist')) return 'Cədvəl yoxdur: supabase/admin.sql faylını SQL Editor-də işə salın.';
-        if (m.includes('site_content_kind_check')) return 'Bazada "article" və "lesson" növləri hələ açılmayıb: supabase/admin.sql faylını SQL Editor-də təkrar işə salın.';
+        if (m.includes('site_content_kind_check')) return 'Bazada yeni məzmun növləri (məqalə, videodərs, yaddaş kartı) hələ açılmayıb: supabase/admin.sql və supabase/cards.sql fayllarını SQL Editor-də işə salın.';
+        if (m.includes('bucket not found')) return 'Şəkil anbarı yoxdur: supabase/cards.sql faylını SQL Editor-də işə salın.';
+        if (m.includes('mime type')) return 'Yalnız PNG, JPG, WEBP və ya GIF şəkli yükləmək olar.';
+        if (m.includes('exceeded') && m.includes('size')) return 'Şəkil çox böyükdür (maksimum 10 MB).';
         if (m.includes('row-level security') || m.includes('permission')) return 'İcazə yoxdur: hesabınız admins cədvəlində deyil.';
         if (m.includes('jwt') || m.includes('expired')) return 'Sessiya bitib. Səhifəni yeniləyib yenidən daxil olun.';
         return 'Xəta: ' + ((e && e.message) || 'naməlum');
@@ -118,7 +121,7 @@
     function render() {
         paintTabs();
         view.replaceChildren(h('p', 'text-sm text-slate-500', 'Yüklənir…'));
-        ({ exam: renderExamList, article: renderArticleList, lesson: renderLessonList, news: renderNewsList, fact: renderFactList, stats: renderStats })[tab]();
+        ({ exam: renderExamList, article: renderArticleList, lesson: renderLessonList, card: renderCardList, news: renderNewsList, fact: renderFactList, stats: renderStats })[tab]();
     }
 
     // ---------- bazaya əməliyyatlar ----------
@@ -705,8 +708,10 @@
 
             var wrap = h('div', 'space-y-6');
             var head = h('div', 'flex flex-wrap items-center justify-between gap-3');
-            head.append(h('h2', 'text-lg font-black text-slate-900', cfg.title + ' (' + real.length + ')'),
-                btn(cfg.newLabel, BTN_PRIMARY, function () { cfg.edit(null, ctx); }));
+            var headBtns = h('div', 'flex flex-wrap items-center gap-2');
+            if (cfg.headExtra) headBtns.append(cfg.headExtra(ctx));
+            headBtns.append(btn(cfg.newLabel, BTN_PRIMARY, function () { cfg.edit(null, ctx); }));
+            head.append(h('h2', 'text-lg font-black text-slate-900', cfg.title + ' (' + real.length + ')'), headBtns);
             wrap.append(head, h('p', 'text-xs text-slate-500', cfg.note));
 
             var list = h('div', 'space-y-2');
@@ -732,6 +737,7 @@
                         btn('Sil', BTN_DANGER, function () {
                             var extra = overrides ? '\nSaytdakı köhnə (statik) versiya yenidən görünəcək.' : '';
                             if (!confirm('"' + (d.title || row.id) + '" həmişəlik silinsin?' + extra)) return;
+                            if (cfg.beforeDelete) cfg.beforeDelete(row);
                             delRow(cfg.kind, row.id).then(function (x) { done(x, 'Silindi.'); });
                         }));
                 }
@@ -1171,6 +1177,227 @@
                 tab = 'lesson'; render();
             });
         }), btn('Ləğv et', BTN_LIGHT, function () { say(''); render(); }));
+        form.append(bar);
+        view.replaceChildren(form);
+        window.scrollTo({ top: 0 });
+    }
+
+    // ---------- yaddaş kartları (kind = 'card'; şəkillər Supabase Storage-də "cards" anbarında) ----------
+    var CARD_BUCKET = 'cards';
+    var CARD_MAX = 10 * 1024 * 1024;
+    var CARD_TYPES = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/webp': 'webp', 'image/gif': 'gif' };
+    var R2_CARDS = 'https://img.cografiya.org/kartlar/';
+
+    function cardPublicUrl(path) { return sb.storage.from(CARD_BUCKET).getPublicUrl(path).data.publicUrl; }
+    // Yalnız bizim anbardakı şəkillər silinə bilər (R2 və başqa ünvanlara toxunulmur)
+    function cardStoragePath(url) {
+        var base = cardPublicUrl('x').slice(0, -1);
+        return typeof url === 'string' && url.indexOf(base) === 0 ? decodeURIComponent(url.slice(base.length).split('?')[0]) : '';
+    }
+    function cardSrc(v) {
+        v = String(v || '').trim();
+        if (!v) return '';
+        return /^(https?:)?\/\//i.test(v) || v.charAt(0) === '/' ? v : R2_CARDS + encodeURI(v);
+    }
+    function checkCardFile(file) {
+        if (!CARD_TYPES[file.type]) return '"' + file.name + '": yalnız PNG, JPG, WEBP və ya GIF olar.';
+        if (file.size > CARD_MAX) return '"' + file.name + '": 10 MB-dan böyükdür.';
+        return '';
+    }
+    function uploadCard(file) {
+        var base = slugH(file.name.replace(/\.[^.]+$/, '')) || 'kart';
+        var path = Date.now().toString(36) + Math.random().toString(36).slice(2, 6) + '-' + base.slice(0, 40) + '.' + CARD_TYPES[file.type];
+        return sb.storage.from(CARD_BUCKET).upload(path, file, { contentType: file.type, cacheControl: '31536000', upsert: false })
+            .then(function (r) {
+                if (r.error) throw r.error;
+                return { path: path, url: cardPublicUrl(path) };
+            });
+    }
+    function removeCardFile(url) {
+        var path = cardStoragePath(url);
+        if (path) sb.storage.from(CARD_BUCKET).remove([path]);
+    }
+    function imageSize(src) {
+        return new Promise(function (res) {
+            var i = new Image();
+            i.onload = function () { res({ w: i.naturalWidth, h: i.naturalHeight }); };
+            i.onerror = function () { res({ w: 0, h: 0 }); };
+            i.src = src;
+        });
+    }
+    function humanTitle(name) {
+        var s = name.replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' ').trim();
+        return s ? s.charAt(0).toUpperCase() + s.slice(1) : 'Yeni kart';
+    }
+    function cardId() { return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
+
+    function renderCardList() {
+        renderContentList({
+            kind: 'card', file: 'cards.json', title: 'Yaddaş kartları', newLabel: '+ Yeni kart', viewHref: 'yaddas-kartlari.html',
+            note: 'Burada yüklədiyiniz kartlar data/cards.json-dakı kartlarla birlikdə, tarixə görə (ən yenisi əvvəldə) göstərilir. Şəkli kompüterdən yükləyə və ya R2 ünvanını yaza bilərsiniz.',
+            emptyText: 'Hələ kart əlavə edilməyib. "Yeni kart" və ya "Çoxlu şəkil yüklə" ilə başlayın.',
+            staticTitle: 'Saytdakı hazır (JSON) kartlar', edit: renderCardEditor,
+            staticId: function (c) { return c && c.title && c.image && /^[A-Za-z0-9_-]{1,60}$/.test(c.id || '') ? c.id : ''; },
+            keep: function (c) { return { image: c.image }; },
+            itemTitle: function (c) { return c.title; },
+            itemMeta: function (c) { return (c.date || '') + ' · ' + (c.tag || '') + ' · ' + c.id; },
+            rowMeta: function (row) { var d = row.data || {}; return (d.date || '') + ' · ' + (d.tag || '') + (d.group ? ' · qrup: ' + d.group + (d.cover ? ' (üz qabığı)' : '') : '') + ' · ' + row.id; },
+            beforeDelete: function (row) { removeCardFile((row.data || {}).image); },
+            headExtra: function () {
+                var file = h('input'); file.type = 'file'; file.multiple = true; file.accept = 'image/png,image/jpeg,image/webp,image/gif'; file.hidden = true;
+                var b = btn('Çoxlu şəkil yüklə', BTN_LIGHT, function () { file.click(); });
+                file.addEventListener('change', function () {
+                    var files = Array.prototype.slice.call(file.files || []);
+                    file.value = '';
+                    if (!files.length) return;
+                    var bad = files.map(checkCardFile).filter(Boolean);
+                    if (bad.length) { say(bad.join(' '), 'err'); return; }
+                    b.disabled = true;
+                    var ok = 0, failed = [];
+                    var chain = Promise.resolve();
+                    files.forEach(function (f, i) {
+                        chain = chain.then(function () {
+                            b.textContent = 'Yüklənir… ' + (i + 1) + '/' + files.length;
+                            var local = URL.createObjectURL(f);
+                            return Promise.all([uploadCard(f), imageSize(local)]).then(function (r) {
+                                URL.revokeObjectURL(local);
+                                var data = { date: todayStr(), tag: '', title: humanTitle(f.name), image: r[0].url, alt: '', hidden: true, draft: true };
+                                if (r[1].w) { data.w = r[1].w; data.h = r[1].h; }
+                                return saveRow('card', cardId(), data, true).then(function (x) {
+                                    if (x.error) { removeCardFile(r[0].url); throw x.error; }
+                                    ok++;
+                                });
+                            }).catch(function (e) { failed.push(f.name + ' (' + dbErr(e) + ')'); });
+                        });
+                    });
+                    chain.then(function () {
+                        b.disabled = false; b.textContent = 'Çoxlu şəkil yüklə';
+                        if (failed.length) say(ok + ' kart yükləndi, alınmayanlar: ' + failed.join('; '), 'err');
+                        else say(ok + ' şəkil qaralama kimi yükləndi. Hər birini "Redaktə" ilə adlandırıb dərc edin.');
+                        render();
+                    });
+                });
+                var w = h('span'); w.append(b, file);
+                return w;
+            }
+        });
+    }
+
+    function renderCardEditor(row, ctx) {
+        var d = row ? clone(row.data || {}) : {};
+        var tags = ctx.rows.map(function (x) { return (x.data || {}).tag; }).concat(ctx.statics.map(function (s) { return s.item.tag; }));
+        var f = {
+            title: inp(d.title, 'Kartın başlığı'),
+            date: inp(d.date || todayStr(), '', 'date'),
+            alt: inp(d.alt, 'Şəklin qısa təsviri (istəyə görə)'),
+            url: inp(d.image, 'https://… və ya R2-dəki fayl adı (məs. sekil.png)')
+        };
+        var tagW = tagInp(d.tag, tags, 'card-tags');
+        var groups = ctx.rows.map(function (x) { return (x.data || {}).group; }).concat(ctx.statics.map(function (s) { return s.item.group; }));
+        var groupW = tagInp(d.group, groups, 'card-groups');
+        groupW.input.placeholder = 'məs. ekzogen-relyef (qrupsuz kart üçün boş saxlayın)';
+        var isCover = checkbox(!!d.cover);
+        var shown = checkbox(row ? (d.draft ? true : !d.hidden) : true);
+        var pending = null;      // seçilmiş, hələ yüklənməmiş fayl
+        var pendingUrl = '';     // onun brauzerdəki önizləmə ünvanı
+        var dims = { w: +d.w || 0, h: +d.h || 0 };
+
+        var file = h('input'); file.type = 'file'; file.accept = 'image/png,image/jpeg,image/webp,image/gif';
+        file.className = 'block w-full text-sm text-slate-600 file:mr-3 file:rounded-xl file:border-0 file:bg-geo-600 file:px-3.5 file:py-2 file:text-sm file:font-bold file:text-white hover:file:bg-geo-700';
+        var prev = h('img', 'max-h-72 max-w-full rounded-xl border border-slate-200 bg-slate-100');
+        prev.alt = 'Önizləmə';
+        var prevBox = h('div', 'mt-3'); prevBox.hidden = true;
+        var prevInfo = h('div', 'text-[11px] text-slate-400 mt-1');
+        prevBox.append(prev, prevInfo);
+        prev.addEventListener('load', function () {
+            prevBox.hidden = false;
+            dims = { w: prev.naturalWidth, h: prev.naturalHeight };
+            prevInfo.textContent = dims.w + ' × ' + dims.h + ' px';
+        });
+        prev.addEventListener('error', function () { prevBox.hidden = false; prevInfo.textContent = 'Şəkil açılmadı. Ünvanı və ya R2-də faylın olduğunu yoxlayın.'; });
+        function paintPreview() {
+            var src = pending ? pendingUrl : cardSrc(f.url.value);
+            if (!src) { prevBox.hidden = true; return; }
+            prev.src = src;
+        }
+        file.addEventListener('change', function () {
+            var fl = file.files && file.files[0];
+            if (pendingUrl) { URL.revokeObjectURL(pendingUrl); pendingUrl = ''; }
+            pending = null;
+            if (!fl) { paintPreview(); return; }
+            var bad = checkCardFile(fl);
+            if (bad) { file.value = ''; say(bad, 'err'); paintPreview(); return; }
+            say('');
+            pending = fl; pendingUrl = URL.createObjectURL(fl);
+            if (!f.title.value.trim()) f.title.value = humanTitle(fl.name);
+            paintPreview();
+        });
+        var urlTimer;
+        f.url.addEventListener('input', function () {
+            clearTimeout(urlTimer);
+            urlTimer = setTimeout(function () { if (!pending) paintPreview(); }, 400);
+        });
+        paintPreview();
+
+        // Yeni şəkil yüklənirsə, əvvəlki (bizim anbardakı) şəkil dəyişiklik yadda saxlandıqdan sonra silinir
+        function collect(draft) {
+            var title = f.title.value.trim();
+            if (!title) throw new Error('Başlıq boş ola bilməz.');
+            var dateOk = /^\d{4}-\d{2}-\d{2}$/.test(f.date.value);
+            if (!dateOk && !draft) throw new Error('Tarixi seçin.');
+            var urlVal = f.url.value.trim();
+            if (!pending && !urlVal && !draft) throw new Error('Şəkil yükləyin və ya şəkil ünvanı yazın.');
+            if (urlVal && !pending && !okSrc(urlVal)) throw new Error('Şəkil ünvanı yanlışdır (https://… və ya fayl adı olmalıdır).');
+            var id = row ? row.id : cardId();
+            var data = Object.assign({}, d, {
+                date: dateOk ? f.date.value : todayStr(), tag: tagW.input.value.trim(), title: title, alt: f.alt.value.trim()
+            });
+            if (draft) { data.hidden = true; data.draft = true; }
+            else { if (shown.checked) delete data.hidden; else data.hidden = true; delete data.draft; }
+            delete data.tombstone;
+            var grp = slugH(groupW.input.value);
+            if (grp) { data.group = grp.slice(0, 40); if (isCover.checked) data.cover = true; else delete data.cover; }
+            else { delete data.group; delete data.cover; }
+            return { id: id, data: data, urlVal: urlVal };
+        }
+        function persist(draft, okMsg) {
+            var c;
+            try { c = collect(draft); } catch (e) { say(e.message, 'err'); return; }
+            var oldImage = d.image;
+            var uploaded = pending ? uploadCard(pending) : Promise.resolve(null);
+            uploaded.then(function (up) {
+                if (up) { c.data.image = up.url; }
+                else if (c.urlVal) { c.data.image = c.urlVal; }
+                else delete c.data.image;
+                if (dims.w > 0 && dims.h > 0) { c.data.w = dims.w; c.data.h = dims.h; } else { delete c.data.w; delete c.data.h; }
+                return saveRow('card', c.id, c.data, true).then(function (x) {
+                    if (x.error) { if (up) removeCardFile(up.url); throw x.error; }
+                    if (oldImage && oldImage !== c.data.image) removeCardFile(oldImage);
+                    say(okMsg);
+                    tab = 'card'; render();
+                });
+            }).catch(function (e) { say(dbErr(e), 'err'); });
+        }
+
+        var form = h('div', 'space-y-5');
+        var grid = h('div', 'grid sm:grid-cols-2 gap-4');
+        grid.append(field('Başlıq', f.title), field('Mövzu / etiket', tagW), field('Tarix', f.date),
+            field('Təsvir (alt mətn)', f.alt),
+            field('Qrup (istəyə görə)', groupW, 'Eyni qrup adı yazılan kartlar üz qabığı kartının altında, ona klikləyəndə açılır.'));
+        var cl = h('label', 'flex items-center gap-2 text-sm self-end pb-2'); cl.append(isCover, h('span', '', 'Bu, qrupun üz qabığıdır (qrupda yalnız biri)'));
+        grid.append(cl);
+        var imgBox = h('div', 'rounded-2xl border border-slate-200 bg-white p-4 space-y-3');
+        imgBox.append(h('div', 'text-sm font-bold text-slate-800', 'Kartın şəkli'),
+            field('Kompüterdən yüklə (PNG, JPG, WEBP, GIF; maks. 10 MB)', file),
+            field('və ya şəkil ünvanı', f.url, 'Fayl adı yazsanız şəkil ' + R2_CARDS + ' qovluğundan götürülür. Yeni şəkil seçilsə, bu sahə nəzərə alınmır.'),
+            prevBox);
+        var l = h('label', 'flex items-center gap-2 text-sm'); l.append(shown, h('span', '', 'Saytda göstərilsin'));
+        form.append(h('h2', 'text-lg font-black text-slate-900', row ? 'Redaktə: ' + (d.title || row.id) : 'Yeni yaddaş kartı'), grid, imgBox, l);
+
+        var bar = h('div', 'flex flex-wrap gap-3 pt-2 sticky bottom-0 bg-slate-50/95 py-3 border-t border-slate-200');
+        bar.append(btn('Yadda saxla', BTN_PRIMARY, function () { persist(false, 'Yadda saxlandı. Dəyişiklik saytda dərhal görünür.'); }),
+            btn('Qaralama kimi saxla', BTN_LIGHT, function () { persist(true, 'Qaralama saxlandı (saytda görünmür).'); }),
+            btn('Ləğv et', BTN_LIGHT, function () { if (pendingUrl) URL.revokeObjectURL(pendingUrl); say(''); render(); }));
         form.append(bar);
         view.replaceChildren(form);
         window.scrollTo({ top: 0 });
