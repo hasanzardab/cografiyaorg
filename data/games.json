@@ -67,6 +67,28 @@
       "url": "oyun-tapmaca-amerika.html"
     },
     {
+      "id": "simali-amerika-tapmaca",
+      "group": "xerite",
+      "icon": "🗺️",
+      "level": "Sürət",
+      "code": "TAPMACA · Şimali Amerika ölkələri",
+      "title": "Şimali Amerika - Xəritə Oyunu",
+      "description": "Şimali və Mərkəzi Amerika, Karib ölkələrini xəritədə tapın.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-tapmaca-simali-amerika.html"
+    },
+    {
+      "id": "cenubi-amerika-tapmaca",
+      "group": "xerite",
+      "icon": "🗺️",
+      "level": "Sürət",
+      "code": "TAPMACA · Cənubi Amerika ölkələri",
+      "title": "Cənubi Amerika - Xəritə Oyunu",
+      "description": "Cənubi Amerika ölkələrini xəritədə tapın.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-tapmaca-cenubi-amerika.html"
+    },
+    {
       "id": "milyoncu",
       "group": "quiz",
       "icon": "💰",
@@ -77,6 +99,5 @@
       "cta": "Oyuna başla →",
       "url": "oyun-milyoncu.html"
     }
-    
   ]
 }
