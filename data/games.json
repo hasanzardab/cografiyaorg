@@ -89,6 +89,17 @@
       "url": "oyun-tapmaca-cenubi-amerika.html"
     },
     {
+      "id": "dag-tapmaca",
+      "group": "xerite",
+      "icon": "⛰️",
+      "level": "Tapmaca",
+      "code": "TAPMACA · Dağlar və zirvələr",
+      "title": "Dağlar və Zirvələr - Xəritə Oyunu",
+      "description": "Qitələr üzrə dağ və zirvələrin yerini relyef xəritəsində tapın: nöqtəyə klik edin, adını siyahıdan seçin.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-dag-tapmaca.html"
+    },
+    {
       "id": "milyoncu",
       "group": "quiz",
       "icon": "💰",
