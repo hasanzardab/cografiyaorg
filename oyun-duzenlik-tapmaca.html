@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="az" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Düzənliklər və ovalıqlar tapmacası | Coğrafiya.org</title>
+    <meta name="description" content="Qitələr üzrə düzənlik, ovalıq və səhraları relyef xəritəsində tapın — Coğrafiya.org interaktiv tapmaca oyunu.">
+    <meta name="theme-color" content="#047857">
+    <meta property="og:title" content="Düzənliklər və ovalıqlar tapmacası | Coğrafiya.org">
+    <meta property="og:description" content="Qitələr üzrə düzənlik, ovalıq və səhraları relyef xəritəsində tapın — Coğrafiya.org interaktiv tapmaca oyunu.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@0.469.0"></script>
+<link rel="stylesheet" href="css/geoatlas-port.css">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icon/apple-touch-icon.png">
+    <script src="/js/pwa.js" defer></script>
+    <script src="js/theme.js"></script>
+    <script src="/js/layout.js" defer></script>
+    <script src="/js/winter.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-full selection:bg-geo-600 selection:text-white">
+    <a href="#main-content" class="skip-link sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-xl focus:shadow-lg">Əsas məzmuna keç</a>
+
+    <div id="site-header"></div>
+
+    <main id="main-content" tabindex="-1" class="flex-grow">
+<div class="ga-back"><a href="tools.html#oyunlar">← Oyunlar</a></div>
+<style>
+.dt{max-width:980px;margin:0 auto;padding:18px 16px 70px;font-family:Inter,system-ui,sans-serif}
+.dt h1{font-size:clamp(1.4rem,3.4vw,2rem);font-weight:900;margin:6px 0 4px;color:#0f172a}
+.dt .sub{color:#5d6879;margin:0 0 16px;font-size:.95rem}
+.dt-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.dt-tab{border:1px solid rgba(14,20,32,.12);background:#fff;border-radius:999px;padding:8px 15px;font:700 13px Inter,system-ui;color:#334155;cursor:pointer;transition:all .15s}
+.dt-tab:hover{transform:translateY(-2px);box-shadow:0 6px 14px -6px rgba(15,23,42,.3)}
+.dt-tab:active{transform:scale(.95)}
+.dt-tab.on{background:linear-gradient(135deg,#10b981,#0284c7);color:#fff;border-color:transparent}
+.dt-stat{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.dt-bar{flex:1;min-width:140px;height:10px;border-radius:99px;background:rgba(14,20,32,.09);overflow:hidden}
+.dt-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#10b981,#0ea5e9);border-radius:99px;transition:width .5s cubic-bezier(.3,1.4,.5,1)}
+.dt-chip{font:800 13px Inter,system-ui;padding:5px 11px;border-radius:99px;background:rgba(16,185,129,.12);color:#047857}
+.dt-chip.e{background:rgba(239,68,68,.12);color:#b91c1c}
+.dt-snd{border:0;background:transparent;font-size:20px;cursor:pointer;padding:2px 6px}
+.dt-msg{min-height:1.6em;font-weight:700;color:#0f172a;margin:2px 0 8px}
+.dt-map{position:relative;line-height:0;border-radius:20px;overflow:hidden;box-shadow:0 14px 34px -14px rgba(15,23,42,.45);border:1px solid rgba(14,20,32,.1);background:#cfe3f1}
+.dt-map img{width:100%;height:auto;display:block;user-select:none}
+.dt-d{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;border:2.5px solid #fff;background:linear-gradient(180deg,#f87171,#dc2626);color:#fff;font:800 12px/23px Inter,system-ui;text-align:center;cursor:pointer;padding:0;box-shadow:0 3px 8px rgba(0,0,0,.4);transition:transform .15s}
+.dt-d:hover{transform:scale(1.2)}
+.dt-d:active{transform:scale(.88)}
+.dt-d.sel{background:linear-gradient(180deg,#fbbf24,#f97316);transform:scale(1.3);animation:dtp 1.1s infinite}
+@keyframes dtp{0%{box-shadow:0 0 0 0 rgba(249,115,22,.6),0 3px 8px rgba(0,0,0,.4)}100%{box-shadow:0 0 0 16px rgba(249,115,22,0),0 3px 8px rgba(0,0,0,.4)}}
+.dt-d.ok{background:linear-gradient(180deg,#34d399,#059669);cursor:default;animation:dtpop .5s}
+@keyframes dtpop{40%{transform:scale(1.7)}}
+.dt-lb{position:absolute;transform:translate(-50%,14px);background:rgba(15,23,42,.88);color:#fff;font:700 12px/1.3 Inter,system-ui;padding:3px 8px;border-radius:7px;white-space:nowrap;pointer-events:none}
+.dt-hint{margin:16px 0 8px;font:800 12px Inter,system-ui;letter-spacing:.08em;text-transform:uppercase;color:#64748b}
+.dt-opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.dt-opt{position:relative;display:flex;align-items:center;gap:11px;text-align:left;padding:14px 16px;border-radius:16px;border:1.5px solid rgba(5,150,105,.25);background:linear-gradient(180deg,#fff 0%,#eef7f3 100%);color:#0f172a;font:800 15px Inter,system-ui;cursor:pointer;box-shadow:0 1px 0 #fff inset,0 3px 0 rgba(5,150,105,.28),0 12px 22px -12px rgba(15,23,42,.45);transition:transform .14s,box-shadow .14s,border-color .14s;-webkit-tap-highlight-color:transparent}
+.dt-opt:hover{transform:translateY(-3px);border-color:rgba(5,150,105,.7);box-shadow:0 1px 0 #fff inset,0 6px 0 rgba(5,150,105,.3),0 18px 28px -12px rgba(5,150,105,.5)}
+.dt-opt:active{transform:translateY(3px) scale(.96);box-shadow:0 1px 0 #fff inset,0 0 0 rgba(5,150,105,.3),0 4px 8px -4px rgba(15,23,42,.4)}
+.dt-ic{flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:17px;background:linear-gradient(135deg,rgba(16,185,129,.2),rgba(14,165,233,.2))}
+.dt-armed .dt-opt{border-color:rgba(249,115,22,.55)}
+.dt-armed .dt-opt:hover{border-color:#f97316;box-shadow:0 1px 0 #fff inset,0 6px 0 rgba(249,115,22,.3),0 18px 28px -12px rgba(249,115,22,.55)}
+.dt-opt.ok{background:linear-gradient(135deg,#10b981,#059669);color:#fff;border-color:transparent;pointer-events:none;box-shadow:0 8px 20px -8px rgba(5,150,105,.7)}
+.dt-opt.ok .dt-ic{background:rgba(255,255,255,.25)}
+.dt-opt.bad{background:linear-gradient(135deg,#f87171,#dc2626);color:#fff;border-color:transparent;animation:dtsh .45s}
+@keyframes dtsh{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.dt-rp{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none}
+.dt-rp b{position:absolute;width:12px;height:12px;margin:-6px;border-radius:50%;background:rgba(5,150,105,.35);animation:dtrp .6s ease-out forwards}
+@keyframes dtrp{to{transform:scale(22);opacity:0}}
+.dt-cf{position:absolute;left:50%;top:50%;width:8px;height:8px;border-radius:2px;pointer-events:none;animation:dtcf .8s ease-out forwards;z-index:5}
+@keyframes dtcf{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+.dt-rs{margin-top:18px;border:0;border-radius:12px;padding:10px 18px;font:800 13px Inter,system-ui;color:#fff;background:linear-gradient(135deg,#475569,#1e293b);cursor:pointer;transition:transform .12s}
+.dt-rs:active{transform:scale(.94)}
+.dt-credit{margin-top:22px;font-size:11px;color:#64748b}
+html.dark .dt h1,html.dark .dt-msg{color:#f1f5f9}
+html.dark .dt .sub,html.dark .dt-hint,html.dark .dt-credit{color:#94a3b8}
+html.dark .dt-tab{background:#1e293b;color:#cbd5e1;border-color:rgba(255,255,255,.1)}
+html.dark .dt-tab.on{color:#fff}
+html.dark .dt-opt{background:linear-gradient(180deg,#223044,#18232f);color:#f1f5f9;border-color:rgba(52,211,153,.3)}
+html.dark .dt-opt.ok{background:linear-gradient(135deg,#10b981,#059669)}
+html.dark .dt-opt.bad{background:linear-gradient(135deg,#f87171,#dc2626)}
+.dt-lb.l{transform:translate(-100%,-50%);margin-left:-20px}
+.dt-lb.r{transform:translate(0,-50%);margin-left:20px}
+.dt-lb.t{transform:translate(-50%,-100%);margin-top:-20px}
+</style>
+<div class="dt" id="dt">
+<h1>🏜️ Düzənliklər və ovalıqlar tapmacası</h1>
+<p class="sub">Xəritədə nömrəli nöqtəyə klik edin, sonra aşağıdakı adlardan düzgün olanı seçin.</p>
+<div class="dt-tabs" id="dtTabs"></div>
+<div class="dt-stat"><div class="dt-bar"><i id="dtBar"></i></div><span class="dt-chip" id="dtOk"></span><span class="dt-chip e" id="dtErr"></span><button class="dt-snd" id="dtSnd" aria-label="Səs">🔊</button></div>
+<div class="dt-msg" id="dtMsg" aria-live="polite"></div>
+<div class="dt-map" id="dtMap"></div>
+<div class="dt-hint">Adlar — düzgün olanı seçin</div>
+<div class="dt-opts" id="dtOpts"></div>
+<button class="dt-rs" id="dtRs">↺ Yenidən başla</button>
+<p class="dt-credit">Relyef xəritələri: Wikimedia Commons — Uwe Dedering, Eric Gaba (Sting), Alexrk2, Виктор В; lisenziya CC BY-SA 3.0.</p>
+</div>
+<script>
+(function(){
+const D=[{"k":"afrika","t":"Afrika","img":"images/relyef/afrika.jpg","p":[["Böyük Sahara",31.5,21.7],["Liviya səhrası",59.1,17.2],["Nubiya səhrası",68.8,23.9],["Kalahari səhrası",57.3,82.3],["Namib səhrası",47.8,82.3,"l"],["Kattara çökəkliyi",61.8,12.2],["Konqo hövzəsi",55.5,53.3]]},{"k":"antarktida","t":"Antarktida","img":"images/relyef/antarktida.jpg","p":[["Bentli çökəkliyi",34.6,55.0]]},{"k":"asiya","t":"Asiya","img":"images/relyef/asiya.jpg","p":[["Qərbi Sibir düzənliyi",39.8,25.7],["Turan ovalığı",27.3,34.1,"t"],["Xəzəryanı ovalıq",20.3,31.9],["Qaraqum səhrası",24.7,41.1,"l"],["Qızılqum səhrası",30.1,39.2,"r"],["Mesopotamiya ovalığı",12.7,50.0],["Böyük Nüfud səhrası",8.9,55.7],["Rub-əl-Xali səhrası",14.1,61.0],["Dəşti-Kəvir səhrası",21.2,47.1],["Tar səhrası",30.1,61.9],["Hind-Qanq ovalığı",37.3,63.6],["Təklə-Makan səhrası",42.8,51.4],["Turfan çökəkliyi",49.5,44.8,"t"],["Alaşan səhrası",54.2,48.1,"l"],["Qobi səhrası",59.7,41.1,"r"],["Böyük Çin düzənliyi",64.8,53.3]]},{"k":"avropa","t":"Avropa","img":"images/relyef/avropa.jpg","p":[["Şərqi Avropa düzənliyi",73.8,30.6],["Polşa ovalığı",56.2,49.5],["Şimali Almaniya ovalığı",44.2,50.8,"l"],["Orta Dunay ovalığı",51.4,67.0],["Aşağı Dunay ovalığı",61.2,72.4],["Po ovalığı",40.0,73.9,"l"]]},{"k":"avstraliya","t":"Avstraliya","img":"images/relyef/avstraliya.jpg","p":[["Böyük Qumlu səhra",31.5,33.9],["Hibson səhrası",33.8,43.7],["Böyük Viktoriya səhrası",36.2,56.2],["Simpson səhrası",58.7,46.5],["Nallarbor düzənliyi",38.5,61.8],["Mərkəzi ovalıq",67.7,58.2],["Böyük Artezian hövzəsi",76.9,49.7]]},{"k":"cenubi","t":"Cənubi Amerika","img":"images/relyef/cenubi.jpg","p":[["Orinoko ovalığı",32.7,21.9],["Amazon ovalığı",37.2,31.9],["La-Plata–Çako ovalığı",49.7,60.8],["Atakama səhrası",35.2,56.2,"l"],["Salinas-Çikas çökəkliyi",43.5,76.5]]},{"k":"simali","t":"Şimali Amerika","img":"images/relyef/simali.jpg","p":[["Böyük düzənliklər",47.4,58.2],["Mərkəzi düzənliklər",58.4,56.5],["Missisipi ovalığı",59.7,65.4],["Meksikayanı ovalıq",52.5,67.5,"l"],["Atlantikyanı ovalıq",69.0,62.4]]}];
+const sh=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);
+const S=D.map(c=>({ok:new Set(),err:0,ord:sh(c.p.map((_,j)=>j))}));
+let cur=0,sel=null,snd=true,AC;
+const $=id=>document.getElementById(id);
+const msg=t=>$('dtMsg').textContent=t;
+const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
+function tone(f,d,ty,v,t0){if(!snd)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+(t0||0);o.type=ty||'sine';o.frequency.value=f;g.gain.setValueAtTime(v||.08,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d)}catch(e){}}
+const fx={tap(){tone(520,.07,'triangle');buzz(8)},ok(){tone(660,.12);tone(880,.2,'sine',.08,.09);buzz([15,40,25])},bad(){tone(150,.25,'sawtooth',.05);buzz([40,30,40])},win(){[523,659,784,1047].forEach((f,i)=>tone(f,.28,'sine',.08,i*.12));buzz([30,40,30,40,90])}};
+function ripple(b,e){const r=b.querySelector('.dt-rp'),R=b.getBoundingClientRect(),s=document.createElement('b');s.style.left=((e.clientX||R.left+R.width/2)-R.left)+'px';s.style.top=((e.clientY||R.top+R.height/2)-R.top)+'px';r.appendChild(s);setTimeout(()=>s.remove(),650)}
+function confetti(b){const cl=['#10b981','#0ea5e9','#f59e0b','#f43f5e','#a78bfa'];for(let i=0;i<14;i++){const s=document.createElement('i');s.className='dt-cf';const a=Math.random()*6.28,d=40+Math.random()*50;s.style.cssText='background:'+cl[i%5]+';--x:'+Math.cos(a)*d+'px;--y:'+Math.sin(a)*d+'px;--r:'+(Math.random()*540-270)+'deg';b.appendChild(s);setTimeout(()=>s.remove(),850)}}
+function render(){
+ const c=D[cur],s=S[cur],n=c.p.length;
+ $('dtTabs').innerHTML='';
+ D.forEach((x,i)=>{const b=document.createElement('button');b.className='dt-tab'+(i==cur?' on':'');b.textContent=x.t+(S[i].ok.size==x.p.length?' ✓':'');b.onclick=()=>{fx.tap();cur=i;sel=null;msg('');render()};$('dtTabs').appendChild(b)});
+ let h='<img src="'+c.img+'" alt="'+c.t+' relyef xəritəsi" draggable="false">';
+ c.p.forEach((p,j)=>{const ok=s.ok.has(j);h+='<button class="dt-d'+(ok?' ok':'')+(sel===j?' sel':'')+'" style="left:'+p[1]+'%;top:'+p[2]+'%" data-j="'+j+'" aria-label="Nöqtə '+(j+1)+'">'+(j+1)+'</button>';if(ok)h+='<span class="dt-lb '+(p[3]||'')+'" style="left:'+p[1]+'%;top:'+p[2]+'%">'+p[0]+'</span>'});
+ $('dtMap').innerHTML=h;
+ $('dtMap').querySelectorAll('.dt-d').forEach(b=>b.onclick=e=>{e.stopPropagation();const j=+b.dataset.j;if(s.ok.has(j))return;fx.tap();sel=j;msg('Nöqtə '+(j+1)+' seçildi — indi adını seçin 👇');render()});
+ const o=$('dtOpts');o.className='dt-opts'+(sel!==null?' dt-armed':'');o.innerHTML='';
+ s.ord.forEach(j=>{if(s.ok.has(j)&&false)return;const b=document.createElement('button');b.className='dt-opt'+(s.ok.has(j)?' ok':'');b.innerHTML='<span class="dt-rp"></span><span class="dt-ic">'+(s.ok.has(j)?'✓':'🌾')+'</span><span>'+c.p[j][0]+'</span>';b.onclick=e=>pick(j,b,e);o.appendChild(b)});
+ $('dtBar').style.width=(s.ok.size/n*100)+'%';$('dtOk').textContent='✓ '+s.ok.size+'/'+n;$('dtErr').textContent='✗ '+s.err;
+}
+function pick(j,b,e){
+ ripple(b,e);
+ if(sel===null){fx.tap();msg('Əvvəlcə xəritədə bir nöqtəyə klik edin.');return}
+ const s=S[cur];
+ if(sel===j){s.ok.add(j);sel=null;const done=s.ok.size==D[cur].p.length;done?fx.win():fx.ok();confetti(b);msg(done?'🎉 Əla! '+D[cur].t+' tamamlandı.':'✅ Düzdür!');setTimeout(render,done?700:450)}
+ else{s.err++;fx.bad();b.classList.add('bad');msg('❌ Səhvdir, başqa variant seçin.');$('dtErr').textContent='✗ '+s.err;setTimeout(()=>b.classList.remove('bad'),500)}
+}
+$('dtSnd').onclick=function(){snd=!snd;this.textContent=snd?'🔊':'🔇';if(snd)fx.tap()};
+$('dtRs').onclick=()=>{fx.tap();S[cur]={ok:new Set(),err:0,ord:sh(D[cur].p.map((_,j)=>j))};sel=null;msg('');render()};
+$('dtMap').onclick=e=>{if(location.hash!=='#kalibr')return;const r=$('dtMap').getBoundingClientRect();msg('x: '+((e.clientX-r.left)/r.width*100).toFixed(1)+'  y: '+((e.clientY-r.top)/r.height*100).toFixed(1))};
+render();
+})();
+</script>
+
+</main>
+
+    <div id="global-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[85vh] overflow-y-auto">
+            <button onclick="closeModal()" aria-label="Bağla" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 p-2 rounded-xl">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <h3 id="modal-title" class="text-xl font-black text-slate-900 mb-3">Məqalə Başlığı</h3>
+            <div id="modal-body" class="text-slate-600 text-xs leading-relaxed space-y-3">
+                <!-- Injected JS Content -->
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200 text-right">
+                <button onclick="closeModal()" class="px-4 py-2 bg-slate-900 text-white rounded-xl text-xs font-bold">Bağla</button>
+            </div>
+        </div>
+    </div>
+<script src="js/stats.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/maps.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/channel-stats.js" defer></script>
+    <script src="js/cografiya-ai.js" defer></script>
+    <div id="site-footer"></div>
+</body>
+</html>
