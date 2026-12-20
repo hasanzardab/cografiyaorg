@@ -100,6 +100,17 @@
       "url": "oyun-dag-tapmaca.html"
     },
     {
+      "id": "duzenlik-tapmaca",
+      "group": "xerite",
+      "icon": "🏜️",
+      "level": "Tapmaca",
+      "code": "TAPMACA · Düzənliklər və ovalıqlar",
+      "title": "Düzənliklər və Ovalıqlar - Xəritə Oyunu",
+      "description": "Qitələr üzrə düzənlik, ovalıq və səhraların yerini relyef xəritəsində tapın: nöqtəyə klik edin, adını siyahıdan seçin.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-duzenlik-tapmaca.html"
+    },
+    {
       "id": "milyoncu",
       "group": "quiz",
       "icon": "💰",
