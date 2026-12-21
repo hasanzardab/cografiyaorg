@@ -1,6 +1,103 @@
 {
   "items": [
     {
+  "id": "cografiya-elminin-inkisaf-merheleleri",
+  "date": "2026-12-21",
+  "read": 8,
+  "tag": "Coğrafiya tarixi",
+  "color": "geo",
+  "title": "Coğrafiya Elminin İnkişaf Mərhələləri",
+  "summary": "Qədim dövrdən müasir dövrədək coğrafiya elminin inkişaf mərhələləri, böyük coğrafi kəşflər və Azərbaycanda coğrafiyanın inkişafı haqqında ətraflı məlumat.",
+  "body": "Hər bir fənni öyrənərkən ona aid biliklərin necə toplandığını, hansı inkişaf mərhələlərini keçdiyini bilmək lazımdır. Coğrafiya elmi birdən-birə yaranmamışdır. Coğrafi biliklər minillər ərzində tədricən toplanmışdır. Qədim zamanlarda insanlar Yer kürəsi haqqında çox məhdud biliklərə malik idilər. Onlar yalnız öz yaşadıqları əraziləri tanımışlar. Lakin tədricən ətraf ərazilərə maraq artır, insanlar yeni-yeni torpaqlar kəşf edir, müxtəlif təbiət hadisələrini öyrənməyə çalışırdılar. Xəritə və qlobusun meydana gəlməsi, yeni kəşf edilmiş əraziləri təsvir edən əsərlərin yaranması coğrafiya elminin inkişafına şərait yaradırdı.\n\nQədim dünyada insanlar Yer haqqında əsl elmi biliklərə malik deyildilər. Yerin kiçik və müstəvi formasında olması təsəvvür edilirdi və bu ilk coğrafi təsəvvürlər qədim Şərqdə yaranmışdı. Eratosfen (e.ə. III–II əsrlər) ilk dəfə elmə coğrafiya anlayışını gətirmişdir. «Yeri təsvir edirəm» mənasını verən bu anlayış onun «Qeoqrafika» kitabının adından götürülmüşdür. Qədim yunan alimi Aristotel ilk dəfə olaraq Yerin kürə şəklində olmasını elmi cəhətdən sübut etmişdir. Yunan alimi Strabonun (e.ə. I əsr) 17 cildlik «Coğrafiya» əsərində bir çox ərazilərin, o cümlədən Qafqaz Albaniyasının təbii şəraiti, Kür və Araz çayları haqqında geniş məlumat verilmişdir. Ptolemey (b.e.-nın II əsri) xəritə tərtibində ilk dəfə olaraq dərəcə torundan — meridian və paralellərdən istifadə etmişdir.\n\nOrta əsrlərdə coğrafiyanın inkişafı (V–XIV əsrlər) dini təsəvvürlərin hakim mövqe tutması ilə səciyyələnir. Bununla belə, kartoqrafiyanın inkişafı, kompas və astrolabiyanın kəşfi gəmiçiliyə təkan vermişdir. Ərəb səyyahları Hind okeanına, Çinin və Hindistanın sahillərinə səfərlər etmişlər. İtaliyalı Marko Polo (XIII əsr) «İpək yolu» ilə Mərkəzi Asiya və Çinə səyahət edərək qiymətli coğrafi məlumatlar toplamışdır.\n\nBöyük coğrafi kəşflər dövrü (XV–XVII əsrlər) intibah dövründə elm və mədəniyyətin çiçəklənməsi ilə başladı. Xristofor Kolumb 1492–1493-cü illərdə Amerika sahillərinə çatdı. 1498-ci ildə portuqaliyalı Vasko da Qama Afrikanı dolanaraq Hindistana dəniz yolunu açdı. 1497-ci ildə Con Kabot Şimali Amerika sahillərini kəşf etdi. 1519–1522-ci illərdə F. Magellanın rəhbərliyi ilə ilk dünya səyahəti təşkil olundu və Yerin kürə şəklində olduğu praktiki olaraq sübut edildi.\n\nYeni dövrdə coğrafi kəşflər (XVIII–XIX əsrlər) zamanı Ceyms Kuk Avstraliyanın sərbəst materik olmasını müəyyən etdi. 1803–1806-cı illərdə İ. Kruzenştern və Y. Lisyanski dünya səyahətini başa çatdırdılar. 1820-ci ildə F. Bellinshauzen və M. Lazarev Antarktida materikini kəşf etdilər.\n\nMüasir coğrafi tədqiqatlar süni peyklər, kosmik stansiyalar və aerokosmik üsullardan istifadə etməklə aparılır. Azərbaycanda coğrafiya elminin inkişafında antik müəlliflərdən sonra Nizami Gəncəvi, Əbdül Rəşid Bakuvi, Hacı Zeynalabdin Şirvani, Abbasqulu ağa Bakıxanov, İsmayıl bəy Qutqaşınlı, Həsən bəy Zərdabi, Qafur Rəşad Mirzəzadə və Məhəmmədhəsən Baharlının xüsusi xidmətləri olmuşdur.",
+  "image": "https://img.cografiya.org/articles/qedim-xeriteler.jpg",
+  "alt": "Qədim xəritələr və coğrafiya elminin inkişafı",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Hər bir fənni öyrənərkən ona aid biliklərin necə toplandığını, hansı inkişaf mərhələlərini keçdiyini bilmək lazımdır. Coğrafiya elmi birdən-birə yaranmamışdır. Coğrafi biliklər minillər ərzində tədricən toplanmışdır. Qədim zamanlarda insanlar Yer kürəsi haqqında çox məhdud biliklərə malik idilər. Onlar yalnız öz yaşadıqları əraziləri tanımışlar. Lakin tədricən ətraf ərazilərə maraq artır, insanlar yeni-yeni torpaqlar kəşf edir, müxtəlif təbiət hadisələrini öyrənməyə çalışırdılar."
+    },
+    {
+      "type": "h2",
+      "text": "Qədim dünyada coğrafi biliklər"
+    },
+    {
+      "type": "p",
+      "text": "Qədim dünyada insanlar Yer haqqında əsl elmi biliklərə malik deyildilər. Yerin kiçik və müstəvi formasında olması təsəvvür edilirdi və bu ilk coğrafi təsəvvürlər qədim Şərqdə yaranmışdı. **Eratosfen** (e.ə. III–II əsrlər) ilk dəfə elmə *coğrafiya* anlayışını gətirmişdir. «Yeri təsvir edirəm» mənasını verən bu anlayış onun «Qeoqrafika» kitabının adından götürülmüşdür. O, həmçinin ilk coğrafiya xəritəsinin də müəllifi kimi tanınmışdır.",
+      "image": {
+        "src": "https://img.cografiya.org/articles/qedim-xeriteler.jpg",
+        "alt": "Qədim xəritələr",
+        "caption": "Şəkil 3. Qədim xəritələr",
+        "align": "right",
+        "size": "md"
+      }
+    },
+    {
+      "type": "p",
+      "text": "Qədim yunan alimi **Aristotel** ilk dəfə olaraq Yerin kürə şəklində olmasını elmi cəhətdən sübut etmişdir. O, bunu Ayın tutulması zamanı kölgənin dairəvi olması ilə izah edirdi. Yunan alimi **Strabonun** (e.ə. I əsr) 17 cildlik «Coğrafiya» əsərində bir çox ərazilərin, xüsusilə qədim vətənimiz Qafqaz Albaniyasının təbii şəraiti, məhsuldar torpaqları, Kür və Araz çayları haqqında geniş məlumat verilmişdir."
+    },
+    {
+      "type": "p",
+      "text": "Coğrafiyanın inkişafında **Ptolemeyin** də (b.e.-nın II əsri) xüsusi rolu olmuşdur. O, xəritə tərtibində ilk dəfə olaraq dərəcə torundan — meridian və paralellərdən istifadə etmiş, bir çox ərazilərin coğrafi koordinatlarını təyin etmiş və təsvirini vermişdir."
+    },
+    {
+      "type": "h2",
+      "text": "Orta əsrlərdə coğrafiyanın inkişafı (V–XIV əsrlər)"
+    },
+    {
+      "type": "p",
+      "text": "Bu dövr, əslində, elmin tənəzzülü dövrüdür. Orta əsrlərdə bir sıra mühüm elmi ideyalar unudulmuş, dini təsəvvürlər hakim mövqe tutmuşdu. Bununla belə, kartoqrafiyanın inkişafı, gəmiçilikdə qiymətli cihazların — sama qlobusu, astrolabiya və kompasın kəşfi dəniz və okeanların öyrənilməsinə təkan vermişdir. Ərəb səyyahları Hind okeanına, Afrikanın şərq sahillərinə, Çinə və Hindistana cəsarətli səfərlər edirdilər.",
+      "image": {
+        "src": "https://img.cografiya.org/articles/ptolemey-xeritesi.jpg",
+        "alt": "Ptolemeyin dünya xəritəsinin bir hissəsi",
+        "caption": "Şəkil 4. Ptolemeyin dünya xəritəsinin bir hissəsi",
+        "align": "left",
+        "size": "md"
+      }
+    },
+    {
+      "type": "p",
+      "text": "Orta əsrlərdə ən mühüm kəşflərdən biri də vikinqlərin XI əsrdə İslandiyaya, oradan Qrenlandiyaya və Şimali Amerika sahillərinə çatmaları olmuşdur. «İpək yolu» adı ilə məşhur olan marşrutla səyahət edən italiyalı **Marko Polonun** (XIII əsr) Mərkəzi Asiya və Çinə aid coğrafi məlumatlar toplanmasında xüsusi xidmətləri olmuşdur."
+    },
+    {
+      "type": "h2",
+      "text": "Böyük coğrafi kəşflər dövrü (XV–XVII əsrlər)"
+    },
+    {
+      "type": "p",
+      "text": "İntibah dövründə elm və mədəniyyətin çiçəklənməsi başladı və bu özünü coğrafiya elminin inkişafında da göstərdi. Şərq ölkələrinin, xüsusilə Hindistana dəniz yolu axtarmaq məqsədilə bir çox ekspedisiyalar təşkil edildi:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Xristofor Kolumb (1492–1493):** Atlantik okeanını keçərək ilk dəfə Amerika sahillərinə çatdı. Sonralar bu qitə onun haqqında ətraflı məlumat vermiş Ameriqo Vespuççinin şərəfinə Amerika adlandırıldı.",
+        "**Vasko da Qama (1498):** Afrikanı dolanaraq Hindistana dəniz yolunu açdı.",
+        "**Con Kabot (1497):** Şimali Amerika sahillərini kəşf etdi.",
+        "**Fernan Magellan (1519–1522):** Onun rəhbərliyi ilə ilk dünya səyahəti təşkil olundu. Bu səyahət Yerin kürə şəklində olduğunu və vahid Dünya okeanının mövcudluğunu praktiki olaraq sübut etdi."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Yeni dövrdə coğrafi kəşflər (XVIII–XIX əsrlər)"
+    },
+    {
+      "type": "p",
+      "text": "Yeni dövrdə də okeanlarda yeni ərazilərin axtarışı və materiklərin daxili hissələrinin öyrənilməsi davam etdirildi. 1606-cı ildə V. Yansonun rəhbərliyi ilə hollandiyalılar Avstraliyanın qərb sahillərinə gəlmiş, 1642-ci ildə Abel Tasman onun müxtəlif ərazilərini öyrənmişdir. İngilis dəniz səyyahı **Ceyms Kuk** üç dünya səyahəti edərək Avstraliyanın sərbəst materik olmasını müəyyən etmişdir. 1803–1806-cı illərdə rus səyyahları **İ. Kruzenştern** və **Y. Lisyanski** dünya səyahətini başa çatdırdılar. 1820-ci ildə **F. Bellinshauzen** və **M. Lazarev** Antarktida materikini kəşf etdilər."
+    },
+    {
+      "type": "h2",
+      "text": "Müasir coğrafi tədqiqatlar və Azərbaycanda coğrafiyanın inkişafı"
+    },
+    {
+      "type": "p",
+      "text": "Müasir dövrdə süni peyklər və kosmik stansiyalar vasitəsilə, aerokosmik üsullardan istifadə etməklə aparılan tədqiqatlar coğrafiyanın inkişafında mahiyyətcə yeni bir mərhələ açır. Əksər bəşəri problemlərin həllində bütün dünya alimlərinin birgə fəaliyyəti həyata keçirilir."
+    },
+    {
+      "type": "p",
+      "text": "Azərbaycan ərazisinin öyrənilməsi tarixi qədim dövrlərə gedib çıxır. Antik dövr alimlərindən Herodotun, Plutarxın, Ptolemeyin, xüsusilə Strabonun əsərlərində Azərbaycan haqqında geniş məlumat verilmişdir. XI–XII əsrlərdə böyük **Nizami** öz poemalarında təbiət hadisələrinə, o cümlədən 1139-cu il Gəncə zəlzələsinə aid məlumatlar vermişdir. XIV–XV əsrlərdə **Əbdül Rəşid Bakuvinin**, XVIII əsrdə səyyah və coğrafiyaşünas **Hacı Zeynalabdin Şirvaninin**, sonrakı dövrlərdə isə **Abbasqulu ağa Bakıxanovun**, **İsmayıl bəy Qutqaşınlının**, **Həsən bəy Zərdabinin**, **Qafur Rəşad Mirzəzadənin** və **Məhəmmədhəsən Baharlının** xidmətləri xüsusi qeyd edilməlidir."
+    }
+  ]
+},
+    {
       "id": "avropanin-cografi-movqeyi-ve-sahil-xetleri",
       "date": "2026-12-13",
       "read": 5,
@@ -2852,19 +2949,6 @@
           "text": "Qlobusda eyni anda Yerin yarısı görünür, meridianlar və paralellər hər yerdə bir-birinə perpendikulyar çəkilir. Üzərində fiziki və siyasi xəritə təsvir olunur."
         }
       ]
-    },
-    {
-      "id": "cografiya-elminin-inkisaf-merheleleri",
-      "date": "2026-10-26",
-      "read": 6,
-      "tag": "Coğrafiya tarixi",
-      "color": "geo",
-      "title": "Coğrafiya Elminin İnkişaf Mərhələləri və Tarixi Şəxsiyyətlər",
-      "summary": "Qədim dövrdən müasir dövrədək coğrafiya elminin inkişafı, böyük coğrafi kəşflər, görkəmli alimlər və səyyahların elmi nailiyyətləri.",
-      "body": "Coğrafiya elmi bəşəriyyətin yaranmasından bu günə qədər uzun və zəngin inkişaf yolu keçmişdir. Yerin quruluşunun, iqliminin, dənizlərin və materiklərin öyrənilməsi müxtəlif dövrlərdə yaşamış alim və səyyahların fəaliyyəti sayəsində mümkün olmuşdur. Coğrafiya elminin inkişafını beş əsas mərhələyə bölmək olar.\n\n1. Qədim dövr\n\nQədim dövrdə coğrafiya əsasən Yerin forması, ölçüləri və məlum ərazilərin təsviri ilə inkişaf etməyə başlamışdır.\n\nAristotel (b.e.ə. IV əsr): Yerin kürə formasında olmasına dair elmi əsaslandırmalar təqdim etmişdir.\n\nEratosfen (b.e.ə. III əsr): Yerin çevrəsinin uzunluğunu hesablamış və \"coğrafiya\" terminini işlətmişdir. Coğrafiyanın müstəqil elm kimi inkişafına mühüm töhfə vermişdir.\n\nKratet Malosski (b.e.ə. II əsr): Qədim dövrdə qlobus hazırlayan alimlərdən biri olmuşdur.\n\nHipparx (b.e.ə. II əsr): Coğrafi koordinat sisteminin inkişafına, enlik və uzunluq anlayışlarının tətbiqinə töhfə vermişdir.\n\nStrabon (I əsr): \"Coğrafiya\" əsərində qədim dövrdə məlum olan ərazilər, o cümlədən Kür və Araz çayları və Xəzər dənizi haqqında məlumatlar vermişdir.\n\nKlavdi Ptolemey (II əsr): \"Coğrafiya\" əsərini yazmış, paralel və meridianlardan istifadə etmiş, müxtəlif məntəqələrin koordinatlarını göstərmişdir.\n\n2. Orta əsrlər dövrü\n\nOrta əsrlərdə Şərq alimləri coğrafi biliklərin, astronomiyanın, xəritəçiliyin və Yer ölçülərinin öyrənilməsinin inkişafına mühüm töhfələr vermişlər.\n\nƏl-Biruni (X-XI əsrlər): Yerin ölçülərini hesablamış, coğrafiya və astronomiya sahələrində mühüm tədqiqatlar aparmışdır.\n\nNəsirəddin Tusi (XIII əsr): 1259-cu ildə Marağa rəsədxanasının yaradılmasına rəhbərlik etmiş, astronomiyanın inkişafına töhfə vermişdir.\n\nKəriməddin Salmasi (XIII əsr): Orta əsrlərdə coğrafi təsvirlər və qlobuslarla bağlı fəaliyyəti ilə əlaqələndirilən şəxsiyyətlərdəndir.\n\nNikolay Kopernik (XV-XVI əsrlər): Yerin və digər planetlərin Günəş ətrafında hərəkət etdiyini əsas götürən heliosentrik sistem nəzəriyyəsini irəli sürmüşdür.\n\n3. Böyük coğrafi kəşflər dövrü\n\nXV-XVII əsrlərdə dəniz səyahətləri genişlənmiş, yeni dəniz yolları və ərazilər haqqında məlumatlar toplanmışdır. Bu dövr dünya xəritəsinin dəqiqləşməsində mühüm rol oynamışdır.\n\nMartin Behaym (1492): Bu günədək qorunub saxlanılan ən qədim Yer qlobusunu hazırlamışdır. Qlobus \"Yer alması\" adı ilə tanınır.\n\nXristofor Kolumb (1492): Atlantik okeanını keçərək Amerika qitəsinə çatmışdır.\n\nVasko da Qama (1497-1499): Afrikanın cənubundan keçərək Avropadan Hindistana dəniz yolunu açmışdır.\n\nFernan Magellan (1519-1521): İlk dünya səyahətinə rəhbərlik etmiş, lakin səyahət zamanı Filippində həlak olmuşdur.\n\nXuan Sebastyan Elkano (1522): Magellanın başladığı dünya səyahətini başa çatdırmışdır.\n\nGerard Merkator (XVI əsr): 1569-cu ildə məşhur dünya xəritəsini hazırlamışdır. \"Atlas\" adlı xəritələr toplusu 1595-ci ildə nəşr edilmişdir.\n\nVillem Yanszon (1606): Avstraliya sahillərinə çatmış ilk avropalı səyyahlardan biri hesab olunur.\n\nAbel Tasman (1642-1644): Tasmaniya və Yeni Zelandiya ərazilərini avropalılara tanıtmışdır.\n\n4. Yeni dövr\n\nYeni dövrdə coğrafi kəşflərlə yanaşı, elmi ekspedisiyalar, fiziki və iqtisadi coğrafiyanın inkişafı, təbiət hadisələrinin öyrənilməsi də genişlənmişdir.\n\nSemyon Dejnyov (XVII əsr): Asiyanın şimal-şərq sahillərini tədqiq etmiş və Asiya ilə Şimali Amerikanı ayıran boğazdan keçmişdir.\n\nCeyms Kuk (XVIII əsr): Üç böyük Sakit okean ekspedisiyasına rəhbərlik etmiş, Avstraliya, Yeni Zelandiya və Sakit okean adalarının xəritələşdirilməsinə töhfə vermişdir.\n\nVitus Berinq (XVIII əsr): Asiyanın şimal-şərq sahillərini və Şimali Amerika istiqamətindəki dəniz yollarını tədqiq etmişdir.\n\nMixail Lomonosov (XVIII əsr): Coğrafiya elminin, kartoqrafiyanın və iqtisadi coğrafiyanın inkişafına töhfə vermişdir.\n\nİmmanuel Kant və Pyer Laplas (XVIII əsr): Günəş sisteminin yaranmasına dair kosmoqonik fərziyyələr irəli sürmüşlər.\n\nAleksandr Humboldt (1799-1804): Cənubi və Mərkəzi Amerikada tədqiqatlar aparmış, iqlim, bitki örtüyü və yüksəklik qurşaqları arasındakı əlaqələri öyrənmişdir.\n\nFaddey Bellinshauzen və Mixail Lazarev (1820): Antarktida ətrafında ekspedisiya apararaq materikin kəşfində mühüm rol oynamışlar.\n\nCeyms Klark Ross (1831, 1841): Şimal maqnit qütbünün yerləşdiyi ərazinin müəyyənləşdirilməsində və Antarktika tədqiqatlarında mühüm rol oynamışdır.\n\nA. Aleksandrov (1847): Bazardüzü zirvəsinə ilk qalxan şəxs kimi bəzi mənbələrdə qeyd olunur.\n\nDevid Livinqston (XIX əsr): Afrikada tədqiqatlar aparmış, Zambezi çayını, Viktoriya şəlaləsini və bir sıra gölləri öyrənmişdir.\n\nÇellencer ekspedisiyası (1872-1876): Dünya okeanının dərinliklərini, suyunun xüsusiyyətlərini və canlı aləmini sistemli şəkildə tədqiq etmişdir.\n\nRobert Piri (1909): Şimal qütbünə çatdığını bildirmişdir, lakin bu nailiyyətin təsdiqi ilə bağlı mübahisələr mövcuddur.\n\nRoald Amundsen (1911): Cənub qütbünə çatan ilk insan olmuşdur. Robert Skottun ekspedisiyası isə 1912-ci ildə qütbə çatmışdır.\n\nAlfred Vegener (XX əsrin əvvəlləri): Materiklərin dreyfi nəzəriyyəsini irəli sürmüşdür.\n\nAtom buzqıran gəmisi Arktika (1977): Şimal qütbünə suüstü dəniz marşrutu ilə çatan ilk gəmi olmuşdur.\n\n5. Ən yeni dövr\n\nMüasir dövrdə coğrafiya elmi peyk texnologiyaları, məsafədən zondlama, rəqəmsal xəritəçəkmə və coğrafi informasiya sistemlərinin tətbiqi ilə sürətlə inkişaf etmişdir.\n\nRocer Tomlinson (XX əsr): Müasir Coğrafi İnformasiya Sistemlərinin (CİS/GIS) inkişafında əsas rol oynamış və bu sahənin banilərindən biri hesab edilmişdir.\n\nTur Heyerdal (XX əsr): \"Kon-Tiki\" salı ilə Sakit okeanda səyahət etmiş, qədim insanların okeanlar vasitəsilə uzaq məsafələrə səyahət edə bilməsi ehtimalını araşdırmışdır.\n\nNəticə: Coğrafiya elmi qədim dövrdə Yerin forması və ölçülərinin öyrənilməsindən başlayaraq müasir dövrdə peyk müşahidələri və rəqəmsal xəritəçəkməyə qədər böyük inkişaf yolu keçmişdir. Alimlərin və səyyahların tədqiqatları Yer haqqında biliklərin genişlənməsinə və müasir coğrafiyanın formalaşmasına şərait yaratmışdır.",
-      "image": "https://img.cografiya.org/articles/seyyahlar.jpg",
-      "alt": "Coğrafiya elminin inkişaf tarixi, qədim xəritələr və Yer kürəsinin öyrənilməsi",
-      "blocks": []
-    }
+    
   ]
 }
