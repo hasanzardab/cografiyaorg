@@ -123,36 +123,38 @@
         hub.classList.remove('hidden');
 
         const results = shownResults();
-        const cards = Object.values(EXAMS).map(ex => {
+        const cards = Object.values(EXAMS).map((ex, i) => {
             const r = results[ex.id];
-            const a = el('button', 'exam-card text-left bg-slate-800 border border-slate-700 rounded-2xl p-6 hover:border-geo-500/60 hover:bg-slate-800/80 transition flex flex-col focus-visible:outline');
+            const a = el('button', 'exam-card color-card text-left');
             a.type = 'button';
+            const COLORS = [['#be185d', '#831843'], ['#0369a1', '#1e3a8a'], ['#047857', '#134e4a'], ['#6d28d9', '#4c1d95'], ['#c2410c', '#7c2d12']];
+            a.style.backgroundImage = 'linear-gradient(140deg,' + COLORS[i % COLORS.length].join(',') + ')';
             a.addEventListener('click', () => renderIntro(ex.id));
 
             const top = el('div', 'flex items-center justify-between mb-4');
-            const ic = el('span', 'w-12 h-12 rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-center text-2xl', ex.icon);
+            const ic = el('span', 'w-12 h-12 rounded-xl color-chip flex items-center justify-center text-2xl', ex.icon);
             ic.setAttribute('aria-hidden', 'true');
-            top.append(ic, el('span', 'px-2.5 py-1 rounded-lg text-[10px] font-bold border ' + (LEVEL_STYLE[ex.level] || 'bg-slate-700 text-slate-300 border-slate-600'), ex.level));
+            top.append(ic, el('span', 'px-2.5 py-1 rounded-lg text-[10px] font-bold color-chip', ex.level));
 
-            const code = el('div', 'text-[10px] font-black uppercase tracking-wider text-geo-400', ex.code + ' · ' + ex.kind);
+            const code = el('div', 'text-[10px] font-black uppercase tracking-wider color-soft', ex.code + ' · ' + ex.kind);
             const h = el('h3', 'text-lg font-extrabold text-white mt-1', ex.title);
-            const p = el('p', 'text-xs text-slate-400 leading-relaxed mt-2 mb-4 flex-grow', ex.desc);
+            const p = el('p', 'text-xs color-soft leading-relaxed mt-2 mb-4 flex-grow', ex.desc);
 
-            const meta = el('div', 'grid grid-cols-3 gap-2 text-center border-t border-slate-700 pt-4');
+            const meta = el('div', 'grid grid-cols-3 gap-2 text-center border-t color-line pt-4');
             [[ex.questions.length, 'sual'], [fmtLimit(ex.time), 'vaxt'], [ex.pass + '/' + ex.questions.length, 'keçid balı']].forEach(([v, l]) => {
                 const c = el('div');
-                c.append(el('strong', 'block text-sm text-white', String(v)), el('span', 'text-[10px] text-slate-500 uppercase tracking-wide', l));
+                c.append(el('strong', 'block text-sm text-white', String(v)), el('span', 'text-[10px] color-soft uppercase tracking-wide', l));
                 meta.appendChild(c);
             });
 
             a.append(top, code, h, p, meta);
 
             if (r) {
-                const b = el('div', 'mt-4 text-[11px] font-semibold rounded-lg px-3 py-2 ' + (r.passed ? 'bg-emerald-500/10 text-emerald-300' : 'bg-slate-900 text-slate-400'),
+                const b = el('div', 'mt-4 text-[11px] font-semibold rounded-lg px-3 py-2 ' + 'color-chip',
                     (r.passed ? '✓ Keçid balı əldə edilib · ' : '') + 'Ən yaxşı nəticə: ' + r.best + '/' + r.total + ' · ' + r.attempts + ' cəhd');
                 a.appendChild(b);
             }
-            a.appendChild(el('span', 'mt-4 text-xs font-bold text-geo-400', 'İmtahana bax →'));
+            a.appendChild(el('span', 'mt-4 self-start home-game-go', 'İmtahana bax'));
             return a;
         });
         hub.replaceChildren(...cards);

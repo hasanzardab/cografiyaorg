@@ -2,7 +2,6 @@
 (function () {
     'use strict';
     const box = document.getElementById('home-games-list');
-    if (!box) return;
 
     // Hər mövzunun öz rəngi və təsviri (viewBox 0 0 120 80)
     const ART = {
@@ -27,7 +26,7 @@
     };
     const DEFAULT = ['globe', 'linear-gradient(140deg,#334155,#0f172a)'];
 
-    function card(g) {
+    function card(g, full) {
         const theme = THEMES[g.id] || DEFAULT;
         const a = document.createElement('a');
         a.href = /^[\w\-./]+\.html(#.*)?$/.test(g.url || '') ? g.url : 'tools.html#oyunlar';
@@ -45,13 +44,23 @@
         icon.textContent = g.icon || '🎮';
         const h = document.createElement('h3');
         h.textContent = g.title;
+        const extra = [];
+        if (full && g.description) {
+            const p = document.createElement('p');
+            p.className = 'home-game-desc';
+            p.textContent = g.description;
+            extra.push(p);
+        }
         const go = document.createElement('span');
         go.className = 'home-game-go';
         go.textContent = 'Oyuna başla';
 
-        a.append(art, icon, h, go);
+        a.append(art, icon, h, ...extra, go);
         return a;
     }
+
+    window.gameCard = card; // Oyunlar səhifəsi (js/games.js) də istifadə edir
+    if (!box) return;
 
     function message(text) {
         const p = document.createElement('p');
@@ -64,7 +73,7 @@
         .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(d => {
             const list = (d.items || []).slice().reverse();
-            if (list.length) box.replaceChildren(...list.map(card));
+            if (list.length) box.replaceChildren(...list.map(g => card(g)));
             else message('Hələ oyun yoxdur.');
         })
         .catch(() => message('Oyunlar yüklənmədi. Səhifəni yeniləyin.'));

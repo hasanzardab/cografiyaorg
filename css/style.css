@@ -371,3 +371,14 @@ html:not(.dark) #page-tools .bg-slate-50 { background-color: #fff; }
 .home-test p, .home-test-meta { font-size: .72rem; opacity: .9; }
 .home-test .home-game-go { margin-top: .25rem; }
 @media (prefers-reduced-motion: reduce) { .home-test { transition: none; } .home-test:hover { transform: none; } }
+
+/* İmtahanlar və Oyunlar səhifələrinin rəngli kartları */
+.color-card { padding: 1.5rem; border-radius: 1.25rem; color: #fff; transition: transform .2s; }
+.color-card:hover { transform: translateY(-3px); }
+.color-card:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
+.color-chip { background: rgba(0, 0, 0, .28); color: #fff; }
+.color-soft { color: rgba(255, 255, 255, .85); }
+.color-line { border-color: rgba(255, 255, 255, .25); }
+.home-game-desc { position: relative; margin: 0 0 .9rem; font-size: .75rem; line-height: 1.5; text-shadow: 0 1px 4px rgba(0, 0, 0, .5); }
+.home-game-desc ~ .home-game-go { margin-top: auto; }
+@media (prefers-reduced-motion: reduce) { .color-card { transition: none; } .color-card:hover { transform: none; } }
