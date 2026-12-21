@@ -1,6 +1,6 @@
 // Coğrafiya.org service worker
 // VERSION scripts/build.mjs tərəfindən build zamanı avtomatik yaradılır.
-const VERSION = 'v26';
+const VERSION = 'v27';
 const STATIC_CACHE = `cografiya-static-${VERSION}`;
 const DATA_CACHE = `cografiya-data-${VERSION}`;
 const CDN_CACHE = `cografiya-cdn-${VERSION}`;
@@ -21,6 +21,7 @@ const PRECACHE = [
   '/js/main.js',
   '/js/theme.js',
   '/js/articles.js',
+  '/js/home-games.js',
   '/js/lessons.js',
   '/js/cards.js',
   '/js/stats.js',

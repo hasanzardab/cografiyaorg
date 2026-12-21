@@ -20,7 +20,7 @@ Abituriyentlər, müəllimlər (MİQ/Sertifikasiya) və coğrafiya həvəskarlar
 ├── 404.html          # Tapılmadı səhifəsi
 ├── data/news.json    # Xəbər lentinin məlumat mənbəyi
 ├── data/tests.json   # Əsas səhifədəki "Son əlavə edilmiş testlər"
-├── data/articles.json # Məqalələr (articles.html və əsas səhifədəki "Son Məqalələr")
+├── data/articles.json # Məqalələr (articles.html)
 ├── data/lessons.json  # Videodərslər (articles.html → "Dərslər" bölməsi)
 ├── data/maps.json    # Xəritələr səhifəsindəki kartlar (xəritələr və simulyasiyalar)
 ├── data/games.json   # Oyunlar səhifəsindəki oyun kartları
