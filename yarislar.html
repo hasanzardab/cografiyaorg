@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="az" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yarışlar | Coğrafiya.org</title>
+    <meta name="description" content="Sinifdə cütlərlə, qruplarla və məktəblərarası coğrafiya yarışları.">
+    <meta name="theme-color" content="#047857">
+    <meta property="og:title" content="Yarışlar | Coğrafiya.org">
+    <meta property="og:description" content="Sinifdə cütlərlə, qruplarla və məktəblərarası coğrafiya yarışları.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon/favicon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@0.469.0"></script>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icon/apple-touch-icon.png">
+    <script src="/js/pwa.js" defer></script>
+    <script src="js/theme.js"></script>
+    <script src="/js/layout.js" defer></script>
+    <script src="/js/winter.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-full selection:bg-geo-600 selection:text-white">
+    <a href="#main-content" class="skip-link sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-xl focus:shadow-lg">Əsas məzmuna keç</a>
+
+    <div id="site-header"></div>
+
+    <main id="main-content" tabindex="-1" class="flex-grow">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+            <h1 class="text-3xl font-black text-slate-900 text-center mb-6">Coğrafiya yarışları</h1>
+            <p id="yaris-msg" role="alert" hidden class="mb-4 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700"></p>
+            <div id="yaris-app"><noscript>Yarışlar üçün JavaScript lazımdır.</noscript></div>
+        </div>
+    </main>
+    <script src="js/stats.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/exams-data.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/yaris-core.js" defer></script>
+    <script src="js/yaris.js" defer></script>
+    <div id="site-footer"></div>
+</body>
+</html>

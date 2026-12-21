@@ -142,6 +142,17 @@ Kodu dəyişmədən və GitHub-a yükləmədən imtahan, məqalə, videodərs, x
   - "Gizlət" bazadakı elementi dərc etmədən saxlayır. Mövcud quraşdırmada `supabase/admin.sql` faylını təkrar işə salın (təhlükəsizdir), çünki cədvələ yeni `article` və `lesson` növləri əlavə olunub.
 - Yazma icazəsi yalnız `admins` cədvəlindəki hesablara verilir (RLS). Oxumaq hamıya açıqdır, ancaq dərc olunmuş sətirlər görünür.
 
+## Yarışlar (yarislar.html)
+
+Fərdi, cütlərlə, qruplarla və məktəblərarası yarış. Müəllim hesabla daxil olur, şagirdlər 6 rəqəmli kodla hesabsız qoşulur.
+
+**Quraşdırma (bir dəfə):** Supabase -> SQL Editor-də `supabase/yaris.sql` faylını işə salın.
+
+- Bal: düzgün cavab `100 + 50 × (qalan vaxt / ümumi vaxt)`, səhv cavab 0.
+- Komanda balı üzvlərin ortasıdır. Məktəb balı hər məktəbdən eyni sayda ən yaxşı nəticənin ortasıdır.
+- Cavablar serverdə yoxlanılır. Ancaq saytdakı hazır imtahanların cavabları `js/exams-data.js`-də açıqdır; ciddi yarış üçün "Öz suallarım" seçin.
+- İstənilən qeydiyyatlı istifadəçi yarış yarada bilər. 30 gündən köhnə yarışlar yeni yarış yaradılanda silinir.
+
 ## Oyunlar, xəritələr və simulyasiyalar
 
 GeoAtlas-dan köçürülən səhifələr saytın başlıq/altlıq qabığında və yaşıl-mavi temasında açılır, menyular dəyişməyib. Xəritə və simulyasiya kartları `data/maps.json`-dan oxunur (`xeriteler.html`).
