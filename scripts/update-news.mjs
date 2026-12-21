@@ -45,9 +45,33 @@ function parse(html) {
   return out.filter(x => !seen.has(x.id) && seen.add(x.id));
 }
 
-const res = await fetch(SOURCE_URL, { headers: { 'user-agent': 'cografiya.org-news-bot/1.0', 'accept-language': 'az' } });
-if (!res.ok) throw new Error('Mənbə cavab vermir: HTTP ' + res.status);
-const fresh = parse(await res.text());
+// Bağlantı kəsilərsə (ECONNRESET və s.) bir neçə dəfə yenidən cəhd edilir
+async function download(tries = 4) {
+  for (let n = 1; ; n++) {
+    try {
+      const res = await fetch(SOURCE_URL, {
+        headers: { 'user-agent': 'Mozilla/5.0 (compatible; cografiya.org-news-bot/1.0)', 'accept-language': 'az' },
+        signal: AbortSignal.timeout(30000)
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return await res.text();
+    } catch (e) {
+      console.log(`Cəhd ${n}/${tries} alınmadı: ${e.cause?.code || e.message}`);
+      if (n === tries) return null;
+      await new Promise(r => setTimeout(r, n * 10000));
+    }
+  }
+}
+
+const html = await download();
+if (html === null) {
+  // Müvəqqəti şəbəkə xətası workflow-u yıxmır; 7 gündən çox xəbər gəlməyibsə, xəta verilir
+  const { updated } = JSON.parse(await readFile(FILE, 'utf8'));
+  if (Date.now() - Date.parse(updated) > 7 * 864e5) throw new Error('Mənbəyə qoşulmaq olmur, son yenilənmə: ' + updated);
+  console.log('::warning::Mənbəyə qoşulmaq olmadı, növbəti dəfə yenidən yoxlanacaq.');
+  process.exit(0);
+}
+const fresh = parse(html);
 
 // Qoruyucu: heç nə tapılmadısa fayla toxunma və xəta ilə bitir (Actions bildiriş göndərir).
 if (fresh.length < 3) throw new Error('Parse alınmadı (' + fresh.length + ' xəbər). Saytın HTML quruluşu dəyişmiş ola bilər.');
