@@ -5,46 +5,27 @@
     const list = document.getElementById('home-tests-list');
     if (!list) return;
 
-    const STYLES = {
-        'imtahan': { badge: 'bg-rose-100 text-rose-800', label: 'Rəsmi imtahan' }
-    };
+    // Kartlar növbə ilə rənglənir
+    const COLORS = [['#be185d', '#831843'], ['#0369a1', '#1e3a8a'], ['#047857', '#134e4a'], ['#6d28d9', '#4c1d95']];
 
-    function buildCard(t) {
-        const st = STYLES[t.cat] || { badge: 'bg-slate-100 text-slate-700', label: 'Test' };
+    function buildCard(t, i) {
+        const [from, to] = COLORS[i % COLORS.length];
         const a = document.createElement('a');
         a.href = (typeof t.url === 'string' && /^quizzes\.html(\?[\w=&%-]*)?$/.test(t.url)) ? t.url : 'quizzes.html';
-        a.className = 'block bg-white border border-slate-200 rounded-2xl p-4 hover:shadow-md hover:border-ocean-500/40 transition group';
+        a.className = 'home-test';
+        a.style.backgroundImage = 'linear-gradient(140deg,' + from + ',' + to + ')';
 
-        const top = document.createElement('div');
-        top.className = 'flex items-center justify-between gap-2 mb-1.5';
-        const badge = document.createElement('span');
-        badge.className = 'px-2 py-0.5 rounded font-bold text-[10px] ' + st.badge;
-        badge.textContent = st.label;
-        top.appendChild(badge);
-        if (t.meta) {
-            const c = document.createElement('span');
-            c.className = 'text-[11px] font-semibold text-slate-400';
-            c.textContent = t.meta;
-            top.appendChild(c);
-        }
-        a.appendChild(top);
-
-        const h = document.createElement('h3');
-        h.className = 'text-sm font-bold text-slate-900 group-hover:text-ocean-600 transition';
-        h.textContent = t.title;
-        a.appendChild(h);
-
-        if (t.description) {
-            const p = document.createElement('p');
-            p.className = 'text-[11px] text-slate-500 mt-1 line-clamp-2';
-            p.textContent = t.description;
-            a.appendChild(p);
-        }
-
-        const go = document.createElement('span');
-        go.className = 'inline-block text-xs font-bold text-ocean-600 mt-2';
-        go.textContent = 'Testə başla →';
-        a.appendChild(go);
+        const add = (tag, cls, text) => {
+            if (!text) return;
+            const el = document.createElement(tag);
+            el.className = cls;
+            el.textContent = text;
+            a.appendChild(el);
+        };
+        add('span', 'home-test-meta', t.meta);
+        add('h3', '', t.title);
+        add('p', 'line-clamp-2', t.description);
+        add('span', 'home-game-go', 'Testə başla');
         return a;
     }
 
