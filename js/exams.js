@@ -46,6 +46,8 @@
             all[id] = {
                 attempts: prev.attempts + 1,
                 best: Math.max(prev.best || 0, entry.correct),
+                bestPoints: Math.max(prev.bestPoints || 0, entry.earnedPoints || entry.correct),
+                maxPoints: entry.maxPoints || entry.total,
                 last: entry.correct,
                 total: entry.total,
                 passed: !!(prev.passed || entry.passed),
@@ -141,7 +143,7 @@
             const p = el('p', 'text-xs color-soft leading-relaxed mt-2 mb-4 flex-grow', ex.desc);
 
             const meta = el('div', 'grid grid-cols-3 gap-2 text-center border-t color-line pt-4');
-            [[ex.questions.length, 'sual'], [fmtLimit(ex.time), 'vaxt'], [ex.pass + '/' + ex.questions.length, 'keçid balı']].forEach(([v, l]) => {
+            [[ex.questions.length, 'sual'], [fmtLimit(ex.time), 'vaxt'], [ex.pass + ' bal', 'keçid balı']].forEach(([v, l]) => {
                 const c = el('div');
                 c.append(el('strong', 'block text-sm text-white', String(v)), el('span', 'text-[10px] color-soft uppercase tracking-wide', l));
                 meta.appendChild(c);
@@ -151,7 +153,7 @@
 
             if (r) {
                 const b = el('div', 'mt-4 text-[11px] font-semibold rounded-lg px-3 py-2 ' + 'color-chip',
-                    (r.passed ? '✓ Keçid balı əldə edilib · ' : '') + 'Ən yaxşı nəticə: ' + r.best + '/' + r.total + ' · ' + r.attempts + ' cəhd');
+                    (r.passed ? '✓ Keçid balı əldə edilib · ' : '') + 'Ən yaxşı nəticə: ' + (r.bestPoints != null ? r.bestPoints + '/' + r.maxPoints + ' bal' : r.best + '/' + r.total) + ' · ' + r.attempts + ' cəhd');
                 a.appendChild(b);
             }
             a.appendChild(el('span', 'mt-4 self-start home-game-go', 'İmtahana bax'));
@@ -226,7 +228,7 @@
         const desc = el('p', 'text-sm text-slate-300 leading-relaxed mb-5', ex.desc);
 
         const facts = el('div', 'grid grid-cols-3 gap-3 mb-5');
-        [[ex.questions.length, 'Sual sayı'], [fmtLimit(ex.time), 'Vaxt limiti'], [ex.pass + ' / ' + ex.questions.length, 'Keçid balı']].forEach(([v, l]) => {
+        [[ex.questions.length, 'Sual sayı'], [fmtLimit(ex.time), 'Vaxt limiti'], [ex.pass + ' bal', 'Keçid balı']].forEach(([v, l]) => {
             const c = el('div', 'bg-slate-900 border border-slate-700 rounded-xl p-3 text-center');
             c.append(el('strong', 'block text-lg font-black text-white', String(v)), el('span', 'text-[10px] text-slate-500 uppercase tracking-wide', l));
             facts.appendChild(c);
@@ -246,7 +248,7 @@
 
         box.append(back, head, desc, facts, rules);
         const r = shownResults()[id];
-        if (r) box.appendChild(el('p', 'text-[11px] text-slate-400 mb-4', 'Əvvəlki ən yaxşı nəticən: ' + r.best + ' / ' + r.total + ' (' + r.attempts + ' cəhd)'));
+        if (r) box.appendChild(el('p', 'text-[11px] text-slate-400 mb-4', 'Əvvəlki ən yaxşı nəticən: ' + (r.bestPoints != null ? r.bestPoints + ' / ' + r.maxPoints + ' bal' : r.best + ' / ' + r.total) + ' (' + r.attempts + ' cəhd)'));
         if (hasImg) box.appendChild(el('p', 'text-[11px] text-slate-500 mb-4', 'Qeyd: bəzi suallar xəritə, diaqram və ya şəkil əsasındadır.'));
         const actions = el('div', 'flex flex-col sm:flex-row sm:items-center gap-3');
         actions.appendChild(start);
@@ -431,10 +433,13 @@
             return { n: pos + 1, q: q, picked: st.answers[pos], ok: st.answers[pos] === q.ans };
         });
         const correct = rows.filter(r => r.ok).length;
-        const passed = correct >= ex.pass;
+        const pointValue = q => Math.max(1, Number(q.pts) || 1);
+        const maxPoints = rows.reduce((sum, r) => sum + pointValue(r.q), 0);
+        const earnedPoints = rows.reduce((sum, r) => sum + (r.ok ? pointValue(r.q) : 0), 0);
+        const passed = earnedPoints >= ex.pass;
         const used = Math.min(Math.floor((Date.now() - st.startedAt) / 1000), ex.time || Infinity);
-        saveResult(ex.id, { correct: correct, total: total, passed: passed });
-        renderResult({ ex: ex, rows: rows, correct: correct, total: total, passed: passed, used: used, timedOut: !!timedOut });
+        saveResult(ex.id, { correct: correct, total: total, earnedPoints: earnedPoints, maxPoints: maxPoints, passed: passed });
+        renderResult({ ex: ex, rows: rows, correct: correct, total: total, earnedPoints: earnedPoints, maxPoints: maxPoints, passed: passed, used: used, timedOut: !!timedOut });
         state = null;
         saveRemote({ id: ex.id, correct: correct, total: total, passed: passed, used: used }).then(status => {
             const n = document.getElementById('exam-save-status');
@@ -469,7 +474,7 @@
 
     function renderResult(r) {
         const ex = r.ex;
-        const pct = Math.round((r.correct / r.total) * 100);
+        const pct = r.maxPoints ? Math.round((r.earnedPoints / r.maxPoints) * 100) : 0;
         const wrap = el('div', 'max-w-3xl mx-auto space-y-5');
 
         const card = el('div', 'bg-slate-800 border border-slate-700 rounded-2xl p-6 sm:p-8 text-center');
@@ -480,8 +485,8 @@
             el('div', 'text-[10px] font-black uppercase tracking-wider text-geo-400', ex.code + ' · ' + ex.title),
             el('h2', 'text-2xl font-black text-white mt-1', r.passed ? 'Keçid balını topladın!' : 'Bu dəfə keçid balına çatmadı'));
         if (r.timedOut) card.appendChild(el('p', 'text-xs text-amber-300 mt-1', 'Vaxt bitdi, imtahan avtomatik tamamlandı.'));
-        card.appendChild(el('div', 'text-5xl font-black mt-4 ' + (r.passed ? 'text-emerald-400' : 'text-rose-400'), r.correct + ' / ' + r.total));
-        card.appendChild(el('p', 'text-xs text-slate-400 mt-1', pct + '% · keçid balı ' + ex.pass + ' · sərf olunan vaxt ' + fmtTime(r.used)));
+        card.appendChild(el('div', 'text-5xl font-black mt-4 ' + (r.passed ? 'text-emerald-400' : 'text-rose-400'), r.earnedPoints + ' / ' + r.maxPoints + ' bal'));
+        card.appendChild(el('p', 'text-xs text-slate-400 mt-1', pct + '% · ' + r.correct + '/' + r.total + ' düzgün · keçid balı ' + ex.pass + ' · sərf olunan vaxt ' + fmtTime(r.used)));
         card.appendChild(el('p', 'text-sm text-slate-300 leading-relaxed mt-4 max-w-xl mx-auto', r.passed ? ex.passMsg : ex.failMsg));
         const sv = el('p', 'text-[11px] mt-3 text-slate-500', 'Nəticə yoxlanılır...');
         sv.id = 'exam-save-status';
