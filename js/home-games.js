@@ -1,0 +1,63 @@
+// Ana səhifə "Son Oyunlar": data/games.json-un sonundakı 4 oyun (yeni oyunu siyahının sonuna əlavə edin).
+(function () {
+    'use strict';
+    const box = document.getElementById('home-games-list');
+    if (!box) return;
+
+    // Hər mövzunun öz rəngi və təsviri (viewBox 0 0 120 80)
+    const ART = {
+        mountain: '<path d="M0 80L38 24l18 26 20-38 44 68z" fill="#fff" opacity=".22"/><path d="M76 12l11 17-8-3-6 6-7-4z" fill="#fff"/>',
+        plain: '<circle cx="92" cy="22" r="13" fill="#fff" opacity=".75"/><path d="M0 58q30-18 62-4t58-6v32H0z" fill="#fff" opacity=".2"/><path d="M0 72q40-16 72-4t48-2v14H0z" fill="#fff" opacity=".25"/>',
+        money: '<g fill="none" stroke="#fde68a" stroke-width="3"><circle cx="86" cy="34" r="24"/><circle cx="86" cy="34" r="16" opacity=".6"/></g><text x="86" y="42" text-anchor="middle" font-size="22" font-weight="900" fill="#fde68a">?</text>',
+        globe: '<g fill="none" stroke="#fff" stroke-width="1.5" opacity=".45"><circle cx="86" cy="42" r="34"/><ellipse cx="86" cy="42" rx="15" ry="34"/><path d="M52 42h68M58 24h56M58 60h56"/></g>'
+    };
+    const THEMES = {
+        'milyoncu': ['money', 'linear-gradient(140deg,#3b1d8f,#1e1250)'],
+        'duzenlik-tapmaca': ['plain', 'linear-gradient(140deg,#c2410c,#854d0e)'],
+        'dag-tapmaca': ['mountain', 'linear-gradient(140deg,#047857,#134e4a)'],
+        'carx': ['money', 'linear-gradient(140deg,#be185d,#831843)']
+    };
+    const DEFAULT = ['globe', 'linear-gradient(140deg,#0369a1,#1e3a8a)'];
+
+    function card(g) {
+        const theme = THEMES[g.id] || DEFAULT;
+        const a = document.createElement('a');
+        a.href = /^[\w\-./]+\.html(#.*)?$/.test(g.url || '') ? g.url : 'tools.html#oyunlar';
+        a.className = 'home-game';
+        a.style.backgroundImage = theme[1];
+
+        const art = document.createElement('span');
+        art.className = 'home-game-art';
+        art.setAttribute('aria-hidden', 'true');
+        art.innerHTML = '<svg viewBox="0 0 120 80" preserveAspectRatio="xMaxYMax slice">' + ART[theme[0]] + '</svg>';
+
+        const icon = document.createElement('span');
+        icon.className = 'home-game-icon';
+        icon.setAttribute('aria-hidden', 'true');
+        icon.textContent = g.icon || '🎮';
+        const h = document.createElement('h3');
+        h.textContent = g.title;
+        const go = document.createElement('span');
+        go.className = 'home-game-go';
+        go.textContent = 'Oyuna başla';
+
+        a.append(art, icon, h, go);
+        return a;
+    }
+
+    function message(text) {
+        const p = document.createElement('p');
+        p.className = 'text-xs text-slate-500';
+        p.textContent = text;
+        box.replaceChildren(p);
+    }
+
+    fetch('data/games.json')
+        .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(d => {
+            const list = (d.items || []).slice(-4).reverse();
+            if (list.length) box.replaceChildren(...list.map(card));
+            else message('Hələ oyun yoxdur.');
+        })
+        .catch(() => message('Oyunlar yüklənmədi. Səhifəni yeniləyin.'));
+})();

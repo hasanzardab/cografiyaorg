@@ -435,6 +435,18 @@
 "Resume",
 "Продолжить"
 ],
+"Son Oyunlar": [
+"Latest Games",
+"Новые игры"
+],
+"Bütün Oyunlar": [
+"All Games",
+"Все игры"
+],
+"Oyna və öyrən": [
+"Play and learn",
+"Играй и учись"
+],
 "Son Məqalələr": [
 "Latest Articles",
 "Последние статьи"
