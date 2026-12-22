@@ -92,6 +92,8 @@
         let session = null;
         try { session = (await sb.auth.getSession()).data.session; } catch (e) { /* qonaq */ }
         if (!session) { location.replace('giris.html?next=profil.html'); return; }
+        // Tətbiqdə edilən dəyişikliklər görünsün deyə məlumat serverdən təzələnir
+        try { session = (await sb.auth.refreshSession()).data.session || session; } catch (e) { /* oflayn: yerli məlumat */ }
         const user = session.user;
         saved = migrate(user.user_metadata || {});
         $('who').textContent = user.email || '';

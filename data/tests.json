@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "miq2",
+      "title": "Coğrafiya müəllimliyi üzrə sınaq 2",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=miq2",
+      "meta": "22 sual · 33 dəq",
+      "description": "Xəritə-sxem, diaqram və hesablama tipli 22 tapşırıq."
+    },
+    {
+      "id": "ksq6-9",
+      "title": "6-cı sinif: KSQ 9",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-9",
+      "meta": "10 sual · 45 dəq",
+      "description": "Ölkələrin coğrafi mövqeyi, əhali, irqlər və dinlər."
+    },
+    {
+      "id": "ksq7-1",
+      "title": "7-ci sinif: KSQ 1",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-1",
+      "meta": "10 sual · 45 dəq",
+      "description": "Coğrafi biliklər və böyük coğrafi kəşflər."
+    },
+    {
+      "id": "ksq9-6",
+      "title": "9-cu sinif: KSQ 6",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-6",
+      "meta": "18 sual · 45 dəq",
+      "description": "Əhali, demoqrafik siyasət, miqrasiya və əmək ehtiyatları."
+    },
+    {
+      "id": "ksq9-4a",
+      "title": "9-cu sinif: KSQ 4 (I variant)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-4a",
+      "meta": "10 sual · 45 dəq",
+      "description": "Ekoloji monitorinq, ekoloji siyasət və təbii zonalar."
+    },
+    {
+      "id": "ksq9-4b",
+      "title": "9-cu sinif: KSQ 4 (II variant)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-4b",
+      "meta": "10 sual · 45 dəq",
+      "description": "Ekoloji monitorinq, ekoloji siyasət və təbii zonalar."
+    },
+    {
       "id": "bsq8_1",
       "title": "BSQ 1: 8-ci sinif",
       "cat": "imtahan",

@@ -34,7 +34,7 @@
         a.style.backgroundImage = theme[1];
 
         const art = document.createElement('span');
-        art.className = 'home-game-art';
+        art.className = 'home-game-art home-game-art--' + theme[0];
         art.setAttribute('aria-hidden', 'true');
         art.innerHTML = '<svg viewBox="0 0 120 80" preserveAspectRatio="xMaxYMax slice">' + ART[theme[0]] + '</svg>';
 
