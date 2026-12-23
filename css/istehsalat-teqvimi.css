@@ -6,8 +6,12 @@ html.dark #teqvim{--bg:#000;--fg:#e8edf5;--line:#33415a;--h:#c5423a;--w:#4a2a30;
 #teqvim .g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}#teqvim .g i{font-style:normal;font-size:11px;border-bottom:1px solid var(--line)}#teqvim .g span{padding:4px 0}
 #teqvim .h{background:var(--h);color:#fff}#teqvim .w{background:var(--w)}#teqvim .t{background:var(--t)}#teqvim .s{background:var(--s)}
 #teqvim ul{margin:0;padding-left:16px;font-size:12px;list-style:disc}#teqvim p{margin:6px 0 2px}
-#teqvim .k{position:sticky;top:5rem;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line)}
-#teqvim .k button{border:2px solid var(--line);border-radius:8px;padding:4px 10px;margin:0 4px 4px 0}#teqvim .k button[aria-pressed=true]{border-color:var(--fg);font-weight:700}
-#teqvim .k output{display:block;font-size:13px}#teqvim .g span.off{opacity:.15}
+#teqvim .k{position:sticky;top:5rem;z-index:5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0;padding:10px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 16px -10px rgba(15,23,42,.35)}
+html.dark #teqvim .k{background:#0a0a0a}
+#teqvim .k button{min-height:36px;padding:4px 2px;border:2px solid transparent;border-radius:9px;font-size:12px;font-weight:600;line-height:1.2;box-shadow:inset 0 0 0 1px var(--line)}
+#teqvim .k button[aria-pressed=true]{border-color:var(--fg);font-weight:800}
+#teqvim .k output{grid-column:1/-1;text-align:center;font-size:12px;opacity:.75}
+@media(min-width:700px){#teqvim .k{grid-template-columns:repeat(6,minmax(0,1fr))}}
+#teqvim .g span.off{opacity:.15}
 #teqvim div.x{overflow-x:auto}#teqvim table{border-collapse:collapse;width:100%}#teqvim td,#teqvim th{border:1px solid var(--line);padding:4px 6px;text-align:right}#teqvim td:first-child,#teqvim th:first-child{text-align:left}
 @media print{#teqvim .k{position:static}}
