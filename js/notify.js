@@ -80,6 +80,7 @@
                     : kind === 'article' ? '/articles.html' : '/articles.html#dersler'
             });
             const groups = [
+                ['Təqvim', '📅', [{ id: 'page:istehsalat-teqvimi-2027', title: '2027-ci il istehsalat təqvimi', date: '2026-12-23', url: '/istehsalat-teqvimi.html' }]],
                 ['Testlər', '📝', unique(mine('exam').map(r => read('exam', r.data, r.id, r.created_at))
                     .concat(items(tests).map(x => read('exam', x))))],
                 // games.json: siyahının sonundakı oyun ən yenidir
