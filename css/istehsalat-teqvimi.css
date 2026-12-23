@@ -1,0 +1,13 @@
+/* İstehsalat təqvimi səhifəsi */
+#teqvim{--bg:#f8fafc;--fg:#1e293b;--line:#cbd5e1;--h:#b3261e;--w:#f6d9d6;--t:#cfe3f5;--s:#fbe7a8;max-width:960px;margin:0 auto;padding:24px 16px;color:var(--fg);font-size:14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html.dark #teqvim{--bg:#000;--fg:#e8edf5;--line:#33415a;--h:#c5423a;--w:#4a2a30;--t:#1f4264;--s:#6a5415}
+#teqvim h1{font-size:26px;font-weight:900;margin:0 0 8px}#teqvim h2{font-size:17px;font-weight:800;margin:0 0 4px}
+#teqvim .m{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;margin:16px 0}#teqvim section{break-inside:avoid}
+#teqvim .g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}#teqvim .g i{font-style:normal;font-size:11px;border-bottom:1px solid var(--line)}#teqvim .g span{padding:4px 0}
+#teqvim .h{background:var(--h);color:#fff}#teqvim .w{background:var(--w)}#teqvim .t{background:var(--t)}#teqvim .s{background:var(--s)}
+#teqvim ul{margin:0;padding-left:16px;font-size:12px;list-style:disc}#teqvim p{margin:6px 0 2px}
+#teqvim .k{position:sticky;top:5rem;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line)}
+#teqvim .k button{border:2px solid var(--line);border-radius:8px;padding:4px 10px;margin:0 4px 4px 0}#teqvim .k button[aria-pressed=true]{border-color:var(--fg);font-weight:700}
+#teqvim .k output{display:block;font-size:13px}#teqvim .g span.off{opacity:.15}
+#teqvim div.x{overflow-x:auto}#teqvim table{border-collapse:collapse;width:100%}#teqvim td,#teqvim th{border:1px solid var(--line);padding:4px 6px;text-align:right}#teqvim td:first-child,#teqvim th:first-child{text-align:left}
+@media print{#teqvim .k{position:static}}
