@@ -43,13 +43,14 @@
 .ga .q{font-size:20px;font-weight:600;margin:6px 0 10px;min-height:28px}
 .ga .card{background:var(--card);border-radius:14px;padding:10px}
 .ga svg{width:100%;height:auto;display:block}
-.ga svg path{fill:var(--land);stroke:var(--line);stroke-width:.5;transition:fill .2s}
+.ga svg path{fill:var(--land);stroke:var(--line);stroke-width:.5}
 .ga .click svg path[data-id]{cursor:pointer}
 .ga svg path.bg{pointer-events:none}
-.ga .click svg path:hover{fill:var(--ac);opacity:.6}
+@media (hover:hover){.ga .click svg path:hover{fill:var(--ac);opacity:.6}}
 .ga svg path.t{fill:var(--ac)}
 .ga svg path.ok{fill:var(--ok)!important}
 .ga svg path.no{fill:var(--no)!important}
+.ga svg{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .ga .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .ga .opts button{padding:14px}
 .ga .opts button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
@@ -220,40 +221,7 @@
    </g>
 </svg></div><div class="opts" id="op"></div><div id="rs"></div></div>
 <script src="js/tapmaca-engine.js"></script>
-<script>
-fetch('/data/tapmaca/afrika.json').then(r=>{if(!r.ok)throw new Error('Oyun məlumatları yüklənmədi');return r.json()}).then(data=>{
- const D=data.countries,N=data.questions,SKIP=data.skip;
-const M={click:'Xəritədə tap',name:'Ölkəni tanı',cap:'Paytaxt'};
-let mode='click',list,i,score,wrong,lock;
-const $=id=>document.getElementById(id),P=id=>[...document.querySelectorAll('path[data-id="'+id+'"]')];
-const sh=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
-$('tabs').innerHTML=Object.keys(M).map(k=>`<button data-m="${k}">${M[k]}</button>`).join('');
-$('tabs').onclick=e=>{if(e.target.dataset.m){mode=e.target.dataset.m;start()}};
-function clr(){document.querySelectorAll('path').forEach(p=>p.removeAttribute('class'))}
-function start(){let ids=Object.keys(D);if(mode=='click')ids=ids.filter(x=>!SKIP.includes(x));list=sh(ids).slice(0,N);i=0;score=0;wrong=[];
- document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.m==mode));
- $('mc').classList.toggle('click',mode=='click');$('rs').innerHTML='';next()}
-function next(){clr();lock=false;$('op').innerHTML='';if(i>=N)return end();
- const id=list[i];$('pr').textContent=`Sual ${i+1}/${N}`;$('sc').textContent=`Xal: ${score}`;
- if(mode=='click')$('q').textContent='Haradadır: '+D[id][0]+'?';
- else{P(id).forEach(p=>p.classList.add('t'));$('q').textContent=mode=='name'?'Bu hansı ölkədir?':'Bu ölkənin paytaxtı hansıdır?';
-  const k=mode=='name'?0:1;const o=sh([id,...sh(Object.keys(D).filter(x=>x!=id)).slice(0,3)]);
-  $('op').innerHTML=o.map(x=>`<button data-id="${x}">${D[x][k]}</button>`).join('')}}
-function answer(ok,id,btn){if(lock)return;lock=true;if(ok)score++;else wrong.push(id);
- P(id).forEach(p=>{p.classList.remove('t');p.classList.add(ok?'ok':'no')});
- if(btn){btn.classList.add(ok?'ok':'no');const c=document.querySelector(`#op button[data-id="${id}"]`);if(c)c.classList.add('ok')}
- $('sc').textContent=`Xal: ${score}`;setTimeout(()=>{i++;next()},ok?700:1400)}
-$('mc').onclick=e=>{if(mode!='click'||lock)return;const hit=e.target.closest('path[data-id]');if(!hit)return;const g=hit.dataset.id,t=list[i];
- if(g==t)answer(true,t);else{P(g).forEach(p=>p.classList.add('no'));answer(false,t)}}
-$('op').onclick=e=>{const b=e.target.closest('button');if(!b||lock)return;const t=list[i];
- if(b.dataset.id==t)answer(true,t,b);else{lock=true;wrong.push(t);b.classList.add('no');
-  P(t).forEach(p=>{p.classList.remove('t');p.classList.add('ok')});const c=document.querySelector(`#op button[data-id="${t}"]`);c.classList.add('ok');setTimeout(()=>{i++;next()},1400)}}
-function end(){clr();$('q').textContent='';$('pr').textContent='';$('sc').textContent='';
- const k=mode=='cap'?1:0;$('rs').innerHTML=`<div class="card res"><b>${score}/${N}</b><p>${score>=9?'Əla! Əsl coğrafiyaçısan 🌍':score>=6?'Yaxşıdır, davam et!':'Bir az da məşq lazımdır'}</p>`+
- (wrong.length?`<ul>${wrong.map(x=>`<li>${D[x][0]}${mode=='cap'?' — '+D[x][1]:''}</li>`).join('')}</ul>`:'')+`<button class="pri" onclick="start()">Yenidən oyna</button></div>`}
-start();
-}).catch(e=>console.error(e));
-</script><!-- cografiya.org ortaq menyu (kiçik üzən düymə) -->
+<script>initTapmaca('afrika');</script><!-- cografiya.org ortaq menyu (kiçik üzən düymə) -->
 
 
 
@@ -276,6 +244,7 @@ start();
         </div>
     </div>
 <script src="js/stats.js" defer></script>
+    <script src="js/game-stats.js" defer></script>
     <script src="js/main.js" defer></script>
     <script src="js/maps.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
