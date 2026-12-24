@@ -56,17 +56,6 @@
       "url": "oyun-tapmaca-afrika.html"
     },
     {
-      "id": "amerika-tapmaca",
-      "group": "xerite",
-      "icon": "🗺️",
-      "level": "Sürət",
-      "code": "TAPMACA · Amerika ölkələri",
-      "title": "Amerika - Xəritə Oyunu",
-      "description": "Şimali və Cənubi Amerika ölkələrini xəritədə tapın.",
-      "cta": "Oyuna başla →",
-      "url": "oyun-tapmaca-amerika.html"
-    },
-    {
       "id": "simali-amerika-tapmaca",
       "group": "xerite",
       "icon": "🗺️",
