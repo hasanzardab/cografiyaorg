@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sual lövhəsi | Coğrafiya.org</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;min-height:100vh;background:linear-gradient(160deg,#0f766e,#1e3a8a);color:#fff;padding:12px;text-align:center}
+header{display:flex;gap:8px;justify-content:space-between;align-items:center;flex-wrap:wrap;max-width:1100px;margin:auto}
+h1{font-size:clamp(18px,3vw,28px);margin:10px 0}
+a,button{font:600 15px system-ui,sans-serif;color:#fff;background:#ffffff26;border:0;border-radius:10px;padding:10px 14px;cursor:pointer;text-decoration:none}
+#board{display:grid;grid-template-columns:repeat(auto-fit,minmax(clamp(68px,11vw,130px),1fr));gap:clamp(8px,1.4vw,16px);max-width:1100px;margin:14px auto}
+.box{aspect-ratio:1;background:#fff;color:#1e293b;border:7px solid var(--c);border-radius:18px;font-size:clamp(22px,3.5vw,38px);box-shadow:0 6px 0 #0004;animation:drop .5s backwards;transition:transform .2s}
+.box:hover{transform:translateY(-5px) rotate(-3deg)}
+.box.done{opacity:.35;background:#cbd5e1}
+@keyframes drop{from{opacity:0;transform:translateY(-60px) scale(.5)}}
+#ov{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:14px;z-index:5;perspective:1200px}
+#ov.on{display:grid}
+#card{width:min(720px,100%);max-height:92vh;overflow:auto;border:12px solid var(--c);border-radius:28px;background:#ecfeff;color:#0f172a;padding:24px;animation:flip .6s}
+@keyframes flip{from{transform:rotateY(180deg) scale(.2);opacity:0}}
+#qt{font-size:clamp(22px,4.5vw,44px);font-weight:700;margin:14px 0}
+#an{font-size:clamp(18px,3.5vw,32px);color:#047857;font-weight:700;margin-bottom:14px;animation:drop .4s}
+#tm{font-size:28px;font-weight:800}#tm.low{color:#dc2626;animation:pulse .5s infinite alternate}
+@keyframes pulse{to{transform:scale(1.3)}}
+#card button{background:#1e3a8a;margin:4px}
+#card .y{background:#15803d}#card .n{background:#b91c1c}
+.turn{outline:4px solid #fde047}
+#ed{display:none;max-width:1100px;margin:auto}#ed textarea{width:100%;height:260px;border-radius:10px;padding:10px;font:14px monospace;margin-bottom:8px}
+i.c{position:fixed;top:-12px;width:10px;height:14px;z-index:9;animation:fall 2.5s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+#card{position:relative;text-align:center;padding:56px 24px 32px}
+#card #x{position:absolute;top:14px;right:14px;width:44px;height:44px;margin:0;padding:0;font-size:20px;background:#1e3a8a}
+#no{font-weight:700;color:#0f766e}
+#ed p{margin-bottom:6px}
+#board{--gap:clamp(8px,2vw,16px);display:flex;flex-wrap:wrap;justify-content:center;gap:var(--gap);width:100%;max-width:760px;margin:14px auto;padding:0}
+.box{width:calc((100% - 4 * var(--gap)) / 5);flex:none}
+@media (max-width:480px){.box{width:calc((100% - 3 * var(--gap)) / 4)}}
+#board{display:grid;grid-template-columns:repeat(7,1fr);grid-auto-rows:clamp(64px,calc((100vh - 210px) / 3),220px);gap:clamp(4px,1.2vw,16px);max-width:none;margin:14px 0}
+.box{width:auto;min-width:0;aspect-ratio:auto;padding:0;border-width:clamp(3px,.7vw,7px);border-radius:clamp(8px,1.4vw,18px)}
+</style>
+</head>
+<body>
+<header><a href="tools.html#oyunlar">← Oyunlar</a>
+<div><button id="snd">🔊 Səs</button> <button id="new">↻ Yenidən</button> <button id="edit">✎ Suallar</button></div></header>
+<main id="main-content"><div id="ga">
+<h1>Azərbaycanın relyefi</h1>
+<div id="ed"><p>Hər sətirdə bir sual yazın.</p><textarea id="ta" aria-label="Suallar"></textarea><button id="save">Yadda saxla</button> <button id="def">İlkin suallar</button></div>
+<div id="board"></div></div></main>
+<div id="ov"><div id="card" role="dialog" aria-modal="true" aria-labelledby="qt"><button id="x" aria-label="Bağla">✕</button><div id="no"></div><div id="qt"></div></div></div>
+<script>
+const DEF=`Biçənək aşırımının yerləşdiyi dağ silsiləsini müəyyən edin.
+Böyük Qafqaz dağlarının şimal-şərqində yerləşən düzənlikləri qeyd edin.
+Kür-Araz ovalığının birbaşa dənizə çıxışı olan düzənlikləri hansılardır?
+İranla sərhəddə yerləşən dağ zirvələrimiz hansılardır?
+Kür çayının sol sahilində yerləşən düzənliklərimiz:
+Azərbaycanın sərhədləri boyunca uzanan dağ silsilələri hansılardır?
+Kiçik Qafqazda yerləşən dağ silsilələri:
+Verilmiş dağları hündürlüyünün azalmasına görə sıralayın: 1. Tufandağ  2. Qapıcıq  3. Yan silsilə  4. Zəngəzur  5. Talış
+Respublikamızın Rusiya ilə sərhəddində yerləşən coğrafi obyektləri:
+Qobustan, Abşeron, Ceyrançöl-Acınohur və Naxçıvanın orta dağlığı üçün səciyyəvi olan relyef forması hansıdır?
+Azərbaycanda çayların gətirmə konuslarının daha çox baş verdiyi ərazilər:
+Respublikamızda abrazion mənşəli düzənliklər:
+Yan silsilənin ən uca zirvəsi hansıdır və bu silsilə sərhəddə düşürmü?
+Talış dağlarının ən hündür zirvələri:
+Qarabağ vulkanik yaylasının və Qarabağ silsiləsinin ən hündür zirvələrini müəyyən edin:
+Kür və Araz çaylarının hər ikisinin sağ sahilində yerləşən düzənlik hansıdır?
+Kürün sağ, Arazın isə sol sahilində yerləşən düzənlik:
+Orta Arazboyu düzənliklərini qərbdən şərqə doğru sadalayın:
+Ölkəmiz hansı litosfer tavalarının toqquşmasında yerləşir?
+Murovdağ silsiləsində yerləşən aşırımları qeyd edin:
+Qarabağ vulkanik yaylasında yerləşən sönmüş vulkanlar hansılardır?`;
+const COL=['#f97316','#eab308','#22c55e','#06b6d4','#d946ef'];
+const $=id=>document.getElementById(id);
+let text=DEF,ac,mute=false;
+try{text=localStorage.getItem('lovhe2')||DEF}catch(e){}
+function beep(f,d=.14){if(mute)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.setValueAtTime(.07,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}}
+function build(){$('board').replaceChildren(...text.split('\n').map(l=>l.split('|')[0].trim()).filter(Boolean).map((q,n)=>{const b=document.createElement('button');b.className='box';b.textContent=n+1;b.style.setProperty('--c',COL[n%5]);b.style.animationDelay=n*35+'ms';b.onclick=()=>open(q,b,n+1);return b}))}
+function open(q,b,n){b.classList.add('done');$('card').style.setProperty('--c',COL[n%5===0?4:n%5-1]);$('card').style.animation='none';$('card').offsetWidth;$('card').style.animation='';$('no').textContent='Sual '+n;$('qt').textContent=q;$('ov').classList.add('on');beep(523,.3);setTimeout(()=>beep(784,.4),110);
+ $('x').focus()}
+function close(){$('ov').classList.remove('on')}
+$('x').onclick=close;$('ov').onclick=e=>{if(e.target===$('ov'))close()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('snd').onclick=()=>{mute=!mute;$('snd').textContent=mute?'🔇 Səssiz':'🔊 Səs'};
+$('new').onclick=build;
+$('edit').onclick=()=>{const e=$('ed');e.style.display=e.style.display==='block'?'none':'block';$('ta').value=text};
+function store(v){text=v;try{localStorage.setItem('lovhe2',v)}catch(e){}$('ed').style.display='none';build()}
+$('save').onclick=()=>store($('ta').value.trim()||DEF);$('def').onclick=()=>store(DEF);
+build();
+</script>
+<script src="js/game-stats.js" defer></script>
+</body>
+</html>

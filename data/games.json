@@ -12,6 +12,17 @@
       "url": "oyun-carx.html"
     },
     {
+      "id": "lovhe",
+      "group": "quiz",
+      "icon": "🎁",
+      "level": "Sual-cavab",
+      "code": "LÖVHƏ · Qutunu aç",
+      "title": "Sual lövhəsi",
+      "description": "Qutunu seçin və sualı cavablandırın.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-lovhe.html"
+    },
+    {
       "id": "rayon-tapmaca",
       "group": "xerite",
       "icon": "🗺️",
