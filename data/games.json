@@ -121,6 +121,17 @@
       "description": "Qutunu seçin və sualı cavablandırın.",
       "cta": "Oyuna başla →",
       "url": "oyun-lovhe.html"
+    },
+    {
+      "id": "milyoncu2",
+      "group": "quiz",
+      "icon": "💰",
+      "level": "Orta",
+      "code": "MİLYONÇU 2 · Atmosfer",
+      "title": "Milyonçu 2: Atmosfer",
+      "description": "Atmosferə dair 15 sual, hər suala 20 saniyə.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-milyoncu-atmosfer.html"
     }
   ]
 }

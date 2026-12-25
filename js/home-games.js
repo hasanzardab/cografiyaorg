@@ -13,6 +13,7 @@
     };
     const THEMES = {
         'milyoncu': ['money', 'linear-gradient(140deg,#3b1d8f,#1e1250)'],
+        'milyoncu2': ['money', 'linear-gradient(140deg,#0369a1,#1e1250)'],
         'duzenlik-tapmaca': ['plain', 'linear-gradient(140deg,#c2410c,#854d0e)'],
         'dag-tapmaca': ['mountain', 'linear-gradient(140deg,#047857,#134e4a)'],
         'carx': ['wheel', 'linear-gradient(140deg,#be185d,#831843)'],

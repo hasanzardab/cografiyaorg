@@ -17,7 +17,7 @@ declare
     all_day constant date := '2000-01-01';
     d date := (now() at time zone 'Asia/Baku')::date;
 begin
-    if p_game is null or p_game !~ '^oyun-(lovhe|carx|milyoncu|dag-tapmaca|duzenlik-tapmaca|tapmaca-(afrika|amerika|asiya|avropa|azerbaycan|cenubi-amerika|simali-amerika))$' then
+    if p_game is null or p_game !~ '^oyun-(lovhe|carx|milyoncu|milyoncu-atmosfer|dag-tapmaca|duzenlik-tapmaca|tapmaca-(afrika|amerika|asiya|avropa|azerbaycan|cenubi-amerika|simali-amerika))$' then
         raise exception 'yanlış parametr';
     end if;
     if p_new then
