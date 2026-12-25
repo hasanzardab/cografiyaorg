@@ -11,17 +11,7 @@
       "cta": "Çarxı fırlat →",
       "url": "oyun-carx.html"
     },
-    {
-      "id": "lovhe",
-      "group": "quiz",
-      "icon": "🎁",
-      "level": "Sual-cavab",
-      "code": "LÖVHƏ · Qutunu aç",
-      "title": "Sual lövhəsi",
-      "description": "Qutunu seçin və sualı cavablandırın.",
-      "cta": "Oyuna başla →",
-      "url": "oyun-lovhe.html"
-    },
+
     {
       "id": "rayon-tapmaca",
       "group": "xerite",
@@ -120,6 +110,17 @@
       "description": "15 sual, hər suala 30 saniyə. Pillə-pillə çətinləşən suallarla milyona gedin.",
       "cta": "Oyuna başla →",
       "url": "oyun-milyoncu.html"
+    },
+        {
+      "id": "lovhe",
+      "group": "quiz",
+      "icon": "🎁",
+      "level": "Sual-cavab",
+      "code": "LÖVHƏ · Qutunu aç",
+      "title": "Sual lövhəsi",
+      "description": "Qutunu seçin və sualı cavablandırın.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-lovhe.html"
     }
   ]
 }
