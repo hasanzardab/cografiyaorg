@@ -12,7 +12,6 @@ a,button{font:600 15px system-ui,sans-serif;color:#fff;background:#ffffff26;bord
 #board{display:grid;grid-template-columns:repeat(auto-fit,minmax(clamp(68px,11vw,130px),1fr));gap:clamp(8px,1.4vw,16px);max-width:1100px;margin:14px auto}
 .box{aspect-ratio:1;background:#fff;color:#1e293b;border:7px solid var(--c);border-radius:18px;font-size:clamp(22px,3.5vw,38px);box-shadow:0 6px 0 #0004;animation:drop .5s backwards;transition:transform .2s}
 .box:hover{transform:translateY(-5px) rotate(-3deg)}
-.box.done{opacity:.35;background:#cbd5e1}
 @keyframes drop{from{opacity:0;transform:translateY(-60px) scale(.5)}}
 #ov{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:14px;z-index:5;perspective:1200px}
 #ov.on{display:grid}
@@ -39,6 +38,9 @@ i.c{position:fixed;top:-12px;width:10px;height:14px;z-index:9;animation:fall 2.5
 #board{display:grid;grid-template-columns:repeat(7,1fr);grid-auto-rows:auto;gap:clamp(4px,1.2vw,16px);max-width:none;margin:14px 0}
 .box{width:100%;min-width:0;aspect-ratio:1;padding:0;border-width:clamp(3px,.7vw,7px);border-radius:clamp(8px,1.4vw,18px)}
 @media (max-width:600px){#board{grid-template-columns:repeat(3,1fr);gap:10px}}
+.box.done{display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px;background:#ecfeff;line-height:1.2;overflow-wrap:anywhere;hyphens:auto}
+.box.done div{width:100%;min-width:0}
+.box.done b{display:block;font-size:1.25em;color:#0f766e}
 </style>
 </head>
 <body>
@@ -76,7 +78,9 @@ const $=id=>document.getElementById(id);
 let text=DEF,ac,mute=false;
 try{text=localStorage.getItem('lovhe2')||DEF}catch(e){}
 function beep(f,d=.14){if(mute)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.setValueAtTime(.07,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}}
-function build(){$('board').replaceChildren(...text.split('\n').map(l=>l.split('|')[0].trim()).filter(Boolean).map((q,n)=>{const b=document.createElement('button');b.className='box';b.textContent=n+1;b.style.setProperty('--c',COL[n%5]);b.style.animationDelay=n*35+'ms';b.onclick=()=>open(q,b,n+1);return b}))}
+function build(){$('board').replaceChildren(...text.split('\n').map(l=>l.split('|')[0].trim()).filter(Boolean).map((q,n)=>{const b=document.createElement('button');b.className='box';b.textContent=n+1;b.style.setProperty('--c',COL[n%5]);b.style.animationDelay=n*35+'ms';b.onclick=()=>{open(q,b,n+1);const num=document.createElement('b'),t=document.createElement('span'),w=document.createElement('div');num.textContent=n+1;t.textContent=q;w.append(num,t);b.replaceChildren(w);fit(b)};return b}))}
+function fit(b){const w=b.firstElementChild,max=Math.max(12,Math.min(22,b.clientWidth/9));let f=max;b.style.fontSize=f+'px';while(f>6&&(w.offsetHeight>b.clientHeight-8||w.scrollWidth>w.clientWidth)){f-=.5;b.style.fontSize=f+'px'}}
+addEventListener('resize',()=>document.querySelectorAll('.box.done').forEach(fit));
 function open(q,b,n){b.classList.add('done');$('card').style.setProperty('--c',COL[n%5===0?4:n%5-1]);$('card').style.animation='none';$('card').offsetWidth;$('card').style.animation='';$('no').textContent='Sual '+n;$('qt').textContent=q;$('ov').classList.add('on');beep(523,.3);setTimeout(()=>beep(784,.4),110);
  $('x').focus()}
 function close(){$('ov').classList.remove('on')}
