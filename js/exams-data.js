@@ -531,6 +531,1185 @@ window.EXAMS = {
  ],
  "grade": 7
 },
+ "ksq7-1-v2": {
+ "id": "ksq7-1-v2",
+ "code": "KSQ 1 (II)",
+ "kind": "Kiçik Summativ Qiymətləndirmə",
+ "title": "7-ci sinif: KSQ 1 (II)",
+ "level": "Orta",
+ "icon": "📗",
+ "desc": "1-ci tədris vahidi (II variant).",
+ "pass": 50,
+ "time": 2700,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Yer haqqında ilkin biliklərin inkişafında hansı ölkələrin xidmətləri böyük olmuşdur?",
+   "opts": [
+    "Almaniya, Rusiya, Fransa",
+    "Çin, Hindistan, Misir",
+    "Yunanıstan, Kanada, Avstraliya",
+    "ABŞ, Fransa, İspaniya"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Hansı sırada yalnız Köhnə Dünya əraziləri verilmişdir?",
+   "opts": [
+    "Avropa, Asiya, Şimali Afrika",
+    "Avropa, Şimali Amerika, Asiya",
+    "Cənubi Amerika, Şimali Afrika, Asiya",
+    "Şimali Amerika, Cənubi Amerika, Avropa"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "XV–XVII əsrlərin Böyük coğrafi kəşflər dövrü olduğunu təsdiq edən cüt hansıdır?",
+   "opts": [
+    "Amundsen – Cənub qütbü, Piri – Şimal qütbü",
+    "Marko Polo – Amerika, Kuk – Hindistan",
+    "Lazarev – Antarktida, Skott – Cənub qütbü",
+    "Kolumb – Amerika, Vasko da Qama – Hindistana dəniz yolu"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Hindistana dəniz yolunun kəşfi kimin adı ilə bağlıdır?",
+   "opts": [
+    "X. Kolumb",
+    "F. Magellan",
+    "Vasko da Qama",
+    "C. Kuk"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Coğrafiya elminin vəzifəsi (I) və informasiya mənbəyi (II) hansı sırada düzgün verilib?",
+   "opts": [
+    "I – xəritə, atlas; II – proqnoz vermək",
+    "I – təbiət və cəmiyyəti öyrənmək, proqnoz vermək; II – xəritə, peyk şəkli",
+    "I – ədədləri öyrənmək; II – düsturlar",
+    "I – dil qaydalarını öyrənmək; II – lüğət"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "X. Kolumbun səyahəti hansı nəticəni verdi?",
+   "opts": [
+    "Qərbdə yeni torpaqların kəşfi",
+    "Yerin kürə formasının sübut edilməsi",
+    "Okeanların vahidliyinin təsdiqi",
+    "Hindistana dəniz yolunun kəşfi"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Avropalıların Amerikaya gəlişinin müsbət (I) və mənfi (II) nəticəsi hansıdır?",
+   "opts": [
+    "I – yerli əhalinin azalması; II – ticarətin genişlənməsi",
+    "I – yeni xəstəliklər; II – yeni bitkilər",
+    "I – köləlik; II – at və buğdanın gətirilməsi",
+    "I – bitki və heyvan mübadiləsi; II – yerli əhalinin qırılması"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Köhnə Dünyadan gətirilənlər (I) və Yeni Dünyadan aparılanlar (II):",
+   "opts": [
+    "I – kartof, pomidor; II – buğda, at",
+    "I – qarğıdalı, kakao; II – toyuq, soğan",
+    "I – buğda, at; II – kartof, qarğıdalı",
+    "I – tütün, at; II – buğda, kələm"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Böyük coğrafi kəşflər dövrünə aid səyyahlar:",
+   "opts": [
+    "R. Skott, M. Lazarev, X. Kolumb",
+    "V. da Qama, F. Magellan, X. Kolumb",
+    "C. Kuk, R. Skott, M. Lazarev",
+    "F. Magellan, R. Skott, M. Lazarev"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Antarktidanı kəşf etmiş səyyahlar:",
+   "opts": [
+    "F. Bellinshauzen və M. Lazarev",
+    "R. Skott və P. Rəis",
+    "F. Magellan və X. Kolumb",
+    "R. Amundsen və R. Skott"
+   ],
+   "ans": 0,
+   "pts": 10
+  }
+ ],
+ "grade": 7
+},
+ "ksq7-2": {
+ "id": "ksq7-2",
+ "code": "KSQ 2",
+ "kind": "Kiçik Summativ Qiymətləndirmə",
+ "title": "7-ci sinif: KSQ 2",
+ "level": "Orta",
+ "icon": "📗",
+ "desc": "Xəritə, plan, coğrafi koordinatlar.",
+ "pass": 50,
+ "time": 2700,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Dərəcə toru əsasında məntəqələrin nəyi müəyyən edilir?",
+   "opts": [
+    "Coğrafi əraziləri",
+    "Coğrafi enliyi və uzunluğu",
+    "Coğrafi obyektləri",
+    "Materiklərin yerləşməsi"
+   ],
+   "ans": 1,
+   "pts": 9
+  },
+  {
+   "q": "Sidney hansı yarımkürələrdə yerləşir?",
+   "opts": [
+    "Cənub və Şərq",
+    "Şimal və Şərq",
+    "Cənub və Qərb",
+    "Şimal və Qərb"
+   ],
+   "ans": 0,
+   "pts": 9
+  },
+  {
+   "q": "Braziliya şəhəri Ekvatora və Qrinviç meridianına görə harada yerləşir?",
+   "opts": [
+    "Cənubda, şərqdə",
+    "Şimalda, qərbdə",
+    "Şimalda, şərqdə",
+    "Cənubda, qərbdə"
+   ],
+   "ans": 3,
+   "pts": 9
+  },
+  {
+   "q": "Coğrafi qütbləri birləşdirən yarımçevrələr (I) və Ekvatora paralel çevrələr (II):",
+   "opts": [
+    "I – paralel; II – meridian",
+    "I – horizontal; II – meridian",
+    "I – meridian; II – paralel",
+    "I – tropik; II – horizontal"
+   ],
+   "ans": 2,
+   "pts": 9
+  },
+  {
+   "q": "A məntəqəsi Ekvatordan 6660 km şimaldadır, B isə A-dan 2220 km cənubdadır. A-nın coğrafi enliyi:",
+   "opts": [
+    "40° şm.e.",
+    "60° şm.e.",
+    "20° şm.e.",
+    "66° şm.e."
+   ],
+   "ans": 1,
+   "pts": 8
+  },
+  {
+   "q": "Əlaqəni qurun: 1 sm-də 50 m; 500 m; 500 km.",
+   "opts": [
+    "1:5 000; 1:50 000; 1:50 000 000",
+    "1:50 000; 1:5 000; 1:5 000 000",
+    "1:5 000 000; 1:50 000; 1:5 000",
+    "1:50 000 000; 1:50 000; 1:5 000"
+   ],
+   "ans": 0,
+   "pts": 8
+  },
+  {
+   "q": "Bakıdan şərqə və qərbə eyni sürətlə uçan iki təyyarə hansı koordinatda rastlaşar?",
+   "opts": [
+    "40° şm.e., 50° q.u.",
+    "50° şm.e., 130° şq.u.",
+    "Rastlaşmazlar",
+    "40° şm.e., 130° q.u."
+   ],
+   "ans": 3,
+   "pts": 8
+  },
+  {
+   "q": "Okean səviyyəsindən ölçülən hündürlük necə adlanır?",
+   "opts": [
+    "Nisbi hündürlük",
+    "Kəsmə hündürlüyü",
+    "Mütləq hündürlük",
+    "Horizontal"
+   ],
+   "ans": 2,
+   "pts": 8
+  },
+  {
+   "q": "Ədədi miqyasları tapın: 1 sm = 250 km və 1 sm = 5 km.",
+   "opts": [
+    "1:250 000 və 1:5 000",
+    "1:25 000 000 və 1:500 000",
+    "1:2 500 000 və 1:50 000",
+    "1:25 000 və 1:500"
+   ],
+   "ans": 1,
+   "pts": 8
+  },
+  {
+   "q": "1:40 000 miqyasında 1 sm neçə metrdir?",
+   "opts": [
+    "400 m",
+    "40 m",
+    "4 000 m",
+    "40 000 m"
+   ],
+   "ans": 0,
+   "pts": 8
+  },
+  {
+   "q": "Plan alma neçə üsulla aparılır?",
+   "opts": [
+    "3",
+    "5",
+    "7",
+    "2"
+   ],
+   "ans": 3,
+   "pts": 8
+  },
+  {
+   "q": "Planda relyef nəyin köməyi ilə təsvir edilir?",
+   "opts": [
+    "Mütləq hündürlüyün",
+    "Meridianların",
+    "Horizontalların",
+    "Temperaturun"
+   ],
+   "ans": 2,
+   "pts": 8
+  }
+ ],
+ "grade": 7
+},
+ "ksq7-2-v2": {
+ "id": "ksq7-2-v2",
+ "code": "KSQ 2 (II)",
+ "kind": "Kiçik Summativ Qiymətləndirmə",
+ "title": "7-ci sinif: KSQ 2 (II)",
+ "level": "Orta",
+ "icon": "📗",
+ "desc": "2-ci tədris vahidi (II variant).",
+ "pass": 50,
+ "time": 2700,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Avrasiyanın şimal ucqar nöqtəsi 72° şm.e.-dədir. Şimal qütbünə qədər məsafə:",
+   "opts": [
+    "7992 km",
+    "1998 km",
+    "1800 km",
+    "2220 km"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Eyni hündürlüklü nöqtələri birləşdirən əyri xətlər:",
+   "opts": [
+    "Horizontal",
+    "Nisbi hündürlük",
+    "Kəsmə hündürlüyü",
+    "Bergştrix"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Əlaqəni qurun: 1 sm-də 50 km; 500 m; 500 km.",
+   "opts": [
+    "1:50 000; 1:5 000; 1:500 000",
+    "1:50 000 000; 1:50 000; 1:5 000 000",
+    "1:500 000; 1:5 000; 1:5 000 000",
+    "1:5 000 000; 1:50 000; 1:50 000 000"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Planşet və üçayaq birlikdə necə adlanır?",
+   "opts": [
+    "Marşrut üsulu",
+    "Qütb üsulu",
+    "Menzula",
+    "Nivelir"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "İki qonşu horizontal arasındakı hündürlük fərqi:",
+   "opts": [
+    "Horizontal",
+    "Kəsmə hündürlüyü",
+    "Bergştrix",
+    "Mütləq hündürlük"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "40° şm.e.-dən Şimal qütbünə, Ekvatora və 40° c.e.-yə qədər məsafələr:",
+   "opts": [
+    "5550; 4440; 8880 km",
+    "4440; 5550; 8880 km",
+    "5550; 4440; 0 km",
+    "4000; 4440; 8000 km"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Sxemdə A və B nöqtələri arasında dərəcə və məsafə fərqi:",
+   "opts": [
+    "50°; 5550 km",
+    "20°; 2220 km",
+    "10°; 1110 km",
+    "30°; 3330 km"
+   ],
+   "ans": 3,
+   "pts": 10,
+   "img": "https://img.cografiya.org/ksq7/g7k2_ab.png"
+  },
+  {
+   "q": "1:400 000 miqyaslı xəritədə məsafə 3 sm-dir. Həqiqi məsafə:",
+   "opts": [
+    "120 m",
+    "1,2 km",
+    "12 km",
+    "4 km"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Okean səviyyəsindən ölçülən hündürlük:",
+   "opts": [
+    "Kəsmə hündürlüyü",
+    "Mütləq hündürlük",
+    "Nisbi hündürlük",
+    "Horizontal"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Bakı (40° şm.e.) ilə Ekvator arasındakı məsafə:",
+   "opts": [
+    "4440 km",
+    "5550 km",
+    "4000 km",
+    "2000 km"
+   ],
+   "ans": 0,
+   "pts": 10
+  }
+ ],
+ "grade": 7
+},
+ "ksq7-3": {
+ "id": "ksq7-3",
+ "code": "KSQ 3",
+ "kind": "Kiçik Summativ Qiymətləndirmə",
+ "title": "7-ci sinif: KSQ 3",
+ "level": "Orta",
+ "icon": "📗",
+ "desc": "Günəş sistemi, Yerin hərəkəti.",
+ "pass": 50,
+ "time": 2700,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Hansı sırada yalnız daxili planetlər verilib?",
+   "opts": [
+    "Yupiter, Saturn, Uran, Neptun",
+    "Merkuri, Venera, Yer, Mars",
+    "Venera, Yer, Mars, Yupiter",
+    "Merkuri, Saturn, Yer, Uran"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Bakıda (50° şq.u.) saat 8:00-dır. Tokio (140° şq.u.), Ankara (33° şq.u.), Vaşinqton (70° q.u.):",
+   "opts": [
+    "14:00; 6:52; 0:00",
+    "2:00; 9:08; 16:00",
+    "14:00; 9:08; 0:00",
+    "12:00; 7:00; 1:00"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Yerli vaxt nəyə deyilir?",
+   "opts": [
+    "Eyni paralel üzərindəki vaxta",
+    "Ekvatordan hesablanan vaxta",
+    "Qonşu meridianlar arasındakı vaxt fərqinə",
+    "Eyni meridian üzərindəki vaxta"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Hansı fikir doğrudur?",
+   "opts": [
+    "Günəş şüaları 30° enliklərdə zenitdə olur",
+    "Yer öz oxu ətrafında 365 günə dövr edir",
+    "Yer oxunun meyilliyi orbital hərəkət zamanı dəyişmir",
+    "22 dekabrda Cənub yarımkürəsində qışdır"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Planetlərin Günəş ətrafında hərəkət yolu:",
+   "opts": [
+    "Ağ yol",
+    "Orbit",
+    "Kainat",
+    "Bürclər"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Kiçikdən böyüyə düzün: 1) Günəş sistemi 2) Ay 3) Yer 4) Qalaktika 5) Kainat",
+   "opts": [
+    "2, 3, 1, 4, 5",
+    "3, 2, 1, 4, 5",
+    "2, 3, 4, 1, 5",
+    "5, 4, 1, 3, 2"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Günəşdən uzaqlığa görə planetlərin düzgün sırası:",
+   "opts": [
+    "Venera, Merkuri, Yer, Mars, Yupiter, Saturn, Uran, Neptun",
+    "Merkuri, Venera, Yer, Mars, Saturn, Yupiter, Uran, Neptun",
+    "Merkuri, Venera, Mars, Yer, Yupiter, Saturn, Neptun, Uran",
+    "Merkuri, Venera, Yer, Mars, Yupiter, Saturn, Uran, Neptun"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "21 martda Günəş şüalarının düşmə bucağı: 30° c.e.; 66,5° şm.e.; 23,5° c.e.; 70° şm.e.",
+   "opts": [
+    "30°; 66,5°; 23,5°; 70°",
+    "60°; 47°; 90°; 43,5°",
+    "60°; 23,5°; 66,5°; 20°",
+    "83,5°; 23,5°; 43°; 20°"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "22 iyunda düşmə bucağı: 40° şm.e.; 40° c.e.; 20° c.e.; 20° şm.e.",
+   "opts": [
+    "50°; 50°; 70°; 70°",
+    "73,5°; 26,5°; 46,5°; 86,5°",
+    "26,5°; 73,5°; 86,5°; 46,5°",
+    "63,5°; 16,5°; 43,5°; 83,5°"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Yerin öz oxu (I) və Günəş ətrafında (II) hərəkətinin nəticəsi:",
+   "opts": [
+    "I – gecə-gündüzün əvəzlənməsi; II – fəsillərin əvəzlənməsi",
+    "I – fəsillər; II – gecə-gündüz",
+    "I – qabarma; II – saat qurşaqları",
+    "I – iqlim qurşaqları; II – Koriolis qüvvəsi"
+   ],
+   "ans": 0,
+   "pts": 10
+  }
+ ],
+ "grade": 7
+},
+ "ksq7-4": {
+ "id": "ksq7-4",
+ "code": "KSQ 4",
+ "kind": "Kiçik Summativ Qiymətləndirmə",
+ "title": "7-ci sinif: KSQ 4",
+ "level": "Orta",
+ "icon": "📗",
+ "desc": "Litosfer və relyef.",
+ "pass": 50,
+ "time": 2700,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Morfostruktur formaları seçin: 1.Mağara 2.Sıra dağlar 3.Okean novu 4.Moren təpə 5.Vulkan krateri 6.Barxan 7.Orta okean silsiləsi 8.Sirklər",
+   "opts": [
+    "1, 4, 6, 8",
+    "2, 3, 5, 7",
+    "1, 2, 3, 4",
+    "5, 6, 7, 8"
+   ],
+   "ans": 1,
+   "pts": 12
+  },
+  {
+   "q": "Boşluqları doldurun: canlıların təsiri ilə ...; istidən genişlənmə və soyuqdan sıxılma ilə ...; suda həll olma ilə ... aşınma baş verir.",
+   "opts": [
+    "bioloji; fiziki; kimyəvi",
+    "fiziki; kimyəvi; bioloji",
+    "kimyəvi; bioloji; fiziki",
+    "bioloji; kimyəvi; fiziki"
+   ],
+   "ans": 0,
+   "pts": 11
+  },
+  {
+   "q": "Xəritədə 1, 3 və 6 rəqəmləri hansı dağlardır?",
+   "opts": [
+    "Appalaç, And, Alp",
+    "Kordilyer, Appalaç, Himalay",
+    "And, Kordilyer, Ural",
+    "Kordilyer, And, Ural"
+   ],
+   "ans": 3,
+   "pts": 11,
+   "img": "https://img.cografiya.org/ksq7/g7k4_map.jpg"
+  },
+  {
+   "q": "Xəritədə 2, 4 və 5 rəqəmləri:",
+   "opts": [
+    "Kordilyer, Qafqaz, Ural",
+    "Appalaç, Qafqaz, Alp",
+    "Appalaç, Alp, Skandinaviya",
+    "And, Alp, Skandinaviya"
+   ],
+   "ans": 2,
+   "pts": 11,
+   "img": "https://img.cografiya.org/ksq7/g7k4_map.jpg"
+  },
+  {
+   "q": "Xəritədə 7, 8 və 9 rəqəmləri:",
+   "opts": [
+    "Alp, Tyan-Şan, Atlas",
+    "Qafqaz, Himalay, Böyük Suayrıcı",
+    "Ural, Himalay, Atlas",
+    "Qafqaz, Altay, Kordilyer"
+   ],
+   "ans": 1,
+   "pts": 11,
+   "img": "https://img.cografiya.org/ksq7/g7k4_map.jpg"
+  },
+  {
+   "q": "Düzgün ifadəni müəyyən edin:",
+   "opts": [
+    "Filizçayda polimetal yataqları yayılmışdır",
+    "Kəlbəcərdə zəngin alunit yataqları var",
+    "Qızıl yataqları Abşerondadır",
+    "Xörək duzuna Lənkəranda rast gəlinir"
+   ],
+   "ans": 0,
+   "pts": 11
+  },
+  {
+   "q": "Sxemdə 1, 2, 3, 4, 5 hansı formalardır?",
+   "opts": [
+    "Materik yamacı, şelf, okean novu, ada, okean yatağı",
+    "Şelf, okean yatağı, okean novu, vulkan, ada",
+    "Okean novu, şelf, okean yatağı, silsilə, sahil ovalığı",
+    "Şelf, okean novu, okean yatağı, orta okean silsiləsi, materik yamacı"
+   ],
+   "ans": 3,
+   "pts": 11,
+   "img": "https://img.cografiya.org/ksq7/g7k4_ocean.jpg"
+  },
+  {
+   "q": "Akkumulyativ düzənlikləri seçin: 1.Amazon 2.Dekan 3.Missisipi 4.Qərbi Sibir 5.Braziliya 6.Qobi 7.Orta Sibir 8.Xəzəryanı",
+   "opts": [
+    "2, 5, 6, 7",
+    "1, 2, 3, 5",
+    "1, 3, 4, 8",
+    "4, 6, 7, 8"
+   ],
+   "ans": 2,
+   "pts": 11
+  },
+  {
+   "q": "4466, 3904, 3724, 3616, 2725 m hündürlüklərə uyğun zirvələr:",
+   "opts": [
+    "Bazardüzü, Gamışdağ, Qapıcıq, Böyük Kirs, Dəlidağ",
+    "Bazardüzü, Qapıcıq, Gamışdağ, Dəlidağ, Böyük Kirs",
+    "Qapıcıq, Bazardüzü, Dəlidağ, Gamışdağ, Böyük Kirs",
+    "Bazardüzü, Dəlidağ, Böyük Kirs, Qapıcıq, Gamışdağ"
+   ],
+   "ans": 1,
+   "pts": 11,
+   "img": "https://img.cografiya.org/ksq7/g7k4_peaks.jpg"
+  }
+ ],
+ "grade": 7
+},
+ "ksq7-6": {
+ "id": "ksq7-6",
+ "code": "KSQ 6",
+ "kind": "Kiçik Summativ Qiymətləndirmə",
+ "title": "7-ci sinif: KSQ 6",
+ "level": "Orta",
+ "icon": "📗",
+ "desc": "Hidrosfer.",
+ "pass": 50,
+ "time": 2700,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Dünya okeanının hissələrinə aiddir:",
+   "opts": [
+    "Çay, dəniz, göl",
+    "Dəniz, körfəz, boğaz",
+    "Bərzəx, kanal, göl",
+    "Yeraltı su, boğaz, kanal"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Səhv fikri müəyyən edin:",
+   "opts": [
+    "Qrenlandiya, Madaqaskar, Kalimantan vulkanik adalardır",
+    "Materik mənşəli adalar tektonik hərəkətlərlə bağlıdır",
+    "Mərcan adaları poliplərin qalıqlarından yaranır",
+    "Yaxın yerləşən adalar qrupu arxipelaq adlanır"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Xəzərə (I), Kürə (II), Araza (III) tökülən çaylar: 1.Qusarçay 2.Astaraçay 3.Həkəri 4.Tərtər 5.Naxçıvançay 6.Oxçuçay 7.Sumqayıtçay",
+   "opts": [
+    "I – 2,3; II – 1,7; III – 4,5,6",
+    "I – 4,7; II – 1,2; III – 3,5,6",
+    "I – 1,2,4; II – 7; III – 3,5,6",
+    "I – 1,2,7; II – 4; III – 3,5,6"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Çay və göllərin əsas çirklənmə mənbələri:",
+   "opts": [
+    "Yağış, qar və buzlaq suları",
+    "Balıqlar, su bitkiləri, plankton",
+    "Sənaye, məişət və kənd təsərrüfatı tullantıları",
+    "Qabarma, çəkilmə, cərəyanlar"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Qruplaşdırmada hansı sıra yalnız Sakit okeana aiddir?",
+   "opts": [
+    "Madaqaskar, Qırmızı dəniz, Yapon adaları",
+    "Filippin dənizi, Berinq dənizi, Yapon adaları, Kolorado çayı",
+    "Aralıq dənizi, Amazon, Missisipi",
+    "Yenisey, Berinq dənizi, Amazon"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Amazon çayı hansı materikdədir?",
+   "opts": [
+    "Cənubi Amerika",
+    "Şimali Amerika",
+    "Afrika",
+    "Avrasiya"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Ən dərin (1620 m) şirinsulu göl:",
+   "opts": [
+    "Tanqanika",
+    "Ladoqa",
+    "Yuxarı göl",
+    "Baykal"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Ekvatoru iki dəfə kəsən çay:",
+   "opts": [
+    "Amazon",
+    "Nil",
+    "Konqo",
+    "Niger"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Qraben mənşəli göllər:",
+   "opts": [
+    "Xəzər, Miçiqan, Viktoriya",
+    "Baykal, Tanqanika, Nyasa",
+    "Yuxarı göl, Çad, Eyr",
+    "Balxaş, Marakaybo, Aral"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Buzlaq mənşəli göllər:",
+   "opts": [
+    "Böyük Kölə, Ladoqa, Yuxarı göl",
+    "Atabaska, Xəzər, Balxaş",
+    "Xəzər, Baykal, Titikaka",
+    "Ladoqa, Oneqa, Nyasa"
+   ],
+   "ans": 0,
+   "pts": 10
+  }
+ ],
+ "grade": 7
+},
+ "ksq7-7": {
+ "id": "ksq7-7",
+ "code": "KSQ 7",
+ "kind": "Kiçik Summativ Qiymətləndirmə",
+ "title": "7-ci sinif: KSQ 7",
+ "level": "Orta",
+ "icon": "📗",
+ "desc": "Biosfer və torpaq.",
+ "pass": 50,
+ "time": 2700,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Passiv üzən (I), dibdə yaşayan az hərəkətli (II), fəal üzən (III) canlılar:",
+   "opts": [
+    "bentos, nekton, plankton",
+    "plankton, bentos, nekton",
+    "nekton, bentos, plankton",
+    "plankton, nekton, bentos"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Torpaqəmələgəlmədə iştirak etməyənlər: 1.İqlim 2.Mars planeti 3.Relyef 4.Ana süxur 5.Neft kəmərləri 6.Canlılar 7.Zaman 8.İnsan 9.Fabriklər",
+   "opts": [
+    "2, 5, 9",
+    "4, 3, 1",
+    "6, 8, 9",
+    "1, 2, 4"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Düzgün olmayan ifadə:",
+   "opts": [
+    "Qara torpaqlar çöl zonasında geniş yayılıb",
+    "Torpaq tipləri Ekvatordan qütblərə doğru dəyişir",
+    "Rütubətli ekvatorial meşələrdə qırmızı-sarı ferralit torpaqlar yayılıb",
+    "İsti iqlimli ərazilərdə tundra-qleyli torpaqlar yayılıb"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Korlanmış torpaqların bərpası:",
+   "opts": [
+    "Terraslaşma",
+    "Kulturologiya",
+    "Rekultivasiya",
+    "Biosenoz"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Başqa ərazilərdə rast gəlinməyən bitkilər:",
+   "opts": [
+    "Relikt",
+    "Endemik",
+    "Rəngarəng",
+    "Çobanyastığı"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Lənkəran ovalığı və Talışda daha geniş yayılan torpaq:",
+   "opts": [
+    "Sarı torpaqlar",
+    "Qara və şabalıdı",
+    "Boz torpaqlar",
+    "Dağ-çəmən"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Milli park və qoruqların yaradılmasında məqsəd:",
+   "opts": [
+    "Təbiətin korlanması",
+    "Otlaqların çoxaldılması",
+    "Balıqçılığın inkişafı",
+    "Təbiətin mühafizəsi"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Kür-Araz, Naxçıvan düzənləri, Abşeron-Qobustanda yayılan torpaq:",
+   "opts": [
+    "Dağ-çəmən",
+    "Dağ-meşə",
+    "Boz torpaqlar",
+    "Sarı torpaqlar"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Torpaqları mühafizə tədbirləri:",
+   "opts": [
+    "Meşələri qırmaq, həddindən artıq otarmaq",
+    "Meşəzolağı salmaq, terraslaşdırma, düzgün suvarma",
+    "Yamacı yuxarıdan aşağı şumlamaq",
+    "Bol-bol kimyəvi gübrə vermək"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Boz, podzol və ferralit torpaqlara uyğun ölkələr:",
+   "opts": [
+    "Misir/Liviya; Rusiya/Kanada; Konqo/Braziliya",
+    "Konqo/Braziliya; Misir/Liviya; Rusiya/Kanada",
+    "Rusiya/Kanada; Konqo/Braziliya; Misir/Liviya",
+    "Misir/Liviya; Konqo/Braziliya; Rusiya/Kanada"
+   ],
+   "ans": 0,
+   "pts": 10
+  }
+ ],
+ "grade": 7
+},
+ "ksq7-8": {
+ "id": "ksq7-8",
+ "code": "KSQ 8",
+ "kind": "Kiçik Summativ Qiymətləndirmə",
+ "title": "7-ci sinif: KSQ 8",
+ "level": "Orta",
+ "icon": "📗",
+ "desc": "Əhali və dünyanın siyasi xəritəsi.",
+ "pass": 50,
+ "time": 2700,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Regionları uyğunlaşdırın: İtaliya, Braziliya, Hindistan, Nigeriya.",
+   "opts": [
+    "Latın Amerikası, Qərbi Avropa, Afrika, Cənubi Asiya",
+    "Qərbi Avropa, Latın Amerikası, Cənubi Asiya, Afrika",
+    "Qərbi Avropa, Afrika, Cənubi Asiya, Latın Amerikası",
+    "Cənubi Asiya, Latın Amerikası, Qərbi Avropa, Afrika"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Hansı sırada yalnız türk dövlətləri verilib?",
+   "opts": [
+    "Azərbaycan, Türkiyə, Qazaxıstan, Özbəkistan",
+    "Türkiyə, İran, Tacikistan, Qırğızıstan",
+    "Azərbaycan, Gürcüstan, Türkmənistan, Türkiyə",
+    "Qazaxıstan, Monqolustan, Tacikistan, Özbəkistan"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Üçlükdən kənar ölkə və üçlüyün ümumi cəhəti: Hindistan, ABŞ, Yaponiya, Nigeriya",
+   "opts": [
+    "ABŞ; qalanları monarxiyadır",
+    "Hindistan; qalanları inkişaf etmiş ölkədir",
+    "Nigeriya; qalanları unitar dövlətdir",
+    "Yaponiya; qalanları federativ respublikadır"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Şimali Amerika (I) və Şimali Afrika (II) əhalisinin əsas dil ailəsi:",
+   "opts": [
+    "I – Altay; II – Ural",
+    "I – Ural; II – Hind-Avropa",
+    "I – Hind-Avropa; II – Afroasiya",
+    "I – Afroasiya; II – Altay"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Dövlət idarəetmə formaları:",
+   "opts": [
+    "Unitar, respublika",
+    "Respublika, monarxiya",
+    "Respublika, federativ",
+    "Monarxiya, unitar"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Dövlət inzibati (quruluş) formaları:",
+   "opts": [
+    "Federativ, unitar",
+    "Respublika, monarxiya",
+    "Monarxiya, unitar",
+    "Respublika, federativ"
+   ],
+   "ans": 0,
+   "pts": 10
+  },
+  {
+   "q": "Əhalinin məskunlaşmasına təsir edən amillər:",
+   "opts": [
+    "İqtisadi, siyasi, humanitar",
+    "Təbii, elmi, müharibə",
+    "Geoloji, iqtisadi, hidroloji",
+    "Təbii, iqtisadi, tarixi"
+   ],
+   "ans": 3,
+   "pts": 10
+  },
+  {
+   "q": "Hansı sırada yalnız seyrək məskunlaşmış ərazilər verilib?",
+   "opts": [
+    "Şərqi Asiya, Qərbi Avropa, Kanada",
+    "Hindistan yarımadası, Amazon, Böyük Səhra",
+    "Amazon ovalığı, Böyük Səhra, Mərkəzi Avstraliya, Kanada",
+    "Cənub-Şərqi Asiya, Skandinaviya, Qərbi Avropa"
+   ],
+   "ans": 2,
+   "pts": 10
+  },
+  {
+   "q": "Türklər hansı dil ailəsinə aiddir?",
+   "opts": [
+    "Ural",
+    "Altay",
+    "Hind-Avropa",
+    "Qafqaz"
+   ],
+   "ans": 1,
+   "pts": 10
+  },
+  {
+   "q": "Dünyada ən çox yayılmış dillər:",
+   "opts": [
+    "Çin, ingilis, hind, ispan",
+    "Yunan, latın, erməni, gürcü",
+    "İsveç, fin, eston, macar",
+    "Polyak, çex, yapon, koreya"
+   ],
+   "ans": 0,
+   "pts": 10
+  }
+ ],
+ "grade": 7
+},
+ "ksq7-9": {
+ "id": "ksq7-9",
+ "code": "KSQ 9",
+ "kind": "Kiçik Summativ Qiymətləndirmə",
+ "title": "7-ci sinif: KSQ 9",
+ "level": "Orta",
+ "icon": "📗",
+ "desc": "İqtisadiyyat və ətraf mühit.",
+ "pass": 50,
+ "time": 2700,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Bakı–Tbilisi–Ceyhan kəmərinin keçdiyi ölkələr: 1.Rusiya 2.Almaniya 3.Türkiyə 4.Azərbaycan 5.İran 6.Gürcüstan",
+   "opts": [
+    "1, 4, 5",
+    "3, 4, 6",
+    "2, 3, 4",
+    "4, 5, 6"
+   ],
+   "ans": 1,
+   "pts": 8
+  },
+  {
+   "q": "Azərbaycanın üzv olduğu təşkilatlar:",
+   "opts": [
+    "BMT, QDİƏT, GUAM",
+    "İKT, ASEAN, OPEK",
+    "NATO, GUAM, ATƏT",
+    "İKT, BMT, NATO"
+   ],
+   "ans": 0,
+   "pts": 8
+  },
+  {
+   "q": "Səhralaşmanın daha kəskin olduğu ölkə hansı rəqəmlə göstərilib?",
+   "opts": [
+    "1",
+    "2",
+    "5",
+    "3"
+   ],
+   "ans": 3,
+   "pts": 8,
+   "img": "https://img.cografiya.org/ksq7/g7k9_eco.jpg"
+  },
+  {
+   "q": "Daşqınların daha tez-tez baş verdiyi ölkə:",
+   "opts": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "ans": 2,
+   "pts": 8,
+   "img": "https://img.cografiya.org/ksq7/g7k9_eco.jpg"
+  },
+  {
+   "q": "Terrikon təpələrin səciyyəvi olduğu ölkə:",
+   "opts": [
+    "2",
+    "5",
+    "3",
+    "4"
+   ],
+   "ans": 1,
+   "pts": 8,
+   "img": "https://img.cografiya.org/ksq7/g7k9_eco.jpg"
+  },
+  {
+   "q": "Təbii (I) və kapital (II) resurslar: a)binalar b)torpaq c)meşə d)faydalı qazıntılar e)avadanlıq",
+   "opts": [
+    "I – b, c, d; II – a, e",
+    "I – a, e; II – b, c, d",
+    "I – a, b; II – c, d, e",
+    "I – c, e; II – a, b, d"
+   ],
+   "ans": 0,
+   "pts": 8
+  },
+  {
+   "q": "Faydalı qazıntı çıxarılarkən lazımsız süxurlardan yaranan təpələr:",
+   "opts": [
+    "Məişət tullantısı",
+    "Sənaye çirkab suyu",
+    "Barxan",
+    "Terrikon"
+   ],
+   "ans": 3,
+   "pts": 8
+  },
+  {
+   "q": "Azərbaycanın üzv olma ardıcıllığı: 1.BMT 2.MDB 3.İKT",
+   "opts": [
+    "1, 2, 3",
+    "2, 1, 3",
+    "3, 1, 2",
+    "1, 3, 2"
+   ],
+   "ans": 2,
+   "pts": 8
+  },
+  {
+   "q": "Uyğunluq: terrikon, daşqın, səhralaşma. Səhralaşma hansı ölkələrə uyğundur?",
+   "opts": [
+    "Polşa, Ukrayna, Banqladeş",
+    "Misir, Niger, Türkmənistan",
+    "Qazaxıstan, CAR, Meksika",
+    "Norveç, İslandiya, Finlandiya"
+   ],
+   "ans": 1,
+   "pts": 8
+  },
+  {
+   "q": "İnsan fəaliyyəti ilə daha çox bağlı ekoloji problemlər:",
+   "opts": [
+    "Məişət tullantıları, səhralaşma",
+    "Terrikon təpələr, daşqın",
+    "Quraqlıq, daşqın",
+    "Zəlzələ, vulkan"
+   ],
+   "ans": 0,
+   "pts": 7
+  },
+  {
+   "q": "Uyğunluq: Lənkəran, Naxçıvan, Kür-Araz, Abşeron.",
+   "opts": [
+    "pambıq; çay; neft; ərik-şaftalı",
+    "neft; pambıq; çay; ərik-şaftalı",
+    "ərik-şaftalı; neft; çay; pambıq",
+    "çay; ərik-şaftalı; pambıq; neft"
+   ],
+   "ans": 3,
+   "pts": 7
+  },
+  {
+   "q": "Sənaye və xidmət sahələrinin üstün olduğu ölkələr:",
+   "opts": [
+    "1, 3, 7, 9, 4",
+    "1, 2, 3, 4, 5",
+    "2, 5, 6, 8, 10",
+    "3, 6, 7, 9, 10"
+   ],
+   "ans": 2,
+   "pts": 7,
+   "img": "https://img.cografiya.org/ksq7/g7k9_econ.jpg"
+  },
+  {
+   "q": "1992–1993-cü illərin aprel–may aylarında işğal edilmiş rayonlar:",
+   "opts": [
+    "Şuşa, Ağdam, Kəlbəcər",
+    "Kəlbəcər, Şuşa, Laçın",
+    "Kəlbəcər, Laçın, Zəngilan",
+    "Ağdam, Ağdərə, Cəbrayıl"
+   ],
+   "ans": 1,
+   "pts": 7
+  }
+ ],
+ "grade": 7
+},
  "ksq9-6": {
  "id": "ksq9-6",
  "code": "KSQ 6",

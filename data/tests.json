@@ -25,6 +25,78 @@
       "description": "Coğrafi biliklər və böyük coğrafi kəşflər."
     },
     {
+      "id": "ksq7-1-v2",
+      "title": "7-ci sinif: KSQ 1 (II)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-1-v2",
+      "meta": "10 sual · 45 dəq",
+      "description": "1-ci tədris vahidi (II variant)."
+    },
+    {
+      "id": "ksq7-2",
+      "title": "7-ci sinif: KSQ 2",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-2",
+      "meta": "12 sual · 45 dəq",
+      "description": "Xəritə, plan, coğrafi koordinatlar."
+    },
+    {
+      "id": "ksq7-2-v2",
+      "title": "7-ci sinif: KSQ 2 (II)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-2-v2",
+      "meta": "10 sual · 45 dəq",
+      "description": "2-ci tədris vahidi (II variant)."
+    },
+    {
+      "id": "ksq7-3",
+      "title": "7-ci sinif: KSQ 3",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-3",
+      "meta": "10 sual · 45 dəq",
+      "description": "Günəş sistemi, Yerin hərəkəti."
+    },
+    {
+      "id": "ksq7-4",
+      "title": "7-ci sinif: KSQ 4",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-4",
+      "meta": "9 sual · 45 dəq",
+      "description": "Litosfer və relyef."
+    },
+    {
+      "id": "ksq7-6",
+      "title": "7-ci sinif: KSQ 6",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-6",
+      "meta": "10 sual · 45 dəq",
+      "description": "Hidrosfer."
+    },
+    {
+      "id": "ksq7-7",
+      "title": "7-ci sinif: KSQ 7",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-7",
+      "meta": "10 sual · 45 dəq",
+      "description": "Biosfer və torpaq."
+    },
+    {
+      "id": "ksq7-8",
+      "title": "7-ci sinif: KSQ 8",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-8",
+      "meta": "10 sual · 45 dəq",
+      "description": "Əhali və dünyanın siyasi xəritəsi."
+    },
+    {
+      "id": "ksq7-9",
+      "title": "7-ci sinif: KSQ 9",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-9",
+      "meta": "13 sual · 45 dəq",
+      "description": "İqtisadiyyat və ətraf mühit."
+    },
+    {
       "id": "ksq9-6",
       "title": "9-cu sinif: KSQ 6",
       "cat": "imtahan",

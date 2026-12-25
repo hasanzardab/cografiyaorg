@@ -1,6 +1,6 @@
 // Coğrafiya.org service worker
 // VERSION scripts/build.mjs tərəfindən build zamanı avtomatik yaradılır.
-const VERSION = 'v39';
+const VERSION = 'v40';
 const STATIC_CACHE = `cografiya-static-${VERSION}`;
 const DATA_CACHE = `cografiya-data-${VERSION}`;
 const CDN_CACHE = `cografiya-cdn-${VERSION}`;
