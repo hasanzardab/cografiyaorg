@@ -389,6 +389,7 @@
   }
 @media (prefers-reduced-motion: reduce){.ga .answer.selected{animation:none;}
 .ga .confetti span{animation:none; display:none;}}</style>
+<link rel="stylesheet" href="css/milyoncu-studio.css">
 <div class="ga" id="ga">
 
 <div class="stage">
@@ -767,7 +768,10 @@
     const btns = document.querySelectorAll('.answer');
     btns.forEach(b=>b.classList.remove('selected'));
     btns[idx].classList.add('selected');
-    setTimeout(()=>revealAnswer(idx), 900);
+    clearInterval(timerInterval);
+    btns.forEach(b=>b.disabled=true);
+    for(let k=0;k<4;k++){ tone(70,k*0.5,0.16,'sine',0.35); tone(55,k*0.5+0.17,0.16,'sine',0.25); }
+    setTimeout(()=>revealAnswer(idx), 2100);
   }
 
   function revealAnswer(idx){

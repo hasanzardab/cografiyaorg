@@ -1,0 +1,27 @@
+/* Coğrafiya.org studiya görünüşü: hər iki Milyonçu oyunu üçün */
+.ga{--gold:#ffb938;--gold-bright:#ffd680;--gold-rgb:255 185 56;--white:#f2fffb;--muted:#a7cfc8;--ink-rgb:242 255 251;color:var(--white);
+ background:radial-gradient(ellipse 90% 45% at 50% 108%,#0f9f8a66,transparent 70%),linear-gradient(180deg,#02141a,#06303a 60%,#02141a);position:relative;overflow:hidden;isolation:isolate}
+/* qlobus torları və projektorlar */
+.ga::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:1;
+ background:conic-gradient(from 160deg at 8% -5%,transparent,#7ff5e033 14deg,transparent 30deg),conic-gradient(from 170deg at 92% -5%,transparent,#ffd68030 14deg,transparent 30deg);
+ animation:isiq 7s ease-in-out infinite alternate}
+.ga::after{content:"";position:absolute;z-index:-1;pointer-events:none;left:50%;top:40px;width:min(680px,95%);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;border:1px solid #7ff5e033;
+ background:repeating-radial-gradient(ellipse 18% 50% at 50% 50%,transparent 0 98%,#7ff5e022 99% 100%),repeating-linear-gradient(0deg,transparent 0 55px,#7ff5e018 55px 56px)}
+@keyframes isiq{from{opacity:.35}to{opacity:1}}
+.ga .panel{background:linear-gradient(160deg,#0a3d47e6,#04222be6);border:1px solid #5eead44d;border-radius:22px;box-shadow:0 18px 50px #0007,inset 0 1px 0 #ffffff1f}
+.ga .question-box{border:2px solid var(--gold);box-shadow:0 0 34px rgb(var(--gold-rgb)/.28),inset 0 0 40px #0f9f8a44;text-align:center}
+.ga .question-text{color:#fff}
+.ga .answer{background:linear-gradient(180deg,#0d5560,#073540);border:2px solid #5eead466;border-radius:18px;color:#fff;min-height:64px;animation:gel .45s backwards}
+.ga .answer:nth-child(2){animation-delay:.12s}.ga .answer:nth-child(3){animation-delay:.24s}.ga .answer:nth-child(4){animation-delay:.36s}
+.ga .answer .letter{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#04222b}
+.ga .answer:hover:not(.disabled){border-color:var(--gold);box-shadow:0 0 22px rgb(var(--gold-rgb)/.35)}
+.ga .answer.selected{background:linear-gradient(180deg,#d98a0b,#8a5200);border-color:#ffe2a3;animation:nebz .7s ease-in-out infinite}
+.ga .answer.correct{background:linear-gradient(180deg,#22b455,#0d6b32);border-color:#b7ffcf;animation:nebz .4s 3}
+.ga .answer.wrong{background:linear-gradient(180deg,#d9455f,#7d1830);border-color:#ffc2cd;animation:titre .4s}
+.ga .life-btn{border-radius:50%;width:48px;height:48px;border:2px solid #5eead4}
+.ga .ladder-row.current{background:linear-gradient(90deg,var(--gold),#ff8f3d);color:#04222b;border-radius:999px;box-shadow:0 0 18px rgb(var(--gold-rgb)/.6)}
+@media (max-width:860px){.ga .ladder{order:1;max-height:190px;overflow:auto}}
+@keyframes gel{from{opacity:0;transform:translateY(18px)}}
+@keyframes nebz{50%{transform:scale(1.025);box-shadow:0 0 28px rgb(var(--gold-rgb)/.7)}}
+@keyframes titre{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+@media (prefers-reduced-motion:reduce){.ga::before,.ga .answer{animation:none!important}}
