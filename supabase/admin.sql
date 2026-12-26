@@ -26,7 +26,7 @@ create table if not exists public.site_content (
 );
 -- Növlər: exam, news, fact, article, lesson, card (kod təkrar işə salınanda da təhlükəsizdir)
 alter table public.site_content drop constraint if exists site_content_kind_check;
-alter table public.site_content add constraint site_content_kind_check check (kind in ('exam','news','fact','article','lesson','card'));
+alter table public.site_content add constraint site_content_kind_check check (kind in ('exam','news','fact','article','lesson','card','game'));
 
 create index if not exists site_content_kind_idx on public.site_content (kind, published, sort desc, created_at desc);
 
