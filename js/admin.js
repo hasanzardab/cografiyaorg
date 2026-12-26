@@ -62,7 +62,7 @@
     function dbErr(e) {
         var m = ((e && e.message) || '').toLowerCase();
         if (m.includes('relation') && m.includes('does not exist')) return 'Cədvəl yoxdur: supabase/admin.sql faylını SQL Editor-də işə salın.';
-        if (m.includes('site_content_kind_check')) return 'Bazada yeni məzmun növləri (məqalə, videodərs, yaddaş kartı) hələ açılmayıb: supabase/admin.sql və supabase/cards.sql fayllarını SQL Editor-də işə salın.';
+        if (m.includes('site_content_kind_check')) return 'supabase/games.sql faylını da SQL Editor-də işə salın. Bazada yeni məzmun növləri (məqalə, videodərs, yaddaş kartı) hələ açılmayıb: supabase/admin.sql və supabase/cards.sql fayllarını SQL Editor-də işə salın.';
         if (m.includes('bucket not found')) return 'Şəkil anbarı yoxdur: supabase/cards.sql faylını SQL Editor-də işə salın.';
         if (m.includes('mime type')) return 'Yalnız PNG, JPG, WEBP və ya GIF şəkli yükləmək olar.';
         if (m.includes('exceeded') && m.includes('size')) return 'Şəkil çox böyükdür (maksimum 10 MB).';
@@ -121,7 +121,7 @@
     function render() {
         paintTabs();
         view.replaceChildren(h('p', 'text-sm text-slate-500', 'Yüklənir…'));
-        ({ exam: renderExamList, article: renderArticleList, lesson: renderLessonList, card: renderCardList, news: renderNewsList, fact: renderFactList, stats: renderStats })[tab]();
+        ({ exam: renderExamList, article: renderArticleList, lesson: renderLessonList, card: renderCardList, news: renderNewsList, fact: renderFactList, stats: renderStats, game: function () { window.renderGameAdmin({ view: view, h: h, btn: btn, field: field, inp: inp, area: area, say: say, dbErr: dbErr, saveRow: saveRow, delRow: delRow, listRows: listRows, INPUT: INPUT, PRIMARY: BTN_PRIMARY, LIGHT: BTN_LIGHT, DANGER: BTN_DANGER }); } })[tab]();
     }
 
     // ---------- bazaya əməliyyatlar ----------
@@ -141,11 +141,15 @@
         return sb.from('site_content').update({ sort: max + 1 }).eq('kind', kind).eq('id', id);
     }
 
+    function killStatic(id, title) { return saveRow('exam', id, { tombstone: true, title: title || id }, true); }
+
     // =====================  İMTAHANLAR  =====================
     function renderExamList() {
         listRows('exam').then(function (r) {
             if (r.error) { view.replaceChildren(); say(dbErr(r.error), 'err'); return; }
-            var rows = r.data || [];
+            var all = r.data || [];
+            var rows = all.filter(function (x) { return !(x.data || {}).tombstone; });
+            var gone = all.filter(function (x) { return (x.data || {}).tombstone; });
             var wrap = h('div', 'space-y-6');
 
             var head = h('div', 'flex flex-wrap items-center justify-between gap-3');
@@ -173,7 +177,7 @@
                     (function () { var a = h('a', BTN_LIGHT, 'Bax'); a.href = 'quizzes.html?exam=' + encodeURIComponent(row.id); a.target = '_blank'; a.rel = 'noopener'; return a; })(),
                     btn('Sil', BTN_DANGER, function () {
                         if (!confirm('"' + (d.title || row.id) + '" imtahanı həmişəlik silinsin?')) return;
-                        delRow('exam', row.id).then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else { say('Silindi.'); render(); } });
+                        ((window.EXAMS || {})[row.id] ? killStatic(row.id, d.title) : delRow('exam', row.id)).then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else { say('Silindi.'); render(); } });
                     }));
                 card.append(info, acts);
                 list.append(card);
@@ -182,7 +186,7 @@
 
             // Statik imtahanları bazaya köçürmək (redaktə etmək üçün)
             var have = {};
-            rows.forEach(function (x) { have[x.id] = true; });
+            all.forEach(function (x) { have[x.id] = true; });
             var statics = Object.values(window.EXAMS || {}).filter(function (ex) { return !have[ex.id]; });
             if (statics.length) {
                 var box = h('details', 'bg-white border border-slate-200 rounded-xl p-3');
@@ -194,11 +198,26 @@
                         btn('Köçür və aç', BTN_LIGHT, function () {
                             var copy = JSON.parse(JSON.stringify(ex));
                             renderExamEditor({ id: ex.id, data: copy, published: false, isCopy: true }, rows);
+                        }),
+                        btn('Sil', BTN_DANGER, function () {
+                            if (!confirm('"' + ex.title + '" testi saytdan silinsin?')) return;
+                            killStatic(ex.id, ex.title).then(function (x) { done(x, 'Silindi.'); });
                         }));
                     sl.append(line);
                 });
                 box.append(sl, h('p', 'text-[11px] text-slate-400 mt-2', 'Köçürülmüş imtahan dərc edildikdə statik versiyanın yerinə keçir (eyni id).'));
                 wrap.append(box);
+            }
+            if (gone.length) {
+                var bin = h('details', 'bg-white border border-slate-200 rounded-xl p-3');
+                bin.append(h('summary', 'text-sm font-bold text-slate-700 cursor-pointer', 'Silinmiş köhnə testlər (' + gone.length + ')'));
+                gone.forEach(function (row) {
+                    var line = h('div', 'flex items-center gap-3 mt-2');
+                    line.append(h('span', 'flex-1 text-sm', (row.data.title || row.id)),
+                        btn('Bərpa et', BTN_LIGHT, function () { delRow('exam', row.id).then(function (x) { done(x, 'Bərpa edildi.'); }); }));
+                    bin.append(line);
+                });
+                wrap.append(bin);
             }
             view.replaceChildren(wrap);
         });

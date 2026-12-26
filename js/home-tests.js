@@ -33,6 +33,7 @@
     function dynamicCards() {
         if (!window.siteContent) return Promise.resolve([]);
         return window.siteContent.load('exam').then(list => list.filter(ex => ex.title).map(ex => ({
+            tombstone: ex.tombstone,
             id: ex.id, title: ex.title, cat: 'imtahan', url: 'quizzes.html?exam=' + ex.id,
             meta: (ex.questions ? ex.questions.length + ' sual' : '') + (ex.time ? ' · ' + Math.round(ex.time / 60) + ' dəq' : ''),
             description: ex.desc || ''
@@ -46,7 +47,7 @@
         .then(([data, dyn]) => {
             const base = Array.isArray(data.items) ? data.items : [];
             const seen = new Set(dyn.map(t => t.id));
-            const items = dyn.concat(base.filter(t => !seen.has(t.id))).filter(t => t && t.title && t.cat).slice(0, 4);
+            const items = dyn.filter(t => !t.tombstone).concat(base.filter(t => !seen.has(t.id))).filter(t => t && t.title && t.cat).slice(0, 4);
             if (!items.length) throw new Error('boş');
             list.replaceChildren(...items.map(buildCard));
         })

@@ -30,6 +30,8 @@
     function mergeExams(list) {
         var E = window.EXAMS = window.EXAMS || {};
         var fresh = {};
+        // admin paneldə silinmiş statik testlər
+        list.filter(function (ex) { return ex.tombstone; }).forEach(function (ex) { delete E[ex.id]; });
         list.filter(validExam).forEach(function (ex) {
             if (!/^[A-Za-z0-9_-]+$/.test(ex.id)) return;
             fresh[ex.id] = Object.assign({ code: '', kind: '', level: 'Orta', icon: '📘', desc: '', pass: 0, time: 0, shuffle: true }, ex);

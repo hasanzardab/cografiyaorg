@@ -303,7 +303,7 @@
         const all = Object.assign({}, window.EXAMS || {});
         try {
             const { data } = await sb.from('site_content').select('id,data').eq('kind', 'exam').eq('published', true);
-            (data || []).forEach(r => { all[r.id] = r.data; });
+            (data || []).forEach(r => { if (r.data.tombstone) delete all[r.id]; else all[r.id] = r.data; });
         } catch (e) { /* baza əlçatmazdırsa statik imtahanlar qalır */ }
         return Object.values(all).filter(x => x && Array.isArray(x.questions) && x.questions.length);
     }
