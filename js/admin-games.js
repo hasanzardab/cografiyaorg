@@ -7,6 +7,7 @@
         { id: 'carx', title: 'Test çarxı', type: 'mc', re: /const SEGMENTS = (\[[\s\S]*?\n\s*\]);/, q: 'q', a: 'options', c: 'correct', label: true },
         { id: 'dag', file: 'dag-tapmaca', title: 'Dağ tapmacası', type: 'map', re: /const D=([\s\S]*?);\s*\nconst sh=/ },
         { id: 'duzenlik', file: 'duzenlik-tapmaca', title: 'Düzənlik tapmacası', type: 'map', re: /const D=([\s\S]*?);\s*\nconst sh=/ },
+        { id: 'lotoreya', file: 'sual-lotoreyasi', title: 'Sual lotoreyası', type: 'text', re: /(?:const|let) DEF=(`[\s\S]*?`);/ },
         { id: 'lovhe', title: 'Sual lövhəsi', type: 'text', re: /(?:const|let) DEF=(`[\s\S]*?`);/ }
     ];
     var current = 0, ticket = 0;
