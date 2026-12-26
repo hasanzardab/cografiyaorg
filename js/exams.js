@@ -109,10 +109,71 @@
         try {
             const u = new URL(location.href);
             u.searchParams.delete('cat');
+            if (group && !examId) u.searchParams.set('grade', group); else u.searchParams.delete('grade');
             if (examId) u.searchParams.set('exam', examId); else u.searchParams.delete('exam');
             history.replaceState(null, '', u.pathname + (u.search ? u.search : ''));
         } catch (e) { /* file:// və s. */ }
     }
+
+    // ---------- SİNİF QRUPLARI ----------
+    let group = new URLSearchParams(location.search).get('grade'); // açıq blok; null = blokların siyahısı
+    const COLORS = [['#be185d', '#831843'], ['#0369a1', '#1e3a8a'], ['#047857', '#134e4a'], ['#6d28d9', '#4c1d95'], ['#c2410c', '#7c2d12']];
+
+    function groupOf(ex) {
+        const m = String(ex.title).match(/(\d{1,2})\s*-\s*\S{1,3}\s+sinif/i);
+        const grade = Number(ex.grade || (m && m[1]));
+        if (grade) return String(grade);
+        if (/^MİQ/.test(ex.code)) return 'miq';
+        if (/^Mövzu/.test(ex.kind)) return 'movzu';
+        return 'diger';
+    }
+    const OTHER = { miq: 'MİQ sınaqları', movzu: 'Mövzu testləri', diger: 'Digər testlər' };
+    function groupName(key) {
+        if (OTHER[key]) return OTHER[key];
+        const suffix = { 1: 'ci', 2: 'ci', 3: 'cü', 4: 'cü', 5: 'ci', 6: 'cı', 7: 'ci', 8: 'ci', 9: 'cu', 10: 'cu', 11: 'ci' }[key] || 'ci';
+        return key + '-' + suffix + ' sinif';
+    }
+    // KSQ-lər öndə, sonra BSQ; hər biri nömrə sırası ilə
+    function rank(ex) {
+        const m = (ex.code + ' ' + ex.title).match(/(?:KSQ|BSQ)\D{0,3}(\d+)/);
+        return (/^KSQ/.test(ex.code) ? 0 : /^BSQ/.test(ex.code) ? 1000 : 2000) + Number(ex.num || (m && m[1]) || 999);
+    }
+
+    function groupCard(key, list, i) {
+        const a = el('button', 'color-card rounded-xl px-4 py-3 text-left');
+        a.type = 'button';
+        a.style.padding = '.75rem 1rem'; // .color-card-ın böyük boşluğunu yığcamlaşdırır
+        a.style.borderRadius = '.75rem';
+        a.style.backgroundImage = 'linear-gradient(140deg,' + COLORS[i % COLORS.length].join(',') + ')';
+        a.addEventListener('click', () => openGroup(key));
+        const count = {};
+        list.forEach(ex => {
+            const t = /^KSQ/.test(ex.code) ? 'KSQ' : /^BSQ/.test(ex.code) ? 'BSQ' : 'test';
+            count[t] = (count[t] || 0) + 1;
+        });
+        a.append(
+            el('h3', 'text-base font-extrabold text-white', groupName(key)),
+            el('p', 'text-xs color-soft mt-0.5', ['KSQ', 'BSQ', 'test'].filter(t => count[t]).map(t => count[t] + ' ' + t).join(', '))
+        );
+        return a;
+    }
+
+    function openGroup(key) {
+        group = key;
+        try {
+            const u = new URL(location.href);
+            u.searchParams.set('grade', key);
+            history.pushState(null, '', u.pathname + u.search);
+        } catch (e) { /* file:// və s. */ }
+        renderHub();
+    }
+
+    window.addEventListener('popstate', () => {
+        // onbeforeunload yalnız imtahan davam edərkən təyin olunur
+        if (window.onbeforeunload && !confirm('İmtahandan çıxsan, cavabların itəcək. Çıxmaq istəyirsən?')) return;
+        group = new URLSearchParams(location.search).get('grade');
+        renderHub();
+    });
 
     // ---------- HUB ----------
     function renderHub() {
@@ -125,11 +186,18 @@
         hub.classList.remove('hidden');
 
         const results = shownResults();
-        const cards = Object.values(EXAMS).map((ex, i) => {
+        const groups = new Map();
+        Object.values(EXAMS).forEach(ex => {
+            const key = groupOf(ex);
+            if (!groups.has(key)) groups.set(key, []);
+            groups.get(key).push(ex);
+        });
+        const open = groups.has(group);
+        const list = open ? groups.get(group).slice().sort((a, b) => rank(a) - rank(b)) : [];
+        const cards = list.map((ex, i) => {
             const r = results[ex.id];
             const a = el('button', 'exam-card color-card text-left');
             a.type = 'button';
-            const COLORS = [['#be185d', '#831843'], ['#0369a1', '#1e3a8a'], ['#047857', '#134e4a'], ['#6d28d9', '#4c1d95'], ['#c2410c', '#7c2d12']];
             a.style.backgroundImage = 'linear-gradient(140deg,' + COLORS[i % COLORS.length].join(',') + ')';
             a.addEventListener('click', () => renderIntro(ex.id));
 
@@ -159,7 +227,19 @@
             a.appendChild(el('span', 'mt-4 self-start home-game-go', 'İmtahana bax'));
             return a;
         });
-        hub.replaceChildren(...cards);
+        if (open) {
+            const bar = el('div', 'col-span-full flex flex-wrap items-center gap-4');
+            const back = el('button', 'px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 text-xs font-bold text-slate-200 hover:text-white', '← Bütün siniflər');
+            back.type = 'button';
+            back.addEventListener('click', () => { group = null; renderHub(); });
+            bar.append(back, el('h2', 'text-xl font-black text-white', groupName(group)));
+            hub.replaceChildren(bar, ...cards);
+        } else {
+            const order = k => Number(k) || { miq: 100, movzu: 101, diger: 102 }[k];
+            const tiles = el('div', 'col-span-full grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3');
+            tiles.append(...[...groups.keys()].sort((a, b) => order(a) - order(b)).map((k, i) => groupCard(k, groups.get(k), i)));
+            hub.replaceChildren(tiles);
+        }
         renderHistory();
     }
 
@@ -206,6 +286,7 @@
     function renderIntro(id) {
         const ex = EXAMS[id];
         if (!ex) return renderHub();
+        group = groupOf(ex);
         stopTimer();
         state = null;
         window.onbeforeunload = null;
@@ -214,7 +295,7 @@
         runner.classList.remove('hidden');
 
         const box = el('div', 'bg-slate-800 border border-slate-700 rounded-2xl p-6 sm:p-8 max-w-2xl mx-auto');
-        const back = el('button', 'text-xs font-bold text-slate-400 hover:text-white mb-5', '← Bütün imtahanlar');
+        const back = el('button', 'text-xs font-bold text-slate-400 hover:text-white mb-5', '← ' + groupName(group));
         back.type = 'button';
         back.addEventListener('click', renderHub);
 
