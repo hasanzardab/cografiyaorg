@@ -73,6 +73,78 @@
       "description": "Dünyanın demoqrafik mənzərəsi – çətin səviyyə."
     },
     {
+      "id": "ksq11-4-asan",
+      "title": "11-ci sinif · KSQ 4 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-4-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqtisadi inkişafın istiqamətləri – asan səviyyə."
+    },
+    {
+      "id": "ksq11-4-orta",
+      "title": "11-ci sinif · KSQ 4 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-4-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqtisadi inkişafın istiqamətləri – orta səviyyə."
+    },
+    {
+      "id": "ksq11-4-cetin",
+      "title": "11-ci sinif · KSQ 4 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-4-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqtisadi inkişafın istiqamətləri – çətin səviyyə."
+    },
+    {
+      "id": "ksq11-5-asan",
+      "title": "11-ci sinif · KSQ 5 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-5-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Qlobal problemlər və onların həlli yolları – asan səviyyə."
+    },
+    {
+      "id": "ksq11-5-orta",
+      "title": "11-ci sinif · KSQ 5 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-5-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Qlobal problemlər və onların həlli yolları – orta səviyyə."
+    },
+    {
+      "id": "ksq11-5-cetin",
+      "title": "11-ci sinif · KSQ 5 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-5-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Qlobal problemlər və onların həlli yolları – çətin səviyyə."
+    },
+    {
+      "id": "ksq11-6-asan",
+      "title": "11-ci sinif · KSQ 6 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-6-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Beynəlxalq inteqrasiya və qloballaşma – asan səviyyə."
+    },
+    {
+      "id": "ksq11-6-orta",
+      "title": "11-ci sinif · KSQ 6 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-6-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Beynəlxalq inteqrasiya və qloballaşma – orta səviyyə."
+    },
+    {
+      "id": "ksq11-6-cetin",
+      "title": "11-ci sinif · KSQ 6 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-6-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Beynəlxalq inteqrasiya və qloballaşma – çətin səviyyə."
+    },
+    {
       "id": "miq2",
       "title": "Coğrafiya müəllimliyi üzrə sınaq 2",
       "cat": "imtahan",
