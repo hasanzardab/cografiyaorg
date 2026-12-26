@@ -119,6 +119,9 @@
     let group = new URLSearchParams(location.search).get('grade'); // açıq blok; null = blokların siyahısı
     const COLORS = [['#be185d', '#831843'], ['#0369a1', '#1e3a8a'], ['#047857', '#134e4a'], ['#6d28d9', '#4c1d95'], ['#c2410c', '#7c2d12']];
 
+    const GREENS = { 6: '#bbf7d0', 7: '#86efac', 8: '#4ade80', 9: '#15803d', 10: '#166534', 11: '#14532d' };
+    const LEVELS = { 'Asan': ['#15803d', '#166534'], 'Orta': ['#b45309', '#92400e'], 'Çətin': ['#991b1b', '#450a0a'] };
+
     function groupOf(ex) {
         const m = String(ex.title).match(/(\d{1,2})\s*-\s*\S{1,3}\s+sinif/i);
         const grade = Number(ex.grade || (m && m[1]));
@@ -143,7 +146,9 @@
         const a = el('button', 'color-card text-left flex flex-col items-start');
         a.type = 'button';
         a.style.padding = '1.25rem 1.5rem'; // imtahan kartlarından bir az yığcam
-        a.style.backgroundImage = 'linear-gradient(140deg,' + COLORS[i % COLORS.length].join(',') + ')';
+        const green = GREENS[key];
+        if (green) a.style.backgroundColor = green;
+        else a.style.backgroundImage = 'linear-gradient(140deg,' + COLORS[i % COLORS.length].join(',') + ')';
         a.addEventListener('click', () => openGroup(key));
         const count = {};
         list.forEach(ex => {
@@ -155,6 +160,8 @@
             el('p', 'text-sm color-soft mt-1 mb-3', ['KSQ', 'BSQ', 'test'].filter(t => count[t]).map(t => count[t] + ' ' + t).join(', ')),
             el('span', 'home-game-go', 'Testlərə bax')
         );
+        // açıq yaşıl fonda ağ yazı oxunmur
+        if (Number(key) <= 8) [a.children[0], a.children[1]].forEach(n => { n.style.color = '#052e16'; });
         return a;
     }
 
@@ -198,7 +205,7 @@
             const r = results[ex.id];
             const a = el('button', 'exam-card color-card text-left');
             a.type = 'button';
-            a.style.backgroundImage = 'linear-gradient(140deg,' + COLORS[i % COLORS.length].join(',') + ')';
+            a.style.backgroundImage = 'linear-gradient(140deg,' + (LEVELS[ex.level] || COLORS[i % COLORS.length]).join(',') + ')';
             a.addEventListener('click', () => renderIntro(ex.id));
 
             const top = el('div', 'flex items-center justify-between mb-4');

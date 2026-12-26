@@ -118,6 +118,72 @@
         ]));
     }
 
+    // Şagird: kod sahəsi ekranın ortasında
+    function student() {
+        const code = h('input', INPUT + ' text-center text-3xl font-black tracking-widest', null, { inputmode: 'numeric', maxlength: '6', placeholder: '000000', autocomplete: 'off', 'aria-label': '6 rəqəmli yarış kodu' });
+        code.value = (new URLSearchParams(location.search).get('kod') || '').replace(/\D/g, '').slice(0, 6);
+        screen(h('div', 'flex items-center justify-center', null, null, [
+            h('section', CARD + ' w-full max-w-md space-y-4 text-center', null, null, [
+                h('h2', 'text-xl font-black text-slate-900', 'Müəllimin verdiyi kodu yazın'),
+                code,
+                button('Davam et', () => joinForm(code.value.trim()))
+            ])
+        ]));
+        app.firstChild.style.minHeight = '55vh';
+    }
+
+    // Gözləmə pəncərəsində sayt və imtahan haqqında məlumat
+    function waitingInfo(s) {
+        const block = (title, items) => h('section', CARD + ' space-y-2', null, null, [
+            h('h3', 'text-base font-black text-slate-900', title),
+            h('ul', 'list-disc pl-5 space-y-1 text-sm text-slate-600', null, null, items.map(t => h('li', '', t)))
+        ]);
+        return h('div', 'grid gap-4 md:grid-cols-2 text-left', null, null, [
+            block('İmtahan haqqında', [
+                s.title + ' — ' + MODES[s.mode] + ' yarış.',
+                'Müəllim başladan kimi suallar bu ekranda açılacaq.',
+                'Hər suala bir dəfə cavab verilir, seçimi dəyişmək olmur.',
+                'Düzgün və tez cavab daha çox bal gətirir.'
+            ]),
+            block('Cografiya.org haqqında', [
+                'Azərbaycan dilində coğrafiya saytıdır.',
+                'Siniflər üzrə KSQ və BSQ testləri, MİQ sınaqları var.',
+                'İnteraktiv xəritələr və coğrafiya oyunları var.',
+                'Məqalələr və video dərslərlə mövzuları təkrar etmək olar.'
+            ])
+        ]);
+    }
+
+    // Kodu və linki kopyalamaq / paylaşmaq
+    function sharePanel(code) {
+        const link = location.origin + location.pathname + '?kod=' + code;
+        const msg = 'Coğrafiya yarışına qoşul. Kod: ' + code;
+        const copy = (label, value) => {
+            const b = button(label, async () => {
+                try { await navigator.clipboard.writeText(value); }
+                catch (e) { window.prompt('Kopyalayın:', value); return; }
+                b.textContent = '✓ Kopyalandı';
+                setTimeout(() => { b.textContent = label; }, 1500);
+            }, BTN2);
+            return b;
+        };
+        const share = navigator.share
+            ? button('📤 Paylaş', async () => {
+                try { await navigator.share({ title: 'Coğrafiya yarışı', text: msg, url: link }); }
+                catch (e) { if (e.name !== 'AbortError') throw e; }
+            }, BTN2)
+            : null;
+        const out = (label, href) => h('a', BTN2, label, { href: href, target: '_blank', rel: 'noopener' });
+        return h('div', 'space-y-2', null, null, [
+            h('p', 'text-sm text-slate-600 break-all', 'Şagird linki: ' + link),
+            h('div', 'flex flex-wrap gap-2', null, null, [
+                copy('📋 Kodu kopyala', code), copy('🔗 Linki kopyala', link), share,
+                out('WhatsApp', 'https://wa.me/?text=' + encodeURIComponent(msg + ' ' + link)),
+                out('Telegram', 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent(msg))
+            ])
+        ]);
+    }
+
     // ---------- Şagird ----------
     async function joinForm(code) {
         const info = await rpc('yaris_join', { p_code: code });
@@ -176,8 +242,9 @@
             if (s.status === 'lobby') {
                 box.replaceChildren(
                     h('h2', 'text-xl font-black text-slate-900', s.title),
-                    h('p', 'text-slate-700', s.nick + ', qoşuldunuz. Müəllimin başlamasını gözləyin.'),
+                    h('p', 'text-slate-700', '⏳ ' + s.nick + ', qoşuldunuz. Müəllimin başlamasını gözləyin.'),
                     ...(s.team ? [h('p', 'font-bold text-geo-600', s.team + (s.mates.length ? ': ' + s.mates.join(', ') + ' ilə' : ''))] : []),
+                    waitingInfo(s),
                     leave());
             } else if (s.status === 'running') {
                 deadline = Date.now() + s.seconds_left * 1000;
@@ -279,6 +346,7 @@
     function host(code) {
         const status = h('div', 'space-y-4');
         const tools = h('div', 'space-y-3');
+        const share = sharePanel(String(code));
         const id = screen(h('div', 'space-y-5', null, null, [
             button('Panelə qayıt', teacher, BTN2),
             h('section', CARD + ' space-y-4', null, null, [status, tools])
@@ -297,7 +365,7 @@
             if (d.status === 'lobby') {
                 status.replaceChildren(...head,
                     h('p', 'text-5xl font-black tracking-widest text-geo-600', d.code),
-                    h('p', 'text-sm text-slate-600 break-all', 'Şagirdlər: ' + location.origin + location.pathname + '?kod=' + d.code),
+                    share,
                     h('p', 'font-bold text-slate-800', 'Qoşulan: ' + players.length));
                 // Siyahı yalnız dəyişəndə yenidən çəkilir ki, yazılan bal itməsin
                 const next = players.map(p => p.id + ':' + p.team).sort().join();
@@ -351,5 +419,10 @@
     }
 
     const token = store.get();
-    if (token) player(token); else home();
+    const params = new URLSearchParams(location.search);
+    const role = params.get('rol');
+    if (role === 'muellim') teacher().catch(e => { home(); note(e.message); });
+    else if (token) player(token);
+    else if (role === 'sagird' || params.get('kod')) student();
+    else home();
 })();
