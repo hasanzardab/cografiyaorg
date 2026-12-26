@@ -100,6 +100,7 @@ html.dark .dt-opt.bad{background:linear-gradient(135deg,#f87171,#dc2626)}
 <button class="dt-rs" id="dtRs">↺ Yenidən başla</button>
 <p class="dt-credit">Relyef xəritələri: Wikimedia Commons — Uwe Dedering, Eric Gaba (Sting), Alexrk2, Виктор В; lisenziya CC BY-SA 3.0.</p>
 </div>
+<script src="js/game-data.js"></script>
 <script>
 (function(){
 const D=[{"k":"afrika","t":"Afrika","img":"images/relyef/afrika.jpg","p":[["Böyük Sahara",31.5,21.7],["Liviya səhrası",59.1,17.2],["Nubiya səhrası",68.8,23.9],["Kalahari səhrası",57.3,82.3],["Namib səhrası",47.8,82.3,"l"],["Kattara çökəkliyi",61.8,12.2],["Konqo hövzəsi",55.5,53.3]]},{"k":"antarktida","t":"Antarktida","img":"images/relyef/antarktida.jpg","p":[["Bentli çökəkliyi",34.6,55.0]]},{"k":"asiya","t":"Asiya","img":"images/relyef/asiya.jpg","p":[["Qərbi Sibir düzənliyi",39.8,25.7],["Turan ovalığı",27.3,34.1,"t"],["Xəzəryanı ovalıq",20.3,31.9],["Qaraqum səhrası",24.7,41.1,"l"],["Qızılqum səhrası",30.1,39.2,"r"],["Mesopotamiya ovalığı",12.7,50.0],["Böyük Nüfud səhrası",8.9,55.7],["Rub-əl-Xali səhrası",14.1,61.0],["Dəşti-Kəvir səhrası",21.2,47.1],["Tar səhrası",30.1,61.9],["Hind-Qanq ovalığı",37.3,63.6],["Təklə-Makan səhrası",42.8,51.4],["Turfan çökəkliyi",49.5,44.8,"t"],["Alaşan səhrası",54.2,48.1,"l"],["Qobi səhrası",59.7,41.1,"r"],["Böyük Çin düzənliyi",64.8,53.3]]},{"k":"avropa","t":"Avropa","img":"images/relyef/avropa.jpg","p":[["Şərqi Avropa düzənliyi",73.8,30.6],["Polşa ovalığı",56.2,49.5],["Şimali Almaniya ovalığı",44.2,50.8,"l"],["Orta Dunay ovalığı",51.4,67.0],["Aşağı Dunay ovalığı",61.2,72.4],["Po ovalığı",40.0,73.9,"l"]]},{"k":"avstraliya","t":"Avstraliya","img":"images/relyef/avstraliya.jpg","p":[["Böyük Qumlu səhra",31.5,33.9],["Hibson səhrası",33.8,43.7],["Böyük Viktoriya səhrası",36.2,56.2],["Simpson səhrası",58.7,46.5],["Nallarbor düzənliyi",38.5,61.8],["Mərkəzi ovalıq",67.7,58.2],["Böyük Artezian hövzəsi",76.9,49.7]]},{"k":"cenubi","t":"Cənubi Amerika","img":"images/relyef/cenubi.jpg","p":[["Orinoko ovalığı",32.7,21.9],["Amazon ovalığı",37.2,31.9],["La-Plata–Çako ovalığı",49.7,60.8],["Atakama səhrası",35.2,56.2,"l"],["Salinas-Çikas çökəkliyi",43.5,76.5]]},{"k":"simali","t":"Şimali Amerika","img":"images/relyef/simali.jpg","p":[["Böyük düzənliklər",47.4,58.2],["Mərkəzi düzənliklər",58.4,56.5],["Missisipi ovalığı",59.7,65.4],["Meksikayanı ovalıq",52.5,67.5,"l"],["Atlantikyanı ovalıq",69.0,62.4]]}];
@@ -136,6 +137,13 @@ $('dtSnd').onclick=function(){snd=!snd;this.textContent=snd?'🔊':'🔇';if(snd
 $('dtRs').onclick=()=>{fx.tap();S[cur]={ok:new Set(),err:0,ord:sh(D[cur].p.map((_,j)=>j))};sel=null;msg('');render()};
 $('dtMap').onclick=e=>{if(location.hash!=='#kalibr')return;const r=$('dtMap').getBoundingClientRect();msg('x: '+((e.clientX-r.left)/r.width*100).toFixed(1)+'  y: '+((e.clientY-r.top)/r.height*100).toFixed(1))};
 render();
+// Admin paneldən dəyişdirilmiş nöqtələr
+gameData('duzenlik',items=>{
+ if(S.some(s=>s.ok.size||s.err))return;
+ D.splice(0,D.length,...items);
+ S.splice(0,S.length,...D.map(c=>({ok:new Set(),err:0,ord:sh(c.p.map((_,j)=>j))})));
+ cur=0;sel=null;render();
+});
 })();
 </script>
 

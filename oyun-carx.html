@@ -354,6 +354,7 @@
 
 
 
+<script src="js/game-data.js"></script>
 <script>
 /* =========================================
    cografiya.org — çarx üçün test bazası
@@ -387,7 +388,7 @@ const SEGMENTS = [
 ];
 
 
-const TOTAL = SEGMENTS.length;
+let TOTAL = SEGMENTS.length;
 let remaining = SEGMENTS.map((_, i) => i); // çarxda hələ qalan seqmentlərin indeksləri
 let round = 0;
 let score = 0;
@@ -579,6 +580,17 @@ retryBtn.addEventListener('click', () => {
     resultCard.classList.remove('active');
     document.querySelector('.wheel-stage-card').style.display = '';
     spinBtn.disabled = false;
+});
+
+// Admin paneldən dəyişdirilmiş suallar
+gameData('carx', function(items){
+    if(round > 0 || spinning) return;
+    const C = ["#F2B705","#7B5EA7","#2A9D8F","#E76F51","#3A86FF","#D6336C"];
+    SEGMENTS.splice(0, SEGMENTS.length, ...items.map((x,i) => ({...x, color: x.color || C[i % C.length]})));
+    TOTAL = SEGMENTS.length;
+    remaining = SEGMENTS.map((_, i) => i);
+    buildWheel();
+    updateScoreUI();
 });
 </script>
 

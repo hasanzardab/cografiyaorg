@@ -51,8 +51,9 @@ i.c{position:fixed;top:-12px;width:10px;height:14px;z-index:9;animation:fall 2.5
 <div id="ed"><p>Başlıq</p><input id="ti" aria-label="Başlıq" style="width:100%;padding:10px;border-radius:10px;border:0;font:16px system-ui;margin-bottom:10px"><p>Hər sətirdə bir sual yazın.</p><textarea id="ta" aria-label="Suallar"></textarea><button id="save">Yadda saxla</button> <button id="def">İlkin suallar</button></div>
 <div id="board"></div></div></main>
 <div id="ov"><div id="card" role="dialog" aria-modal="true" aria-labelledby="qt"><button id="x" aria-label="Bağla">✕</button><div id="no"></div><div id="qt"></div></div></div>
+<script src="js/game-data.js"></script>
 <script>
-const DEF=`Biçənək aşırımının yerləşdiyi dağ silsiləsini müəyyən edin.
+let DEF=`Biçənək aşırımının yerləşdiyi dağ silsiləsini müəyyən edin.
 Böyük Qafqaz dağlarının şimal-şərqində yerləşən düzənlikləri qeyd edin.
 Kür-Araz ovalığının birbaşa dənizə çıxışı olan düzənlikləri hansılardır?
 İranla sərhəddə yerləşən dağ zirvələrimiz hansılardır?
@@ -95,6 +96,12 @@ function title(v){$('title').textContent=v;try{localStorage.setItem('lovhe-title
 try{$('title').textContent=localStorage.getItem('lovhe-title')||T0}catch(e){}
 $('save').onclick=()=>title($('ti').value.trim()||T0)||store($('ta').value.trim()||DEF);$('def').onclick=()=>{title(T0);store(DEF)};
 build();
+// Admin paneldən dəyişdirilmiş suallar (istifadəçinin öz siyahısı varsa, o qalır)
+gameData('lovhe',items=>{
+ DEF=items.join('\n');
+ let own=null;try{own=localStorage.getItem('lovhe2')}catch(e){}
+ if(!own&&!document.querySelector('.box.done')){text=DEF;build()}
+});
 </script>
 <script src="js/game-stats.js" defer></script>
 </body>

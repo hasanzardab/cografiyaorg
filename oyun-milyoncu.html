@@ -498,6 +498,7 @@
 
 </div>
 
+<script src="js/game-data.js"></script>
 <script>
 (function(){
 
@@ -867,6 +868,15 @@
     resetGame();
   });
 
+
+  // Admin paneldən dəyişdirilmiş suallar
+  gameData('milyoncu', function(items){
+    if(document.getElementById('startScreen').style.display==='none') return;
+    QUESTIONS.splice(0, QUESTIONS.length, ...items);
+    while(PRIZES.length < items.length) PRIZES.push(PRIZES[PRIZES.length-1]*2);
+    PRIZES.length = items.length;
+    buildLadder();
+  });
 })();
 </script>
 <!-- cografiya.org ortaq menyu (kiçik üzən düymə) -->
