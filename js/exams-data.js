@@ -1784,6 +1784,1734 @@ window.EXAMS = {
    }
   ]
  },
+ "ksq11-4-asan": {
+  "id": "ksq11-4-asan",
+  "code": "KSQ 4",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 4 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "İqtisadi inkişafın istiqamətləri – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 4,
+  "questions": [
+   {
+    "q": "Gələcək nəsillərin tələbatlarını ödəməsini təhlükə altında qoymayan inkişaf necə adlanır?",
+    "opts": [
+     "Sürətli urbanizasiya",
+     "Ekstensiv inkişaf",
+     "Dayanıqlı inkişaf",
+     "Birtərəfli inkişaf"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "\"Dayanıqlı inkişaf\" konsepsiyası 1992-ci ildə hansı şəhərdə keçirilən konfransda qəbul edilmişdir?",
+    "opts": [
+     "Kioto",
+     "Rio-de-Janeyro",
+     "Helsinki",
+     "Nyu-York"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "ÜDM nəyi ifadə edir?",
+    "opts": [
+     "Ölkə daxilində bir ildə istehsal edilən məhsul və xidmətlərin pulla dəyərini",
+     "Ölkənin bir ildəki ixracının dəyərini",
+     "Dövlət büdcəsinin illik xərclərini",
+     "Ölkəyə qoyulan xarici investisiyaların cəmini"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Aşağıdakılardan hansı iqtisadi inkişaf modelidir?",
+    "opts": [
+     "Alp modeli",
+     "Yapon modeli",
+     "Misir modeli",
+     "Kanar modeli"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Daimi işlə təminata zəmanət və uzunmüddətli planlaşdırma hansı model üçün səciyyəvidir?",
+    "opts": [
+     "Çin modeli",
+     "Yapon modeli",
+     "ABŞ modeli",
+     "Alman modeli"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Gəlir əldə etmək üçün qoyulan kapital necə adlanır?",
+    "opts": [
+     "İnvestisiya",
+     "İnflyasiya",
+     "Subsidiya",
+     "Rüsum"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Texniki avadanlıqların uzunmüddətli icarəsi necə adlanır?",
+    "opts": [
+     "Sığorta",
+     "İstiqraz",
+     "Lizinq",
+     "Holdinq"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Beynəlxalq Valyuta Fondunun baş qərargahı hansı şəhərdədir?",
+    "opts": [
+     "Ciddə",
+     "Brüssel",
+     "Vaşinqton",
+     "Manila"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycan ərazisi hazırda neçə iqtisadi rayona bölünür?",
+    "opts": [
+     "11",
+     "10",
+     "12",
+     "14"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Sahəsinə görə ən böyük iqtisadi rayon hansıdır?",
+    "opts": [
+     "Bakı",
+     "Dağlıq Şirvan",
+     "Naxçıvan",
+     "Qarabağ"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Sitrus meyvəçiliyi və çayçılıq hansı iqtisadi rayonun ixtisaslaşma sahəsidir?",
+    "opts": [
+     "Abşeron-Xızı",
+     "Qazax-Tovuz",
+     "Mil-Muğan",
+     "Lənkəran-Astara"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Ölkənin kimya sənayesi mərkəzi hesab olunan şəhər hansıdır?",
+    "opts": [
+     "Lənkəran",
+     "Şəki",
+     "Naftalan",
+     "Sumqayıt"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Bakı-Tbilisi-Ceyhan əsas ixrac neft kəməri hansı ildə istifadəyə verilmişdir?",
+    "opts": [
+     "2006",
+     "1997",
+     "2001",
+     "2010"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Ən ucuz nəqliyyat növü hansıdır?",
+    "opts": [
+     "Dəniz nəqliyyatı",
+     "Dəmir yolu nəqliyyatı",
+     "Hava nəqliyyatı",
+     "Avtomobil nəqliyyatı"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "İnkişaf etmiş ölkələrin ÜDM strukturunda hansı sahələrin payı daha yüksəkdir?",
+    "opts": [
+     "Kənd təsərrüfatı və balıqçılıq",
+     "Emaledici sənaye və xidmət",
+     "Hasilat sənayesi və kənd təsərrüfatı",
+     "Meşə təsərrüfatı və ovçuluq"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Genetikası dəyişdirilmiş məhsullar hansı abreviatura ilə göstərilir?",
+    "opts": [
+     "TMK",
+     "AİZ",
+     "GMO",
+     "ÜMM"
+    ],
+    "ans": 2,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq11-4-orta": {
+  "id": "ksq11-4-orta",
+  "code": "KSQ 4",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 4 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "İqtisadi inkişafın istiqamətləri – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 4,
+  "questions": [
+   {
+    "q": "Dayanıqlı inkişaf modelinin üç əsas istiqaməti hansılardır?",
+    "opts": [
+     "Hərbi, siyasi və dini",
+     "Demoqrafik, etnik və mədəni",
+     "Sosial, iqtisadi və ekoloji",
+     "Sənaye, ticarət və turizm"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "ÜMM-i ÜDM-dən fərqləndirən əsas cəhət nədir?",
+    "opts": [
+     "Xidmət sahələri nəzərə alınmır",
+     "Yalnız ixrac olunan məhsullar hesablanır",
+     "Milli şirkətlərin ölkə xaricindəki istehsalı da nəzərə alınır",
+     "Yalnız sənaye məhsulları hesablanır"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Təbii sərvətlərin satışından asılılıq nəticəsində digər istehsal sahələrinin zəifləməsi necə adlanır?",
+    "opts": [
+     "\"Holland sindromu\"",
+     "\"Demoqrafik partlayış\"",
+     "\"Yaşıl inqilab\"",
+     "\"Biotexnoloji inqilab\""
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "İqtisadiyyatın sosial yönümlü və tənzimlənən bazar iqtisadiyyatı olması hansı modelə aiddir?",
+    "opts": [
+     "Yapon modeli",
+     "Alman modeli",
+     "Çin modeli",
+     "ABŞ modeli"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Ayrı-ayrı sahələrdə fəaliyyət göstərən şirkətlərin tam birləşmədən birgə fəaliyyəti necə adlanır?",
+    "opts": [
+     "Ofşor",
+     "Kredit",
+     "Lizinq",
+     "Holdinq"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Asiya İnkişaf Bankının baş qərargahı harada yerləşir?",
+    "opts": [
+     "Ciddə",
+     "Sinqapur",
+     "Manila",
+     "Tokio"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Hansı sıra sənayenin III (müasir) inkişaf mərhələsinə aid sahələrdən ibarətdir?",
+    "opts": [
+     "Mikroelektronika, robot istehsalı, aerokosmik sənaye",
+     "Dəmir filizi, toxuculuq, gön-dəri sənayesi",
+     "Kömür, dəmir filizi, toxuculuq sənayesi",
+     "Kömür, metallurgiya, tikinti sənayesi"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "\"Yaşıl inqilab\" zamanı suvarmanın düzgün aparılmaması hansı problemə səbəb olmuşdur?",
+    "opts": [
+     "Ozon dəliyinin yaranmasına",
+     "Zəlzələlərin artmasına",
+     "Torpaqların şoranlaşmasına",
+     "Vulkanların fəallaşmasına"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Orqanik kənd təsərrüfatı məhsullarının becərilməsində nədən istifadə olunmur?",
+    "opts": [
+     "Mal peyinindən",
+     "Növbəli əkin sistemindən",
+     "Bitki tullantılarından",
+     "Süni gübrə və pestisidlərdən"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Qərbdə Türkiyə və İranla həmsərhəd olan, Azərbaycanın əsas ərazisindən aralı yerləşən iqtisadi rayon hansıdır?",
+    "opts": [
+     "Lənkəran-Astara",
+     "Naxçıvan",
+     "Şərqi Zəngəzur",
+     "Qazax-Tovuz"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Dəmir filizi və alunit ehtiyatları hansı iqtisadi rayonda dağ-mədən sənayesi üçün baza yaradır?",
+    "opts": [
+     "Gəncə-Daşkəsən",
+     "Mil-Muğan",
+     "Bakı",
+     "Lənkəran-Astara"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Cəbrayıl, Kəlbəcər, Laçın, Qubadlı və Zəngilan hansı iqtisadi rayona daxildir?",
+    "opts": [
+     "Şirvan-Salyan",
+     "Mərkəzi Aran",
+     "Qarabağ",
+     "Şərqi Zəngəzur"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Bakı-Supsa neft kəməri hansı dənizin sahilində başa çatır?",
+    "opts": [
+     "Azov dənizi",
+     "Qara dəniz",
+     "Baltik dənizi",
+     "Aralıq dənizi"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Ölkədə ÜDM 80 mlrd dollar, ÜDM-də xarici şirkətlərin payı 15 mlrd, milli şirkətlərin xaricdəki istehsalı 10 mlrd dollardır. ÜMM neçədir?",
+    "opts": [
+     "105 mlrd dollar",
+     "55 mlrd dollar",
+     "85 mlrd dollar",
+     "75 mlrd dollar"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "ÜDM-i 300 mlrd dollar, əhalisi 30 mln nəfər olan ölkədə adambaşına ÜDM nə qədərdir?",
+    "opts": [
+     "10 000 dollar",
+     "100 000 dollar",
+     "9 000 dollar",
+     "1 000 dollar"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Dünya sənayesində \"çirkli\" ağır sənaye sahələrinin İEOÖ-lərə köçürülməsinin əsas nəticəsi nədir?",
+    "opts": [
+     "Həmin ölkələrdə sənayenin tam dayanması",
+     "Həmin ölkələrdə ekoloji gərginliyin artması",
+     "İEOÖ-lərdə əmək ehtiyatlarının azalması",
+     "İEÖ-lərdə xammal ehtiyatlarının çoxalması"
+    ],
+    "ans": 1,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq11-4-cetin": {
+  "id": "ksq11-4-cetin",
+  "code": "KSQ 4",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 4 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "İqtisadi inkişafın istiqamətləri – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 4,
+  "questions": [
+   {
+    "q": "Hansı halda iqtisadi artım dayanıqlı inkişafa ziddir?",
+    "opts": [
+     "Təkrar emal genişləndirildikdə",
+     "Yeni iş yerləri açıldıqda",
+     "Gəlir təbii ehtiyatların bərpası nəzərə alınmadan tükədilməsi hesabına artdıqda",
+     "Aztullantılı texnologiya tətbiq edildikdə"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "ÜDM-in ümumi həcmi yüksək, adambaşına düşən miqdarı isə aşağı olan ölkə hansıdır?",
+    "opts": [
+     "Hindistan",
+     "Avstraliya",
+     "Norveç",
+     "İsveçrə"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "ÜDM 60,4 mlrd dollar, ÜDM-də xarici şirkətlərin payı 12 mlrd, milli şirkətlərin xaricdəki istehsalı 33,9 mlrd dollardır. ÜMM-i hesablayın.",
+    "opts": [
+     "106,3 mlrd dollar",
+     "82,3 mlrd dollar",
+     "14,5 mlrd dollar",
+     "38,5 mlrd dollar"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "ÜMM 38,5 mlrd, ÜDM 47 mlrd, milli şirkətlərin xaricdəki istehsalı 12 mlrd dollardır. ÜDM-də xarici şirkətlərin payı nə qədərdir?",
+    "opts": [
+     "26,5 mlrd dollar",
+     "8,5 mlrd dollar",
+     "3,5 mlrd dollar",
+     "20,5 mlrd dollar"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "A ölkəsi: ÜDM 500 mlrd dollar, əhali 100 mln. B ölkəsi: ÜDM 200 mlrd dollar, əhali 10 mln. Hansı fikir doğrudur?",
+    "opts": [
+     "B ölkəsində adambaşına ÜDM 4 dəfə çoxdur",
+     "Hər iki ölkədə adambaşına ÜDM eynidir",
+     "A ölkəsində adambaşına ÜDM 2,5 dəfə çoxdur",
+     "B ölkəsində adambaşına ÜDM 2 dəfə azdır"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Uyğunluğu müəyyən edin: 1. İnvestisiya 2. Holdinq 3. Lizinq; a) texniki avadanlığın uzunmüddətli icarəsi, b) gəlir üçün qoyulan kapital, c) şirkətlərin birliyi.",
+    "opts": [
+     "1-b, 2-a, 3-c",
+     "1-b, 2-c, 3-a",
+     "1-c, 2-b, 3-a",
+     "1-a, 2-b, 3-c"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Transmilli korporasiyalarla bağlı düzgün fikir hansıdır?",
+    "opts": [
+     "Ölkələrin iqtisadiyyatına təsir imkanı yoxdur",
+     "Yalnız bir ölkə daxilində fəaliyyət göstərir",
+     "Baş kompaniyaların əksəriyyəti İEOÖ-lərdə yerləşir",
+     "Baş kompaniyaların əksəriyyəti İEÖ-lərdə, filialları isə daha çox İEOÖ-lərdə yerləşir"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "İmişlidə şəkər zavoduna qoyulan investisiyanın nəticəsi olmayan hansıdır?",
+    "opts": [
+     "Quşçuluq üçün yem əldə edilməsi",
+     "Yeni iş yerlərinin yaranması",
+     "Şəkər idxalından asılılığın artması",
+     "Fermer təsərrüfatlarının inkişafı"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Sahibkar üzümçülüyə 300 000 manat qoymuşdur. 20 ildə ümumi gəliri 750 000, bu dövrdə əlavə xərci 360 000 manatdır. Xalis mənfəət nə qədərdir?",
+    "opts": [
+     "450 000 manat",
+     "390 000 manat",
+     "90 000 manat",
+     "150 000 manat"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Hansı sıra BTC kəmərinin ərazisindən keçdiyi ölkələri göstərir?",
+    "opts": [
+     "Azərbaycan, Gürcüstan, Türkiyə",
+     "Azərbaycan, Rusiya, Türkiyə",
+     "Azərbaycan, Gürcüstan, Rusiya",
+     "Azərbaycan, İran, Türkiyə"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "BTC kəmərinin ümumi uzunluğu 1767 km, Azərbaycan hissəsi 443 km-dir. Azərbaycan hissəsinin payı təxminən neçə faizdir?",
+    "opts": [
+     "44 %",
+     "25 %",
+     "61 %",
+     "14 %"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Dağlıq Şirvanın iqtisadi-coğrafi mövqeyinin əlverişsiz sayılmasının əsas səbəbi hansıdır?",
+    "opts": [
+     "Bakıya nisbətən yaxın yerləşməsi",
+     "Mineral suların olması",
+     "Meşə ehtiyatlarının olması",
+     "Xarici ölkəyə və Xəzər dənizinə çıxışının olmaması"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Hansı iqtisadi rayonun həm Rusiyaya gedən nəqliyyat yolu üzərində yerləşməsi, həm də Xəzərə çıxışı var?",
+    "opts": [
+     "Şəki-Zaqatala",
+     "Qazax-Tovuz",
+     "Gəncə-Daşkəsən",
+     "Quba-Xaçmaz"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Mil-Muğanda hansı təsərrüfat sahələrinin inkişafı daha səmərəlidir?",
+    "opts": [
+     "Pambıqçılıq və şəkər çuğundurunun emalı",
+     "Neft hasilatı və neft maşınqayırması",
+     "Dağ turizmi və meşə sənayesi",
+     "Filiz hasilatı və qara metallurgiya"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "İEOÖ-lərin \"geri qalmış əyalət və inkişaf etmiş mərkəz\" modelinə Angoladan hansı misaldır?",
+    "opts": [
+     "Bütün əyalətlərin bərabər inkişafı",
+     "Sənayenin yalnız kəndlərdə yerləşməsi",
+     "Luandanın əyalətlərdən xeyli irəlidə olması",
+     "Kənd əhalisinin şəhər əhalisindən zəngin olması"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Kənd təsərrüfatında intensiv inkişafa nümunə hansıdır?",
+    "opts": [
+     "Köhnə avadanlıqla otlaq sahəsini genişləndirmək",
+     "Elmi yeniliklər tətbiq edərək eyni sahədən daha çox məhsul götürmək",
+     "İşçi qüvvəsinin sayını artırmaq",
+     "Məhsulu artırmaq üçün yeni torpaqlar əkmək"
+    ],
+    "ans": 1,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq11-5-asan": {
+  "id": "ksq11-5-asan",
+  "code": "KSQ 5",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 5 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Qlobal problemlər və onların həlli yolları – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 5,
+  "questions": [
+   {
+    "q": "Aşağıdakılardan hansı bərpa olunmayan enerji mənbəyidir?",
+    "opts": [
+     "Daş kömür",
+     "Qabarma enerjisi",
+     "Günəş enerjisi",
+     "Külək enerjisi"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Günəş şüalarından alınan enerji necə adlanır?",
+    "opts": [
+     "Bioenergetika",
+     "Geotermal energetika",
+     "Hidroenergetika",
+     "Helioenergetika"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Külək elektrik stansiyalarının qısa adı hansıdır?",
+    "opts": [
+     "SES",
+     "AES",
+     "İES",
+     "KES"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Peyindən, bitki və məişət tullantılarından alınan yanacaq necə adlanır?",
+    "opts": [
+     "Kerosin",
+     "Bioyanacaq",
+     "Koks",
+     "Mazut"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Hidrosferdəki suyun təxminən neçə faizi okeanların duzlu suyudur?",
+    "opts": [
+     "70 %",
+     "50 %",
+     "97 %",
+     "3 %"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Oğuz-Qəbələ-Bakı kəməri nəyi nəql edir?",
+    "opts": [
+     "Neft",
+     "İçməli su",
+     "Neft məhsulları",
+     "Təbii qaz"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "BMT-nin Ərzaq və Kənd Təsərrüfatı Təşkilatı hansıdır?",
+    "opts": [
+     "UNESCO",
+     "FAO",
+     "AEBA",
+     "NATO"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Dünyada əhalinin ərzaq təminatında əsas pay hansı sahəyə məxsusdur?",
+    "opts": [
+     "Bitkiçiliyə",
+     "Ovçuluğa",
+     "Balıqçılığa",
+     "Heyvandarlığa"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "İl ərzində insanın minimum ehtiyaclarını ödəyən mal və xidmətlərin cəmi necə adlanır?",
+    "opts": [
+     "Qızıl ehtiyatı",
+     "Dövlət büdcəsi",
+     "Qiymətli kağız",
+     "İstehlak səbəti"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Pulun alıcılıq qabiliyyətinin aşağı düşməsi necə adlanır?",
+    "opts": [
+     "İnteqrasiya",
+     "Utilizasiya",
+     "İnvestisiya",
+     "İnflyasiya"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Tullantıların xammal kimi istifadə edilməsi prosesi necə adlanır?",
+    "opts": [
+     "Utilizasiya",
+     "Meliorasiya",
+     "Urbanizasiya",
+     "Miqrasiya"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Qida qalıqlarının təbii çürüməsindən alınan gübrə necə adlanır?",
+    "opts": [
+     "Qranul",
+     "Selitra",
+     "Kompost",
+     "Superfosfat"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Aşağıdakı tullantılardan hansı təbiətdə ən tez parçalanır?",
+    "opts": [
+     "Alüminium qab",
+     "Plastik qab",
+     "Qida tullantıları",
+     "Şüşə"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Tullantıların məhv edilməsinin ən ucuz üsulu hansıdır?",
+    "opts": [
+     "Xüsusi sobada yandırılma",
+     "Çeşidləyib emal etmə",
+     "Basdırılma",
+     "Təkrar emal"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "\"Azgüntex\" zavodu nə istehsal edir?",
+    "opts": [
+     "Külək turbinləri",
+     "Günəş batareyaları",
+     "Su filtrləri",
+     "Bioqaz qurğuları"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "İçməli suyun ən keyfiyyətli mənbəyi hansı su hesab olunur?",
+    "opts": [
+     "Artezian suyu",
+     "Bataqlıq suyu",
+     "Dəniz suyu",
+     "Kanal suyu"
+    ],
+    "ans": 0,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq11-5-orta": {
+  "id": "ksq11-5-orta",
+  "code": "KSQ 5",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 5 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Qlobal problemlər və onların həlli yolları – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 5,
+  "questions": [
+   {
+    "q": "Alternativ enerji mənbələrinə tələbatın artmasının əsas səbəbi nədir?",
+    "opts": [
+     "Əhalinin sayının azalması",
+     "Günəşli günlərin sayının artması",
+     "Elektrik enerjisinə tələbin azalması",
+     "Mineral yanacaq ehtiyatlarının tükənməsi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanda Günəş enerjisi ehtiyatları ilə zəngin ərazilər hansı sırada göstərilib?",
+    "opts": [
+     "Abşeron, Kür-Araz ovalığı, Naxçıvan",
+     "Böyük Qafqazın zirvələri, Lənkəran dağları",
+     "Kəlbəcər dağları və Göygöl ətrafı",
+     "Şəki-Zaqatala və Qusar meşələri"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Qabarma-çəkilmə elektrik stansiyaları harada tikilir?",
+    "opts": [
+     "Materiklərin daxili hissələrində",
+     "Dəniz və okean sahillərində",
+     "Səhraların mərkəzində",
+     "Yüksək dağ zirvələrində"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Braziliyada etanol əsasən hansı bitkidən alınır?",
+    "opts": [
+     "Raps",
+     "Qarğıdalı",
+     "Şəkər qamışı",
+     "Günəbaxan"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Bioqaz istehsalının tullantıları nə kimi istifadə olunur?",
+    "opts": [
+     "Metal xammalı",
+     "Tikinti materialı",
+     "Üzvi gübrə",
+     "İçməli su"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "İçməli su qıtlığının kəskinləşməsinin əsas səbəbləri hansılardır?",
+    "opts": [
+     "Buzlaqların sahəsinin genişlənməsi",
+     "Okean suyunun çoxalması",
+     "Yağıntının hər yerdə artması",
+     "Əhalinin artımı və iqtisadiyyatın inkişafı"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Eyni su mənbəyindən iki və daha artıq ölkənin istifadə etdiyi hövzə necə adlanır?",
+    "opts": [
+     "Daxili hövzə",
+     "Artezian hövzəsi",
+     "Axarsız hövzə",
+     "Transsərhəd hövzə"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanda istifadə olunan suyun ən çox hissəsi hansı sahəyə sərf olunur?",
+    "opts": [
+     "Kənd təsərrüfatına",
+     "Məişətə",
+     "Nəqliyyata",
+     "Sənayeyə"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Araz çayının ekoloji vəziyyətinin ağırlaşmasına hansı çay vasitəsilə axıdılan çirkli sular səbəb olur?",
+    "opts": [
+     "Samur",
+     "Qabırrı",
+     "Qanıx",
+     "Oxçuçay"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Keçmiş müstəmləkə ölkələrində ərzaq probleminin səbəblərindən biri hansıdır?",
+    "opts": [
+     "Əhalinin təbii artımının mənfi olması",
+     "Çoxsahəli kənd təsərrüfatının inkişafı",
+     "Əkin sahələrinin ixracyönlü plantasiyalara ayrılması",
+     "Ərzaq istehsalının tələbatı aşması"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Kifayət qədər qida qəbul etsə də, orqanizmdə mineral və vitamin çatışmazlığı necə adlanır?",
+    "opts": [
+     "Ərzaq təhlükəsizliyi",
+     "Gizli aclıq",
+     "Kritik aclıq",
+     "İnflyasiya"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Qida piramidasının ən geniş (əsas) hissəsini hansı məhsullar təşkil edir?",
+    "opts": [
+     "Un məhsulları",
+     "Piy, yağ və şirniyyat",
+     "Süd məhsulları",
+     "Ət və balıq"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Səhm və istiqrazla bağlı düzgün fikir hansıdır?",
+    "opts": [
+     "Hər ikisi yalnız nağd pul növüdür",
+     "İstiqraz borc sənədi, səhm isə mülkiyyət sənədidir",
+     "Hər ikisinin gəliri həmişə sabitdir",
+     "Səhm borc sənədi, istiqraz mülkiyyət sənədidir"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Tullantıların utilizasiyasında ən əlverişli üsul hansıdır?",
+    "opts": [
+     "Təkrar emal",
+     "Okeana atılma",
+     "Açıq havada yandırılma",
+     "Basdırılma"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Tullantılardan istifadəni və onların idarə olunmasını öyrənən elm sahəsi necə adlanır?",
+    "opts": [
+     "Demoqrafiya",
+     "Pedologiya",
+     "Harbologiya",
+     "Hidrologiya"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Tullantılar yandırılan zavodlardan nə əldə etmək mümkündür?",
+    "opts": [
+     "Metal filizi",
+     "İstilik və elektrik enerjisi",
+     "İçməli su",
+     "Təbii gübrə və yem"
+    ],
+    "ans": 1,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq11-5-cetin": {
+  "id": "ksq11-5-cetin",
+  "code": "KSQ 5",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 5 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Qlobal problemlər və onların həlli yolları – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 5,
+  "questions": [
+   {
+    "q": "Aşağıdakı ölkələrdən hansıların enerji balansında külək enerjisi mühüm yer tutur?",
+    "opts": [
+     "Küveyt və Qətər",
+     "Boliviya və Paraqvay",
+     "Çad və Sudan",
+     "Danimarka və Niderland"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Biodizel xammalı ilə bölgə uyğunluğu hansı sırada səhvdir?",
+    "opts": [
+     "Filippin - kokos yağı",
+     "ABŞ - soya",
+     "Avropa - günəbaxan",
+     "İndoneziya - raps"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Aşağıdakı fikirlərdən hansı doğrudur?",
+    "opts": [
+     "Su ehtiyatının çox olması əhalinin su ilə tam təminatı demək deyil, adambaşına miqdar da nəzərə alınmalıdır",
+     "Suyun keyfiyyəti təminata aid deyil",
+     "Ümumi su ehtiyatı çox olan ölkədə su problemi ola bilməz",
+     "İçməli su ehtiyatı bütün ölkələrdə bərabər paylanıb"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hidrosferin həcminin neçə faizi istifadəyə yararlı içməli su resursu sayılır?",
+    "opts": [
+     "97 %",
+     "2 %",
+     "17 %",
+     "30 %"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanda 1,5 mln ha suvarılan torpaqdan 40 min ha şoranlaşıbsa, bu, təxminən neçə faizdir?",
+    "opts": [
+     "27 %",
+     "0,3 %",
+     "2,7 %",
+     "6 %"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Suriya ilə İsrail arasındakı toqquşmaların səbəblərindən biri hansı su mənbəyinə nəzarət iddiasıdır?",
+    "opts": [
+     "Dəclə çayı",
+     "Hind çayı",
+     "Nil çayı",
+     "İordan çayı"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycan çaylarının çirklənməsinin qonşu ölkələrlə bağlı olmasının səbəbi nədir?",
+    "opts": [
+     "Çayların hamısının ölkə daxilində başlaması",
+     "Ölkədə artezian sularının olmaması",
+     "İri çayların əsasən tranzit olması",
+     "Çayların okeana tökülməsi"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanda adambaşına gündəlik un məmulatı norması 370 qramdır. Bir nəfərin illik norması təxminən nə qədərdir?",
+    "opts": [
+     "135 kq",
+     "1350 kq",
+     "74 kq",
+     "370 kq"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Gündə 1800 kilokaloridən az qida qəbul edən əhali hansı qrupa aid edilir?",
+    "opts": [
+     "Gizli aclıq keçirənlər",
+     "Qida norması ilə təmin olunanlar",
+     "Aclıq problemi olmayanlar",
+     "Aclıq çəkənlər"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Ərzaq təhlükəsizliyi tələbinə görə taxıl ehtiyatı illik tələbatdan ən azı nə qədər artıq olmalıdır?",
+    "opts": [
+     "9 aylıq",
+     "3 illik",
+     "2 aylıq",
+     "1 həftəlik"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Belçikada əhali 10,8 mln, ÜDM 467 mlrd dollardır; Banqladeşdə əhali 142 mln, ÜDM 258,6 mlrd dollardır. Nəticə nədir?",
+    "opts": [
+     "Alıcılıq qabiliyyəti təxminən eynidir",
+     "Belçikada alıcılıq qabiliyyəti xeyli yüksəkdir",
+     "Banqladeşdə alıcılıq qabiliyyəti yüksəkdir",
+     "Banqladeşdə adambaşına ÜDM daha çoxdur"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Uyğunluğu müəyyən edin: 1. Səhm 2. İstiqraz 3. İnflyasiya; a) borc sənədi, b) mülkiyyət sənədi, c) alıcılıq qabiliyyətinin düşməsi.",
+    "opts": [
+     "1-a, 2-b, 3-c",
+     "1-b, 2-a, 3-c",
+     "1-c, 2-a, 3-b",
+     "1-b, 2-c, 3-a"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Hansı sırada tullantılar parçalanma müddətinin artmasına görə düzülüb?",
+    "opts": [
+     "Qida - kağız - alüminium qab - şüşə",
+     "Qida - şüşə - kağız - alüminium qab",
+     "Şüşə - alüminium qab - kağız - qida",
+     "Kağız - qida - şüşə - alüminium qab"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Almaniyanın qonşu ölkələrdən zibil idxal etməsinin səbəbi nədir?",
+    "opts": [
+     "Ölkədə tullantıların çeşidlənməməsi",
+     "Zibilyandıran zavodlar üçün tullantının çatışmaması",
+     "Təkrar emal zavodlarının olmaması",
+     "Torpağa basdırmaq üçün boş sahələrin çoxluğu"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Tullantıların yandırılmasının əsas mənfi cəhəti hansıdır?",
+    "opts": [
+     "Zibilin həcminin artması",
+     "Heç bir enerji alınmaması",
+     "Tüstüdə ağır metallar və zəhərli qazların olması",
+     "Qrunt sularının birbaşa qurudulması"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "İki sukeçirməyən lay arasında yerləşməsi artezian suyuna hansı üstünlüyü verir?",
+    "opts": [
+     "Çirklənmədən daha yaxşı qorunur",
+     "Yalnız qış aylarında yaranır",
+     "Duzluluğu okean suyuna bərabər olur",
+     "Tez buxarlanır"
+    ],
+    "ans": 0,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq11-6-asan": {
+  "id": "ksq11-6-asan",
+  "code": "KSQ 6",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 6 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Beynəlxalq inteqrasiya və qloballaşma – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 6,
+  "questions": [
+   {
+    "q": "\"İnteqrasiya\" sözünün mənası nədir?",
+    "opts": [
+     "Qovuşma, birləşmə",
+     "Rəqabət",
+     "Parçalanma",
+     "Köçürülmə"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Avropa İttifaqının mənzil-qərargahı hansı şəhərdədir?",
+    "opts": [
+     "Roma",
+     "Vyana",
+     "Brüssel",
+     "Paris"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Beynəlxalq iqtisadi inteqrasiyanın ən sadə forması hansıdır?",
+    "opts": [
+     "Güzəştli ticarət zonası",
+     "Gömrük ittifaqı",
+     "İqtisadi ittifaq",
+     "Ümumi bazar"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Atom enerjisi üzrə beynəlxalq agentlik hansı sırada göstərilib?",
+    "opts": [
+     "AEBA",
+     "ALADİ",
+     "ASEAN",
+     "UNESCO"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "UNESCO hansı sahələrdə əməkdaşlığı əhatə edir?",
+    "opts": [
+     "Neft ticarəti",
+     "Dəniz nəqliyyatı",
+     "Hərbi müdafiə",
+     "Təhsil, elm və mədəniyyət"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "İlk beynəlxalq maliyyə mərkəzi hansı şəhərdə yaranmışdır?",
+    "opts": [
+     "London",
+     "Tokio",
+     "Sinqapur",
+     "Pekin"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "\"BMM\" nə deməkdir?",
+    "opts": [
+     "Beynəlxalq məlumat mərkəzi",
+     "Beynəlxalq maliyyə mərkəzi",
+     "Birləşmiş millətlər missiyası",
+     "Bakı maliyyə müəssisəsi"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Geri qaytarılmaq şərti ilə müəyyən müddətə faizlə verilən pul nədir?",
+    "opts": [
+     "Əmanət kartı",
+     "Səhm",
+     "Kredit",
+     "Rüsum"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Dünya bazarında qızıl hansı ölçü vahidi ilə hesablanır?",
+    "opts": [
+     "Mil",
+     "Gektar",
+     "Barrel",
+     "Unsiya"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "\"AİZ\" abreviaturası nəyi ifadə edir?",
+    "opts": [
+     "Asiya inkişaf zonası",
+     "Azad iqtisadi zona",
+     "Avropa investisiya zonası",
+     "Aqrar istehsal zonası"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanda Azad İqtisadi Zona hansı qəsəbədə yaradılır?",
+    "opts": [
+     "Buzovna",
+     "Ələt",
+     "Nabran",
+     "Basqal"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "NATO nə vaxt yaradılmışdır?",
+    "opts": [
+     "1919-cu ildə",
+     "1949-cu ildə",
+     "1973-cü ildə",
+     "1991-ci ildə"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Hazırda sülh rəmzi hesab olunan quş hansıdır?",
+    "opts": [
+     "Leylək",
+     "Qartal",
+     "Qaranquş",
+     "Ağ göyərçin"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Müstəqil türk dövlətlərindən biri hansıdır?",
+    "opts": [
+     "Başqırdıstan",
+     "Tatarıstan",
+     "Çuvaşiya",
+     "Qırğızıstan"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Dünya azərbaycanlılarının həmrəylik günü nə vaxtdır?",
+    "opts": [
+     "28 may",
+     "9 noyabr",
+     "31 dekabr",
+     "18 oktyabr"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Azərbaycan Respublikasının sahəsi nə qədərdir?",
+    "opts": [
+     "96,6 min km²",
+     "120 min km²",
+     "86,6 min km²",
+     "66,8 min km²"
+    ],
+    "ans": 2,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq11-6-orta": {
+  "id": "ksq11-6-orta",
+  "code": "KSQ 6",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 6 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Beynəlxalq inteqrasiya və qloballaşma – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 6,
+  "questions": [
+   {
+    "q": "Aşağıdakılardan hansı sahəvi beynəlxalq təşkilatdır?",
+    "opts": [
+     "Müstəqil Dövlətlər Birliyi",
+     "ASEAN",
+     "Avropa İttifaqı",
+     "OPEK"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Üzv ölkələr arasında mal, xidmət, kapital və işçi qüvvəsinin sərbəst hərəkəti hansı mərhələyə xasdır?",
+    "opts": [
+     "Gömrük ittifaqı",
+     "Güzəştli ticarət zonası",
+     "Ümumi bazar",
+     "Azad ticarət zonası"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Vahid valyutanın tətbiqi hansı mərhələdə nəzərdə tutulur?",
+    "opts": [
+     "Ümumi bazar",
+     "Gömrük ittifaqı",
+     "İqtisadi və valyuta birliyi",
+     "Azad ticarət zonası"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Hazırda tam iqtisadi inteqrasiyaya nail olmuş dövlət hansı hesab olunur?",
+    "opts": [
+     "Boliviya",
+     "Braziliya",
+     "İndoneziya",
+     "ABŞ"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "1967-ci ildə təsis edilən regional təşkilat hansıdır?",
+    "opts": [
+     "Türk Dövlətləri Təşkilatı",
+     "ASEAN",
+     "ALADİ",
+     "NAFTA"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Dünyanın bir çox ölkəsində filialları olan iri şirkətlər necə adlanır?",
+    "opts": [
+     "Transmilli korporasiyalar",
+     "Kiçik müəssisələr",
+     "Fermer təsərrüfatları",
+     "Kommunal idarələr"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Səhm sahibinə hansı hüququ verir?",
+    "opts": [
+     "Gömrük rüsumu yığmaq",
+     "Əmlakdan pay almaq",
+     "Yalnız sabit faizlə borc qaytarmaq",
+     "Valyuta buraxmaq"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Lizinqin kreditdən fərqi hansıdır?",
+    "opts": [
+     "Yalnız dövlətlərə verilir",
+     "Uzun müddətə, əsasən avadanlıq şəklində verilir",
+     "Həmişə nağd pulla verilir",
+     "Geri ödəniş tələb etmir"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Qızıl ehtiyatına görə dünyada birinci yeri hansı ölkə tutur?",
+    "opts": [
+     "Hindistan",
+     "İsveçrə",
+     "Almaniya",
+     "ABŞ"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "AİZ-in yaradılmasında əsas məqsəd nədir?",
+    "opts": [
+     "Xarici ticarəti qadağan etmək",
+     "İnvestisiya cəlb etmək və yeni iş yerləri açmaq",
+     "Gömrük rüsumlarını artırmaq",
+     "Ölkəni dünya bazarından təcrid etmək"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "1985-ci ildə yaradılan Cəbəl-Əli AİZ-i hansı ölkədədir?",
+    "opts": [
+     "Misir",
+     "Küveyt",
+     "Birləşmiş Ərəb Əmirlikləri",
+     "Səudiyyə Ərəbistanı"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Ələtin AİZ üçün seçilməsinə səbəb olmayan amil hansıdır?",
+    "opts": [
+     "Yüksək dağlıq relyefi",
+     "Dəmir yolu və avtomobil magistrallarının üzərində olması",
+     "Dəniz sahilində yerləşməsi",
+     "Paytaxta yaxınlığı"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Münaqişələrin həllində BMT-nin əsas prinsipi nədir?",
+    "opts": [
+     "Münaqişəni kəskinləşdirmək",
+     "Ərazi mübahisəsini güclə həll etmək",
+     "Problemləri dinc vasitələrlə həll etmək",
+     "Üçüncü tərəfin iştirakını qadağan etmək"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "ATƏT-in yaranma prosesi 1973-cü ildə hansı şəhərdə başlamışdır?",
+    "opts": [
+     "Helsinki",
+     "Cenevrə",
+     "Madrid",
+     "London"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Ümumi türk dili ideyası kimə məxsusdur?",
+    "opts": [
+     "Mirzə Kazım bəyə",
+     "Abbasqulu ağa Bakıxanova",
+     "Həsən bəy Zərdabiyə",
+     "İsmayıl bəy Qaspıralıya"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Aşağıdakılardan hansı Oğuz qrupuna aid türk xalqıdır?",
+    "opts": [
+     "Qaqauzlar",
+     "Qırğızlar",
+     "Qazaxlar",
+     "Başqırdlar"
+    ],
+    "ans": 0,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq11-6-cetin": {
+  "id": "ksq11-6-cetin",
+  "code": "KSQ 6",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 6 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Beynəlxalq inteqrasiya və qloballaşma – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 6,
+  "questions": [
+   {
+    "q": "İnteqrasiya mərhələlərinin düzgün ardıcıllığı hansıdır?",
+    "opts": [
+     "Güzəştli ticarət - azad ticarət - gömrük ittifaqı - ümumi bazar",
+     "Ümumi bazar - gömrük ittifaqı - azad ticarət - güzəştli ticarət",
+     "Azad ticarət - güzəştli ticarət - ümumi bazar - gömrük ittifaqı",
+     "Gömrük ittifaqı - azad ticarət - güzəştli ticarət - ümumi bazar"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Azad ticarət zonası ilə gömrük ittifaqını fərqləndirən əsas cəhət hansıdır?",
+    "opts": [
+     "Azad ticarət zonasında iqtisadi siyasət tam birləşir",
+     "Gömrük ittifaqında üzvlər arasında ticarət qadağandır",
+     "Azad ticarət zonasında vahid valyuta olur",
+     "Gömrük ittifaqında üçüncü ölkələrə münasibətdə rüsumlar ortaq tənzimlənir"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Uyğunluğu müəyyən edin: 1. ASEAN 2. NAFTA 3. İƏT; a) Cənub-Şərqi Asiya, b) Şimali Amerika, c) müsəlman ölkələri.",
+    "opts": [
+     "1-b, 2-a, 3-c",
+     "1-a, 2-c, 3-b",
+     "1-a, 2-b, 3-c",
+     "1-c, 2-b, 3-a"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Hansı sırada yalnız beynəlxalq maliyyə mərkəzləri verilmişdir?",
+    "opts": [
+     "London, Basqal, Nyu-York, Ələt",
+     "London, Nyu-York, Honkonq, Sinqapur",
+     "Sinqapur, Kazan, Abakan, Tokio",
+     "Tokio, Nalçik, Komrat, London"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "31 min dollar təhsil haqqı üçün 1 dollar 1,70 manatdırsa, nə qədər manat lazımdır?",
+    "opts": [
+     "52 700 manat",
+     "31 170 manat",
+     "54 250 manat",
+     "18 235 manat"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "1000 manatı 1,70 satış kursu ilə dollara dəyişib dərhal 1,69 alış kursu ilə geri dəyişsək, itki təxminən nə qədərdir?",
+    "opts": [
+     "59 manat",
+     "10 manat",
+     "5,9 manat",
+     "0,6 manat"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "10 unsiya qızıl neçə qramdır?",
+    "opts": [
+     "311 q",
+     "100 q",
+     "283,5 q",
+     "31,1 q"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hansı fikir AİZ-lər barədə doğrudur?",
+    "opts": [
+     "Orada xarici investisiya qadağandır",
+     "Müəssisələr daha mürəkkəb qaydada qeydiyyata alınır",
+     "Güzəştlər sayəsində beynəlxalq şirkətlər üçün cəlbedicidir",
+     "Yalnız İEÖ-lərdə yaradıla bilər"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "\"Xüsusi iqtisadi zonalar haqqında\" Azərbaycan qanunu nə vaxt qəbul edilmişdir?",
+    "opts": [
+     "2001-ci ildə",
+     "2009-cu ildə",
+     "1994-cü ildə",
+     "2018-ci ildə"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Uyğunluğu müəyyən edin: 1. Texnopark 2. Ofşor zona 3. Azad liman; a) elm və texnologiya, b) maliyyə güzəştləri, c) güzəştli yük və ticarət əməliyyatları.",
+    "opts": [
+     "1-a, 2-c, 3-b",
+     "1-b, 2-a, 3-c",
+     "1-c, 2-b, 3-a",
+     "1-a, 2-b, 3-c"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Münaqişənin mərhələlərinin düzgün ardıcıllığı hansıdır?",
+    "opts": [
+     "Atəşkəs - ziddiyyət - siyasi tənzimləmə - hərbi həll cəhdi",
+     "Ziddiyyətin kəskinləşməsi - hərbi həll cəhdi - atəşkəs - siyasi tənzimləmə",
+     "Siyasi tənzimləmə - atəşkəs - ziddiyyət - hərbi həll cəhdi",
+     "Hərbi həll cəhdi - siyasi tənzimləmə - ziddiyyət - atəşkəs"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Aşağıdakılardan hansı müharibənin demoqrafik nəticəsidir?",
+    "opts": [
+     "Meşə ekosisteminin pozulması",
+     "Torpaq örtüyünün zədələnməsi",
+     "Əhalinin yaş-cins tərkibinin kəskin dəyişməsi",
+     "Körpü və yolların dağılması"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Türk dünyası birliyinin möhkəmlənməsinə mane olan amil hansıdır?",
+    "opts": [
+     "Xalqların uzun tarixi dövrdə bir-birindən uzaq düşməsi",
+     "Dil və tarixi köklərin yaxınlığı",
+     "El sənətlərinin ümumiliyi",
+     "Coğrafi toponimlərin oxşarlığı"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Ankarada (təxminən 40° şm.e.) gecə-gündüz bərabərliyi günü günorta Günəş şüalarının düşmə bucağı təxminən neçə dərəcədir?",
+    "opts": [
+     "40°",
+     "50°",
+     "73,5°",
+     "26,5°"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Azərbaycanla bağlı hansı fikir səhvdir?",
+    "opts": [
+     "Müstəqillik 1991-ci ildə bərpa edilmişdir",
+     "Cümhuriyyət 1918-ci il mayın 28-də yaradılmışdır",
+     "Sərhədlərin ümumi uzunluğu 3474 km-dir",
+     "Azərbaycan Xalq Cümhuriyyəti 70 il yaşamışdır"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Beynəlxalq iqtisadi inteqrasiyanın ölkə iqtisadiyyatına müsbət təsirlərinə aid olmayan hansıdır?",
+    "opts": [
+     "Elmi-texniki tərəqqinin sürətlənməsi",
+     "Ticarət əlaqələrinin sadələşməsi",
+     "Təbii ehtiyatlardan səmərəli istifadə imkanlarının genişlənməsi",
+     "Hərbi müdaxilə təhlükəsinin artması"
+    ],
+    "ans": 3,
+    "pts": 9
+   }
+  ]
+ },
  "miq2": {
  "id": "miq2",
  "code": "MİQ 2",
