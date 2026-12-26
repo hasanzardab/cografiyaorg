@@ -161,6 +161,62 @@
       "description": "Ölkələrin coğrafi mövqeyi, əhali, irqlər və dinlər."
     },
     {
+      "id": "ksq7-bolme1",
+      "title": "7-ci sinif: KSQ, 1-ci bölmə",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-bolme1",
+      "meta": "16 sual · 45 dəq",
+      "description": "Coğrafi mövqe (1–5 asan, 6–11 orta, 12–16 çətin)."
+    },
+    {
+      "id": "ksq7-bolme2",
+      "title": "7-ci sinif: KSQ, 2-ci bölmə",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-bolme2",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yerin daxili prosesləri (1–5 asan, 6–11 orta, 12–16 çətin)."
+    },
+    {
+      "id": "ksq7-bolme3",
+      "title": "7-ci sinif: KSQ, 3-cü bölmə",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-bolme3",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer səthinin quruluşu (1–5 asan, 6–11 orta, 12–16 çətin)."
+    },
+    {
+      "id": "ksq7-bolme4",
+      "title": "7-ci sinif: KSQ, 4-cü bölmə",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-bolme4",
+      "meta": "16 sual · 45 dəq",
+      "description": "Hava şəraiti (1–5 asan, 6–11 orta, 12–16 çətin)."
+    },
+    {
+      "id": "ksq7-bolme5",
+      "title": "7-ci sinif: KSQ, 5-ci bölmə",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-bolme5",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqlim (1–5 asan, 6–11 orta, 12–16 çətin)."
+    },
+    {
+      "id": "ksq7-bolme6",
+      "title": "7-ci sinif: KSQ, 6-cı bölmə",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-bolme6",
+      "meta": "16 sual · 45 dəq",
+      "description": "Mağaradan göydələnə (1–5 asan, 6–11 orta, 12–16 çətin)."
+    },
+    {
+      "id": "ksq7-bolme7",
+      "title": "7-ci sinif: KSQ, 7-ci bölmə",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq7-bolme7",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqtisadi fəaliyyət (1–5 asan, 6–11 orta, 12–16 çətin)."
+    },
+    {
       "id": "ksq7-1",
       "title": "7-ci sinif: KSQ 1",
       "cat": "imtahan",
