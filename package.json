@@ -2,6 +2,12 @@
   "name": "cografiyaorg",
   "version": "1.0.0",
   "private": true,
-  "scripts": {"build": "node scripts/build.mjs"},
-  "devDependencies": {"tailwindcss": "3.4.17"}
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:css": "npx tailwindcss -c tailwind.config.cjs -i css/tailwind.input.css -o css/tailwind.css --minify",
+    "watch": "npx tailwindcss -c tailwind.config.cjs -i css/tailwind.input.css -o css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
 }
