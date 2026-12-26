@@ -3903,6 +3903,1350 @@ window.EXAMS = {
  ],
  "grade": 6
 },
+ "ksq7-bolme1": {
+  "id": "ksq7-bolme1",
+  "code": "KSQ 1",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "7-ci sinif: KSQ, 1-ci bölmə",
+  "level": "Qarışıq",
+  "icon": "📗",
+  "desc": "Coğrafi mövqe (1–5 asan, 6–11 orta, 12–16 çətin).",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": false,
+  "grade": 7,
+  "num": 1,
+  "questions": [
+   {
+    "q": "Obyektin coğrafi koordinatlarla ifadə olunan dəqiq yeri necə adlanır?",
+    "opts": [
+     "Nisbi mövqe",
+     "Siyasi mövqe",
+     "İqtisadi mövqe",
+     "Mütləq mövqe"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "Azərbaycan hansı regionda yerləşir?",
+    "opts": [
+     "Skandinaviya",
+     "Mərkəzi Amerika",
+     "Cənubi Qafqaz",
+     "Balkan"
+    ],
+    "ans": 2,
+    "pts": 4
+   },
+   {
+    "q": "Azərbaycanın şərq tərəfi hansı su hövzəsi ilə əhatə olunur?",
+    "opts": [
+     "Aral gölü",
+     "Aralıq dənizi",
+     "Qara dəniz",
+     "Xəzər dənizi"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "GPS (QMS) sistemində Yer səthinə siqnal göndərən nədir?",
+    "opts": [
+     "Seysmoqraflar",
+     "Süni peyklər",
+     "Barometrlər",
+     "Meteoroloji qutular"
+    ],
+    "ans": 1,
+    "pts": 4
+   },
+   {
+    "q": "CİS nə deməkdir?",
+    "opts": [
+     "Coğrafi İqlim Stansiyası",
+     "Coğrafi İnformasiya Sistemləri",
+     "Ciddi İzləmə Siqnalı",
+     "Cənubi İqtisadi Sahə"
+    ],
+    "ans": 1,
+    "pts": 4
+   },
+   {
+    "q": "Aşağıdakılardan hansı nisbi mövqeyə aid nümunədir?",
+    "opts": [
+     "Bakının koordinatlarının dərəcə ilə göstərilməsi",
+     "Obyektin coğrafi enliyinin təyin edilməsi",
+     "Obyektin coğrafi uzunluğunun təyin edilməsi",
+     "Rotterdamın Şimal dənizi sahilində yerləşməsi"
+    ],
+    "ans": 3,
+    "pts": 6
+   },
+   {
+    "q": "6-lı şəbəkə koordinat sisteminin 4-lü sistemdən üstünlüyü nədir?",
+    "opts": [
+     "Obyektin kvadrat daxilindəki yerini daha dəqiq göstərir",
+     "Yalnız dövlət sərhədlərini göstərir",
+     "Miqyasdan istifadəni aradan qaldırır",
+     "Daha böyük ərazini əhatə edir"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "Azərbaycanın hansı dövlətlə quru sərhədi ən uzundur?",
+    "opts": [
+     "Gürcüstan",
+     "Ermənistan",
+     "Türkiyə",
+     "Rusiya"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "CİS-in əsas elementlərinə aid olmayan hansıdır?",
+    "opts": [
+     "Faydalı qazıntı yataqları",
+     "Proqram təminatı",
+     "Coğrafi məlumatlar",
+     "Mütəxəssislər"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "Sinqapurun coğrafi mövqeyi ilə bağlı düzgün fikir hansıdır?",
+    "opts": [
+     "Heç bir ölkə ilə quru sərhədi yoxdur",
+     "Cənubi Amerikada yerləşir",
+     "Okeana çıxışı olmayan ölkədir",
+     "Materikin daxili hissəsində yerləşir"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "Xəzər dənizinə çıxış Azərbaycana hansı üstünlüyü verir?",
+    "opts": [
+     "Quru sərhədlərinin sayının artması",
+     "Ticarət və nəqliyyat əlaqələrinin genişlənməsi",
+     "Okean sahilində fyordların yaranması",
+     "Vulkanik təhlükənin yox olması"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Ölkənin fiziki-coğrafi və iqtisadi-coğrafi mövqeyi haqqında hansı fikir doğrudur?",
+    "opts": [
+     "İqtisadi-coğrafi mövqe fiziki-coğrafi mövqedən daha sürətlə dəyişə bilər",
+     "İqtisadi-coğrafi mövqe heç vaxt dəyişmir",
+     "Fiziki-coğrafi mövqe hər il dəyişir",
+     "Hər ikisi yalnız enliklə müəyyən olunur"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "4-lü şəbəkədə koordinatı \"2851\" olan məktəb haqqında nə demək olar?",
+    "opts": [
+     "Onun coğrafi enliyi 28°, uzunluğu 51°-dir",
+     "Məktəbə qədər məsafə 2851 metrdir",
+     "Onun dənizdən hündürlüyü 2851 metrdir",
+     "Onun yerləşdiyi kvadrat müəyyən edilir"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Limanda gəmilərin toqquşmasının qarşısını almaq üçün CİS xəritəsində ən vacib lay hansıdır?",
+    "opts": [
+     "Kənd təsərrüfatı sahələri",
+     "Torpaq tipləri",
+     "Gəmilərin hərəkət marşrutları",
+     "Əhalinin yaş tərkibi"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Azərbaycan 38°-42° şimal enlikləri və 44°-51° şərq uzunluqları arasındadır. Hansı nöqtə bu çərçivəyə daxildir?",
+    "opts": [
+     "40° c.e., 49° ş.u.",
+     "49° şm.e., 40° ş.u.",
+     "40° şm.e., 49° ş.u.",
+     "36° şm.e., 49° ş.u."
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Aşağıdakı ərazilərdən hansının mövqeyi ticarət üçün ən əlverişlidir?",
+    "opts": [
+     "Buzla örtülü qütb adası",
+     "Okeandan uzaqda yerləşən yüksək dağlıq ölkə",
+     "Beynəlxalq dəniz yollarının kəsişməsində yerləşən sahil ölkəsi",
+     "Nəqliyyat yolu olmayan səhra ərazisi"
+    ],
+    "ans": 2,
+    "pts": 8
+   }
+  ]
+ },
+ "ksq7-bolme2": {
+  "id": "ksq7-bolme2",
+  "code": "KSQ 2",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "7-ci sinif: KSQ, 2-ci bölmə",
+  "level": "Qarışıq",
+  "icon": "📗",
+  "desc": "Yerin daxili prosesləri (1–5 asan, 6–11 orta, 12–16 çətin).",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": false,
+  "grade": 7,
+  "num": 2,
+  "questions": [
+   {
+    "q": "Yerin mərkəzində hansı təbəqə yerləşir?",
+    "opts": [
+     "Mantiya",
+     "Yer qabığı",
+     "Astenosfer",
+     "Nüvə"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "Yer səthinə çıxan və qazlarını itirən maqma necə adlanır?",
+    "opts": [
+     "Gil",
+     "Qum",
+     "Kül",
+     "Lava"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "Litosferin dərin çatlarla ayrılan iri parçaları necə adlanır?",
+    "opts": [
+     "Litosfer tavaları",
+     "Dağ aşırımları",
+     "Seysmik dalğalar",
+     "Okean novları"
+    ],
+    "ans": 0,
+    "pts": 4
+   },
+   {
+    "q": "Zəlzələ zamanı Yerin daxilində təkanların başladığı yer necə adlanır?",
+    "opts": [
+     "Hiposentr",
+     "Rift",
+     "Krater",
+     "Episentr"
+    ],
+    "ans": 0,
+    "pts": 4
+   },
+   {
+    "q": "Qədim vahid materik necə adlanır?",
+    "opts": [
+     "Pangeya",
+     "Qondvana",
+     "Tetis",
+     "Pantalas"
+    ],
+    "ans": 0,
+    "pts": 4
+   },
+   {
+    "q": "Okean tipli Yer qabığının kontinent tipli Yer qabığından fərqi nədir?",
+    "opts": [
+     "Dağların altında yerləşir",
+     "Daha nazikdir, qalınlığı 5-10 km-dir",
+     "Yalnız maye maddələrdən ibarətdir",
+     "Daha qalındır, qalınlığı 70 km-dir"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Palçıq vulkanlarının ətrafında daha çox hansı ehtiyatlara rast gəlinir?",
+    "opts": [
+     "Boksit və dəmir",
+     "Qızıl və almaz",
+     "Neft və təbii qaz",
+     "Daş kömür və torf"
+    ],
+    "ans": 2,
+    "pts": 6
+   },
+   {
+    "q": "Qeyzerlərin yaranma səbəbi nədir?",
+    "opts": [
+     "Buzlaqların əriməsi",
+     "Maqmanın yeraltı suları qızdırması",
+     "Yağış suyunun çaylarda toplanması",
+     "Küləyin süxurları aşındırması"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Son püskürməsi bir neçə əsr əvvəl olmuş, lakin maqma ocağı qalan vulkan necə adlanır?",
+    "opts": [
+     "Sönmüş vulkan",
+     "Yatmış vulkan",
+     "Aktiv vulkan",
+     "Palçıq vulkanı"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "P və S dalğaları ilə bağlı düzgün fikir hansıdır?",
+    "opts": [
+     "S dalğaları daha sürətlidir, P dalğaları suda yayılmır",
+     "Hər iki dalğa yalnız Yer səthində yaranır",
+     "P dalğaları daha sürətlidir, S dalğaları suda yayılmır",
+     "Hər iki dalğa eyni sürətlə yayılır"
+    ],
+    "ans": 2,
+    "pts": 6
+   },
+   {
+    "q": "Göygöl hansı hadisə nəticəsində yaranmışdır?",
+    "opts": [
+     "1902-ci il Şamaxı zəlzələsi",
+     "1139-cu il Gəncə zəlzələsi zamanı Kəpəz dağının uçması",
+     "2000-ci il Bakı zəlzələsi",
+     "Sualtı palçıq vulkanının püskürməsi"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Temperatur hər 33 m-də 1°C artırsa, 3300 m dərinlikdə temperatur səthdəkindən neçə dərəcə yüksək olar?",
+    "opts": [
+     "33°C",
+     "10°C",
+     "330°C",
+     "100°C"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "İslandiyada vulkan və qeyzerlərin çox olmasını nə ilə izah etmək olar?",
+    "opts": [
+     "Litosfer tavalarının sərhədində yerləşməsi ilə",
+     "Yağıntının bol olması ilə",
+     "Qədim platformanın mərkəzində olması ilə",
+     "Ekvatora yaxınlığı ilə"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Okean və kontinent tavaları toqquşduqda okeanda nə yaranır?",
+    "opts": [
+     "Geniş şelf düzənliyi",
+     "Sakit dib düzənliyi",
+     "Dərin okean çökəkliyi (nov)",
+     "Orta okean silsiləsi"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Sunami açıq okeandan sahilə yaxınlaşdıqda necə dəyişir?",
+    "opts": [
+     "Sürəti və hündürlüyü artır",
+     "Sürəti artır, hündürlüyü azalır",
+     "Heç bir dəyişiklik olmur",
+     "Sürəti azalır, hündürlüyü artır"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Eyni gücdə iki zəlzələdən hansı episentrdə daha çox dağıntı törədər?",
+    "opts": [
+     "Hər ikisi həmişə eyni dağıntı törədər",
+     "Episentri okeanın ortasında olan",
+     "Hiposentri səthə yaxın olan",
+     "Hiposentri çox dərində olan"
+    ],
+    "ans": 2,
+    "pts": 8
+   }
+  ]
+ },
+ "ksq7-bolme3": {
+  "id": "ksq7-bolme3",
+  "code": "KSQ 3",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "7-ci sinif: KSQ, 3-cü bölmə",
+  "level": "Qarışıq",
+  "icon": "📗",
+  "desc": "Yer səthinin quruluşu (1–5 asan, 6–11 orta, 12–16 çətin).",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": false,
+  "grade": 7,
+  "num": 3,
+  "questions": [
+   {
+    "q": "Yer səthindəki nahamarlıqların cəmi necə adlanır?",
+    "opts": [
+     "Relyef",
+     "Litosfer",
+     "İqlim",
+     "Miqyas"
+    ],
+    "ans": 0,
+    "pts": 4
+   },
+   {
+    "q": "Mütləq hündürlük haradan hesablanır?",
+    "opts": [
+     "Ən yaxın çaydan",
+     "Dağın ətəyindən",
+     "Okean (dəniz) səviyyəsindən",
+     "Yaşayış məntəqəsindən"
+    ],
+    "ans": 2,
+    "pts": 4
+   },
+   {
+    "q": "Hündürlüyü 2500 m-dən çox olan dağlar hansı qrupa aiddir?",
+    "opts": [
+     "Hündür dağlar",
+     "Alçaq dağlar",
+     "Təpələr",
+     "Orta dağlar"
+    ],
+    "ans": 0,
+    "pts": 4
+   },
+   {
+    "q": "Aşağıdakılardan hansı düzənliyin hündürlüyünə görə növüdür?",
+    "opts": [
+     "Krater",
+     "Silsilə",
+     "Aşırım",
+     "Ovalıq"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "Yer səthində neçə okean ayırd edilir?",
+    "opts": [
+     "4",
+     "5",
+     "7",
+     "3"
+    ],
+    "ans": 1,
+    "pts": 4
+   },
+   {
+    "q": "Relyef formalarından hansı planetar formaya aiddir?",
+    "opts": [
+     "Çay dərəsi",
+     "Dağ yamacındakı çökəklik",
+     "Mağara",
+     "Qitələr"
+    ],
+    "ans": 3,
+    "pts": 6
+   },
+   {
+    "q": "Aşınmış süxurların çökək ərazilərdə toplanması prosesi necə adlanır?",
+    "opts": [
+     "Püskürmə",
+     "Akkumulyasiya",
+     "Eroziya",
+     "Denudasiya"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Xarici qüvvələrin aşındırdığı dağların yerində qalan relyef forması necə adlanır?",
+    "opts": [
+     "Cavan dağlar",
+     "Şahid dağlar",
+     "Sualtı silsilələr",
+     "Vulkan konusları"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Orta okean silsilələri harada yaranır?",
+    "opts": [
+     "Litosfer tavalarının toqquşma zonasında",
+     "Qədim platformanın mərkəzində",
+     "Çay mənsəblərində",
+     "Litosfer tavalarının ayrılma zonasında"
+    ],
+    "ans": 3,
+    "pts": 6
+   },
+   {
+    "q": "Azərbaycanın relyefi əsasən hansı tavaların toqquşması nəticəsində formalaşmışdır?",
+    "opts": [
+     "Ərəbistan və Avrasiya",
+     "Afrika və Cənubi Amerika",
+     "Hind və Antarktida",
+     "Sakit okean və Naska"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "Azərbaycanda Qapıcıq zirvəsi hansı dağlarda yerləşir?",
+    "opts": [
+     "Talış",
+     "Kiçik Qafqaz",
+     "Bozdağ",
+     "Böyük Qafqaz"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Qitə və ən hündür nöqtə uyğunluğunda səhv olan hansıdır?",
+    "opts": [
+     "Şimali Amerika - Denali",
+     "Antarktida - Vinson massivi",
+     "Afrika - Akonkaqua",
+     "Avrasiya - Comolunqma"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Dağın ətəyi dəniz səviyyəsindən 600 m, zirvəsi isə 2100 m yüksəkdədir. Nisbi və mütləq hündürlüyü müəyyən edin.",
+    "opts": [
+     "Nisbi 2700 m, mütləq 600 m",
+     "Nisbi 600 m, mütləq 2700 m",
+     "Nisbi 1500 m, mütləq 2100 m",
+     "Nisbi 2100 m, mütləq 1500 m"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Yer səthi 510 mln km², quru isə 149 mln km²-dir. Suyun sahəsi nə qədərdir?",
+    "opts": [
+     "261 mln km²",
+     "659 mln km²",
+     "349 mln km²",
+     "361 mln km²"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Tyan-Şan qədim dağ olsa da, hündürdür. Bunun səbəbi nədir?",
+    "opts": [
+     "Tektonik hərəkətlərlə yenidən qalxması",
+     "Buzlaqların onu yüksəltməsi",
+     "Vulkan külü ilə örtülməsi",
+     "Heç vaxt aşınmaya məruz qalmaması"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Okean dibində sahildən dərinliyə doğru düzgün ardıcıllıq hansıdır?",
+    "opts": [
+     "Kontinent yamacı - şelf - abissal düzənlik",
+     "Abissal düzənlik - şelf - kontinent yamacı",
+     "Şelf - kontinent yamacı - abissal düzənlik",
+     "Şelf - abissal düzənlik - kontinent yamacı"
+    ],
+    "ans": 2,
+    "pts": 8
+   }
+  ]
+ },
+ "ksq7-bolme4": {
+  "id": "ksq7-bolme4",
+  "code": "KSQ 4",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "7-ci sinif: KSQ, 4-cü bölmə",
+  "level": "Qarışıq",
+  "icon": "📗",
+  "desc": "Hava şəraiti (1–5 asan, 6–11 orta, 12–16 çətin).",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": false,
+  "grade": 7,
+  "num": 4,
+  "questions": [
+   {
+    "q": "Havanın temperaturu hansı cihazla ölçülür?",
+    "opts": [
+     "Barometr",
+     "Flüger",
+     "Hiqrometr",
+     "Termometr"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "Atmosfer təzyiqini ölçən cihaz hansıdır?",
+    "opts": [
+     "Termometr",
+     "Anemometr",
+     "Yağışölçən",
+     "Barometr"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "Havanın üfüqi istiqamətdə yerdəyişməsi necə adlanır?",
+    "opts": [
+     "Buxarlanma",
+     "Külək",
+     "Rütubət",
+     "Kondensasiya"
+    ],
+    "ans": 1,
+    "pts": 4
+   },
+   {
+    "q": "Havada olan su buxarının miqdarı ilə bağlı göstərici necə adlanır?",
+    "opts": [
+     "Təzyiq",
+     "Rütubətlilik",
+     "İzoterm",
+     "Buludluluq"
+    ],
+    "ans": 1,
+    "pts": 4
+   },
+   {
+    "q": "Aşağıdakılardan hansı buluddan düşməyən yağıntıdır?",
+    "opts": [
+     "Qar",
+     "Dolu",
+     "Yağış",
+     "Şeh"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "Küləyin əsmə istiqaməti hansıdır?",
+    "opts": [
+     "Həmişə cənubdan şimala",
+     "Alçaq təzyiqdən yüksək təzyiqə",
+     "Yüksək təzyiqdən alçaq təzyiqə",
+     "Həmişə şərqdən qərbə"
+    ],
+    "ans": 2,
+    "pts": 6
+   },
+   {
+    "q": "Eyni temperatura malik nöqtələri birləşdirən xətlər necə adlanır?",
+    "opts": [
+     "Horizontallar",
+     "Meridianlar",
+     "İzotermlər",
+     "İzobatlar"
+    ],
+    "ans": 2,
+    "pts": 6
+   },
+   {
+    "q": "Sahildə gündüz və gecə istiqamətini dəyişən yerli külək hansıdır?",
+    "opts": [
+     "Briz",
+     "Passat",
+     "Musson",
+     "Tornado"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "\"Külək gülü\" diaqramı nəyi göstərir?",
+    "opts": [
+     "Havanın nisbi rütubətini",
+     "Müəyyən dövrdə küləklərin istiqamət üzrə təkrarlanmasını",
+     "Buludların hündürlüyünü",
+     "Yağıntının illik miqdarını"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Günün ən aşağı temperaturu açıq havada adətən nə vaxt müşahidə olunur?",
+    "opts": [
+     "Günəş batan anda",
+     "Günəş çıxmazdan az əvvəl",
+     "Günortadan 2-3 saat sonra",
+     "Gecə saat 22-də"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Azərbaycanda ən az yağıntı hansı ərazidə düşür?",
+    "opts": [
+     "Böyük Qafqazın yüksək dağlığı",
+     "Talış dağlarının ətəkləri",
+     "Lənkəran ovalığı",
+     "Abşeron yarımadası və Qobustanın cənub-şərqi"
+    ],
+    "ans": 3,
+    "pts": 6
+   },
+   {
+    "q": "Dağın ətəyində temperatur 24°C-dir. 3000 m yüksəklikdə temperatur təxminən neçə olar?",
+    "opts": [
+     "-6°C",
+     "18°C",
+     "6°C",
+     "21°C"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Saat 06, 09, 12, 15, 18, 21, 00 və 03-də temperatur 5, 9, 15, 22, 18, 15, 12, 8°C olmuşdur. Orta sutkalıq temperatur neçədir?",
+    "opts": [
+     "17°C",
+     "11°C",
+     "13°C",
+     "15°C"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Havanın 1 m³-də 8,5 q su buxarı var, həmin temperaturda maksimum miqdar 17 q-dır. Nisbi rütubət neçə faizdir?",
+    "opts": [
+     "50 %",
+     "85 %",
+     "17 %",
+     "200 %"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Su buxarının miqdarı dəyişmədən havanın temperaturu artarsa, nisbi rütubət necə dəyişər?",
+    "opts": [
+     "Azalar",
+     "Mütləq 100 % olar",
+     "Dəyişməz",
+     "Artar"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Dağı aşıb küləktutmayan yamacla enən hava necə olur?",
+    "opts": [
+     "İsti və quru",
+     "Soyuq və rütubətli",
+     "Soyuq və buludlu",
+     "İsti və rütubətli"
+    ],
+    "ans": 0,
+    "pts": 8
+   }
+  ]
+ },
+ "ksq7-bolme5": {
+  "id": "ksq7-bolme5",
+  "code": "KSQ 5",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "7-ci sinif: KSQ, 5-ci bölmə",
+  "level": "Qarışıq",
+  "icon": "📗",
+  "desc": "İqlim (1–5 asan, 6–11 orta, 12–16 çətin).",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": false,
+  "grade": 7,
+  "num": 5,
+  "questions": [
+   {
+    "q": "Hava göstəricilərinin çoxillik təkrarlanan rejimi necə adlanır?",
+    "opts": [
+     "Hava proqnozu",
+     "Hava şəraiti",
+     "Hava kütləsi",
+     "İqlim"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "İqlimi formalaşdıran ən mühüm amil hansıdır?",
+    "opts": [
+     "Dövlət sərhədi",
+     "Coğrafi enlik",
+     "Əhalinin sayı",
+     "Coğrafi uzunluq"
+    ],
+    "ans": 1,
+    "pts": 4
+   },
+   {
+    "q": "V.Köppen təsnifatına görə neçə əsas iqlim qurşağı var?",
+    "opts": [
+     "7",
+     "12",
+     "5",
+     "3"
+    ],
+    "ans": 2,
+    "pts": 4
+   },
+   {
+    "q": "Ən soyuq və sərt iqlim qurşağı hansıdır?",
+    "opts": [
+     "Qütb",
+     "Tropik",
+     "Mülayim",
+     "Quraq"
+    ],
+    "ans": 0,
+    "pts": 4
+   },
+   {
+    "q": "Azərbaycanda ərazinin təxminən yarısını hansı iqlim tipi tutur?",
+    "opts": [
+     "Soyuq",
+     "Mülayim isti",
+     "Yarımsəhra və quru çöl",
+     "Dağ-tundra"
+    ],
+    "ans": 2,
+    "pts": 4
+   },
+   {
+    "q": "İlboyu yüksək temperatur və bol yağıntı hansı qurşağa xasdır?",
+    "opts": [
+     "Tropik",
+     "Quraq",
+     "Kontinental",
+     "Qütb"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "Hansı amil iqlimi əmələ gətirən amillərə aid deyil?",
+    "opts": [
+     "Relyef",
+     "Ölkənin inzibati bölgüsü",
+     "Hava kütlələri",
+     "Okean cərəyanları"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Dəniz hava kütlələri kontinental hava kütlələrindən nə ilə fərqlənir?",
+    "opts": [
+     "Yalnız quru üzərində yaranır",
+     "Daha rütubətlidir",
+     "Yalnız soyuqdur",
+     "Daha qurudur"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Yay və qış arasında kəskin temperatur fərqi, uzun sərt qış hansı qurşaq üçün səciyyəvidir?",
+    "opts": [
+     "Kontinental",
+     "Mülayim",
+     "Quraq",
+     "Tropik"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "Azərbaycanda 2700 m-dən yüksəkdə hansı iqlim tipi yayılıb?",
+    "opts": [
+     "Yarımsəhra",
+     "Mülayim isti",
+     "Dağ-tundra",
+     "Quru çöl"
+    ],
+    "ans": 2,
+    "pts": 6
+   },
+   {
+    "q": "Su və quru səthinin qızması barədə düzgün fikir hansıdır?",
+    "opts": [
+     "Quru gec qızır və gec soyuyur",
+     "Su tez qızır və tez soyuyur",
+     "Hər ikisi eyni sürətlə qızır",
+     "Su gec qızır və gec soyuyur"
+    ],
+    "ans": 3,
+    "pts": 6
+   },
+   {
+    "q": "Oymyakonda havanın çox soyumasında relyefin rolu nədir?",
+    "opts": [
+     "Dağlar okeandan gələn yumşaq havanın qarşısını kəsir",
+     "Vulkanlar Günəş şüalarını tamamilə tutur",
+     "Ərazinin dəniz sahilində olması havanı soyudur",
+     "Düzənlik isti havanın daxil olmasını sürətləndirir"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "İqlim diaqramında ilboyu temperatur 25-27°C, hər ay yağıntı boldur. Bu hansı qurşaqdır?",
+    "opts": [
+     "Kontinental",
+     "Quraq",
+     "Qütb",
+     "Tropik"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "İllik yağıntı çox az, buxarlanma yüksək, gecə-gündüz temperatur fərqi kəskindir. Bu hansı qurşaqdır?",
+    "opts": [
+     "Tropik",
+     "Qütb",
+     "Quraq",
+     "Mülayim"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Böyük Qafqazın şimal-şərqində sahildən Bazardüzüyə qalxdıqca iqlim tiplərinin ardıcıllığı hansıdır?",
+    "opts": [
+     "Yarımsəhra - soyuq - mülayim isti - dağ-tundra",
+     "Yarımsəhra - mülayim isti - soyuq - dağ-tundra",
+     "Dağ-tundra - soyuq - mülayim isti - yarımsəhra",
+     "Mülayim isti - yarımsəhra - dağ-tundra - soyuq"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Azərbaycanda iqlim tiplərinin müxtəlifliyinin əsas səbəblərindən biri hansıdır?",
+    "opts": [
+     "Bütün ərazinin eyni hündürlükdə olması",
+     "Ölkənin okeanla əhatə olunması",
+     "Ölkənin ekvatorda yerləşməsi",
+     "Relyefin və hündürlüyün müxtəlifliyi"
+    ],
+    "ans": 3,
+    "pts": 8
+   }
+  ]
+ },
+ "ksq7-bolme6": {
+  "id": "ksq7-bolme6",
+  "code": "KSQ 6",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "7-ci sinif: KSQ, 6-cı bölmə",
+  "level": "Qarışıq",
+  "icon": "📗",
+  "desc": "Mağaradan göydələnə (1–5 asan, 6–11 orta, 12–16 çətin).",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": false,
+  "grade": 7,
+  "num": 6,
+  "questions": [
+   {
+    "q": "Əhalinin təbii artımı nədir?",
+    "opts": [
+     "Ölənlərlə gedənlərin sayının cəmi",
+     "Gələnlərlə gedənlərin sayı arasındakı fərq",
+     "Doğulanlarla ölənlərin sayı arasındakı fərq",
+     "Doğulanlarla gələnlərin sayının cəmi"
+    ],
+    "ans": 2,
+    "pts": 4
+   },
+   {
+    "q": "Hazırda əhalisinin sayına görə dünyada birinci ölkə hansıdır?",
+    "opts": [
+     "İndoneziya",
+     "Çin",
+     "Hindistan",
+     "ABŞ"
+    ],
+    "ans": 2,
+    "pts": 4
+   },
+   {
+    "q": "Azərbaycanda ən qədim yaşayış məskənlərindən biri hansıdır?",
+    "opts": [
+     "Alov qüllələri",
+     "Azıx mağarası",
+     "Xırdalan şəhəri",
+     "Ağalı kəndi"
+    ],
+    "ans": 1,
+    "pts": 4
+   },
+   {
+    "q": "Latınca \"urbs\" sözündən yaranan \"urban\" nəyi bildirir?",
+    "opts": [
+     "Şəhər yaşayış mühitini",
+     "Boş əraziləri",
+     "Kənd yaşayış mühitini",
+     "Dağlıq ərazini"
+    ],
+    "ans": 0,
+    "pts": 4
+   },
+   {
+    "q": "Azərbaycanda əhalinin siyahıya alınması adətən neçə ildən bir keçirilir?",
+    "opts": [
+     "25",
+     "2",
+     "10",
+     "50"
+    ],
+    "ans": 2,
+    "pts": 4
+   },
+   {
+    "q": "Dünyada əhali sayı hansı əsrdən daha sürətlə artmağa başlamışdır?",
+    "opts": [
+     "XVII əsr",
+     "XX əsr",
+     "XV əsr",
+     "XII əsr"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Urban və rural arasında keçid təşkil edən yaşayış məntəqəsi hansıdır?",
+    "opts": [
+     "Qəsəbə",
+     "Yaylaq",
+     "Paytaxt",
+     "Aqlomerasiya"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "2023-cü ildə UNESCO-nun Dünya irsi siyahısına daxil edilən yüksək dağ kəndi hansıdır?",
+    "opts": [
+     "Xınalıq",
+     "Lahıc",
+     "Ağalı",
+     "Basqal"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "Əhali artımının yüksək olduğu ölkələrə nümunə hansıdır?",
+    "opts": [
+     "Yaponiya",
+     "Almaniya",
+     "Niger",
+     "Litva"
+    ],
+    "ans": 2,
+    "pts": 6
+   },
+   {
+    "q": "Litvada əhalinin azalması hansı problemi yarada bilər?",
+    "opts": [
+     "Məktəblərin sıxlığının artması",
+     "İşsizlərin sayının kəskin artması",
+     "Uşaq bağçalarının çatmaması",
+     "İşçi qüvvəsinin çatışmazlığı"
+    ],
+    "ans": 3,
+    "pts": 6
+   },
+   {
+    "q": "Azərbaycanda əhalinin sıx məskunlaşması barədə düzgün fikir hansıdır?",
+    "opts": [
+     "Əhali bütün ərazidə bərabər paylanıb",
+     "Şəhərlərdə əhali daha sıx yerləşir",
+     "Yüksək dağlıqda əhali ən sıxdır",
+     "Kəndlərdə sıxlıq şəhərlərdən yüksəkdir"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Rayonda hər 1000 nəfərə 13 doğum və 7 ölüm düşür. Təbii artım neçədir?",
+    "opts": [
+     "1000 nəfərə 13 nəfər",
+     "1000 nəfərə 6 nəfər",
+     "1000 nəfərə 20 nəfər",
+     "1000 nəfərə 7 nəfər"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Əhalisi 2 mln olan ölkədə il ərzində 40 min doğum, 16 min ölüm olmuşdur. Təbii artım neçə faizdir?",
+    "opts": [
+     "0,8 %",
+     "12 %",
+     "2,8 %",
+     "1,2 %"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Çində \"bir ailə - bir uşaq\" siyasətinin uzunmüddətli nəticəsi hansıdır?",
+    "opts": [
+     "Kənd əhalisinin şəhər əhalisindən sürətlə artması",
+     "Doğumun iki dəfə çoxalması",
+     "Əhali artımının sürətlənməsi",
+     "Əhali artımının zəifləməsi və sonradan əhalinin azalması"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Sumqayıtın Corat qəsəbəsi inkişaf edərsə, hansı dəyişiklik ən çox gözlənilər?",
+    "opts": [
+     "Şəhər tipli həyat tərzinin güclənməsi",
+     "Kənd təsərrüfatının yeganə məşğuliyyətə çevrilməsi",
+     "Əhalinin tamamilə köçməsi",
+     "Sənaye və ticarətin yox olması"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Siyahıyaalma məlumatlarına görə rayonda uşaqların sayı kəskin artıb. İlk növbədə nə planlaşdırılmalıdır?",
+    "opts": [
+     "Neft emalı zavodu",
+     "Pensiyaçılar evi",
+     "Dəniz limanı",
+     "Bağça və məktəblər"
+    ],
+    "ans": 3,
+    "pts": 8
+   }
+  ]
+ },
+ "ksq7-bolme7": {
+  "id": "ksq7-bolme7",
+  "code": "KSQ 7",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "7-ci sinif: KSQ, 7-ci bölmə",
+  "level": "Qarışıq",
+  "icon": "📗",
+  "desc": "İqtisadi fəaliyyət (1–5 asan, 6–11 orta, 12–16 çətin).",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": false,
+  "grade": 7,
+  "num": 7,
+  "questions": [
+   {
+    "q": "İqtisadi fəaliyyətin mərhələləri hansılardır?",
+    "opts": [
+     "Buxarlanma, kondensasiya, yağıntı",
+     "İstehsal, daşınma, istehlak",
+     "Doğum, ölüm, miqrasiya",
+     "Püskürmə, soyuma, aşınma"
+    ],
+    "ans": 1,
+    "pts": 4
+   },
+   {
+    "q": "Xammal hasilatı və kənd təsərrüfatı hansı sektora aiddir?",
+    "opts": [
+     "I sektor",
+     "IV sektor",
+     "II sektor",
+     "III sektor"
+    ],
+    "ans": 0,
+    "pts": 4
+   },
+   {
+    "q": "Emaledici sənaye hansı sektora daxildir?",
+    "opts": [
+     "IV sektor",
+     "I sektor",
+     "III sektor",
+     "II sektor"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "Aşağıdakılardan hansı xidmət sektoruna aiddir?",
+    "opts": [
+     "Neft hasilatı",
+     "Turizm",
+     "Taxılçılıq",
+     "Maşınqayırma"
+    ],
+    "ans": 1,
+    "pts": 4
+   },
+   {
+    "q": "Azərbaycan neçə iqtisadi rayona bölünür?",
+    "opts": [
+     "10",
+     "67",
+     "12",
+     "14"
+    ],
+    "ans": 3,
+    "pts": 4
+   },
+   {
+    "q": "Elmi tədqiqatlar və informasiya texnologiyaları hansı sektora aiddir?",
+    "opts": [
+     "II sektor",
+     "IV sektor",
+     "III sektor",
+     "I sektor"
+    ],
+    "ans": 1,
+    "pts": 6
+   },
+   {
+    "q": "Yeni ideyalar əsasında yaradılan və kapital tələb edən layihələr necə adlanır?",
+    "opts": [
+     "İstehlak",
+     "Logistika",
+     "Startap",
+     "İxrac"
+    ],
+    "ans": 2,
+    "pts": 6
+   },
+   {
+    "q": "Silikon vadisinin formalaşmasında mühüm rol oynayan universitet hansıdır?",
+    "opts": [
+     "Oksford",
+     "Sorbonna",
+     "Stenford",
+     "Kembric"
+    ],
+    "ans": 2,
+    "pts": 6
+   },
+   {
+    "q": "Azərbaycanda elektrik enerjisinin təxminən 60 %-i hansı şəhərdə istehsal olunur?",
+    "opts": [
+     "Mingəçevir",
+     "Gəncə",
+     "Sumqayıt",
+     "Şirvan"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "Ələt Azad İqtisadi Zonasının yaradılmasında məqsəd nədir?",
+    "opts": [
+     "Xarici kapitalı və innovasiyaları cəlb etmək",
+     "Kənd təsərrüfatını ləğv etmək",
+     "Xarici ticarəti dayandırmaq",
+     "Gömrük rüsumlarını artırmaq"
+    ],
+    "ans": 0,
+    "pts": 6
+   },
+   {
+    "q": "Müalicəvi nefti ilə turistləri cəlb edən şəhər hansıdır?",
+    "opts": [
+     "Lənkəran",
+     "Şəki",
+     "İmişli",
+     "Naftalan"
+    ],
+    "ans": 3,
+    "pts": 6
+   },
+   {
+    "q": "Çörəyin süfrəyə gəlməsində sektorların düzgün ardıcıllığı hansıdır?",
+    "opts": [
+     "Taxıl becərmək - un və çörək istehsalı - mağazada satış",
+     "Çörək bişirmək - taxıl becərmək - satış",
+     "Mağazada satış - taxıl becərmək - un istehsalı",
+     "Un istehsalı - mağazada satış - taxıl becərmək"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "İşçi qüvvəsinin çox hissəsi III və IV sektorda çalışan ölkə haqqında nə demək olar?",
+    "opts": [
+     "Yalnız xammal ixrac edir",
+     "Əsasən aqrar ölkədir",
+     "İqtisadi inkişaf səviyyəsi yüksəkdir",
+     "Sənayesi ümumiyyətlə yoxdur"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Almaniyanın güclü iqtisadiyyatı əsasən nəyə əsaslanır?",
+    "opts": [
+     "Kənd əhalisinin çoxluğuna",
+     "Yüksəkixtisaslı işçi qüvvəsi və ucuz idxal xammalına",
+     "Yüksək təbii artıma",
+     "Tükənməyən yerli neft ehtiyatlarına"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Uyğunluğu müəyyən edin: 1. Kapital 2. İşçi qüvvəsi 3. Sahibkarlıq; a) fiziki və zehni qabiliyyətli insanlar, b) zavod, maşın, pul vəsaiti, c) istehsal təşkil edib gəlir əldə etmək.",
+    "opts": [
+     "1-b, 2-c, 3-a",
+     "1-c, 2-a, 3-b",
+     "1-b, 2-a, 3-c",
+     "1-a, 2-b, 3-c"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Sitrus meyvəçiliyi üzrə ixtisaslaşmaq üçün ən əlverişli iqtisadi rayon hansıdır?",
+    "opts": [
+     "Dağlıq Şirvan",
+     "Şərqi Zəngəzur",
+     "Abşeron-Xızı",
+     "Lənkəran-Astara"
+    ],
+    "ans": 3,
+    "pts": 8
+   }
+  ]
+ },
  "ksq7-1": {
  "id": "ksq7-1",
  "code": "KSQ 1",
