@@ -1,102 +1,362 @@
 {
   "items": [
     {
-  "id": "cografiya-elminin-inkisaf-merheleleri",
-  "date": "2026-12-21",
-  "read": 8,
-  "tag": "Coğrafiya tarixi",
-  "color": "geo",
-  "title": "Coğrafiya Elminin İnkişaf Mərhələləri",
-  "summary": "Qədim dövrdən müasir dövrədək coğrafiya elminin inkişaf mərhələləri, böyük coğrafi kəşflər və Azərbaycanda coğrafiyanın inkişafı haqqında ətraflı məlumat.",
-  "body": "Hər bir fənni öyrənərkən ona aid biliklərin necə toplandığını, hansı inkişaf mərhələlərini keçdiyini bilmək lazımdır. Coğrafiya elmi birdən-birə yaranmamışdır. Coğrafi biliklər minillər ərzində tədricən toplanmışdır. Qədim zamanlarda insanlar Yer kürəsi haqqında çox məhdud biliklərə malik idilər. Onlar yalnız öz yaşadıqları əraziləri tanımışlar. Lakin tədricən ətraf ərazilərə maraq artır, insanlar yeni-yeni torpaqlar kəşf edir, müxtəlif təbiət hadisələrini öyrənməyə çalışırdılar. Xəritə və qlobusun meydana gəlməsi, yeni kəşf edilmiş əraziləri təsvir edən əsərlərin yaranması coğrafiya elminin inkişafına şərait yaradırdı.\n\nQədim dünyada insanlar Yer haqqında əsl elmi biliklərə malik deyildilər. Yerin kiçik və müstəvi formasında olması təsəvvür edilirdi və bu ilk coğrafi təsəvvürlər qədim Şərqdə yaranmışdı. Eratosfen (e.ə. III–II əsrlər) ilk dəfə elmə coğrafiya anlayışını gətirmişdir. «Yeri təsvir edirəm» mənasını verən bu anlayış onun «Qeoqrafika» kitabının adından götürülmüşdür. Qədim yunan alimi Aristotel ilk dəfə olaraq Yerin kürə şəklində olmasını elmi cəhətdən sübut etmişdir. Yunan alimi Strabonun (e.ə. I əsr) 17 cildlik «Coğrafiya» əsərində bir çox ərazilərin, o cümlədən Qafqaz Albaniyasının təbii şəraiti, Kür və Araz çayları haqqında geniş məlumat verilmişdir. Ptolemey (b.e.-nın II əsri) xəritə tərtibində ilk dəfə olaraq dərəcə torundan — meridian və paralellərdən istifadə etmişdir.\n\nOrta əsrlərdə coğrafiyanın inkişafı (V–XIV əsrlər) dini təsəvvürlərin hakim mövqe tutması ilə səciyyələnir. Bununla belə, kartoqrafiyanın inkişafı, kompas və astrolabiyanın kəşfi gəmiçiliyə təkan vermişdir. Ərəb səyyahları Hind okeanına, Çinin və Hindistanın sahillərinə səfərlər etmişlər. İtaliyalı Marko Polo (XIII əsr) «İpək yolu» ilə Mərkəzi Asiya və Çinə səyahət edərək qiymətli coğrafi məlumatlar toplamışdır.\n\nBöyük coğrafi kəşflər dövrü (XV–XVII əsrlər) intibah dövründə elm və mədəniyyətin çiçəklənməsi ilə başladı. Xristofor Kolumb 1492–1493-cü illərdə Amerika sahillərinə çatdı. 1498-ci ildə portuqaliyalı Vasko da Qama Afrikanı dolanaraq Hindistana dəniz yolunu açdı. 1497-ci ildə Con Kabot Şimali Amerika sahillərini kəşf etdi. 1519–1522-ci illərdə F. Magellanın rəhbərliyi ilə ilk dünya səyahəti təşkil olundu və Yerin kürə şəklində olduğu praktiki olaraq sübut edildi.\n\nYeni dövrdə coğrafi kəşflər (XVIII–XIX əsrlər) zamanı Ceyms Kuk Avstraliyanın sərbəst materik olmasını müəyyən etdi. 1803–1806-cı illərdə İ. Kruzenştern və Y. Lisyanski dünya səyahətini başa çatdırdılar. 1820-ci ildə F. Bellinshauzen və M. Lazarev Antarktida materikini kəşf etdilər.\n\nMüasir coğrafi tədqiqatlar süni peyklər, kosmik stansiyalar və aerokosmik üsullardan istifadə etməklə aparılır. Azərbaycanda coğrafiya elminin inkişafında antik müəlliflərdən sonra Nizami Gəncəvi, Əbdül Rəşid Bakuvi, Hacı Zeynalabdin Şirvani, Abbasqulu ağa Bakıxanov, İsmayıl bəy Qutqaşınlı, Həsən bəy Zərdabi, Qafur Rəşad Mirzəzadə və Məhəmmədhəsən Baharlının xüsusi xidmətləri olmuşdur.",
-  "image": "https://img.cografiya.org/articles/qedim-xeriteler.jpg",
-  "alt": "Qədim xəritələr və coğrafiya elminin inkişafı",
-  "blocks": [
-    {
-      "type": "p",
-      "text": "Hər bir fənni öyrənərkən ona aid biliklərin necə toplandığını, hansı inkişaf mərhələlərini keçdiyini bilmək lazımdır. Coğrafiya elmi birdən-birə yaranmamışdır. Coğrafi biliklər minillər ərzində tədricən toplanmışdır. Qədim zamanlarda insanlar Yer kürəsi haqqında çox məhdud biliklərə malik idilər. Onlar yalnız öz yaşadıqları əraziləri tanımışlar. Lakin tədricən ətraf ərazilərə maraq artır, insanlar yeni-yeni torpaqlar kəşf edir, müxtəlif təbiət hadisələrini öyrənməyə çalışırdılar."
-    },
-    {
-      "type": "h2",
-      "text": "Qədim dünyada coğrafi biliklər"
-    },
-    {
-      "type": "p",
-      "text": "Qədim dünyada insanlar Yer haqqında əsl elmi biliklərə malik deyildilər. Yerin kiçik və müstəvi formasında olması təsəvvür edilirdi və bu ilk coğrafi təsəvvürlər qədim Şərqdə yaranmışdı. **Eratosfen** (e.ə. III–II əsrlər) ilk dəfə elmə *coğrafiya* anlayışını gətirmişdir. «Yeri təsvir edirəm» mənasını verən bu anlayış onun «Qeoqrafika» kitabının adından götürülmüşdür. O, həmçinin ilk coğrafiya xəritəsinin də müəllifi kimi tanınmışdır.",
-      "image": {
-        "src": "https://img.cografiya.org/articles/qedim-xeriteler.jpg",
-        "alt": "Qədim xəritələr",
-        "caption": "Şəkil 3. Qədim xəritələr",
-        "align": "right",
-        "size": "md"
-      }
-    },
-    {
-      "type": "p",
-      "text": "Qədim yunan alimi **Aristotel** ilk dəfə olaraq Yerin kürə şəklində olmasını elmi cəhətdən sübut etmişdir. O, bunu Ayın tutulması zamanı kölgənin dairəvi olması ilə izah edirdi. Yunan alimi **Strabonun** (e.ə. I əsr) 17 cildlik «Coğrafiya» əsərində bir çox ərazilərin, xüsusilə qədim vətənimiz Qafqaz Albaniyasının təbii şəraiti, məhsuldar torpaqları, Kür və Araz çayları haqqında geniş məlumat verilmişdir."
-    },
-    {
-      "type": "p",
-      "text": "Coğrafiyanın inkişafında **Ptolemeyin** də (b.e.-nın II əsri) xüsusi rolu olmuşdur. O, xəritə tərtibində ilk dəfə olaraq dərəcə torundan — meridian və paralellərdən istifadə etmiş, bir çox ərazilərin coğrafi koordinatlarını təyin etmiş və təsvirini vermişdir."
-    },
-    {
-      "type": "h2",
-      "text": "Orta əsrlərdə coğrafiyanın inkişafı (V–XIV əsrlər)"
-    },
-    {
-      "type": "p",
-      "text": "Bu dövr, əslində, elmin tənəzzülü dövrüdür. Orta əsrlərdə bir sıra mühüm elmi ideyalar unudulmuş, dini təsəvvürlər hakim mövqe tutmuşdu. Bununla belə, kartoqrafiyanın inkişafı, gəmiçilikdə qiymətli cihazların — sama qlobusu, astrolabiya və kompasın kəşfi dəniz və okeanların öyrənilməsinə təkan vermişdir. Ərəb səyyahları Hind okeanına, Afrikanın şərq sahillərinə, Çinə və Hindistana cəsarətli səfərlər edirdilər.",
-      "image": {
-        "src": "https://img.cografiya.org/articles/ptolemey-xeritesi.jpg",
-        "alt": "Ptolemeyin dünya xəritəsinin bir hissəsi",
-        "caption": "Şəkil 4. Ptolemeyin dünya xəritəsinin bir hissəsi",
-        "align": "left",
-        "size": "md"
-      }
-    },
-    {
-      "type": "p",
-      "text": "Orta əsrlərdə ən mühüm kəşflərdən biri də vikinqlərin XI əsrdə İslandiyaya, oradan Qrenlandiyaya və Şimali Amerika sahillərinə çatmaları olmuşdur. «İpək yolu» adı ilə məşhur olan marşrutla səyahət edən italiyalı **Marko Polonun** (XIII əsr) Mərkəzi Asiya və Çinə aid coğrafi məlumatlar toplanmasında xüsusi xidmətləri olmuşdur."
-    },
-    {
-      "type": "h2",
-      "text": "Böyük coğrafi kəşflər dövrü (XV–XVII əsrlər)"
-    },
-    {
-      "type": "p",
-      "text": "İntibah dövründə elm və mədəniyyətin çiçəklənməsi başladı və bu özünü coğrafiya elminin inkişafında da göstərdi. Şərq ölkələrinin, xüsusilə Hindistana dəniz yolu axtarmaq məqsədilə bir çox ekspedisiyalar təşkil edildi:"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Xristofor Kolumb (1492–1493):** Atlantik okeanını keçərək ilk dəfə Amerika sahillərinə çatdı. Sonralar bu qitə onun haqqında ətraflı məlumat vermiş Ameriqo Vespuççinin şərəfinə Amerika adlandırıldı.",
-        "**Vasko da Qama (1498):** Afrikanı dolanaraq Hindistana dəniz yolunu açdı.",
-        "**Con Kabot (1497):** Şimali Amerika sahillərini kəşf etdi.",
-        "**Fernan Magellan (1519–1522):** Onun rəhbərliyi ilə ilk dünya səyahəti təşkil olundu. Bu səyahət Yerin kürə şəklində olduğunu və vahid Dünya okeanının mövcudluğunu praktiki olaraq sübut etdi."
+      "id": "cografi-movqe-ve-cis",
+      "date": "2026-12-26",
+      "read": 2,
+      "tag": "Coğrafi mövqe",
+      "color": "geo",
+      "title": "Coğrafi Mövqe və CİS",
+      "summary": "Mütləq və nisbi mövqe, Azərbaycanın coğrafi mövqeyi, GPS və Coğrafi İnformasiya Sistemləri.",
+      "body": "Obyektin Yer səthində harada yerləşdiyini bilmək coğrafiyanın ilk sualıdır. **Mütləq mövqe** obyektin coğrafi koordinatlarla ifadə olunan dəqiq yeridir. **Nisbi mövqe** isə onun başqa obyektlərə, dənizlərə, qonşu ölkələrə və yollara görə yerləşməsidir.\n\nAzərbaycanın coğrafi mövqeyi\n\nAzərbaycan Cənubi Qafqazda yerləşir və şərqdən Xəzər dənizi ilə əhatə olunur. Ölkənin ərazisi təxminən 38°–42° şimal enlikləri və 44°–51° şərq uzunluqları arasındadır. Quru sərhədlərinin ən uzunu Ermənistanla olan sərhəddir. Xəzərə çıxış ticarət və nəqliyyat əlaqələrini genişləndirir.\n\nFiziki-coğrafi mövqe çox yavaş dəyişir. İqtisadi-coğrafi mövqe isə yeni yollar, limanlar və ticarət əlaqələri yarandıqca nisbətən tez dəyişə bilər.\n\nGPS və CİS\n\n**GPS (QMS)** süni peyklərdən gələn siqnallar əsasında yerimizi müəyyən edir. **CİS (Coğrafi İnformasiya Sistemləri)** coğrafi məlumatları toplayan, saxlayan və təhlil edən sistemdir. CİS xəritəsində məlumatlar laylar şəklində göstərilir. Məsələn, liman xəritəsində gəmilərin hərəkət marşrutları ayrıca lay ola bilər.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Obyektin Yer səthində harada yerləşdiyini bilmək coğrafiyanın ilk sualıdır. **Mütləq mövqe** obyektin coğrafi koordinatlarla ifadə olunan dəqiq yeridir. **Nisbi mövqe** isə onun başqa obyektlərə, dənizlərə, qonşu ölkələrə və yollara görə yerləşməsidir."
+        },
+        {
+          "type": "h2",
+          "text": "Azərbaycanın coğrafi mövqeyi"
+        },
+        {
+          "type": "p",
+          "text": "Azərbaycan Cənubi Qafqazda yerləşir və şərqdən Xəzər dənizi ilə əhatə olunur. Ölkənin ərazisi təxminən 38°–42° şimal enlikləri və 44°–51° şərq uzunluqları arasındadır. Quru sərhədlərinin ən uzunu Ermənistanla olan sərhəddir. Xəzərə çıxış ticarət və nəqliyyat əlaqələrini genişləndirir."
+        },
+        {
+          "type": "p",
+          "text": "Fiziki-coğrafi mövqe çox yavaş dəyişir. İqtisadi-coğrafi mövqe isə yeni yollar, limanlar və ticarət əlaqələri yarandıqca nisbətən tez dəyişə bilər."
+        },
+        {
+          "type": "h2",
+          "text": "GPS və CİS"
+        },
+        {
+          "type": "p",
+          "text": "**GPS (QMS)** süni peyklərdən gələn siqnallar əsasında yerimizi müəyyən edir. **CİS (Coğrafi İnformasiya Sistemləri)** coğrafi məlumatları toplayan, saxlayan və təhlil edən sistemdir. CİS xəritəsində məlumatlar laylar şəklində göstərilir. Məsələn, liman xəritəsində gəmilərin hərəkət marşrutları ayrıca lay ola bilər."
+        }
       ]
     },
     {
-      "type": "h2",
-      "text": "Yeni dövrdə coğrafi kəşflər (XVIII–XIX əsrlər)"
+      "id": "yerin-daxili-prosesleri",
+      "date": "2026-12-26",
+      "read": 2,
+      "tag": "Litosfer",
+      "color": "ocean",
+      "title": "Yerin Daxili Quruluşu, Vulkanlar və Zəlzələlər",
+      "summary": "Yerin təbəqələri, litosfer tavaları, vulkanlar, zəlzələlər və seysmik dalğalar.",
+      "body": "Yerin daxilində üç əsas təbəqə var: **nüvə**, **mantiya** və **Yer qabığı**. Nüvə mərkəzdə yerləşir. Kontinent tipli Yer qabığının qalınlığı orta hesabla 30–40 km, dağların altında 70 km-ə qədərdir. Okean tipli qabıq isə 5–10 km qalınlığındadır.\n\nLitosfer tavaları\n\nLitosfer dərin çatlarla iri tavalara bölünür. Tavalar bir-birindən ayrılan yerlərdə orta okean silsilələri yaranır. Okean və kontinent tavaları toqquşduqda dərin okean çökəklikləri (novlar) əmələ gəlir. Qədim vahid materik **Pangeya** adlanır.\n\nVulkanlar\n\nYer səthinə çıxıb qazlarını itirən maqmaya **lava** deyilir. Uzun müddət püskürməyən, lakin maqma ocağı qalan vulkan **yatmış vulkan** adlanır. Maqma yeraltı suları qızdırdıqda qeyzerlər yaranır. Azərbaycanda palçıq vulkanları geniş yayılıb və onlar çox vaxt neft-qaz ehtiyatları olan ərazilərlə bağlıdır.\n\nZəlzələlər\n\nTəkanların Yerin daxilində başladığı yer **hiposentr**, onun səthdəki proyeksiyası **episentr** adlanır. P dalğaları S dalğalarından sürətlidir, S dalğaları isə suda yayılmır. 1139-cu il Gəncə zəlzələsi zamanı Kəpəz dağının uçması nəticəsində Göygöl yaranmışdır.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yerin daxilində üç əsas təbəqə var: **nüvə**, **mantiya** və **Yer qabığı**. Nüvə mərkəzdə yerləşir. Kontinent tipli Yer qabığının qalınlığı orta hesabla 30–40 km, dağların altında 70 km-ə qədərdir. Okean tipli qabıq isə 5–10 km qalınlığındadır."
+        },
+        {
+          "type": "h2",
+          "text": "Litosfer tavaları"
+        },
+        {
+          "type": "p",
+          "text": "Litosfer dərin çatlarla iri tavalara bölünür. Tavalar bir-birindən ayrılan yerlərdə orta okean silsilələri yaranır. Okean və kontinent tavaları toqquşduqda dərin okean çökəklikləri (novlar) əmələ gəlir. Qədim vahid materik **Pangeya** adlanır."
+        },
+        {
+          "type": "h2",
+          "text": "Vulkanlar"
+        },
+        {
+          "type": "p",
+          "text": "Yer səthinə çıxıb qazlarını itirən maqmaya **lava** deyilir. Uzun müddət püskürməyən, lakin maqma ocağı qalan vulkan **yatmış vulkan** adlanır. Maqma yeraltı suları qızdırdıqda qeyzerlər yaranır. Azərbaycanda palçıq vulkanları geniş yayılıb və onlar çox vaxt neft-qaz ehtiyatları olan ərazilərlə bağlıdır."
+        },
+        {
+          "type": "h2",
+          "text": "Zəlzələlər"
+        },
+        {
+          "type": "p",
+          "text": "Təkanların Yerin daxilində başladığı yer **hiposentr**, onun səthdəki proyeksiyası **episentr** adlanır. P dalğaları S dalğalarından sürətlidir, S dalğaları isə suda yayılmır. 1139-cu il Gəncə zəlzələsi zamanı Kəpəz dağının uçması nəticəsində Göygöl yaranmışdır."
+        }
+      ]
     },
     {
-      "type": "p",
-      "text": "Yeni dövrdə də okeanlarda yeni ərazilərin axtarışı və materiklərin daxili hissələrinin öyrənilməsi davam etdirildi. 1606-cı ildə V. Yansonun rəhbərliyi ilə hollandiyalılar Avstraliyanın qərb sahillərinə gəlmiş, 1642-ci ildə Abel Tasman onun müxtəlif ərazilərini öyrənmişdir. İngilis dəniz səyyahı **Ceyms Kuk** üç dünya səyahəti edərək Avstraliyanın sərbəst materik olmasını müəyyən etmişdir. 1803–1806-cı illərdə rus səyyahları **İ. Kruzenştern** və **Y. Lisyanski** dünya səyahətini başa çatdırdılar. 1820-ci ildə **F. Bellinshauzen** və **M. Lazarev** Antarktida materikini kəşf etdilər."
+      "id": "yer-sethinin-qurulusu",
+      "date": "2026-12-26",
+      "read": 2,
+      "tag": "Relyef",
+      "color": "geo",
+      "title": "Yer Səthinin Quruluşu: Relyef",
+      "summary": "Relyef, hündürlük, dağlar və düzənliklər, okean dibinin relyefi.",
+      "body": "Yer səthindəki bütün nahamarlıqların cəmi **relyef** adlanır. Relyef daxili qüvvələrin yaratdığı formaların xarici qüvvələr tərəfindən dəyişdirilməsi ilə formalaşır. Süxurların aparılıb çökək yerlərdə toplanmasına **akkumulyasiya** deyilir.\n\nMütləq və nisbi hündürlük\n\n**Mütləq hündürlük** okean səviyyəsindən hesablanır. **Nisbi hündürlük** bir nöqtənin digərindən nə qədər yüksək olduğunu göstərir. Məsələn, ətəyi 600 m, zirvəsi 2100 m olan dağın nisbi hündürlüyü 1500 m-dir.\n\nDağlar və düzənliklər\n\nHündürlüyü 2500 m-dən çox olan dağlar **hündür dağlar** sayılır. Düzənliklərin hündürlüyünə görə növlərindən biri ovalıqdır. Azərbaycanın relyefi əsasən Ərəbistan və Avrasiya tavalarının toqquşması ilə formalaşıb. Qapıcıq zirvəsi Kiçik Qafqazdadır.\n\nOkean dibi\n\nYer səthinin 510 mln km²-dən 361 mln km²-i su ilə örtülüdür və 5 okean ayırd edilir. Sahildən dərinliyə doğru şelf, kontinent yamacı və abissal düzənlik bir-birini əvəz edir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yer səthindəki bütün nahamarlıqların cəmi **relyef** adlanır. Relyef daxili qüvvələrin yaratdığı formaların xarici qüvvələr tərəfindən dəyişdirilməsi ilə formalaşır. Süxurların aparılıb çökək yerlərdə toplanmasına **akkumulyasiya** deyilir."
+        },
+        {
+          "type": "h2",
+          "text": "Mütləq və nisbi hündürlük"
+        },
+        {
+          "type": "p",
+          "text": "**Mütləq hündürlük** okean səviyyəsindən hesablanır. **Nisbi hündürlük** bir nöqtənin digərindən nə qədər yüksək olduğunu göstərir. Məsələn, ətəyi 600 m, zirvəsi 2100 m olan dağın nisbi hündürlüyü 1500 m-dir."
+        },
+        {
+          "type": "h2",
+          "text": "Dağlar və düzənliklər"
+        },
+        {
+          "type": "p",
+          "text": "Hündürlüyü 2500 m-dən çox olan dağlar **hündür dağlar** sayılır. Düzənliklərin hündürlüyünə görə növlərindən biri ovalıqdır. Azərbaycanın relyefi əsasən Ərəbistan və Avrasiya tavalarının toqquşması ilə formalaşıb. Qapıcıq zirvəsi Kiçik Qafqazdadır."
+        },
+        {
+          "type": "h2",
+          "text": "Okean dibi"
+        },
+        {
+          "type": "p",
+          "text": "Yer səthinin 510 mln km²-dən 361 mln km²-i su ilə örtülüdür və 5 okean ayırd edilir. Sahildən dərinliyə doğru şelf, kontinent yamacı və abissal düzənlik bir-birini əvəz edir."
+        }
+      ]
     },
     {
-      "type": "h2",
-      "text": "Müasir coğrafi tədqiqatlar və Azərbaycanda coğrafiyanın inkişafı"
+      "id": "hava-seraiti",
+      "date": "2026-12-26",
+      "read": 2,
+      "tag": "Atmosfer",
+      "color": "ocean",
+      "title": "Hava Şəraiti",
+      "summary": "Temperatur, təzyiq, külək, rütubət və yağıntılar.",
+      "body": "**Hava şəraiti** atmosferin aşağı qatının müəyyən yerdə və vaxtda vəziyyətidir. Temperatur termometrlə, atmosfer təzyiqi barometrlə ölçülür.\n\nTemperatur\n\nGünün ən aşağı temperaturu adətən günəş çıxmazdan az əvvəl müşahidə olunur. Yüksəyə qalxdıqca hər 1000 m-də temperatur təxminən 6°C azalır. Eyni temperaturlu nöqtələri birləşdirən xətlər **izoterm** adlanır.\n\nKülək\n\nHavanın üfüqi istiqamətdə hərəkəti **külək**dir. Külək yüksək təzyiqdən alçaq təzyiqə doğru əsir. Briz sahildə gündüz və gecə istiqamətini dəyişir. Müəyyən dövrdə küləklərin istiqamət üzrə təkrarlanması «külək gülü» ilə göstərilir.\n\nRütubət və yağıntı\n\nNisbi rütubət havadakı su buxarının həmin temperaturda mümkün maksimum miqdara nisbətidir. 1 m³ havada 8,5 q buxar varsa və maksimum 17 q-dırsa, nisbi rütubət 50 % olur. Yağış, qar və dolu buluddan düşür, şeh isə səthdə yaranır. Azərbaycanda ən az yağıntı Abşeronda və Qobustanın cənub-şərqində düşür.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Hava şəraiti** atmosferin aşağı qatının müəyyən yerdə və vaxtda vəziyyətidir. Temperatur termometrlə, atmosfer təzyiqi barometrlə ölçülür."
+        },
+        {
+          "type": "h2",
+          "text": "Temperatur"
+        },
+        {
+          "type": "p",
+          "text": "Günün ən aşağı temperaturu adətən günəş çıxmazdan az əvvəl müşahidə olunur. Yüksəyə qalxdıqca hər 1000 m-də temperatur təxminən 6°C azalır. Eyni temperaturlu nöqtələri birləşdirən xətlər **izoterm** adlanır."
+        },
+        {
+          "type": "h2",
+          "text": "Külək"
+        },
+        {
+          "type": "p",
+          "text": "Havanın üfüqi istiqamətdə hərəkəti **külək**dir. Külək yüksək təzyiqdən alçaq təzyiqə doğru əsir. Briz sahildə gündüz və gecə istiqamətini dəyişir. Müəyyən dövrdə küləklərin istiqamət üzrə təkrarlanması «külək gülü» ilə göstərilir."
+        },
+        {
+          "type": "h2",
+          "text": "Rütubət və yağıntı"
+        },
+        {
+          "type": "p",
+          "text": "Nisbi rütubət havadakı su buxarının həmin temperaturda mümkün maksimum miqdara nisbətidir. 1 m³ havada 8,5 q buxar varsa və maksimum 17 q-dırsa, nisbi rütubət 50 % olur. Yağış, qar və dolu buluddan düşür, şeh isə səthdə yaranır. Azərbaycanda ən az yağıntı Abşeronda və Qobustanın cənub-şərqində düşür."
+        }
+      ]
     },
     {
-      "type": "p",
-      "text": "Müasir dövrdə süni peyklər və kosmik stansiyalar vasitəsilə, aerokosmik üsullardan istifadə etməklə aparılan tədqiqatlar coğrafiyanın inkişafında mahiyyətcə yeni bir mərhələ açır. Əksər bəşəri problemlərin həllində bütün dünya alimlərinin birgə fəaliyyəti həyata keçirilir."
+      "id": "iqlim-ve-azerbaycanin-iqlimi",
+      "date": "2026-12-26",
+      "read": 2,
+      "tag": "İqlim",
+      "color": "ocean",
+      "title": "İqlim və Azərbaycanın İqlimi",
+      "summary": "İqlim amilləri, Köppen təsnifatı və Azərbaycanın iqlim tipləri.",
+      "body": "Hava göstəricilərinin çoxillik təkrarlanan rejiminə **iqlim** deyilir. İqlimə coğrafi enlik, relyef, hava kütlələri, okean cərəyanları və okeandan uzaqlıq təsir edir. Ən mühüm amil coğrafi enlikdir. Su quruya nisbətən gec qızır və gec soyuyur.\n\nİqlim qurşaqları\n\nV.Köppen təsnifatında 5 əsas qurşaq ayrılır: tropik, quraq, mülayim, kontinental (soyuq) və qütb. Tropik qurşaqda ilboyu isti və bol yağıntılıdır. Quraq qurşaqda yağıntı az, sutkalıq temperatur fərqi böyükdür. Kontinental qurşaqda qış uzun və sərt olur.\n\nAzərbaycanda iqlim\n\nÖlkə ərazisinin təxminən yarısını yarımsəhra və quru çöl iqlimi tutur. 2700 m-dən yüksəkdə dağ-tundra iqlimi yayılıb. Böyük Qafqazın şimal-şərqində sahildən Bazardüzüyə qalxdıqca yarımsəhra, mülayim isti, soyuq və dağ-tundra iqlimləri bir-birini əvəz edir. Bu müxtəlifliyin əsas səbəblərindən biri relyef və hündürlük fərqidir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hava göstəricilərinin çoxillik təkrarlanan rejiminə **iqlim** deyilir. İqlimə coğrafi enlik, relyef, hava kütlələri, okean cərəyanları və okeandan uzaqlıq təsir edir. Ən mühüm amil coğrafi enlikdir. Su quruya nisbətən gec qızır və gec soyuyur."
+        },
+        {
+          "type": "h2",
+          "text": "İqlim qurşaqları"
+        },
+        {
+          "type": "p",
+          "text": "V.Köppen təsnifatında 5 əsas qurşaq ayrılır: tropik, quraq, mülayim, kontinental (soyuq) və qütb. Tropik qurşaqda ilboyu isti və bol yağıntılıdır. Quraq qurşaqda yağıntı az, sutkalıq temperatur fərqi böyükdür. Kontinental qurşaqda qış uzun və sərt olur."
+        },
+        {
+          "type": "h2",
+          "text": "Azərbaycanda iqlim"
+        },
+        {
+          "type": "p",
+          "text": "Ölkə ərazisinin təxminən yarısını yarımsəhra və quru çöl iqlimi tutur. 2700 m-dən yüksəkdə dağ-tundra iqlimi yayılıb. Böyük Qafqazın şimal-şərqində sahildən Bazardüzüyə qalxdıqca yarımsəhra, mülayim isti, soyuq və dağ-tundra iqlimləri bir-birini əvəz edir. Bu müxtəlifliyin əsas səbəblərindən biri relyef və hündürlük fərqidir."
+        }
+      ]
     },
     {
-      "type": "p",
-      "text": "Azərbaycan ərazisinin öyrənilməsi tarixi qədim dövrlərə gedib çıxır. Antik dövr alimlərindən Herodotun, Plutarxın, Ptolemeyin, xüsusilə Strabonun əsərlərində Azərbaycan haqqında geniş məlumat verilmişdir. XI–XII əsrlərdə böyük **Nizami** öz poemalarında təbiət hadisələrinə, o cümlədən 1139-cu il Gəncə zəlzələsinə aid məlumatlar vermişdir. XIV–XV əsrlərdə **Əbdül Rəşid Bakuvinin**, XVIII əsrdə səyyah və coğrafiyaşünas **Hacı Zeynalabdin Şirvaninin**, sonrakı dövrlərdə isə **Abbasqulu ağa Bakıxanovun**, **İsmayıl bəy Qutqaşınlının**, **Həsən bəy Zərdabinin**, **Qafur Rəşad Mirzəzadənin** və **Məhəmmədhəsən Baharlının** xidmətləri xüsusi qeyd edilməlidir."
-    }
-  ]
-},
+      "id": "ehali-ve-meskunlasma",
+      "date": "2026-12-26",
+      "read": 2,
+      "tag": "Əhali Coğrafiyası",
+      "color": "purple",
+      "title": "Əhali və Məskunlaşma",
+      "summary": "Təbii artım, urban və rural məskunlaşma, Azərbaycanda əhali.",
+      "body": "Müəyyən dövrdə doğulanlarla ölənlərin sayı arasındakı fərq **təbii artım** adlanır. 2 mln əhalisi olan ölkədə il ərzində 40 min doğum və 16 min ölüm olubsa, təbii artım 1,2 % təşkil edir.\n\nDünya əhalisi\n\nXX əsrdən dünya əhalisi daha sürətlə artmağa başlayıb. Hazırda ən çox əhalisi olan ölkə Hindistandır. Niger kimi ölkələrdə artım yüksəkdir. Litva kimi ölkələrdə isə əhalinin azalması işçi qüvvəsi çatışmazlığı yarada bilər.\n\nUrban və rural\n\nŞəhər yaşayış mühiti **urban**, kənd yaşayış mühiti **rural** adlanır. Qəsəbə bu ikisi arasında keçid təşkil edən yaşayış məntəqəsidir.\n\nAzərbaycanda əhali\n\nAzıx mağarası ölkədəki ən qədim yaşayış məskənlərindəndir. Əhali şəhərlərdə daha sıx yerləşir. Siyahıyaalma adətən 10 ildən bir keçirilir və nəticələri məktəb, bağça kimi obyektlərin planlaşdırılmasına kömək edir. Xınalıq kəndi 2023-cü ildə UNESCO-nun Dünya irsi siyahısına daxil edilib.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Müəyyən dövrdə doğulanlarla ölənlərin sayı arasındakı fərq **təbii artım** adlanır. 2 mln əhalisi olan ölkədə il ərzində 40 min doğum və 16 min ölüm olubsa, təbii artım 1,2 % təşkil edir."
+        },
+        {
+          "type": "h2",
+          "text": "Dünya əhalisi"
+        },
+        {
+          "type": "p",
+          "text": "XX əsrdən dünya əhalisi daha sürətlə artmağa başlayıb. Hazırda ən çox əhalisi olan ölkə Hindistandır. Niger kimi ölkələrdə artım yüksəkdir. Litva kimi ölkələrdə isə əhalinin azalması işçi qüvvəsi çatışmazlığı yarada bilər."
+        },
+        {
+          "type": "h2",
+          "text": "Urban və rural"
+        },
+        {
+          "type": "p",
+          "text": "Şəhər yaşayış mühiti **urban**, kənd yaşayış mühiti **rural** adlanır. Qəsəbə bu ikisi arasında keçid təşkil edən yaşayış məntəqəsidir."
+        },
+        {
+          "type": "h2",
+          "text": "Azərbaycanda əhali"
+        },
+        {
+          "type": "p",
+          "text": "Azıx mağarası ölkədəki ən qədim yaşayış məskənlərindəndir. Əhali şəhərlərdə daha sıx yerləşir. Siyahıyaalma adətən 10 ildən bir keçirilir və nəticələri məktəb, bağça kimi obyektlərin planlaşdırılmasına kömək edir. Xınalıq kəndi 2023-cü ildə UNESCO-nun Dünya irsi siyahısına daxil edilib."
+        }
+      ]
+    },
+    {
+      "id": "iqtisadi-fealiyyet-ve-sektorlar",
+      "date": "2026-12-26",
+      "read": 2,
+      "tag": "İqtisadi Coğrafiya",
+      "color": "purple",
+      "title": "İqtisadi Fəaliyyət və Sektorlar",
+      "summary": "İqtisadiyyatın sektorları və Azərbaycanın iqtisadi rayonları.",
+      "body": "İqtisadi fəaliyyət məhsul və xidmətlərin **istehsalı, daşınması və istehlakı** mərhələlərini əhatə edir. İstehsal üçün kapital, işçi qüvvəsi və sahibkarlıq lazımdır.\n\nİqtisadi sektorlar\n\nI sektora xammal hasilatı və kənd təsərrüfatı, II sektora emaledici sənaye, III sektora xidmətlər (məsələn, turizm), IV sektora elmi tədqiqatlar və informasiya texnologiyaları daxildir. İşçilərin çoxu III və IV sektorlarda çalışırsa, bu, adətən yüksək inkişaf səviyyəsini göstərir.\n\nAzərbaycan iqtisadiyyatı\n\nÖlkə 14 iqtisadi rayona bölünür. Ölkədəki elektrik enerjisinin təxminən 60 %-i Mingəçevirdə istehsal olunur. Ələt Azad İqtisadi Zonasının məqsədi xarici kapitalı və innovasiyaları cəlb etməkdir. Naftalan müalicəvi nefti ilə turistləri cəlb edir. Lənkəran-Astara rayonu sitrus meyvəçiliyi üçün əlverişlidir.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "İqtisadi fəaliyyət məhsul və xidmətlərin **istehsalı, daşınması və istehlakı** mərhələlərini əhatə edir. İstehsal üçün kapital, işçi qüvvəsi və sahibkarlıq lazımdır."
+        },
+        {
+          "type": "h2",
+          "text": "İqtisadi sektorlar"
+        },
+        {
+          "type": "p",
+          "text": "I sektora xammal hasilatı və kənd təsərrüfatı, II sektora emaledici sənaye, III sektora xidmətlər (məsələn, turizm), IV sektora elmi tədqiqatlar və informasiya texnologiyaları daxildir. İşçilərin çoxu III və IV sektorlarda çalışırsa, bu, adətən yüksək inkişaf səviyyəsini göstərir."
+        },
+        {
+          "type": "h2",
+          "text": "Azərbaycan iqtisadiyyatı"
+        },
+        {
+          "type": "p",
+          "text": "Ölkə 14 iqtisadi rayona bölünür. Ölkədəki elektrik enerjisinin təxminən 60 %-i Mingəçevirdə istehsal olunur. Ələt Azad İqtisadi Zonasının məqsədi xarici kapitalı və innovasiyaları cəlb etməkdir. Naftalan müalicəvi nefti ilə turistləri cəlb edir. Lənkəran-Astara rayonu sitrus meyvəçiliyi üçün əlverişlidir."
+        }
+      ]
+    },
+    {
+      "id": "cografiya-elminin-inkisaf-merheleleri",
+      "date": "2026-12-21",
+      "read": 8,
+      "tag": "Coğrafiya tarixi",
+      "color": "geo",
+      "title": "Coğrafiya Elminin İnkişaf Mərhələləri",
+      "summary": "Qədim dövrdən müasir dövrədək coğrafiya elminin inkişaf mərhələləri, böyük coğrafi kəşflər və Azərbaycanda coğrafiyanın inkişafı haqqında ətraflı məlumat.",
+      "body": "Hər bir fənni öyrənərkən ona aid biliklərin necə toplandığını, hansı inkişaf mərhələlərini keçdiyini bilmək lazımdır. Coğrafiya elmi birdən-birə yaranmamışdır. Coğrafi biliklər minillər ərzində tədricən toplanmışdır. Qədim zamanlarda insanlar Yer kürəsi haqqında çox məhdud biliklərə malik idilər. Onlar yalnız öz yaşadıqları əraziləri tanımışlar. Lakin tədricən ətraf ərazilərə maraq artır, insanlar yeni-yeni torpaqlar kəşf edir, müxtəlif təbiət hadisələrini öyrənməyə çalışırdılar. Xəritə və qlobusun meydana gəlməsi, yeni kəşf edilmiş əraziləri təsvir edən əsərlərin yaranması coğrafiya elminin inkişafına şərait yaradırdı.\n\nQədim dünyada insanlar Yer haqqında əsl elmi biliklərə malik deyildilər. Yerin kiçik və müstəvi formasında olması təsəvvür edilirdi və bu ilk coğrafi təsəvvürlər qədim Şərqdə yaranmışdı. Eratosfen (e.ə. III–II əsrlər) ilk dəfə elmə coğrafiya anlayışını gətirmişdir. «Yeri təsvir edirəm» mənasını verən bu anlayış onun «Qeoqrafika» kitabının adından götürülmüşdür. Qədim yunan alimi Aristotel ilk dəfə olaraq Yerin kürə şəklində olmasını elmi cəhətdən sübut etmişdir. Yunan alimi Strabonun (e.ə. I əsr) 17 cildlik «Coğrafiya» əsərində bir çox ərazilərin, o cümlədən Qafqaz Albaniyasının təbii şəraiti, Kür və Araz çayları haqqında geniş məlumat verilmişdir. Ptolemey (b.e.-nın II əsri) xəritə tərtibində ilk dəfə olaraq dərəcə torundan — meridian və paralellərdən istifadə etmişdir.\n\nOrta əsrlərdə coğrafiyanın inkişafı (V–XIV əsrlər) dini təsəvvürlərin hakim mövqe tutması ilə səciyyələnir. Bununla belə, kartoqrafiyanın inkişafı, kompas və astrolabiyanın kəşfi gəmiçiliyə təkan vermişdir. Ərəb səyyahları Hind okeanına, Çinin və Hindistanın sahillərinə səfərlər etmişlər. İtaliyalı Marko Polo (XIII əsr) «İpək yolu» ilə Mərkəzi Asiya və Çinə səyahət edərək qiymətli coğrafi məlumatlar toplamışdır.\n\nBöyük coğrafi kəşflər dövrü (XV–XVII əsrlər) intibah dövründə elm və mədəniyyətin çiçəklənməsi ilə başladı. Xristofor Kolumb 1492–1493-cü illərdə Amerika sahillərinə çatdı. 1498-ci ildə portuqaliyalı Vasko da Qama Afrikanı dolanaraq Hindistana dəniz yolunu açdı. 1497-ci ildə Con Kabot Şimali Amerika sahillərini kəşf etdi. 1519–1522-ci illərdə F. Magellanın rəhbərliyi ilə ilk dünya səyahəti təşkil olundu və Yerin kürə şəklində olduğu praktiki olaraq sübut edildi.\n\nYeni dövrdə coğrafi kəşflər (XVIII–XIX əsrlər) zamanı Ceyms Kuk Avstraliyanın sərbəst materik olmasını müəyyən etdi. 1803–1806-cı illərdə İ. Kruzenştern və Y. Lisyanski dünya səyahətini başa çatdırdılar. 1820-ci ildə F. Bellinshauzen və M. Lazarev Antarktida materikini kəşf etdilər.\n\nMüasir coğrafi tədqiqatlar süni peyklər, kosmik stansiyalar və aerokosmik üsullardan istifadə etməklə aparılır. Azərbaycanda coğrafiya elminin inkişafında antik müəlliflərdən sonra Nizami Gəncəvi, Əbdül Rəşid Bakuvi, Hacı Zeynalabdin Şirvani, Abbasqulu ağa Bakıxanov, İsmayıl bəy Qutqaşınlı, Həsən bəy Zərdabi, Qafur Rəşad Mirzəzadə və Məhəmmədhəsən Baharlının xüsusi xidmətləri olmuşdur.",
+      "image": "https://img.cografiya.org/articles/qedim-xeriteler.jpg",
+      "alt": "Qədim xəritələr və coğrafiya elminin inkişafı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hər bir fənni öyrənərkən ona aid biliklərin necə toplandığını, hansı inkişaf mərhələlərini keçdiyini bilmək lazımdır. Coğrafiya elmi birdən-birə yaranmamışdır. Coğrafi biliklər minillər ərzində tədricən toplanmışdır. Qədim zamanlarda insanlar Yer kürəsi haqqında çox məhdud biliklərə malik idilər. Onlar yalnız öz yaşadıqları əraziləri tanımışlar. Lakin tədricən ətraf ərazilərə maraq artır, insanlar yeni-yeni torpaqlar kəşf edir, müxtəlif təbiət hadisələrini öyrənməyə çalışırdılar."
+        },
+        {
+          "type": "h2",
+          "text": "Qədim dünyada coğrafi biliklər"
+        },
+        {
+          "type": "p",
+          "text": "Qədim dünyada insanlar Yer haqqında əsl elmi biliklərə malik deyildilər. Yerin kiçik və müstəvi formasında olması təsəvvür edilirdi və bu ilk coğrafi təsəvvürlər qədim Şərqdə yaranmışdı. **Eratosfen** (e.ə. III–II əsrlər) ilk dəfə elmə *coğrafiya* anlayışını gətirmişdir. «Yeri təsvir edirəm» mənasını verən bu anlayış onun «Qeoqrafika» kitabının adından götürülmüşdür. O, həmçinin ilk coğrafiya xəritəsinin də müəllifi kimi tanınmışdır.",
+          "image": {
+            "src": "https://img.cografiya.org/articles/qedim-xeriteler.jpg",
+            "alt": "Qədim xəritələr",
+            "caption": "Şəkil 3. Qədim xəritələr",
+            "align": "right",
+            "size": "md"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Qədim yunan alimi **Aristotel** ilk dəfə olaraq Yerin kürə şəklində olmasını elmi cəhətdən sübut etmişdir. O, bunu Ayın tutulması zamanı kölgənin dairəvi olması ilə izah edirdi. Yunan alimi **Strabonun** (e.ə. I əsr) 17 cildlik «Coğrafiya» əsərində bir çox ərazilərin, xüsusilə qədim vətənimiz Qafqaz Albaniyasının təbii şəraiti, məhsuldar torpaqları, Kür və Araz çayları haqqında geniş məlumat verilmişdir."
+        },
+        {
+          "type": "p",
+          "text": "Coğrafiyanın inkişafında **Ptolemeyin** də (b.e.-nın II əsri) xüsusi rolu olmuşdur. O, xəritə tərtibində ilk dəfə olaraq dərəcə torundan — meridian və paralellərdən istifadə etmiş, bir çox ərazilərin coğrafi koordinatlarını təyin etmiş və təsvirini vermişdir."
+        },
+        {
+          "type": "h2",
+          "text": "Orta əsrlərdə coğrafiyanın inkişafı (V–XIV əsrlər)"
+        },
+        {
+          "type": "p",
+          "text": "Bu dövr, əslində, elmin tənəzzülü dövrüdür. Orta əsrlərdə bir sıra mühüm elmi ideyalar unudulmuş, dini təsəvvürlər hakim mövqe tutmuşdu. Bununla belə, kartoqrafiyanın inkişafı, gəmiçilikdə qiymətli cihazların — sama qlobusu, astrolabiya və kompasın kəşfi dəniz və okeanların öyrənilməsinə təkan vermişdir. Ərəb səyyahları Hind okeanına, Afrikanın şərq sahillərinə, Çinə və Hindistana cəsarətli səfərlər edirdilər.",
+          "image": {
+            "src": "https://img.cografiya.org/articles/ptolemey-xeritesi.jpg",
+            "alt": "Ptolemeyin dünya xəritəsinin bir hissəsi",
+            "caption": "Şəkil 4. Ptolemeyin dünya xəritəsinin bir hissəsi",
+            "align": "left",
+            "size": "md"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Orta əsrlərdə ən mühüm kəşflərdən biri də vikinqlərin XI əsrdə İslandiyaya, oradan Qrenlandiyaya və Şimali Amerika sahillərinə çatmaları olmuşdur. «İpək yolu» adı ilə məşhur olan marşrutla səyahət edən italiyalı **Marko Polonun** (XIII əsr) Mərkəzi Asiya və Çinə aid coğrafi məlumatlar toplanmasında xüsusi xidmətləri olmuşdur."
+        },
+        {
+          "type": "h2",
+          "text": "Böyük coğrafi kəşflər dövrü (XV–XVII əsrlər)"
+        },
+        {
+          "type": "p",
+          "text": "İntibah dövründə elm və mədəniyyətin çiçəklənməsi başladı və bu özünü coğrafiya elminin inkişafında da göstərdi. Şərq ölkələrinin, xüsusilə Hindistana dəniz yolu axtarmaq məqsədilə bir çox ekspedisiyalar təşkil edildi:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Xristofor Kolumb (1492–1493):** Atlantik okeanını keçərək ilk dəfə Amerika sahillərinə çatdı. Sonralar bu qitə onun haqqında ətraflı məlumat vermiş Ameriqo Vespuççinin şərəfinə Amerika adlandırıldı.",
+            "**Vasko da Qama (1498):** Afrikanı dolanaraq Hindistana dəniz yolunu açdı.",
+            "**Con Kabot (1497):** Şimali Amerika sahillərini kəşf etdi.",
+            "**Fernan Magellan (1519–1522):** Onun rəhbərliyi ilə ilk dünya səyahəti təşkil olundu. Bu səyahət Yerin kürə şəklində olduğunu və vahid Dünya okeanının mövcudluğunu praktiki olaraq sübut etdi."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Yeni dövrdə coğrafi kəşflər (XVIII–XIX əsrlər)"
+        },
+        {
+          "type": "p",
+          "text": "Yeni dövrdə də okeanlarda yeni ərazilərin axtarışı və materiklərin daxili hissələrinin öyrənilməsi davam etdirildi. 1606-cı ildə V. Yansonun rəhbərliyi ilə hollandiyalılar Avstraliyanın qərb sahillərinə gəlmiş, 1642-ci ildə Abel Tasman onun müxtəlif ərazilərini öyrənmişdir. İngilis dəniz səyyahı **Ceyms Kuk** üç dünya səyahəti edərək Avstraliyanın sərbəst materik olmasını müəyyən etmişdir. 1803–1806-cı illərdə rus səyyahları **İ. Kruzenştern** və **Y. Lisyanski** dünya səyahətini başa çatdırdılar. 1820-ci ildə **F. Bellinshauzen** və **M. Lazarev** Antarktida materikini kəşf etdilər."
+        },
+        {
+          "type": "h2",
+          "text": "Müasir coğrafi tədqiqatlar və Azərbaycanda coğrafiyanın inkişafı"
+        },
+        {
+          "type": "p",
+          "text": "Müasir dövrdə süni peyklər və kosmik stansiyalar vasitəsilə, aerokosmik üsullardan istifadə etməklə aparılan tədqiqatlar coğrafiyanın inkişafında mahiyyətcə yeni bir mərhələ açır. Əksər bəşəri problemlərin həllində bütün dünya alimlərinin birgə fəaliyyəti həyata keçirilir."
+        },
+        {
+          "type": "p",
+          "text": "Azərbaycan ərazisinin öyrənilməsi tarixi qədim dövrlərə gedib çıxır. Antik dövr alimlərindən Herodotun, Plutarxın, Ptolemeyin, xüsusilə Strabonun əsərlərində Azərbaycan haqqında geniş məlumat verilmişdir. XI–XII əsrlərdə böyük **Nizami** öz poemalarında təbiət hadisələrinə, o cümlədən 1139-cu il Gəncə zəlzələsinə aid məlumatlar vermişdir. XIV–XV əsrlərdə **Əbdül Rəşid Bakuvinin**, XVIII əsrdə səyyah və coğrafiyaşünas **Hacı Zeynalabdin Şirvaninin**, sonrakı dövrlərdə isə **Abbasqulu ağa Bakıxanovun**, **İsmayıl bəy Qutqaşınlının**, **Həsən bəy Zərdabinin**, **Qafur Rəşad Mirzəzadənin** və **Məhəmmədhəsən Baharlının** xidmətləri xüsusi qeyd edilməlidir."
+        }
+      ]
+    },
     {
       "id": "avropanin-cografi-movqeyi-ve-sahil-xetleri",
       "date": "2026-12-13",
