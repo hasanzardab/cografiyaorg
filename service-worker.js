@@ -1,6 +1,6 @@
 // Coğrafiya.org service worker
 // VERSION scripts/build.mjs tərəfindən build zamanı avtomatik yaradılır.
-const VERSION = 'v41';
+const VERSION = 'v-8392fd328c48';
 const STATIC_CACHE = `cografiya-static-${VERSION}`;
 const DATA_CACHE = `cografiya-data-${VERSION}`;
 const CDN_CACHE = `cografiya-cdn-${VERSION}`;
@@ -20,6 +20,7 @@ const PRECACHE = [
   '/js/istehsalat-teqvimi.js',
   '/offline.html',
   '/css/style.css',
+  '/css/tailwind.css',
   '/js/tailwind-config.js',
   '/js/main.js',
   '/js/theme.js',
