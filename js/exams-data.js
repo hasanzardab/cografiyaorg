@@ -4,6 +4,1786 @@
 // grade və num verilməsə, başlıqdakı "6-cı sinif" və koddakı sonuncu rəqəmdən (məs. "KSQ 2") götürülür.
 // img: şəkil yolu (məs. "https://img.cografiya.org/miq1/sual1.png"); fayl yoxdursa şəkil gizlədilir.
 window.EXAMS = {
+ "ksq11-1-asan": {
+  "id": "ksq11-1-asan",
+  "code": "KSQ 1",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 1 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Xəritə – coğrafi informasiya vasitəsidir – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 1,
+  "questions": [
+   {
+    "q": "Ərazinin kiçildilmiş, ümumiləşdirilmiş və şərti işarələrlə təqdim olunmuş modeli necə adlanır?",
+    "opts": [
+     "Anamorfoz",
+     "Sütunlu diaqram",
+     "Kartoqrafik təsvir",
+     "Coğrafi koordinat"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Aşağıdakılardan hansı kartoqrafik təsvirdir?",
+    "opts": [
+     "Qlobus",
+     "Termometr",
+     "Vulkan maketi",
+     "Tellurium"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Yer səthinin müəyyən hissəsinin şaquli kəsiyinin təsviri necə adlanır?",
+    "opts": [
+     "Azimut",
+     "Proyeksiya",
+     "Profil",
+     "Miqyas"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Koordinatların təyini və məsafələrin ölçülməsi hansı təhlil üsuluna aiddir?",
+    "opts": [
+     "Vizual",
+     "Statistik",
+     "Kartometrik",
+     "Qrafik"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Kəmiyyətlərin bütöv içərisindəki nisbətini ən əyani göstərən hansıdır?",
+    "opts": [
+     "Xətti qrafik",
+     "Dərəcə toru",
+     "Relyef profili",
+     "Dairəvi diaqram"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "CİS nəyin qısaltmasıdır?",
+    "opts": [
+     "Coğrafi inteqrasiya sazişi",
+     "Coğrafi iqlim stansiyaları",
+     "Coğrafi ixtisaslaşma sahələri",
+     "Coğrafi informasiya sistemləri"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Dünyanın istənilən nöqtəsində obyektin koordinatlarını təyin edən sistem hansıdır?",
+    "opts": [
+     "ASK",
+     "GPS",
+     "İİİ",
+     "SES"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Relyef profili fiziki xəritədə əsasən nəyin köməyi ilə qurulur?",
+    "opts": [
+     "Horizontalların",
+     "İqtisadi rayon sərhədlərinin",
+     "Sənaye işarələrinin",
+     "Nəqliyyat yollarının"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Miqyası 1 : 1 000 000 olan xəritədə 1 sm yerdə neçə kilometrə uyğundur?",
+    "opts": [
+     "10 km",
+     "1000 km",
+     "100 km",
+     "1 km"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Zaman üzrə dəyişmə dinamikasını göstərmək üçün ən əlverişli təsvir hansıdır?",
+    "opts": [
+     "Qlobus",
+     "Xətti qrafik",
+     "Siyasi xəritə",
+     "Dairəvi diaqram"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Plan, xəritə və qlobus hansı ümumi adla adlandırılır?",
+    "opts": [
+     "Qrafik diaqramlar",
+     "Coğrafi modellər toplusu olan maketlər",
+     "Statistik cədvəllər",
+     "Kartoqrafik təsvirlər"
+    ],
+    "ans": 3,
+    "pts": 8,
+    "exp": "Kartoqrafik təsvirlər."
+   },
+   {
+    "q": "Kartoqrafik tədqiqatın əsas təhlil üsulları hansılardır?",
+    "opts": [
+     "Vizual, kartometrik, qrafik",
+     "Kartometrik, laboratoriya, sorğu",
+     "Qrafik, tarixi, iqtisadi",
+     "Vizual, kimyəvi, bioloji"
+    ],
+    "ans": 0,
+    "pts": 8,
+    "exp": "Vizual, kartometrik və qrafik təhlil."
+   },
+   {
+    "q": "Uyğunluğu müəyyən edin: 1) vizual; 2) kartometrik; 3) qrafik təhlil. a) profilin qurulması; b) çayın uzunluğunun ölçülməsi; c) xəritəyə baxaraq relyefin öyrənilməsi.",
+    "opts": [
+     "1–b, 2–c, 3–a",
+     "1–c, 2–b, 3–a",
+     "1–c, 2–a, 3–b",
+     "1–a, 2–b, 3–c"
+    ],
+    "ans": 1,
+    "pts": 8,
+    "exp": "1 – c; 2 – b; 3 – a."
+   },
+   {
+    "q": "Kartoqrafik modelləşdirmə hansı üç prinsipə əsaslanır?",
+    "opts": [
+     "Profil, qrafik, statistik cədvəl",
+     "Generalizasiya, assimilyasiya, miqyas",
+     "Riyazi əsas, miqrasiya, diaqramlar",
+     "Riyazi əsas, generalizasiya, kartoqrafik işarələr"
+    ],
+    "ans": 3,
+    "pts": 8,
+    "exp": "Riyazi əsas, kartoqrafik generalizasiya, kartoqrafik işarələr."
+   },
+   {
+    "q": "Miqyası 1 : 2 000 000 olan xəritədə iki şəhər arasında məsafə 6 sm-dir. Yerdəki məsafə neçədir?",
+    "opts": [
+     "12 km",
+     "60 km",
+     "120 km",
+     "1200 km"
+    ],
+    "ans": 2,
+    "pts": 9,
+    "exp": "1 sm = 20 km; 6 × 20 = 120 km."
+   },
+   {
+    "q": "Təsərrüfatın yerləşməsinə təsir edən üç qrup amil hansıdır?",
+    "opts": [
+     "Ekvatorial, tropik, mülayim",
+     "Təbii, iqtisadi, sosial",
+     "Friksion, struktur, dövri",
+     "Riyazi, qrafik, vizual"
+    ],
+    "ans": 1,
+    "pts": 9,
+    "exp": "Təbii (relyef, iqlim), iqtisadi (xammala, enerjiyə, nəqliyyata yaxınlıq), sosial (əhalinin məskunlaşması, əmək ehtiyatları)."
+   }
+  ]
+ },
+ "ksq11-1-orta": {
+  "id": "ksq11-1-orta",
+  "code": "KSQ 1",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 1 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Xəritə – coğrafi informasiya vasitəsidir – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 1,
+  "questions": [
+   {
+    "q": "Miqyas, məqsəd və məzmundan asılı olaraq obyektlərin seçilib ümumiləşdirilməsi necə adlanır?",
+    "opts": [
+     "Coğrafi koordinatlaşdırma",
+     "Kartoqrafik proyeksiya",
+     "Kartoqrafik generalizasiya",
+     "Kartometrik təhlil"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Yerin kürə səthindən müstəviyə keçidi nə təmin edir?",
+    "opts": [
+     "Diaqramlar",
+     "Riyazi əsas",
+     "Statistik cədvəl",
+     "Şərti rənglər"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Xəritəyə əsasən ərazidəki bütün çayların ümumi uzunluğunun hesablanması hansı təhlildir?",
+    "opts": [
+     "Qlobal kartometrik",
+     "Lokal kartometrik",
+     "Vizual keyfiyyət",
+     "Qrafik profil"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Ölkələrin ərazisinin hər hansı göstəriciyə mütənasib təhrif edildiyi xəritə hansıdır?",
+    "opts": [
+     "Kontur xəritə",
+     "Anamorfoz xəritə",
+     "Topoqrafik xəritə",
+     "Fiziki xəritə"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Kənd təsərrüfatı xəritələrində əkin sahələri əsasən hansı üsulla göstərilir?",
+    "opts": [
+     "Hərəkət xətləri üsulu",
+     "Areal üsulu",
+     "Xətti işarələr üsulu",
+     "İzoxətlər üsulu"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Hansı müəssisə, adətən, xammal mənbəyinə yaxın yerləşdirilir?",
+    "opts": [
+     "Pambıqtəmizləmə",
+     "Elmi-tədqiqat mərkəzi",
+     "Elektron cihazqayırma",
+     "Dəzgahqayırma"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Alüminium istehsalı niyə SES-lərə yaxın yerləşdirilir?",
+    "opts": [
+     "Turizmlə bağlıdır",
+     "Sitrus xammalı işlədir",
+     "Çox enerji tələb edir",
+     "Çox əmək tələb edir"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "CİS-in adi xəritədən əsas üstünlüyü nədir?",
+    "opts": [
+     "Kompütersiz işləmək imkanı vermək",
+     "Miqyasdan istifadəni qadağan etmək",
+     "Məlumatı təbəqələrlə saxlayıb tez axtarmaq",
+     "Yalnız relyefi rənglərlə göstərmək"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Dairəvi diaqramda 25 %-lik paya hansı sektor bucağı uyğundur?",
+    "opts": [
+     "45°",
+     "25°",
+     "180°",
+     "90°"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Horizontallar arasında kəsim hündürlüyü 10 m-dir. 100 m horizontalından yamacla yuxarı beşinci horizontalın hündürlüyü neçədir?",
+    "opts": [
+     "105 m",
+     "500 m",
+     "140 m",
+     "150 m"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanda neft hasilatı və mineral sudoldurma müəssisələrinin yerləşməsinə hansı amil daha güclü təsir edir?",
+    "opts": [
+     "İnzibati rayonların sayı",
+     "Elmi mərkəzlərə yaxınlıq",
+     "Turizm marşrutlarına yaxınlıq",
+     "Təbii ehtiyatlara yaxınlıq"
+    ],
+    "ans": 3,
+    "pts": 8,
+    "exp": "Təbii ehtiyatlar (xammal) amili: müəssisələr ehtiyat mənbələrinə yaxın yerləşdirilir, daşınma xərci azalır."
+   },
+   {
+    "q": "Miqyası 1 : 500 000 olan xəritədə yerdəki 40 km məsafə neçə santimetrlə göstərilər?",
+    "opts": [
+     "20 sm",
+     "4 sm",
+     "80 sm",
+     "8 sm"
+    ],
+    "ans": 3,
+    "pts": 8,
+    "exp": "1 sm = 5 km; 40 : 5 = 8 sm."
+   },
+   {
+    "q": "Sudan istifadənin 60 %-i kənd təsərrüfatına, 30 %-i sənayeyə, 10 %-i məişətə düşür. Sektor bucaqları hansıdır?",
+    "opts": [
+     "216°, 108°, 36°",
+     "60°, 30°, 10°",
+     "180°, 120°, 60°",
+     "240°, 90°, 30°"
+    ],
+    "ans": 0,
+    "pts": 8,
+    "exp": "216°, 108°, 36°."
+   },
+   {
+    "q": "A rayonu: 4 min km², 620 min nəfər; B rayonu: 6 min km², 318 min nəfər. Əhali sıxlığı (nəfər/km²) neçədir?",
+    "opts": [
+     "A – 155, B – 53",
+     "A – 155, B – 190",
+     "A – 53, B – 155",
+     "A – 248, B – 19"
+    ],
+    "ans": 0,
+    "pts": 8,
+    "exp": "A: 155 nəfər/km²; B: 53 nəfər/km². A-da sıxlıq təxminən 2,9 dəfə çoxdur."
+   },
+   {
+    "q": "Coğrafi xəritənin vizual təhlilinin düzgün ardıcıllığı hansıdır?",
+    "opts": [
+     "Ərazinin səciyyəsi – nəticə – riyazi əsas – təsvir üsulu",
+     "Riyazi əsas – təsvir üsulu – ərazinin səciyyəsi – nəticə",
+     "Nəticə – riyazi əsas – təsvir üsulu – səciyyə",
+     "Təsvir üsulu – nəticə – səciyyə – riyazi əsas"
+    ],
+    "ans": 1,
+    "pts": 9,
+    "exp": "1) Riyazi əsasın (miqyas, koordinatlar) müəyyən edilməsi; 2) təsvir üsulunun aydınlaşdırılması; 3) ərazinin ümumi coğrafi səciyyəsi; 4) nəticə."
+   },
+   {
+    "q": "Xəritədə sənaye mərkəzlərinin bir-birinə çox yaxın olması nədən xəbər verir?",
+    "opts": [
+     "Əhalinin seyrək, yolların az olmasından",
+     "Ərazidə yalnız otlaqların yayılmasından",
+     "Şəhərlərin çox, əhalinin və yolların sıx olmasından",
+     "Ərazinin yüksək dağlıq və məskunlaşmamış olmasından"
+    ],
+    "ans": 2,
+    "pts": 9,
+    "exp": "Şəhərlərin sayı çox, əhali sıxlığı yüksək, nəqliyyat şəbəkəsi sıxdır."
+   }
+  ]
+ },
+ "ksq11-1-cetin": {
+  "id": "ksq11-1-cetin",
+  "code": "KSQ 1",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 1 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Xəritə – coğrafi informasiya vasitəsidir – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 1,
+  "questions": [
+   {
+    "q": "Eyni ərazinin müxtəlif illərə aid xəritələrinin müqayisəsi ilk növbədə nəyi öyrənməyə imkan verir?",
+    "opts": [
+     "Yerin forma dəyişikliyini",
+     "Ərazidə baş vermiş dəyişiklikləri",
+     "Xəritənin çap xərcini",
+     "Dərəcə torunun tarixini"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Hansı halda kartometrik deyil, vizual təhlil aparılır?",
+    "opts": [
+     "İki şəhər arasında azimut ölçüldükdə",
+     "Gölün sahəsi palet ilə hesablandıqda",
+     "Yolun uzunluğu kurvimetrlə tapıldıqda",
+     "Meşələrin yayılma xarakteri gözlə müəyyən edildikdə"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Anamorfoz əhali xəritəsində sahəsi böyük, əhalisi az olan Kanada necə görünər?",
+    "opts": [
+     "Real sahəsinə nisbətən böyümüş",
+     "Çindən daha iri",
+     "Real sahəsinə nisbətən kiçilmiş",
+     "Heç bir dəyişiklik olmadan"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Sənaye xəritəsində sellüloz-kağız mərkəzləri ərazidə nəyin olduğuna dolayı işarə edir?",
+    "opts": [
+     "Alüminium filizinin",
+     "Pambıq sahələrinin",
+     "Duz yataqlarının",
+     "Meşə massivlərinin"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Yaponiyanın iri sənaye mərkəzlərinin liman şəhərlərində yerləşməsinin əsas səbəbi nədir?",
+    "opts": [
+     "Gətirilmə xammaldan asılılıq",
+     "Dağ relyefinin üstünlüyü",
+     "Əhalinin azlığı",
+     "Zəngin filiz yataqları"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hansı hal təsərrüfatın yerləşməsinin ənənəvi qanunauyğunluğundan kənara çıxmadır?",
+    "opts": [
+     "Balıq konservi zavodunun sahildə yerləşməsi",
+     "Şəkər zavodunun çuğundur sahəsinə yaxınlığı",
+     "Alüminium zavodunun SES yaxınlığında olması",
+     "Xammalı olmayan ölkədə iri metallurgiyanın inkişafı"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Horizontalların bir-birinə çox sıx yerləşməsi nəyi göstərir?",
+    "opts": [
+     "Miqyasın dəyişdiyini",
+     "Yamacın dik olduğunu",
+     "Ərazinin bataqlıq olduğunu",
+     "Yamacın maili olmadığını"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Qrafik təhlilə nümunə hansıdır?",
+    "opts": [
+     "Horizontallar əsasında profil qurulması",
+     "Xəritədə dənizin adının oxunması",
+     "Obyektin koordinatlarının tapılması",
+     "Şərti işarənin mənasının öyrənilməsi"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Qrafikdə profil qurarkən şaquli oxun bölgüsü nəyə əsasən seçilir?",
+    "opts": [
+     "Xəritə vərəqinin rənginə",
+     "Əhalinin orta sıxlığına",
+     "Xətt üzrə minimum və maksimum hündürlüyə",
+     "Ərazidəki şəhərlərin sayına"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "CİS-də \"relyef\", \"yollar\" və \"əhali\" məlumatlarının üst-üstə qoyulması nəyə imkan verir?",
+    "opts": [
+     "Əhalinin təbii artımını azaltmağa",
+     "Koordinat sistemini ləğv etməyə",
+     "Onlar arasında əlaqəni təhlil etməyə",
+     "Relyefi dəyişdirməyə"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Eyni meridianda 10° və 46° şm.e.-də yerləşən məntəqələr arasında 1 : 20 000 000 miqyaslı xəritədə 20 sm var (1° ≈ 111 km). Təhrif neçə km-dir?",
+    "opts": [
+     "0,4 km",
+     "4 km",
+     "400 km",
+     "40 km"
+    ],
+    "ans": 1,
+    "pts": 8,
+    "exp": "Miqyasa görə: 20 × 200 = 4000 km. Qövsə görə: 36 × 111 = 3996 km. Fərq: 4 km."
+   },
+   {
+    "q": "Profil xətti üzrə hündürlüklər: A = –10 m, B = 240 m, C = 990 m. A ilə C arasında nisbi hündürlük neçədir?",
+    "opts": [
+     "1240 m",
+     "1000 m",
+     "980 m",
+     "750 m"
+    ],
+    "ans": 1,
+    "pts": 8,
+    "exp": "990 – (–10) = 1000 m. Üfüqi və şaquli oxlar çəkilir; kəsişmə məsafələri üfüqi oxa köçürülür; hündürlüklərə uyğun nöqtələr qoyulur; nöqtələr xətlə birləşdirilir."
+   },
+   {
+    "q": "Hansı sırada bütün cütlüklər aqrar-sənaye əlaqəsinə uyğundur?",
+    "opts": [
+     "Üzümçülük – şərabçılıq; pambıqçılıq – pambıqtəmizləmə",
+     "Üzümçülük – ipəkçilik; çayçılıq – şərabçılıq",
+     "Baramaçılıq – şəkər istehsalı; meyvəçilik – metallurgiya",
+     "Pambıqçılıq – konserv; taxılçılıq – ipəkçilik"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Zavoda yer seçmək üçün CİS-ə daxil ediləcək ən uyğun təbəqələr hansılardır?",
+    "opts": [
+     "Yalnız ərazinin adı və inzibati sərhədi",
+     "Xəritənin rəngi, şrifti, kağız ölçüsü, çap tarixi",
+     "Relyef, xammal və enerji, nəqliyyat, əhali",
+     "Dil ailələri, saat qurşaqları, dəniz dərinliyi, ulduzlar"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "“Sənaye xəritəsinə əsasən əhali sıxlığı haqqında nəticə çıxarmaq olar” fikrini ən düzgün qiymətləndirən hansıdır?",
+    "opts": [
+     "Yalnız dolayı nəticə olar, dəqiqlik üçün əhali xəritəsi lazımdır",
+     "Heç bir nəticə çıxarmaq olmaz, əlaqə ümumiyyətlə yoxdur",
+     "Dəqiq rəqəm alınır, başqa mənbəyə ehtiyac yoxdur",
+     "Sənaye mərkəzi çox olan yerdə əhali həmişə seyrəkdir"
+    ],
+    "ans": 0,
+    "pts": 9,
+    "exp": "Dəqiq müəyyən etmək olmaz: sənaye mərkəzlərinin sıxlığına görə yalnız dolayı nəticə çıxarılır; dəqiq göstərici üçün əhali sıxlığı xəritəsi və statistika lazımdır."
+   },
+   {
+    "q": "a) illər üzrə buğda istehsalı; b) rayonların sayının müqayisəsi; c) torpaq fondunun strukturu. Ən uyğun sıra hansıdır?",
+    "opts": [
+     "a – sütunlu, b – dairəvi, c – xətti",
+     "a – dairəvi, b – xətti, c – sütunlu",
+     "a – dairəvi, b – sütunlu, c – xətti",
+     "a – xətti, b – sütunlu, c – dairəvi"
+    ],
+    "ans": 3,
+    "pts": 9,
+    "exp": "a) xətti qrafik – dinamika; b) sütunlu – müqayisə; c) dairəvi – bütövün hissələri."
+   }
+  ]
+ },
+ "ksq11-2-asan": {
+  "id": "ksq11-2-asan",
+  "code": "KSQ 2",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 2 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Təbiətdən səmərəli istifadə – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 2,
+  "questions": [
+   {
+    "q": "Geotermal elektrik stansiyaları hansı enerjidən istifadə edir?",
+    "opts": [
+     "Yerin daxili istiliyindən",
+     "Küləyin enerjisindən",
+     "Dəniz qabarmalarından",
+     "Günəş şüalarından"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanın Kəlbəcər rayonunda yerləşən məşhur termal bulaq hansıdır?",
+    "opts": [
+     "Turşsu",
+     "Badamlı",
+     "Sirab",
+     "İstisu"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Aşağıdakılardan hansı bərpa olunmayan təbii ehtiyatdır?",
+    "opts": [
+     "Neft",
+     "Çay suyu",
+     "Külək enerjisi",
+     "Günəş enerjisi"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Tayfun əsasən hansı regionda baş verən qasırğaya verilən addır?",
+    "opts": [
+     "Şimali Avropa",
+     "Mərkəzi Afrika",
+     "Cənub-Şərqi Asiya",
+     "Antarktida"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Abşeron üçün səciyyəvi olan güclü küləyin adı nədir?",
+    "opts": [
+     "Səmum",
+     "Xəmsin",
+     "Sirokko",
+     "Xəzri"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Ozon qatı əsasən atmosferin hansı təbəqəsindədir?",
+    "opts": [
+     "Termosfer",
+     "Mezosfer",
+     "Stratosfer",
+     "Troposfer"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "İstixana effekti yaradan qaz hansıdır?",
+    "opts": [
+     "Helium",
+     "Azot (N₂)",
+     "Arqon",
+     "Karbon qazı"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Dünyada suyun ən çox istifadə olunduğu sahə hansıdır?",
+    "opts": [
+     "Kənd təsərrüfatı",
+     "Məişət",
+     "Nəqliyyat",
+     "Sənaye"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Lənkəran ovalığında hansı torpaqlar yayılıb?",
+    "opts": [
+     "Boz-qonur torpaqlar",
+     "Dağ-qara torpaqlar",
+     "Sarı torpaqlar",
+     "Dağ-çəmən torpaqları"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Meşə ehtiyatları əsasən hansı iqlim qurşaqlarında cəmlənib?",
+    "opts": [
+     "Tropik və arktik",
+     "Mülayim və ekvatorial",
+     "Antarktik və tropik",
+     "Arktik və subarktik"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Vulkan püskürmələrinin müsbət nəticəsi hansıdır?",
+    "opts": [
+     "Yolların dağılması",
+     "Torpağın minerallarla zənginləşməsi",
+     "İnsan tələfatının baş verməsi",
+     "Yaşayış məntəqələrinin külə basılması"
+    ],
+    "ans": 1,
+    "pts": 8,
+    "exp": "Mənfi: dağıntı, insan tələfatı. Müsbət: torpağın minerallarla zənginləşməsi, geotermal enerji, termal bulaqlar, filiz yataqları."
+   },
+   {
+    "q": "Hansı sırada yalnız təhlükəli meteoroloji hadisələr verilib?",
+    "opts": [
+     "Zəlzələ, vulkan, sürüşmə",
+     "Qasırğa, dolu, toz burulğanı",
+     "Sunami, qeyzer, dolu",
+     "Şaxta, zəlzələ, vulkan"
+    ],
+    "ans": 1,
+    "pts": 8,
+    "exp": "Qasırğa, leysan, dolu, çovğun, şaxta, duman, toz burulğanı və s."
+   },
+   {
+    "q": "Uyğunluğu müəyyən edin: 1) Masazır gölü; 2) Göygöl; a) içməli su və istirahət; b) duz istehsalı.",
+    "opts": [
+     "1–a, 2–b",
+     "1–b, 2–a",
+     "Hər ikisi – b",
+     "Hər ikisi – a"
+    ],
+    "ans": 1,
+    "pts": 8,
+    "exp": "1 – b; 2 – a."
+   },
+   {
+    "q": "Sel nədir?",
+    "opts": [
+     "Səhrada güclü küləyin qaldırdığı qum burulğanı",
+     "Yerin dərinliyindən çıxan isti su fontanı",
+     "Dağ çayında qəfil yaranan palçıqlı, daşlı axın",
+     "Dəniz dibindəki zəlzələdən yaranan nəhəng dalğa"
+    ],
+    "ans": 2,
+    "pts": 8,
+    "exp": "Dağ çayı yatağında leysan və ya qar-buzun sürətlə əriməsi nəticəsində yaranan palçıqlı, daşlı axın."
+   },
+   {
+    "q": "Mineral ehtiyatlardan səmərəli istifadə yolu hansıdır?",
+    "opts": [
+     "Hasilatın nəzarətsiz artırılması",
+     "Yataqdakı ehtiyatın yalnız bir hissəsinin çıxarılması",
+     "Tullantıların atılıb yenidən istifadə edilməməsi",
+     "Xammaldan kompleks istifadə"
+    ],
+    "ans": 3,
+    "pts": 9,
+    "exp": "Tam hasilat, kompleks istifadə, “kasıb” filizlərin emala cəlb edilməsi, tullantılardan təkrar istifadə."
+   },
+   {
+    "q": "Hansı sırada meşələrin azalma səbəbləri göstərilib?",
+    "opts": [
+     "Əkin üçün qırılma, tikinti materialı, yanğınlar",
+     "Terraslaşdırma, təkrar emal, meşəsalma",
+     "Meşəsalma, qoruqların yaradılması, nəzarət",
+     "Hidroponika, kağız qənaəti, qoruqlar"
+    ],
+    "ans": 0,
+    "pts": 9,
+    "exp": "Əkin sahəsi üçün qırılma, tikinti və mebel materialı, yanacaq, meşə yanğınları."
+   }
+  ]
+ },
+ "ksq11-2-orta": {
+  "id": "ksq11-2-orta",
+  "code": "KSQ 2",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 2 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Təbiətdən səmərəli istifadə – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 2,
+  "questions": [
+   {
+    "q": "Yerin dərinliyinə doğru hər 33 m-də temperaturun 1 °C artması necə adlanır?",
+    "opts": [
+     "Geotermik pillə",
+     "İstixana effekti",
+     "Temperatur amplitudu",
+     "Deflyasiya"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Kaynozoy erasından bəri davam edən tektonik proseslər necə adlanır?",
+    "opts": [
+     "Ekzogen",
+     "Meteoroloji",
+     "Neotektonik",
+     "Paleotektonik"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Təminolunma T = E / H düsturunda H nəyi ifadə edir?",
+    "opts": [
+     "İllik hasilatı",
+     "Əhalinin sayını",
+     "Yatağın dərinliyini",
+     "Ehtiyatın həcmini"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Küləyin qum hissəciklərini sovurub aparması necə adlanır?",
+    "opts": [
+     "Assimilyasiya",
+     "Akkumulyasiya",
+     "Denudasiya",
+     "Deflyasiya"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Sənaye ölkələrinin istixana qazı tullantılarının məhdudlaşdırılmasını nəzərdə tutan 1997-ci il sənədi hansıdır?",
+    "opts": [
+     "Torpaq kadastrı",
+     "Kioto protokolu",
+     "Meşə fondu",
+     "BMT İnkişaf Proqramı"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Turşulu yağışların əsas səbəbi nədir?",
+    "opts": [
+     "Ozon qatının qalınlaşması",
+     "Atmosferə atılan zərərli qazlar",
+     "Neotektonik hərəkətlər",
+     "Çay deltasında lil yığılması"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Qışda donan Lena və Yenisey çaylarının üzərindən nə üçün istifadə olunur?",
+    "opts": [
+     "Avtomobil yolu kimi",
+     "Geotermal enerji üçün",
+     "Suvarma kanalı kimi",
+     "Duz hasilatı üçün"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Daşqınların təsirini azaltmaq üçün tədbir hansıdır?",
+    "opts": [
+     "Sahil meşələrinin qırılması",
+     "Çay deltasının lildən təmizlənməsi",
+     "Bəndlərin yerli əhali tərəfindən uçurulması",
+     "Çay yatağında evlərin tikilməsi"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Kür-Araz ovalığında şoranlaşmanın əsas səbəbi nədir?",
+    "opts": [
+     "Meşələrin həddən artıq sıxlığı",
+     "Vulkan püskürmələri",
+     "Sunami dalğaları",
+     "Suvarmanın düzgün aparılmaması"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Meşələrini qoruyub meşə materiallarını idxal edən ölkəyə nümunə hansıdır?",
+    "opts": [
+     "İndoneziya",
+     "Niger",
+     "Braziliya",
+     "Yaponiya"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "1,6 mlrd. ton kömür ehtiyatı ildə 64 mln. ton hasil edilərsə, neçə ilə tükənər?",
+    "opts": [
+     "25 il",
+     "2,5 il",
+     "250 il",
+     "40 il"
+    ],
+    "ans": 0,
+    "pts": 8,
+    "exp": "T = 1600 : 64 = 25 il."
+   },
+   {
+    "q": "Tayfun və toz burulğanının düzgün müqayisəsi hansıdır?",
+    "opts": [
+     "Hər ikisi yalnız qütb dənizləri üzərində yaranır",
+     "Tayfun səhrada yaranır və qurudur, toz burulğanı isə rütubətlidir",
+     "Tayfun dəniz üzərində yaranır və rütubətlidir, toz burulğanı isə qurudur",
+     "Hər ikisi güclü leysanla müşayiət olunur"
+    ],
+    "ans": 2,
+    "pts": 8,
+    "exp": "Tayfun: tropik enliklərdə dəniz üzərində, rütubət yüksək. Toz burulğanı: mülayim və tropik səhra-yarımsəhralarda, rütubət çox aşağı (10 %-dən az)."
+   },
+   {
+    "q": "Yaponiyada zəlzələdən dağıntıları azaltmaq üçün nədən istifadə olunur?",
+    "opts": [
+     "Çay yatağında salınan yüngül tikililərdən",
+     "Vulkan yamaclarında sıx tikintidən",
+     "Şarnir dayaqlardan və davamlı konstruksiyalardan",
+     "Bünövrəsiz hündür daş divarlardan"
+    ],
+    "ans": 2,
+    "pts": 8,
+    "exp": "Zəlzələyə davamlı konstruksiyalar, şarnir dayaqlar, damda su çəni."
+   },
+   {
+    "q": "Ozon qatının nazikləşməsinə səbəb və onun nəticəsi hansı cütlükdə düzgündür?",
+    "opts": [
+     "Azot (N₂) – immunitetin güclənməsi",
+     "Oksigen – yoluxucu xəstəliklərin yox olması",
+     "Su buxarı – ultrabənövşəyi şüaların tam tutulması",
+     "Freon qazı – dəri və göz xəstəlikləri"
+    ],
+    "ans": 3,
+    "pts": 8,
+    "exp": "Səbəb: freon qazı, azot gübrələri və digər kimyəvi maddələr. Təsir: dəri və göz xəstəlikləri, bədxassəli şişlər, immunitetin zəifləməsi."
+   },
+   {
+    "q": "Neft ehtiyatı 1,8 mlrd. ton, əhali 45 mln. nəfərdir. Adambaşına neçə ton düşür?",
+    "opts": [
+     "4 ton",
+     "25 ton",
+     "40 ton",
+     "400 ton"
+    ],
+    "ans": 2,
+    "pts": 9,
+    "exp": "1800 mln. : 45 mln. = 40 ton."
+   },
+   {
+    "q": "Torpaq nə üçün “tükənən, lakin bərpa olunan” ehtiyat sayılır?",
+    "opts": [
+     "Heç vaxt münbitliyini itirmir və sahəsi daim artır",
+     "Münbitliyini itirə bilər, düzgün tədbirlərlə bərpa olunur",
+     "Yalnız vulkan püskürməsi ilə istifadəyə yararlı olur",
+     "Bir dəfə istifadədən sonra neft kimi tamamilə yanır"
+    ],
+    "ans": 1,
+    "pts": 9,
+    "exp": "Eroziya, şoranlaşma və düzgün olmayan istifadə münbitliyi itirir; meliorasiya və düzgün becərmə ilə onu bərpa etmək mümkündür, lakin vaxt və xərc tələb edir."
+   }
+  ]
+ },
+ "ksq11-2-cetin": {
+  "id": "ksq11-2-cetin",
+  "code": "KSQ 2",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 2 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Təbiətdən səmərəli istifadə – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 2,
+  "questions": [
+   {
+    "q": "Vulkanik ərazilərdə əhalinin sıx məskunlaşmasını ən yaxşı izah edən amil hansıdır?",
+    "opts": [
+     "Püskürmələrin tam proqnozlaşdırılması",
+     "İqlimin həmişə soyuq olması",
+     "Külün torpağı minerallarla zənginləşdirməsi",
+     "Zəlzələlərin heç baş verməməsi"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Potensial mineral ehtiyatların hazırda istismar olunmamasının səbəbi hansıdır?",
+    "opts": [
+     "Heç vaxt istifadə oluna bilməməsi",
+     "Bərpa olunan ehtiyat olması",
+     "Yalnız okeanlarda yerləşməsi",
+     "Dərində yerləşməsi və ya tərkibinin kasıb olması"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Neft və filiz metallarını fərqləndirən düzgün fikir hansıdır?",
+    "opts": [
+     "Hər ikisi qısa müddətdə bərpa olunur",
+     "Neft bərpa olunur, metal bərpa olunmur",
+     "Metal təkrar əridilə bilər, yanmış neft qayıtmır",
+     "Yanmış neft təkrar əridilib istifadə olunur"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Sirokko hansı regionda toz burulğanına verilən addır?",
+    "opts": [
+     "Cənubi Avropa",
+     "Ərəbistan yarımadası",
+     "Cənub-Şərqi Asiya",
+     "Şimali Amerika"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "İqlimin quraq olduğu ərazilərdən axan tranzit çayların hövzəsində nə müşahidə olunur?",
+    "opts": [
+     "Əhalinin demək olar ki, olmaması",
+     "Əhali sıxlığının yüksək olması",
+     "Daim buz örtüyünün olması",
+     "Suvarma əkinçiliyinin qeyri-mümkünlüyü"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Hansı ardıcıllıq səbəb–nəticə baxımından düzgündür?",
+    "opts": [
+     "Okean səviyyəsinin qalxması – istixana qazları – soyuma – buzların əriməsi",
+     "Soyuma – buzların əriməsi – karbon qazının yox olması – istiləşmə",
+     "İstixana qazları – istiləşmə – buzların əriməsi – okean səviyyəsinin qalxması",
+     "Buzların əriməsi – istixana qazları – okean səviyyəsinin enməsi – istiləşmə"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "“Torpaqsız əkinçilik” (hidroponika) hansı ölkələr üçün daha əlverişlidir?",
+    "opts": [
+     "Soyuq və buzlu: yalnız Qrenlandiya",
+     "Münbit qara torpaqlı ölkələr üçün",
+     "Meşəli və rütubətli: Braziliya, Konqo",
+     "İsti və quraq: İsrail, Küveyt, BƏƏ"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "800 m-ə qədər dağətəyində suvarma zamanı münbit qatın yuyulmasını artıran nədir?",
+    "opts": [
+     "Səthin meyilliyinin 2°-dən yüksək olması",
+     "Relyefin tam düz olması",
+     "Humusun olmaması ilə əlaqədar suyun donması",
+     "Geotermal suların çoxluğu"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycan ərazisində bəzən yağan “palçıq yağışları” nə ilə bağlıdır?",
+    "opts": [
+     "Termal bulaqların buxarı ilə",
+     "Uzaq səhralardan gələn toz hissəcikləri ilə",
+     "Ozon qatının qalınlaşması ilə",
+     "Xəzərdəki sunami ilə"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Sel təhlükəsini azaltmaq üçün ən məqsədəuyğun kompleks hansıdır?",
+    "opts": [
+     "Çay yatağının tikililərlə daraldılması",
+     "Hidrotexniki qurğular və yamacların meşələşdirilməsi",
+     "Yamaclarda mal-qara otarılmasının artırılması",
+     "Meşələrin qırılıb əkin sahəsinə çevrilməsi"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "İldə 120 000 ton neft (şərti yanacaq əmsalı 1,4) kömürlə (1,0) əvəz edilərsə, nə qədər kömür lazımdır?",
+    "opts": [
+     "120 000 ton",
+     "264 000 ton",
+     "168 000 ton",
+     "85 700 ton"
+    ],
+    "ans": 2,
+    "pts": 8,
+    "exp": "120 000 × 1,4 = 168 000 ton."
+   },
+   {
+    "q": "Səthdə temperatur 15 °C, geotermik pillə 33 m – 1 °C-dir. 990 m dərinlikdə temperatur neçədir?",
+    "opts": [
+     "48 °C",
+     "30 °C",
+     "33 °C",
+     "45 °C"
+    ],
+    "ans": 3,
+    "pts": 8,
+    "exp": "990 : 33 = 30 °C artım; 15 + 30 = 45 °C. İstixana və binaların qızdırılmasında, müalicədə istifadə oluna bilər."
+   },
+   {
+    "q": "A: 360 mln. ton ehtiyat, 9 mln. ton illik hasilat; B: 500 mln. ton ehtiyat, 20 mln. ton hasilat. Düzgün nəticə hansıdır?",
+    "opts": [
+     "A – 25 il, B – 40 il: B daha yaxşı təmin olunub",
+     "A – 40 il, B – 25 il: A daha yaxşı təmin olunub",
+     "Hər iki ölkə 30 il təmin olunub",
+     "Ehtiyatı çox olduğundan B daha uzun müddət təmin olunub"
+    ],
+    "ans": 1,
+    "pts": 8,
+    "exp": "A: 40 il; B: 25 il. Ehtiyatı az olsa da, A daha yaxşı təmin olunub."
+   },
+   {
+    "q": "2010-cu il Kür daşqınının səbəbləri hansı sırada düzgün verilib?",
+    "opts": [
+     "Uzunmüddətli yağış, qarın erkən əriməsi, lil yığılması",
+     "Quraqlıq, buzlaqların artması, suyun azalması",
+     "Vulkan püskürməsi, sunami, toz burulğanı",
+     "Zəlzələ, qabarma, passat küləkləri"
+    ],
+    "ans": 0,
+    "pts": 8,
+    "exp": "Təbii: uzunmüddətli yağışlar, qarın vaxtından tez əriməsi. Digər: lilin toplanması, torpaq bəndlərinin uçurulması, bəndlərə yaxın tikinti. Həll: lildən təmizləmə, bəndlərin bərpası, tikinti zolağının gözlənilməsi."
+   },
+   {
+    "q": "Su anbarının faydaları və riski hansı variantda düzgündür?",
+    "opts": [
+     "Səhralaşmanın artırılması; suvarmanın dayanması",
+     "Vulkanların sönməsi; ozon qatının dağılması riski",
+     "Zəlzələlərin qarşısının alınması; heç bir risk yoxdur",
+     "Enerji və suvarma; bəndin dağılma riski"
+    ],
+    "ans": 3,
+    "pts": 9,
+    "exp": "Fayda: enerji, suvarma, su təchizatı, daşqının tənzimlənməsi. Risk: zəlzələ, daşqın və ya suyun artıq yığılması ilə bəndin dağılması."
+   },
+   {
+    "q": "Meşələrin qırılmasının nəticələri hansı sırada düzgündür?",
+    "opts": [
+     "İstiləşmə, eroziya, növ müxtəlifliyinin azalması",
+     "Səhralaşmanın dayanması, havanın təmizlənməsi",
+     "Karbon qazının azalması, sellərin yox olması, münbitliyin artması",
+     "Eroziyanın zəifləməsi, heyvan növlərinin artması"
+    ],
+    "ans": 0,
+    "pts": 9,
+    "exp": "Karbon qazının udulması azalır (istiləşmə); eroziya və sel artır; bitki və heyvan müxtəlifliyi azalır; səhralaşma güclənir."
+   }
+  ]
+ },
+ "ksq11-3-asan": {
+  "id": "ksq11-3-asan",
+  "code": "KSQ 3",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 3 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Dünyanın demoqrafik mənzərəsi – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 3,
+  "questions": [
+   {
+    "q": "Eyni etnik mənsubiyyətli (dil, mədəniyyət və s.) insanların birliyi necə adlanır?",
+    "opts": [
+     "Məşğulluq",
+     "Miqrasiya",
+     "Etnos",
+     "Urbanizasiya"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Etnosun yaranmasından yox olmasına qədər keçdiyi inkişaf prosesi necə adlanır?",
+    "opts": [
+     "Demoqrafik partlayış",
+     "İmmiqrasiya",
+     "Assimilyasiya",
+     "Etnogenez"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Qan qohumlarının birliyi hansıdır?",
+    "opts": [
+     "Nəsil",
+     "Dil ailəsi",
+     "Millət",
+     "Xalq"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycan dili hansı dil ailəsinin türk qrupuna daxildir?",
+    "opts": [
+     "Altay",
+     "Hind-Avropa",
+     "Çin-Tibet",
+     "Qafqaz"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Demoqrafik keçid neçə mərhələdən ibarətdir?",
+    "opts": [
+     "3",
+     "4",
+     "2",
+     "6"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Təbii artım necə hesablanır?",
+    "opts": [
+     "Əhalinin sayı əraziyə bölünür",
+     "Doğum göstəricisindən ölüm göstəricisi çıxılır",
+     "Doğum və ölüm göstəriciləri toplanır",
+     "İmmiqrantlardan emiqrantlar çıxılır"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Əmək ehtiyatlarının keyfiyyət göstəricisi hansıdır?",
+    "opts": [
+     "Yaş tərkibi",
+     "Cins tərkibi",
+     "Ümumi say",
+     "Savadlılıq səviyyəsi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "İİİ hansı hədlər arasında dəyişir?",
+    "opts": [
+     "0 – 1000",
+     "0 – 10",
+     "0 – 1",
+     "1 – 100"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "İşləmək istəyən, lakin iş tapa bilməyən əhalinin vəziyyəti necə adlanır?",
+    "opts": [
+     "Əmək miqrasiyası",
+     "İşsizlik",
+     "Tam məşğulluq",
+     "Təbii azalma"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "İqtisadi səbəblərlə iş üçün başqa ölkəyə köçmə necə adlanır?",
+    "opts": [
+     "Əmək miqrasiyası",
+     "Passionarlıq",
+     "Etnogenez",
+     "Təbii artım"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "“Nəsil – … – xalq – …” ardıcıllığını tamamlayın.",
+    "opts": [
+     "millət, tayfa",
+     "irq, etnos",
+     "tayfa, dil ailəsi",
+     "tayfa, millət"
+    ],
+    "ans": 3,
+    "pts": 8,
+    "exp": "Nəsil – tayfa – xalq – millət."
+   },
+   {
+    "q": "İşsizliyin üç növü hansıdır?",
+    "opts": [
+     "İlkin, orta, yekun",
+     "Təbii, mexaniki, süni",
+     "Friksion, struktur, dövri",
+     "Kəmiyyət, keyfiyyət, sosial"
+    ],
+    "ans": 2,
+    "pts": 8,
+    "exp": "Friksion, struktur, dövri."
+   },
+   {
+    "q": "Doğum 16 ‰, ölüm 6 ‰-dir. Təbii artım neçədir?",
+    "opts": [
+     "22 ‰",
+     "96 ‰",
+     "10 ‰",
+     "6 ‰"
+    ],
+    "ans": 2,
+    "pts": 8,
+    "exp": "16 – 6 = 10 ‰."
+   },
+   {
+    "q": "İİİ-nin əsas göstəriciləri hansılardır?",
+    "opts": [
+     "Ömür müddəti, adambaşına ÜDM, təhsil",
+     "Meşə sahəsi, neft ehtiyatı, iqlim",
+     "Ərazi, əhali sayı, sərhəd uzunluğu",
+     "Doğum, miqrasiya, şəhərlərin sayı"
+    ],
+    "ans": 0,
+    "pts": 8,
+    "exp": "Orta ömür müddəti, adambaşına ÜDM, təhsil səviyyəsi."
+   },
+   {
+    "q": "Düzgün fikri seçin.",
+    "opts": [
+     "Hər iki anlayış yalnız turisti bildirir",
+     "Hər iki anlayış ölkədaxili köçü bildirir",
+     "İmmiqrant ölkədən gedən, emiqrant ölkəyə gələndir",
+     "İmmiqrant ölkəyə gələn, emiqrant ölkədən gedəndir"
+    ],
+    "ans": 3,
+    "pts": 9,
+    "exp": "İmmiqrant – ölkəyə gələn; emiqrant – ölkədən gedən."
+   },
+   {
+    "q": "Miqrantları daha çox cəlb edən ölkələr hansılardır?",
+    "opts": [
+     "Niger, Çad, Mali",
+     "ABŞ, Kanada, Avstraliya",
+     "Əfqanıstan, Nepal, Laos",
+     "Banqladeş, Myanma, Kamboca"
+    ],
+    "ans": 1,
+    "pts": 9,
+    "exp": "ABŞ, Kanada, Avstraliya, Qərbi Avropa, İran körfəzi ölkələri."
+   }
+  ]
+ },
+ "ksq11-3-orta": {
+  "id": "ksq11-3-orta",
+  "code": "KSQ 3",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 3 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Dünyanın demoqrafik mənzərəsi – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 3,
+  "questions": [
+   {
+    "q": "L.N.Qumilyov etnosun özünü bərpasını nə ilə əlaqələndirir?",
+    "opts": [
+     "Friksion işsizliklə",
+     "Urbanizasiya ilə",
+     "Demoqrafik siyasətlə",
+     "Passionarlıqla"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Ölümün azaldığı, doğumun yüksək qaldığı mərhələ hansıdır?",
+    "opts": [
+     "III mərhələ",
+     "II mərhələ",
+     "IV mərhələ",
+     "I mərhələ"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Latın Amerikasının əksər ölkələri demoqrafik keçidin hansı mərhələsindədir?",
+    "opts": [
+     "III",
+     "I",
+     "II",
+     "IV"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Dünya əmək ehtiyatlarında İEÖ-lərin payı təxminən neçə faizdir?",
+    "opts": [
+     "35 %",
+     "50 %",
+     "75 %",
+     "16 %"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "İİİ-si 0,750 olan ölkə hansı qrupa aiddir?",
+    "opts": [
+     "Orta",
+     "Yüksək",
+     "Aşağı",
+     "Çox yüksək"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Müəssisəyə robotların gətirilməsi ilə fəhlənin işsiz qalması hansı işsizlikdir?",
+    "opts": [
+     "Dövri",
+     "Mövsümi",
+     "Struktur",
+     "Friksion"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Universiteti bitirib ilk iş yerini axtaran məzunun işsizliyi hansıdır?",
+    "opts": [
+     "Friksion",
+     "Struktur",
+     "Texnoloji",
+     "Dövri"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hansı işsizlik növləri birlikdə təbii işsizlik sayılır?",
+    "opts": [
+     "Struktur və dövri",
+     "Friksion və struktur",
+     "Dövri və kütləvi",
+     "Friksion və dövri"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "İran körfəzi ölkələrinə əsas miqrant axını haradan gəlir?",
+    "opts": [
+     "Şimali Amerika və Qərbi Avropadan",
+     "Yaponiya və Cənubi Koreyadan",
+     "Cənubi Asiya və qonşu ərəb ölkələrindən",
+     "Avstraliya və Yeni Zelandiyadan"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "İnkişaf səviyyəsi yüksək olsa da, immiqrasiya mərkəzi sayılmayan ölkə hansıdır?",
+    "opts": [
+     "Avstraliya",
+     "ABŞ",
+     "Kanada",
+     "Yaponiya"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Əhali 52 185,2 min nəfərdən 52 218,5 min nəfərə çatıb, artımın 12,9 min nəfəri miqrasiya hesabınadır. Təbii artım neçədir?",
+    "opts": [
+     "46,2 min",
+     "12,9 min",
+     "20,4 min",
+     "33,3 min"
+    ],
+    "ans": 2,
+    "pts": 8,
+    "exp": "Ümumi artım 33,3 min; təbii artım 33,3 – 12,9 = 20,4 min nəfər."
+   },
+   {
+    "q": "Əmək ehtiyatları 6842 min nəfərdən 6894 min nəfərə artıb. Artım neçədir?",
+    "opts": [
+     "94 min nəfər, ≈1,4 %",
+     "52 min nəfər, ≈7,6 %",
+     "52 min nəfər, ≈0,76 %",
+     "46 min nəfər, ≈0,67 %"
+    ],
+    "ans": 2,
+    "pts": 8,
+    "exp": "52 min nəfər; 52 : 6842 × 100 ≈ 0,76 %."
+   },
+   {
+    "q": "Demoqrafik keçidin IV mərhələsi üçün nə səciyyəvidir?",
+    "opts": [
+     "Təbii artım aşağıdır, əhalinin sayı sabitləşir",
+     "Demoqrafik partlayış baş verir",
+     "Ölüm azalır, doğum yüksək qalır",
+     "Doğum və ölüm çox yüksəkdir"
+    ],
+    "ans": 0,
+    "pts": 8,
+    "exp": "Doğum-ölüm fərqi az, təbii artım aşağı, əhalinin sayı sabitləşir; İEÖ-lərin əksəriyyəti."
+   },
+   {
+    "q": "Həyat keyfiyyətini həyat şəraitindən nə fərqləndirir?",
+    "opts": [
+     "Maddi vəziyyəti tamamilə nəzərə almaması",
+     "Ekoloji, mədəni və sosial amilləri də nəzərə alması",
+     "Yalnız adambaşına gəliri ölçməsi",
+     "Yalnız əhalinin sayını əks etdirməsi"
+    ],
+    "ans": 1,
+    "pts": 8,
+    "exp": "Həyat şəraiti maddi vəziyyətlə, adambaşına iqtisadi göstəricilərlə ölçülür; həyat keyfiyyəti ekoloji, mədəni və sosial amilləri də nəzərə alır."
+   },
+   {
+    "q": "İqtisadi fəal əhali 5000 min, işsizlər 300 min nəfərdir. İşsizlik səviyyəsi neçədir?",
+    "opts": [
+     "16,7 %",
+     "60 %",
+     "3 %",
+     "6 %"
+    ],
+    "ans": 3,
+    "pts": 9,
+    "exp": "300 : 5000 × 100 = 6 %."
+   },
+   {
+    "q": "Hansı tədbir dövlətin məşğulluq siyasətinə aiddir?",
+    "opts": [
+     "Peşə hazırlığı proqramlarının həyata keçirilməsi",
+     "Peşə kurslarının bağlanması",
+     "Vakansiyalar barədə məlumatın gizlədilməsi",
+     "Müəssisələrin fəaliyyətinin dayandırılması"
+    ],
+    "ans": 0,
+    "pts": 9,
+    "exp": "Peşə hazırlığı proqramları, vakansiya bazası, kredit və müavinətlər, köçənlərə güzəştlər, hüquqi baza."
+   }
+  ]
+ },
+ "ksq11-3-cetin": {
+  "id": "ksq11-3-cetin",
+  "code": "KSQ 3",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "11-ci sinif · KSQ 3 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Dünyanın demoqrafik mənzərəsi – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 11,
+  "num": 3,
+  "questions": [
+   {
+    "q": "Hansı proses etnosun başqa xalqa qarışıb yox olmasını ifadə edir?",
+    "opts": [
+     "Generalizasiya",
+     "Passionarlıq",
+     "Assimilyasiya",
+     "İmmiqrasiya"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Etnogenezin passionarlığın ən yüksək həddə çatdığı mərhələsi üçün nə səciyyəvidir?",
+    "opts": [
+     "Sakit həyat tərzinin üstünlüyü",
+     "İdeya uğrunda yox olmağa belə hazır olmaq",
+     "Ənənələrin unudulması və tənəzzül",
+     "Tarix səhnəsindən silinmək"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Demoqrafik partlayışın birbaşa səbəbi nədir?",
+    "opts": [
+     "Ölüm sabit qalarkən doğumun kəskin azalması",
+     "Doğumun və ölümün eyni vaxtda yüksək olması",
+     "Doğum yüksək qalarkən ölümün kəskin azalması",
+     "Emiqrantların sayının kəskin artması"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "ÜDM-i eyni olan iki ölkənin İİİ-si nə üçün fərqli ola bilər?",
+    "opts": [
+     "ÜDM İİİ hesablanmasında istifadə edilmir",
+     "Ömür müddəti və təhsil səviyyəsi fərqli ola bilər",
+     "İİİ yalnız ərazi sahəsindən asılıdır",
+     "İİİ yalnız əhalinin sayı ilə ölçülür"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Ouken qanunauyğunluğuna görə (dərslikdəki göstərici ilə) ÜDM-in 5 % artımı işsizliyi necə dəyişər?",
+    "opts": [
+     "Təxminən 10 % azaldar",
+     "Təxminən 5 % artırar",
+     "Təxminən 1 % artırar",
+     "Təxminən 2 % azaldar"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Tam məşğulluq nə deməkdir?",
+    "opts": [
+     "Yalnız təbii işsizliyin mövcud olması",
+     "Dövri işsizliyin üstünlük təşkil etməsi",
+     "Ölkədə heç bir işsizin olmaması",
+     "Bütün əhalinin, o cümlədən uşaqların işləməsi"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Gənc kişi immiqrantların axını qəbul edən ölkənin əhali tərkibinə necə təsir edir?",
+    "opts": [
+     "İqtisadi fəal əhalinin sayı azalır",
+     "Gənclərin və kişilərin payı artır",
+     "Yaşlıların və qadınların payı artır",
+     "Yaş tərkibi dəyişmir, say azalır"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Aşağıdakılardan hansı mənfi miqrasiya saldosudur?",
+    "opts": [
+     "Gedənlərin gələnlərdən çox olması",
+     "Gələnlərin gedənlərdən çox olması",
+     "Ölənlərin gedənlərdən çox olması",
+     "Doğulanların ölənlərdən az olması"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hasilat sənayesinin emaledicidən xeyli üstün olduğu birtərəfli iqtisadiyyat üçün nə gözlənilir?",
+    "opts": [
+     "İşsizliyin daha yüksək olması",
+     "Əmək ehtiyatlarının itməsi",
+     "İşsizliyin tamamilə yox olması",
+     "İİİ-nin mütləq 1 olması"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "2022-ci ildə Azərbaycan əhalisinin yaş tərkibində hansı qrup üstündür?",
+    "opts": [
+     "0–14 və 65-dən yuxarı birlikdə",
+     "0–14 yaş",
+     "65 yaşdan yuxarı",
+     "15–64 yaş"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Gözlənilən ömür 72 ildir (minimum 25, maksimum 85). Uzunömürlülük indeksi neçədir?",
+    "opts": [
+     "≈0,72",
+     "≈0,78",
+     "≈0,85",
+     "≈0,55"
+    ],
+    "ans": 1,
+    "pts": 8,
+    "exp": "(72 – 25) : (85 – 25) = 47 : 60 ≈ 0,78."
+   },
+   {
+    "q": "Əmək ehtiyatları: 2018 – 6842, 2019 – 6894, 2020 – 6940 min nəfər. Düzgün nəticə hansıdır?",
+    "opts": [
+     "Say artır, artım sürəti azalır",
+     "Say və artım sürəti dəyişmir",
+     "Say artır, artım sürəti də artır",
+     "Say azalır, azalma sürəti artır"
+    ],
+    "ans": 0,
+    "pts": 8,
+    "exp": "≈ 0,76 % və ≈ 0,67 %. Say artır, lakin artım sürəti azalır."
+   },
+   {
+    "q": "Doğum yüksəkdir, ölüm sürətlə azalır. Bu, hansı mərhələdir və hansı problemi yarada bilər?",
+    "opts": [
+     "III mərhələ – əhalinin kəskin azalması",
+     "IV mərhələ – demoqrafik partlayış",
+     "I mərhələ – əhalinin qocalması",
+     "II mərhələ – iş yeri və məktəb çatışmazlığı"
+    ],
+    "ans": 3,
+    "pts": 8,
+    "exp": "II mərhələ. İşsizlik, ərzaq, mənzil, məktəb və səhiyyəyə yük, ehtiyatların azalması."
+   },
+   {
+    "q": "Almaniya üçün immiqrasiyanın müsbət və mənfi nəticəsi hansı variantda düzgündür?",
+    "opts": [
+     "Əhali qocalır; işçi çatışmazlığı tam aradan qalxır",
+     "İşçi qüvvəsi azalır; mədəni müxtəliflik itir",
+     "Gənclərin payı azalır; müavinət xərcləri yox olur",
+     "Fəal əhali artır; sosial gərginlik yarana bilər"
+    ],
+    "ans": 3,
+    "pts": 8,
+    "exp": "Müsbət: fəal əhali və gənclər artır, işçi çatışmazlığı azalır, mədəni zənginləşmə. Mənfi: müavinət xərci, sosial gərginlik, milli kimliklə bağlı narahatlıq."
+   },
+   {
+    "q": "Əhali 83 756 658 nəfərdir, il ərzində 259 646 miqrant gəlib. Başqa dəyişiklik nəzərə alınmasa, əhali neçə olar?",
+    "opts": [
+     "83 497 012",
+     "84 006 304",
+     "84 016 304",
+     "86 353 118"
+    ],
+    "ans": 2,
+    "pts": 9,
+    "exp": "84 016 304 nəfər. Doğum, ölüm və emiqrantların sayı lazımdır."
+   },
+   {
+    "q": "İİİ-nin üç indeksi 0,90; 0,80; 0,70-dir. Ədədi orta və qrup hansıdır? (sadələşdirilmiş hesablama)",
+    "opts": [
+     "0,70 – yüksək",
+     "0,75 – yüksək",
+     "0,80 – çox yüksək",
+     "0,80 – orta"
+    ],
+    "ans": 2,
+    "pts": 9,
+    "exp": "0,80 – çox yüksək. Tədbirlər: səhiyyənin, təhsilin yaxşılaşdırılması, gəlirlərin artırılması."
+   }
+  ]
+ },
  "miq2": {
  "id": "miq2",
  "code": "MİQ 2",
