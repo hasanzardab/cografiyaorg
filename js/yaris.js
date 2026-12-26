@@ -84,7 +84,7 @@
             h('tbody', null, null, null, rows.map(r => h('tr', null, null, null, r.map(c => h('td', 'border-b border-slate-100 py-2 pr-3', String(c))))))
         ])]);
     }
-    function boardView(mode, board) {
+    function boardView(mode, board, total) {
         const box = h('div', 'space-y-5');
         const title = t => h('h3', 'text-lg font-black text-slate-900', t);
         if (mode === 'cut' || mode === 'qrup') {
@@ -95,8 +95,10 @@
             box.append(title('Məktəblər'), table(['#', 'Məktəb', 'Hesaba alınan', 'Bal'],
                 board.schools.map((s, i) => [i + 1, s.name, s.counted + ' nəfər', s.score])));
         }
-        box.append(title('Fərdi nəticələr'), table(['#', 'Ad', 'Düzgün', 'Bal'],
-            board.players.map((p, i) => [i + 1, p.school ? p.nick + ' (' + p.school + ')' : p.nick, p.correct, p.score])));
+        box.append(title('Fərdi nəticələr'), table(['#', 'Ad', 'Düzgün', total ? 'İmtahan balı (100-dən)' : null, 'Yarış balı'].filter(c => c !== null),
+            board.players.map((p, i) => [i + 1, p.school ? p.nick + ' (' + p.school + ')' : p.nick,
+                total ? p.correct + ' / ' + total : p.correct,
+                total ? Math.round(p.correct * 100 / total) : null, p.score].filter(c => c !== null))));
         return box;
     }
 
@@ -247,6 +249,7 @@
                     waitingInfo(s),
                     leave());
             } else if (s.status === 'running') {
+                try { sessionStorage.setItem('yaris-total-' + token, s.questions.length); } catch (e) {}
                 deadline = Date.now() + s.seconds_left * 1000;
                 if (shown !== 'running') {
                     answered = new Set(s.answered);
@@ -260,7 +263,9 @@
                 }
             } else {
                 done = true;
-                box.replaceChildren(h('h2', 'text-xl font-black text-slate-900', s.title + ': nəticələr'), boardView(s.mode, s.board), leave());
+                let total = 0;
+                try { total = Number(sessionStorage.getItem('yaris-total-' + token)) || 0; } catch (e) {}
+                box.replaceChildren(h('h2', 'text-xl font-black text-slate-900', s.title + ': nəticələr'), boardView(s.mode, s.board, total), leave());
             }
             shown = s.status;
         }, 3000);
@@ -379,7 +384,7 @@
                 }));
             } else {
                 const hard = d.questions.slice().sort((a, b) => a.ok - b.ok).slice(0, 5);
-                status.replaceChildren(...head, boardView(d.mode, d.board),
+                status.replaceChildren(...head, boardView(d.mode, d.board, d.total),
                     h('h3', 'text-lg font-black text-slate-900', 'Ən çox səhv edilən suallar'),
                     table(['Sual', 'Düzgün cavab', 'Düz cavablayan'], hard.map(q => [q.q, q.right, q.ok + ' / ' + players.length])));
                 tools.replaceChildren(button('Çap et', () => window.print(), BTN2));
