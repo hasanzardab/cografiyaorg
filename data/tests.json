@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "ksq11-1-asan",
+      "title": "11-ci sinif · KSQ 1 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-1-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Xəritə – coğrafi informasiya vasitəsidir – asan səviyyə."
+    },
+    {
+      "id": "ksq11-1-orta",
+      "title": "11-ci sinif · KSQ 1 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-1-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Xəritə – coğrafi informasiya vasitəsidir – orta səviyyə."
+    },
+    {
+      "id": "ksq11-1-cetin",
+      "title": "11-ci sinif · KSQ 1 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-1-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Xəritə – coğrafi informasiya vasitəsidir – çətin səviyyə."
+    },
+    {
+      "id": "ksq11-2-asan",
+      "title": "11-ci sinif · KSQ 2 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-2-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Təbiətdən səmərəli istifadə – asan səviyyə."
+    },
+    {
+      "id": "ksq11-2-orta",
+      "title": "11-ci sinif · KSQ 2 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-2-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Təbiətdən səmərəli istifadə – orta səviyyə."
+    },
+    {
+      "id": "ksq11-2-cetin",
+      "title": "11-ci sinif · KSQ 2 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-2-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Təbiətdən səmərəli istifadə – çətin səviyyə."
+    },
+    {
+      "id": "ksq11-3-asan",
+      "title": "11-ci sinif · KSQ 3 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-3-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünyanın demoqrafik mənzərəsi – asan səviyyə."
+    },
+    {
+      "id": "ksq11-3-orta",
+      "title": "11-ci sinif · KSQ 3 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-3-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünyanın demoqrafik mənzərəsi – orta səviyyə."
+    },
+    {
+      "id": "ksq11-3-cetin",
+      "title": "11-ci sinif · KSQ 3 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq11-3-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünyanın demoqrafik mənzərəsi – çətin səviyyə."
+    },
+    {
       "id": "miq2",
       "title": "Coğrafiya müəllimliyi üzrə sınaq 2",
       "cat": "imtahan",
