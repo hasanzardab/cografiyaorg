@@ -140,10 +140,9 @@
     }
 
     function groupCard(key, list, i) {
-        const a = el('button', 'color-card rounded-xl px-4 py-3 text-left');
+        const a = el('button', 'color-card text-left flex flex-col items-start');
         a.type = 'button';
-        a.style.padding = '.75rem 1rem'; // .color-card-ın böyük boşluğunu yığcamlaşdırır
-        a.style.borderRadius = '.75rem';
+        a.style.padding = '1.25rem 1.5rem'; // imtahan kartlarından bir az yığcam
         a.style.backgroundImage = 'linear-gradient(140deg,' + COLORS[i % COLORS.length].join(',') + ')';
         a.addEventListener('click', () => openGroup(key));
         const count = {};
@@ -152,8 +151,9 @@
             count[t] = (count[t] || 0) + 1;
         });
         a.append(
-            el('h3', 'text-base font-extrabold text-white', groupName(key)),
-            el('p', 'text-xs color-soft mt-0.5', ['KSQ', 'BSQ', 'test'].filter(t => count[t]).map(t => count[t] + ' ' + t).join(', '))
+            el('h3', 'text-xl font-black text-white', groupName(key)),
+            el('p', 'text-sm color-soft mt-1 mb-3', ['KSQ', 'BSQ', 'test'].filter(t => count[t]).map(t => count[t] + ' ' + t).join(', ')),
+            el('span', 'home-game-go', 'Testlərə bax')
         );
         return a;
     }
@@ -236,7 +236,7 @@
             hub.replaceChildren(bar, ...cards);
         } else {
             const order = k => Number(k) || { miq: 100, movzu: 101, diger: 102 }[k];
-            const tiles = el('div', 'col-span-full grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3');
+            const tiles = el('div', 'col-span-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4');
             tiles.append(...[...groups.keys()].sort((a, b) => order(a) - order(b)).map((k, i) => groupCard(k, groups.get(k), i)));
             hub.replaceChildren(tiles);
         }
