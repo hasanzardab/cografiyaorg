@@ -112,6 +112,17 @@
       "url": "oyun-milyoncu.html"
     },
         {
+      "id": "sual-lotoreyasi",
+      "group": "quiz",
+      "icon": "🎟️",
+      "level": "Sual-cavab",
+      "code": "LOTOREYA · Təsadüfi sual",
+      "title": "Sual lotoreyası",
+      "description": "Düyməni basın, sistem təsadüfi nömrə seçsin və sual açılsın.",
+      "cta": "Oyuna başla →",
+      "url": "oyun-sual-lotoreyasi.html"
+    },
+    {
       "id": "lovhe",
       "group": "quiz",
       "icon": "🎁",
