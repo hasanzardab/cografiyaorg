@@ -1,6 +1,150 @@
 {
   "items": [
     {
+      "id": "ksq8-1-asan",
+      "title": "8-ci sinif · KSQ 1 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-1-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Coğrafi düşüncə – asan səviyyə."
+    },
+    {
+      "id": "ksq8-1-orta",
+      "title": "8-ci sinif · KSQ 1 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-1-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Coğrafi düşüncə – orta səviyyə."
+    },
+    {
+      "id": "ksq8-1-cetin",
+      "title": "8-ci sinif · KSQ 1 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-1-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Coğrafi düşüncə – çətin səviyyə."
+    },
+    {
+      "id": "ksq8-2-asan",
+      "title": "8-ci sinif · KSQ 2 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-2-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Su planeti – asan səviyyə."
+    },
+    {
+      "id": "ksq8-2-orta",
+      "title": "8-ci sinif · KSQ 2 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-2-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Su planeti – orta səviyyə."
+    },
+    {
+      "id": "ksq8-2-cetin",
+      "title": "8-ci sinif · KSQ 2 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-2-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Su planeti – çətin səviyyə."
+    },
+    {
+      "id": "ksq8-3-asan",
+      "title": "8-ci sinif · KSQ 3 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-3-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer kürəsinin canlı örtüyü – asan səviyyə."
+    },
+    {
+      "id": "ksq8-3-orta",
+      "title": "8-ci sinif · KSQ 3 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-3-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer kürəsinin canlı örtüyü – orta səviyyə."
+    },
+    {
+      "id": "ksq8-3-cetin",
+      "title": "8-ci sinif · KSQ 3 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-3-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer kürəsinin canlı örtüyü – çətin səviyyə."
+    },
+    {
+      "id": "ksq8-4-asan",
+      "title": "8-ci sinif · KSQ 4 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-4-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Əhali – asan səviyyə."
+    },
+    {
+      "id": "ksq8-4-orta",
+      "title": "8-ci sinif · KSQ 4 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-4-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Əhali – orta səviyyə."
+    },
+    {
+      "id": "ksq8-4-cetin",
+      "title": "8-ci sinif · KSQ 4 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-4-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Əhali – çətin səviyyə."
+    },
+    {
+      "id": "ksq8-5-asan",
+      "title": "8-ci sinif · KSQ 5 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-5-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Regionlar – asan səviyyə."
+    },
+    {
+      "id": "ksq8-5-orta",
+      "title": "8-ci sinif · KSQ 5 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-5-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Regionlar – orta səviyyə."
+    },
+    {
+      "id": "ksq8-5-cetin",
+      "title": "8-ci sinif · KSQ 5 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-5-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Regionlar – çətin səviyyə."
+    },
+    {
+      "id": "ksq8-6-asan",
+      "title": "8-ci sinif · KSQ 6 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-6-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Təbii yaşayış mühiti – asan səviyyə."
+    },
+    {
+      "id": "ksq8-6-orta",
+      "title": "8-ci sinif · KSQ 6 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-6-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Təbii yaşayış mühiti – orta səviyyə."
+    },
+    {
+      "id": "ksq8-6-cetin",
+      "title": "8-ci sinif · KSQ 6 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq8-6-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Təbii yaşayış mühiti – çətin səviyyə."
+    },
+    {
       "id": "ksq11-1-asan",
       "title": "11-ci sinif · KSQ 1 (Asan)",
       "cat": "imtahan",
@@ -321,14 +465,6 @@
       "description": "Ekoloji monitorinq, ekoloji siyasət və təbii zonalar."
     },
     {
-      "id": "bsq8_1",
-      "title": "BSQ 1: 8-ci sinif",
-      "cat": "imtahan",
-      "url": "quizzes.html?exam=bsq8_1",
-      "meta": "16 sual · 20 dəq",
-      "description": "İqtisadi coğrafiya, xəritələr və miqyas, coğrafi koordinatlar, saat qurşaqları, litosfer tavaları, passat və musson küləkləri."
-    },
-    {
       "id": "lit3",
       "title": "Litosfer 3: Platformalar, vulkanlar və zəlzələlər",
       "cat": "imtahan",
@@ -353,28 +489,12 @@
       "description": "Geoloji eralar və dövrlər, Kriptozoy, Fanerozoy, Pangeya, Laurasiya və Qondvana."
     },
     {
-      "id": "bsq2",
-      "title": "BSQ 2: 7-ci sinif",
-      "cat": "imtahan",
-      "url": "quizzes.html?exam=bsq2",
-      "meta": "10 sual · 20 dəq",
-      "description": "Atmosfer təzyiqi və küləklər, dəniz və göl növləri, Bakı-Ceyhan neft kəməri, dövlət quruluşu, Azərbaycan bölgələri və çaylar."
-    },
-    {
       "id": "miq",
       "title": "MİQ: Coğrafiya müəllimliyi üzrə sınaq",
       "cat": "imtahan",
       "url": "quizzes.html?exam=miq",
       "meta": "40 sual · 60 dəq",
       "description": "Xəritə-sxem, diaqram və hesablama tipli tapşırıqlarla real imtahan formatına yaxın sınaq."
-    },
-    {
-      "id": "bsq",
-      "title": "BSQ 1: 7-ci sinif",
-      "cat": "imtahan",
-      "url": "quizzes.html?exam=bsq",
-      "meta": "15 sual · 15 dəq",
-      "description": "Böyük coğrafi kəşflər, Yerin hərəkətləri, ekzogen proseslər, relyef və miqyas."
     },
     {
       "id": "ksq",
