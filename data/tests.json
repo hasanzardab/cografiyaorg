@@ -1,6 +1,222 @@
 {
   "items": [
     {
+      "id": "ksq10-1-asan",
+      "title": "10-cu sinif · KSQ 1 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-1-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer səma cismidir (Giriş daxil) – asan səviyyə."
+    },
+    {
+      "id": "ksq10-1-orta",
+      "title": "10-cu sinif · KSQ 1 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-1-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer səma cismidir (Giriş daxil) – orta səviyyə."
+    },
+    {
+      "id": "ksq10-1-cetin",
+      "title": "10-cu sinif · KSQ 1 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-1-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer səma cismidir (Giriş daxil) – çətin səviyyə."
+    },
+    {
+      "id": "ksq10-2-asan",
+      "title": "10-cu sinif · KSQ 2 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-2-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer səthinin təsviri – asan səviyyə."
+    },
+    {
+      "id": "ksq10-2-orta",
+      "title": "10-cu sinif · KSQ 2 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-2-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer səthinin təsviri – orta səviyyə."
+    },
+    {
+      "id": "ksq10-2-cetin",
+      "title": "10-cu sinif · KSQ 2 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-2-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer səthinin təsviri – çətin səviyyə."
+    },
+    {
+      "id": "ksq10-3-asan",
+      "title": "10-cu sinif · KSQ 3 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-3-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer qabığının inkişaf tarixi – asan səviyyə."
+    },
+    {
+      "id": "ksq10-3-orta",
+      "title": "10-cu sinif · KSQ 3 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-3-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer qabığının inkişaf tarixi – orta səviyyə."
+    },
+    {
+      "id": "ksq10-3-cetin",
+      "title": "10-cu sinif · KSQ 3 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-3-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yer qabığının inkişaf tarixi – çətin səviyyə."
+    },
+    {
+      "id": "ksq10-4-asan",
+      "title": "10-cu sinif · KSQ 4 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-4-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqlim ehtiyatları – asan səviyyə."
+    },
+    {
+      "id": "ksq10-4-orta",
+      "title": "10-cu sinif · KSQ 4 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-4-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqlim ehtiyatları – orta səviyyə."
+    },
+    {
+      "id": "ksq10-4-cetin",
+      "title": "10-cu sinif · KSQ 4 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-4-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqlim ehtiyatları – çətin səviyyə."
+    },
+    {
+      "id": "ksq10-5-asan",
+      "title": "10-cu sinif · KSQ 5 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-5-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Quru suları – asan səviyyə."
+    },
+    {
+      "id": "ksq10-5-orta",
+      "title": "10-cu sinif · KSQ 5 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-5-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Quru suları – orta səviyyə."
+    },
+    {
+      "id": "ksq10-5-cetin",
+      "title": "10-cu sinif · KSQ 5 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-5-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Quru suları – çətin səviyyə."
+    },
+    {
+      "id": "ksq10-6-asan",
+      "title": "10-cu sinif · KSQ 6 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-6-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Coğrafi təbəqə – asan səviyyə."
+    },
+    {
+      "id": "ksq10-6-orta",
+      "title": "10-cu sinif · KSQ 6 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-6-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Coğrafi təbəqə – orta səviyyə."
+    },
+    {
+      "id": "ksq10-6-cetin",
+      "title": "10-cu sinif · KSQ 6 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-6-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Coğrafi təbəqə – çətin səviyyə."
+    },
+    {
+      "id": "ksq10-7-asan",
+      "title": "10-cu sinif · KSQ 7 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-7-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünya əhalisi – asan səviyyə."
+    },
+    {
+      "id": "ksq10-7-orta",
+      "title": "10-cu sinif · KSQ 7 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-7-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünya əhalisi – orta səviyyə."
+    },
+    {
+      "id": "ksq10-7-cetin",
+      "title": "10-cu sinif · KSQ 7 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-7-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünya əhalisi – çətin səviyyə."
+    },
+    {
+      "id": "ksq10-8-asan",
+      "title": "10-cu sinif · KSQ 8 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-8-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Siyasi münasibətlər – asan səviyyə."
+    },
+    {
+      "id": "ksq10-8-orta",
+      "title": "10-cu sinif · KSQ 8 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-8-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Siyasi münasibətlər – orta səviyyə."
+    },
+    {
+      "id": "ksq10-8-cetin",
+      "title": "10-cu sinif · KSQ 8 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-8-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Siyasi münasibətlər – çətin səviyyə."
+    },
+    {
+      "id": "ksq10-9-asan",
+      "title": "10-cu sinif · KSQ 9 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-9-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Elmi-texniki inqilab və iqtisadiyyat – asan səviyyə."
+    },
+    {
+      "id": "ksq10-9-orta",
+      "title": "10-cu sinif · KSQ 9 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-9-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Elmi-texniki inqilab və iqtisadiyyat – orta səviyyə."
+    },
+    {
+      "id": "ksq10-9-cetin",
+      "title": "10-cu sinif · KSQ 9 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq10-9-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Elmi-texniki inqilab və iqtisadiyyat – çətin səviyyə."
+    },
+    {
       "id": "bsq11-1",
       "title": "11-ci sinif · BSQ 1",
       "cat": "imtahan",
