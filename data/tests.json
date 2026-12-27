@@ -383,6 +383,174 @@
       "url": "quizzes.html?exam=ksq",
       "meta": "8 sual",
       "description": "Azərbaycanın mövqeyi, qonşuları, əsas şəhərləri və inzibati bölgüsü."
+    },
+    {
+      "id": "ksq6-1-asan",
+      "title": "6-cı sinif · KSQ 1 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-1-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Məkanı tanıyaq – asan səviyyə."
+    },
+    {
+      "id": "ksq6-1-orta",
+      "title": "6-cı sinif · KSQ 1 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-1-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Məkanı tanıyaq – orta səviyyə."
+    },
+    {
+      "id": "ksq6-1-cetin",
+      "title": "6-cı sinif · KSQ 1 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-1-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Məkanı tanıyaq – çətin səviyyə."
+    },
+    {
+      "id": "ksq6-2-asan",
+      "title": "6-cı sinif · KSQ 2 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-2-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Məkanın bələdçisi – asan səviyyə."
+    },
+    {
+      "id": "ksq6-2-orta",
+      "title": "6-cı sinif · KSQ 2 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-2-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Məkanın bələdçisi – orta səviyyə."
+    },
+    {
+      "id": "ksq6-2-cetin",
+      "title": "6-cı sinif · KSQ 2 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-2-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Məkanın bələdçisi – çətin səviyyə."
+    },
+    {
+      "id": "ksq6-3-asan",
+      "title": "6-cı sinif · KSQ 3 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-3-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Çöl tədqiqatı – asan səviyyə."
+    },
+    {
+      "id": "ksq6-3-orta",
+      "title": "6-cı sinif · KSQ 3 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-3-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Çöl tədqiqatı – orta səviyyə."
+    },
+    {
+      "id": "ksq6-3-cetin",
+      "title": "6-cı sinif · KSQ 3 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-3-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Çöl tədqiqatı – çətin səviyyə."
+    },
+    {
+      "id": "ksq6-4-asan",
+      "title": "6-cı sinif · KSQ 4 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-4-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Kainatı seyr edirəm – asan səviyyə."
+    },
+    {
+      "id": "ksq6-4-orta",
+      "title": "6-cı sinif · KSQ 4 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-4-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Kainatı seyr edirəm – orta səviyyə."
+    },
+    {
+      "id": "ksq6-4-cetin",
+      "title": "6-cı sinif · KSQ 4 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-4-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Kainatı seyr edirəm – çətin səviyyə."
+    },
+    {
+      "id": "ksq6-5-asan",
+      "title": "6-cı sinif · KSQ 5 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-5-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Təbiəti kəşf edirəm – asan səviyyə."
+    },
+    {
+      "id": "ksq6-5-orta",
+      "title": "6-cı sinif · KSQ 5 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-5-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Təbiəti kəşf edirəm – orta səviyyə."
+    },
+    {
+      "id": "ksq6-5-cetin",
+      "title": "6-cı sinif · KSQ 5 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-5-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Təbiəti kəşf edirəm – çətin səviyyə."
+    },
+    {
+      "id": "ksq6-6-asan",
+      "title": "6-cı sinif · KSQ 6 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-6-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yurdumuzun təbiətinə səyahət – asan səviyyə."
+    },
+    {
+      "id": "ksq6-6-orta",
+      "title": "6-cı sinif · KSQ 6 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-6-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yurdumuzun təbiətinə səyahət – orta səviyyə."
+    },
+    {
+      "id": "ksq6-6-cetin",
+      "title": "6-cı sinif · KSQ 6 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-6-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Yurdumuzun təbiətinə səyahət – çətin səviyyə."
+    },
+    {
+      "id": "ksq6-7-asan",
+      "title": "6-cı sinif · KSQ 7 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-7-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünya bizim evimizdir – asan səviyyə."
+    },
+    {
+      "id": "ksq6-7-orta",
+      "title": "6-cı sinif · KSQ 7 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-7-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünya bizim evimizdir – orta səviyyə."
+    },
+    {
+      "id": "ksq6-7-cetin",
+      "title": "6-cı sinif · KSQ 7 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq6-7-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünya bizim evimizdir – çətin səviyyə."
     }
   ]
 }
