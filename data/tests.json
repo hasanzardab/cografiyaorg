@@ -889,14 +889,6 @@
       "description": "Xəritə-sxem, diaqram və hesablama tipli tapşırıqlarla real imtahan formatına yaxın sınaq."
     },
     {
-      "id": "ksq",
-      "title": "KSQ: Coğrafi mövqe və sərhədlər",
-      "cat": "imtahan",
-      "url": "quizzes.html?exam=ksq",
-      "meta": "8 sual",
-      "description": "Azərbaycanın mövqeyi, qonşuları, əsas şəhərləri və inzibati bölgüsü."
-    },
-    {
       "id": "ksq6-1-asan",
       "title": "6-cı sinif · KSQ 1 (Asan)",
       "cat": "imtahan",
