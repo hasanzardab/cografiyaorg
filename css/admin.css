@@ -1,0 +1,74 @@
+/* İdarə paneli (admin.html). tailwind.css-dən sonra qoşulur. */
+:root{
+  --a-ink:#10231c; --a-muted:#5b6b65; --a-line:#dbe5e0; --a-bg:#eef3f1;
+  --a-card:#fff; --a-green:#047857; --a-deep:#06372b; --a-tint:#e3f4ec;
+  color-scheme:light;
+}
+body.bg-slate-50{background:var(--a-bg);color:var(--a-ink);font-family:Inter,system-ui,sans-serif;min-height:100vh}
+
+/* Başlıq */
+body>header.bg-white{background:var(--a-deep);border:0;box-shadow:0 2px 12px rgba(6,55,43,.18)}
+body>header>div.max-w-5xl{max-width:76rem;height:4rem}
+body>header a.text-slate-900,body>header a span{color:#fff}
+body>header a span:first-child{color:#6ee7b7}
+body>header a span:last-child{color:#a7c7bb;border-left:1px solid #2c5d4e;padding-left:.75rem;margin-left:.5rem}
+#who{color:#cfe3db}
+#who button{color:#fff;border:1px solid #3d7261;border-radius:.6rem;padding:.4rem .8rem}
+#who button:hover{background:#0d4a3a;text-decoration:none}
+
+main.max-w-5xl{max-width:76rem}
+
+/* Giriş və icazə pəncərələri */
+#login,#denied{margin-top:8vh;border-color:var(--a-line);box-shadow:0 18px 45px -20px rgba(6,55,43,.35)}
+#login{border-top:4px solid var(--a-green)}
+
+/* Panel: böyük ekranda yan menyu */
+#panel:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;align-items:start}
+#panel>[role=tablist]{margin:0;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:.35rem;padding:.4rem;
+  background:var(--a-card);border:1px solid var(--a-line);border-radius:1rem}
+#panel .tab-btn{flex:none;border:0;background:transparent;color:var(--a-muted);text-align:left;
+  border-radius:.7rem;transition:background-color .15s,color .15s}
+#panel .tab-btn:hover{background:var(--a-tint);color:var(--a-deep)}
+#panel .tab-btn.bg-geo-600{background:var(--a-green);color:#fff}
+#view{min-width:0}
+@media (min-width:900px){
+  #panel:not([hidden]){grid-template-columns:13rem minmax(0,1fr)}
+  #panel>[role=tablist]{flex-direction:column;overflow:visible;position:sticky;top:5rem}
+  #panel .tab-btn{width:100%;padding:.7rem .9rem}
+}
+
+/* Kartlar, siyahılar */
+#view .bg-white.border{border-color:var(--a-line)}
+#view div.bg-white.border.rounded-xl{box-shadow:0 1px 2px rgba(16,35,28,.05)}
+#view div.bg-white.border.rounded-xl.flex:hover{border-color:#9ccfba}
+#view .border-dashed{border-width:2px;text-align:center;padding:2rem 1rem}
+#view h2{letter-spacing:-.01em}
+#view details>summary{padding:.15rem 0}
+#view details[open]>summary{margin-bottom:.6rem}
+
+/* Forma elementləri */
+#view input:not([type=checkbox]):not([type=radio]):not([type=file]),#view select,#view textarea,#login input{
+  border:1px solid #c5d4cd;background:#fff;color:var(--a-ink);min-height:2.6rem}
+#view textarea{line-height:1.55;resize:vertical}
+#view input:focus,#view select:focus,#view textarea:focus,#login input:focus{
+  outline:0;border-color:var(--a-green);box-shadow:0 0 0 3px rgba(4,120,87,.18)}
+#view input[type=checkbox],#view input[type=radio]{width:1.1rem;height:1.1rem;accent-color:var(--a-green)}
+
+/* Düymələr */
+button{cursor:pointer}
+#view button:active,#login button:active{transform:translateY(1px)}
+button:disabled{opacity:.55;cursor:not-allowed}
+:is(button,a,summary):focus-visible{outline:3px solid #34d399;outline-offset:2px}
+
+/* Statistika */
+#view .text-2xl{color:var(--a-green);font-variant-numeric:tabular-nums}
+#view table{width:100%;border-collapse:collapse}
+#view tbody tr:hover{background:var(--a-tint)}
+
+#msg{font-weight:600;border-left-width:4px}
+
+@media (max-width:640px){
+  #who span{display:none}
+  main{padding-left:.75rem;padding-right:.75rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
