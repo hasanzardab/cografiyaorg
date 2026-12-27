@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "bsq11-1",
+      "title": "11-ci sinif · BSQ 1",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=bsq11-1",
+      "meta": "25 sual · 60 dəq",
+      "description": "Xəritə, təbiətdən səmərəli istifadə və demoqrafik mənzərə (1–3-cü bölmələr)."
+    },
+    {
+      "id": "bsq11-2",
+      "title": "11-ci sinif · BSQ 2",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=bsq11-2",
+      "meta": "25 sual · 60 dəq",
+      "description": "İqtisadi inkişaf, qlobal problemlər və beynəlxalq inteqrasiya (4–6-cı bölmələr)."
+    },
+    {
       "id": "ksq9-1-asan",
       "title": "9-cu sinif · KSQ 1 (Asan)",
       "cat": "imtahan",
