@@ -1,6 +1,6 @@
 // Coğrafiya.org service worker
 // VERSION scripts/build.mjs tərəfindən build zamanı avtomatik yaradılır.
-const VERSION = 'v-8392fd328c48';
+const VERSION = 'v-20261228-1';
 const STATIC_CACHE = `cografiya-static-${VERSION}`;
 const DATA_CACHE = `cografiya-data-${VERSION}`;
 const CDN_CACHE = `cografiya-cdn-${VERSION}`;
@@ -92,7 +92,13 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 3) Digər fayllar (JS, CSS, şəkil): keşdən göstər, arxada yenilə
+  // 3) JS və CSS: əvvəl şəbəkə (yeni testlər və silmələr dərhal görünsün), alınmasa keş
+  if (/\.(js|css|json)$/.test(url.pathname)) {
+    event.respondWith(networkFirst(req, STATIC_CACHE));
+    return;
+  }
+
+  // 4) Digər fayllar (şəkil və s.): keşdən göstər, arxada yenilə
   event.respondWith(staleWhileRevalidate(req, STATIC_CACHE));
 });
 

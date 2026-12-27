@@ -35,6 +35,7 @@
 
         function editor(items, changed) {
             var wrap = h('div', 'space-y-4'), box = h('div', 'space-y-3'), group = 0;
+            var marked = new Set();
             var sel = h('select', k.INPUT);
             GAMES.forEach(function (x, i) { var o = h('option', '', x.title); o.value = i; sel.append(o); });
             sel.value = current;
@@ -43,13 +44,17 @@
             function bind(el, obj, key) { el.oninput = function () { obj[key] = el.value; }; return el; }
             function remove(list, i) {
                 return btn('Sil', k.DANGER, function () {
-                    if (confirm('Bu sual silinsin?')) { list.splice(i, 1); paint(); }
+                    if (confirm('Bu sual silinsin?')) { list.splice(i, 1); marked.clear(); paint(); }
                 });
             }
             function card(title, del) {
                 var c = h('div', 'bg-white border border-slate-200 rounded-xl p-3 space-y-2');
-                var head = h('div', 'flex items-center justify-between gap-2');
-                head.append(h('b', 'text-sm', title), del);
+                var head = h('div', 'flex items-center gap-2');
+                var i = box.querySelectorAll('input[data-pick]').length;
+                var pick = h('input', 'w-4 h-4'); pick.type = 'checkbox'; pick.dataset.pick = i; pick.checked = marked.has(i);
+                pick.setAttribute('aria-label', 'Seç: ' + title);
+                pick.onchange = function () { if (pick.checked) marked.add(i); else marked.delete(i); };
+                head.append(pick, h('b', 'text-sm flex-1', title), del);
                 c.append(head);
                 box.append(c);
                 return c;
@@ -79,7 +84,7 @@
             function paintMap() {
                 var cont = items[group], active = null;
                 var tabs = h('div', 'flex flex-wrap gap-2');
-                items.forEach(function (x, i) { tabs.append(btn(x.t, i === group ? k.PRIMARY : k.LIGHT, function () { group = i; paint(); })); });
+                items.forEach(function (x, i) { tabs.append(btn(x.t, i === group ? k.PRIMARY : k.LIGHT, function () { group = i; marked.clear(); paint(); })); });
                 var map = h('div', 'relative'), img = h('img', 'w-full block rounded-xl');
                 img.src = cont.img;
                 map.append(img);
@@ -118,6 +123,18 @@
                 });
             }
 
+            var pickAll = btn('Hamısını seç', k.LIGHT, function () {
+                var picks = box.querySelectorAll('input[data-pick]');
+                var on = marked.size < picks.length;
+                picks.forEach(function (p) { p.checked = on; p.onchange(); });
+            });
+            var delPicked = btn('Seçilənləri sil', k.DANGER, function () {
+                if (!marked.size) { k.say('Əvvəlcə silinəcəkləri seçin.', 'err'); return; }
+                if (!confirm(marked.size + ' element silinsin? (Sonra "Yadda saxla" basın.)')) return;
+                var list = g.type === 'map' ? items[group].p : items;
+                for (var i = list.length - 1; i >= 0; i--) if (marked.has(i)) list.splice(i, 1);
+                marked.clear(); paint();
+            });
             var add = btn('+ Sual əlavə et', k.LIGHT, function () {
                 if (g.type === 'map') items[group].p.push(['', 50, 50]);
                 else if (g.type === 'text') items.push('');
@@ -131,7 +148,7 @@
                 box.lastElementChild.scrollIntoView({ block: 'center' });
             });
             var bar = h('div', 'flex flex-wrap gap-3 sticky bottom-0 bg-slate-50 py-3 border-t border-slate-200');
-            bar.append(add, btn('Yadda saxla', k.PRIMARY, function () {
+            bar.append(add, pickAll, delPicked, btn('Yadda saxla', k.PRIMARY, function () {
                 if (invalid()) { k.say('Boş sual, ad və ya variant var (mətndə yeni sətir də olmasın). Hər bölmədə ən azı 1 sual qalmalıdır.', 'err'); return; }
                 k.saveRow('game', g.id, { items: items }, true).then(function (x) {
                     k.say(x.error ? k.dbErr(x.error) : 'Yadda saxlandı.', x.error ? 'err' : '');

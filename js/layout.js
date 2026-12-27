@@ -31,10 +31,3 @@
  }
  if (footer && layout.footer) footer.outerHTML = layout.footer;
 })();
-
-// Bildiriş zəngi (js/notify.js) başlığı olan bütün səhifələrdə
-(function () {
-  const s = document.createElement('script');
-  s.src = '/js/notify.js';
-  document.head.appendChild(s);
-})();

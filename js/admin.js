@@ -143,21 +143,107 @@
 
     function killStatic(id, title) { return saveRow('exam', id, { tombstone: true, title: title || id }, true); }
 
+    // ---------- çoxlu seçim və silmə ----------
+    // element: { id, title, row (bazadakı sətir), isStatic (saytın fayllarında var), keep, before }
+    // cfg.purgeKind verilibsə "koddan da silmək" düyməsi görünür
+    function bulkTools(kind, purgeKind, idOf) {
+        var picks = [], busy = false;
+        var bar = h('div', 'flex flex-wrap items-center gap-2 bg-white border border-slate-200 rounded-xl p-3');
+        var count = h('span', 'text-sm font-bold text-slate-700 flex-1', 'Seçilib: 0');
+        var del = btn('Seçilənləri sil', BTN_DANGER, function () { run(false); });
+        bar.append(count, del);
+        var purge = null;
+        if (purgeKind) {
+            purge = btn('Birdəfəlik sil (koddan da)', BTN + 'bg-rose-600 hover:bg-rose-700 text-white', function () { run(true); });
+            bar.append(purge);
+        }
+        function chosen() { return picks.filter(function (p) { return p.box.checked; }).map(function (p) { return p.item; }); }
+        function update() {
+            var n = chosen().length;
+            count.textContent = 'Seçilib: ' + n;
+            del.disabled = busy || !n;
+            if (purge) purge.disabled = busy || !n;
+            del.style.opacity = del.disabled ? '.5' : '1';
+            if (purge) purge.style.opacity = purge.disabled ? '.5' : '1';
+        }
+        function box(item) {
+            var c = h('input', 'w-4 h-4 shrink-0');
+            c.type = 'checkbox';
+            c.setAttribute('aria-label', 'Seç: ' + item.title);
+            c.addEventListener('change', update);
+            picks.push({ box: c, item: item });
+            return c;
+        }
+        // yalnız verilmiş blokun içindəkiləri seçir
+        function all(scope) {
+            var l = h('label', 'flex items-center gap-3 px-3 py-1 text-sm font-bold text-slate-600 cursor-pointer');
+            var c = h('input', 'w-4 h-4'); c.type = 'checkbox';
+            c.addEventListener('change', function () {
+                picks.forEach(function (p) { if (scope.contains(p.box)) p.box.checked = c.checked; });
+                update();
+            });
+            l.append(c, h('span', '', 'Hamısını seç'));
+            return l;
+        }
+        function hideRow(it, extra) {
+            return saveRow(kind, it.id, Object.assign({ hidden: true, tombstone: true, title: it.title }, it.keep || {}, extra || {}), true);
+        }
+        function check(x) { if (x.error) throw x.error; }
+        function run(forever) {
+            var items = chosen();
+            if (!items.length || busy) return;
+            var names = items.slice(0, 5).map(function (i) { return '• ' + i.title; }).join('\n') + (items.length > 5 ? '\n…' : '');
+            if (!confirm(items.length + ' element ' + (forever ? 'BİRDƏFƏLİK silinsin? Saytın fayllarından da silinəcək və paneldən bərpa olunmayacaq.' : 'silinsin?') + '\n\n' + names)) return;
+            busy = true; update();
+            var ok = 0;
+            var start = forever
+                ? window.adminRepo.remove(purgeKind, items.map(function (i) { return i.id; }), idOf)
+                : Promise.resolve({});
+            start.then(function (found) {
+                return items.reduce(function (chain, it) {
+                    return chain.then(function () {
+                        var job;
+                        // fayldan silinən element sayt yenilənənə qədər "purged" qeydi ilə gizlədilir
+                        if (forever && (found[it.id] || it.isStatic)) job = hideRow(it, { purged: true });
+                        else if (!forever && it.isStatic) job = hideRow(it);
+                        else job = delRow(kind, it.id);
+                        return job.then(function (x) {
+                            check(x); ok++;
+                            if (it.before && (forever || !it.isStatic)) it.before();
+                            if (forever && kind === 'exam') delete (window.EXAMS || {})[it.id];
+                        });
+                    });
+                }, Promise.resolve());
+            }).then(function () {
+                render();
+                say(ok + ' element silindi.' + (forever ? ' Sayt bir neçə dəqiqəyə yenilənəcək.' : ''));
+            }).catch(function (e) {
+                busy = false; update();
+                say(ok + ' element silindi, sonra xəta baş verdi. ' + dbErr(e), 'err');
+            });
+        }
+        update();
+        return { bar: bar, box: box, all: all };
+    }
+
     // =====================  İMTAHANLAR  =====================
     function renderExamList() {
         listRows('exam').then(function (r) {
             if (r.error) { view.replaceChildren(); say(dbErr(r.error), 'err'); return; }
             var all = r.data || [];
             var rows = all.filter(function (x) { return !(x.data || {}).tombstone; });
-            var gone = all.filter(function (x) { return (x.data || {}).tombstone; });
+            var gone = all.filter(function (x) { return (x.data || {}).tombstone && !x.data.purged; });
             var wrap = h('div', 'space-y-6');
+            var bulk = bulkTools('exam', 'exam');
+            var isStatic = function (id) { return !!(window.EXAMS || {})[id]; };
 
             var head = h('div', 'flex flex-wrap items-center justify-between gap-3');
             head.append(h('h2', 'text-lg font-black text-slate-900', 'Admin imtahanları (' + rows.length + ')'),
                 btn('+ Yeni imtahan', BTN_PRIMARY, function () { renderExamEditor(null, rows); }));
-            wrap.append(head);
+            wrap.append(head, bulk.bar);
 
             var list = h('div', 'space-y-2');
+            if (rows.length) list.append(bulk.all(list));
             if (!rows.length) list.append(h('p', 'text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-xl p-4', 'Hələ imtahan yoxdur. "Yeni imtahan" düyməsi ilə əlavə edin.'));
             rows.forEach(function (row) {
                 var d = row.data || {};
@@ -179,7 +265,7 @@
                         if (!confirm('"' + (d.title || row.id) + '" imtahanı həmişəlik silinsin?')) return;
                         ((window.EXAMS || {})[row.id] ? killStatic(row.id, d.title) : delRow('exam', row.id)).then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else { say('Silindi.'); render(); } });
                     }));
-                card.append(info, acts);
+                card.append(bulk.box({ id: row.id, title: d.title || row.id, isStatic: isStatic(row.id) }), info, acts);
                 list.append(card);
             });
             wrap.append(list);
@@ -192,9 +278,10 @@
                 var box = h('details', 'bg-white border border-slate-200 rounded-xl p-3');
                 box.append(h('summary', 'text-sm font-bold text-slate-700 cursor-pointer', 'Saytdakı köhnə (statik) imtahanlar (' + statics.length + ') - redaktə üçün bazaya köçürün'));
                 var sl = h('div', 'mt-3 space-y-2');
+                sl.append(bulk.all(sl));
                 statics.forEach(function (ex) {
                     var line = h('div', 'flex flex-wrap items-center gap-3');
-                    line.append(h('span', 'flex-1 min-w-[180px] text-sm', ex.title + ' (' + ex.id + ')'),
+                    line.append(bulk.box({ id: ex.id, title: ex.title, isStatic: true }), h('span', 'flex-1 min-w-[180px] text-sm', ex.title + ' (' + ex.id + ')'),
                         btn('Köçür və aç', BTN_LIGHT, function () {
                             var copy = JSON.parse(JSON.stringify(ex));
                             renderExamEditor({ id: ex.id, data: copy, published: false, isCopy: true }, rows);
@@ -211,9 +298,10 @@
             if (gone.length) {
                 var bin = h('details', 'bg-white border border-slate-200 rounded-xl p-3');
                 bin.append(h('summary', 'text-sm font-bold text-slate-700 cursor-pointer', 'Silinmiş köhnə testlər (' + gone.length + ')'));
+                bin.append(bulk.all(bin));
                 gone.forEach(function (row) {
                     var line = h('div', 'flex items-center gap-3 mt-2');
-                    line.append(h('span', 'flex-1 text-sm', (row.data.title || row.id)),
+                    line.append(bulk.box({ id: row.id, title: row.data.title || row.id, isStatic: true }), h('span', 'flex-1 text-sm', (row.data.title || row.id)),
                         btn('Bərpa et', BTN_LIGHT, function () { delRow('exam', row.id).then(function (x) { done(x, 'Bərpa edildi.'); }); }));
                     bin.append(line);
                 });
@@ -421,11 +509,13 @@
             if (r.error) { view.replaceChildren(); say(dbErr(r.error), 'err'); return; }
             var rows = r.data || [];
             var wrap = h('div', 'space-y-4');
+            var bulk = bulkTools('news');
             var head = h('div', 'flex flex-wrap items-center justify-between gap-3');
             head.append(h('h2', 'text-lg font-black text-slate-900', 'Əl ilə əlavə olunan xəbərlər (' + rows.length + ')'),
                 btn('+ Yeni xəbər', BTN_PRIMARY, function () { renderNewsEditor(null); }));
             wrap.append(head, h('p', 'text-xs text-slate-500', 'Bunlar avtomatik toplanan xəbərlərlə birlikdə lentdə tarixə görə sıralanır (ən yeni 10).'));
             var list = h('div', 'space-y-2');
+            if (rows.length) { wrap.append(bulk.bar); list.append(bulk.all(list)); }
             if (!rows.length) list.append(h('p', 'text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-xl p-4', 'Hələ xəbər əlavə edilməyib.'));
             rows.forEach(function (row) {
                 var d = row.data || {};
@@ -442,7 +532,7 @@
                         if (!confirm('Xəbər silinsin?')) return;
                         delRow('news', row.id).then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else { say('Silindi.'); render(); } });
                     }));
-                card.append(info, acts);
+                card.append(bulk.box({ id: row.id, title: d.title || row.id }), info, acts);
                 list.append(card);
             });
             wrap.append(list);
@@ -607,11 +697,13 @@
             if (r.error) { view.replaceChildren(); say(dbErr(r.error), 'err'); return; }
             var rows = r.data || [];
             var wrap = h('div', 'space-y-4');
+            var bulk = bulkTools('fact');
             var head = h('div', 'flex flex-wrap items-center justify-between gap-3');
             head.append(h('h2', 'text-lg font-black text-slate-900', 'Əlavə etdiyiniz faktlar (' + rows.length + ')'),
                 btn('+ Yeni fakt', BTN_PRIMARY, function () { renderFactEditor(null); }));
             wrap.append(head, h('p', 'text-xs text-slate-500', 'Saytda hər gün bir fakt göstərilir. Hazır faktlar (data/facts.json) və buradakılar növbə ilə dəyişir. Faktda tarix seçsəniz, həmin gün məhz o göstərilir.'));
             var list = h('div', 'space-y-2');
+            if (rows.length) { wrap.append(bulk.bar); list.append(bulk.all(list)); }
             if (!rows.length) list.append(h('p', 'text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-xl p-4', 'Hələ fakt əlavə edilməyib. Hazır faktlar saytda işləməyə davam edir.'));
             rows.forEach(function (row) {
                 var d = row.data || {};
@@ -628,7 +720,7 @@
                         if (!confirm('Fakt silinsin?')) return;
                         delRow('fact', row.id).then(function (x) { if (x.error) say(dbErr(x.error), 'err'); else { say('Silindi.'); render(); } });
                     }));
-                card.append(info, acts);
+                card.append(bulk.box({ id: row.id, title: d.text || row.id }), info, acts);
                 list.append(card);
             });
             wrap.append(list);
@@ -724,6 +816,13 @@
             rows.forEach(function (x) { have[x.id] = true; });
             var ctx = { rows: rows, statics: statics };
             var real = rows.filter(function (x) { return !(x.data || {}).tombstone; });
+            rows = rows.filter(function (x) { return !(x.data || {}).purged; });
+            var bulk = bulkTools(cfg.kind, cfg.kind, cfg.staticId);
+            function itemOf(row) {
+                var d = row.data || {};
+                return { id: row.id, title: d.title || row.id, isStatic: !!byId[row.id],
+                    keep: cfg.keep ? cfg.keep(d) : {}, before: cfg.beforeDelete ? function () { cfg.beforeDelete(row); } : null };
+            }
 
             var wrap = h('div', 'space-y-6');
             var head = h('div', 'flex flex-wrap items-center justify-between gap-3');
@@ -731,9 +830,10 @@
             if (cfg.headExtra) headBtns.append(cfg.headExtra(ctx));
             headBtns.append(btn(cfg.newLabel, BTN_PRIMARY, function () { cfg.edit(null, ctx); }));
             head.append(h('h2', 'text-lg font-black text-slate-900', cfg.title + ' (' + real.length + ')'), headBtns);
-            wrap.append(head, h('p', 'text-xs text-slate-500', cfg.note));
+            wrap.append(head, h('p', 'text-xs text-slate-500', cfg.note), bulk.bar);
 
             var list = h('div', 'space-y-2');
+            if (rows.length) list.append(bulk.all(list));
             if (!rows.length) list.append(h('p', 'text-sm text-slate-500 bg-white border border-dashed border-slate-300 rounded-xl p-4', cfg.emptyText));
             rows.forEach(function (row) {
                 var d = row.data || {};
@@ -760,7 +860,7 @@
                             delRow(cfg.kind, row.id).then(function (x) { done(x, 'Silindi.'); });
                         }));
                 }
-                card.append(info, acts);
+                card.append(bulk.box(itemOf(row)), info, acts);
                 list.append(card);
             });
             wrap.append(list);
@@ -770,11 +870,12 @@
                 var box = h('details', 'bg-white border border-slate-200 rounded-xl p-3');
                 box.append(h('summary', 'text-sm font-bold text-slate-700 cursor-pointer', cfg.staticTitle + ' (' + rest.length + ')'));
                 var sl = h('div', 'mt-3 space-y-2');
+                sl.append(bulk.all(sl));
                 rest.forEach(function (s) {
                     var line = h('div', 'flex flex-wrap items-center gap-3');
                     var t = h('div', 'flex-1 min-w-[200px]');
                     t.append(h('div', 'text-sm text-slate-900', cfg.itemTitle(s.item)), h('div', 'text-[11px] text-slate-400', cfg.itemMeta(s.item)));
-                    line.append(t,
+                    line.append(bulk.box({ id: s.id, title: cfg.itemTitle(s.item), isStatic: true, keep: cfg.keep ? cfg.keep(s.item) : {} }), t,
                         btn('Köçür və aç', BTN_LIGHT, function () { cfg.edit({ id: s.id, data: clone(s.item), isCopy: true }, ctx); }),
                         btn('Saytdan gizlət', BTN_DANGER, function () {
                             if (!confirm('"' + cfg.itemTitle(s.item) + '" saytdan gizlədilsin? (Sonra "Yenidən göstər" ilə qaytarmaq olar.)')) return;
@@ -782,7 +883,7 @@
                         }));
                     sl.append(line);
                 });
-                box.append(sl, h('p', 'text-[11px] text-slate-400 mt-2', 'Köçürülən element yadda saxlandıqda saytdakı JSON versiyasının yerinə keçir (eyni id). JSON faylına toxunulmur.'));
+                box.append(sl, h('p', 'text-[11px] text-slate-400 mt-2', 'Köçürülən element yadda saxlandıqda saytdakı JSON versiyasının yerinə keçir (eyni id). "Birdəfəlik sil" seçilənləri JSON faylından da silir.'));
                 wrap.append(box);
             }
             view.replaceChildren(wrap);
