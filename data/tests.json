@@ -1,6 +1,190 @@
 {
   "items": [
     {
+      "id": "ksq9-1-asan",
+      "title": "9-cu sinif · KSQ 1 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-1-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Relyef və onun təsərrüfata təsiri (Giriş daxil) – asan səviyyə."
+    },
+    {
+      "id": "ksq9-1-orta",
+      "title": "9-cu sinif · KSQ 1 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-1-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Relyef və onun təsərrüfata təsiri (Giriş daxil) – orta səviyyə."
+    },
+    {
+      "id": "ksq9-1-cetin",
+      "title": "9-cu sinif · KSQ 1 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-1-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Relyef və onun təsərrüfata təsiri (Giriş daxil) – çətin səviyyə."
+    },
+    {
+      "id": "ksq9-2-asan",
+      "title": "9-cu sinif · KSQ 2 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-2-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqlim və onun təsərrüfatda rolu – asan səviyyə."
+    },
+    {
+      "id": "ksq9-2-orta",
+      "title": "9-cu sinif · KSQ 2 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-2-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqlim və onun təsərrüfatda rolu – orta səviyyə."
+    },
+    {
+      "id": "ksq9-2-cetin",
+      "title": "9-cu sinif · KSQ 2 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-2-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqlim və onun təsərrüfatda rolu – çətin səviyyə."
+    },
+    {
+      "id": "ksq9-3-asan",
+      "title": "9-cu sinif · KSQ 3 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-3-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Su ehtiyatları və onların iqtisadi əhəmiyyəti – asan səviyyə."
+    },
+    {
+      "id": "ksq9-3-orta",
+      "title": "9-cu sinif · KSQ 3 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-3-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Su ehtiyatları və onların iqtisadi əhəmiyyəti – orta səviyyə."
+    },
+    {
+      "id": "ksq9-3-cetin",
+      "title": "9-cu sinif · KSQ 3 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-3-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Su ehtiyatları və onların iqtisadi əhəmiyyəti – çətin səviyyə."
+    },
+    {
+      "id": "ksq9-4-asan",
+      "title": "9-cu sinif · KSQ 4 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-4-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Bioehtiyatlar və ekologiya – asan səviyyə."
+    },
+    {
+      "id": "ksq9-4-orta",
+      "title": "9-cu sinif · KSQ 4 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-4-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Bioehtiyatlar və ekologiya – orta səviyyə."
+    },
+    {
+      "id": "ksq9-4-cetin",
+      "title": "9-cu sinif · KSQ 4 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-4-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Bioehtiyatlar və ekologiya – çətin səviyyə."
+    },
+    {
+      "id": "ksq9-5-asan",
+      "title": "9-cu sinif · KSQ 5 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-5-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Qədim və müasir sivilizasiyalar – asan səviyyə."
+    },
+    {
+      "id": "ksq9-5-orta",
+      "title": "9-cu sinif · KSQ 5 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-5-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Qədim və müasir sivilizasiyalar – orta səviyyə."
+    },
+    {
+      "id": "ksq9-5-cetin",
+      "title": "9-cu sinif · KSQ 5 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-5-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Qədim və müasir sivilizasiyalar – çətin səviyyə."
+    },
+    {
+      "id": "ksq9-6-asan",
+      "title": "9-cu sinif · KSQ 6 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-6-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünya əhalisinin müxtəlifliyi – asan səviyyə."
+    },
+    {
+      "id": "ksq9-6-orta",
+      "title": "9-cu sinif · KSQ 6 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-6-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünya əhalisinin müxtəlifliyi – orta səviyyə."
+    },
+    {
+      "id": "ksq9-6-cetin",
+      "title": "9-cu sinif · KSQ 6 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-6-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "Dünya əhalisinin müxtəlifliyi – çətin səviyyə."
+    },
+    {
+      "id": "ksq9-7-asan",
+      "title": "9-cu sinif · KSQ 7 (Asan)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-7-asan",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqtisadi-sosial həyat və onun inkişaf yolları – asan səviyyə."
+    },
+    {
+      "id": "ksq9-7-orta",
+      "title": "9-cu sinif · KSQ 7 (Orta)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-7-orta",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqtisadi-sosial həyat və onun inkişaf yolları – orta səviyyə."
+    },
+    {
+      "id": "ksq9-7-cetin",
+      "title": "9-cu sinif · KSQ 7 (Çətin)",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=ksq9-7-cetin",
+      "meta": "16 sual · 45 dəq",
+      "description": "İqtisadi-sosial həyat və onun inkişaf yolları – çətin səviyyə."
+    },
+    {
+      "id": "bsq9-1",
+      "title": "9-cu sinif · BSQ 1",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=bsq9-1",
+      "meta": "25 sual · 60 dəq",
+      "description": "Yer kürəsinin təbiəti və onun təsərrüfat əhəmiyyəti – 1-ci bölmə üzrə."
+    },
+    {
+      "id": "bsq9-2",
+      "title": "9-cu sinif · BSQ 2",
+      "cat": "imtahan",
+      "url": "quizzes.html?exam=bsq9-2",
+      "meta": "25 sual · 60 dəq",
+      "description": "Cəmiyyət və iqtisadiyyat – 2-ci bölmə üzrə."
+    },
+    {
       "id": "ksq8-1-asan",
       "title": "8-ci sinif · KSQ 1 (Asan)",
       "cat": "imtahan",
@@ -439,30 +623,6 @@
       "url": "quizzes.html?exam=ksq7-9",
       "meta": "13 sual · 45 dəq",
       "description": "İqtisadiyyat və ətraf mühit."
-    },
-    {
-      "id": "ksq9-6",
-      "title": "9-cu sinif: KSQ 6",
-      "cat": "imtahan",
-      "url": "quizzes.html?exam=ksq9-6",
-      "meta": "18 sual · 45 dəq",
-      "description": "Əhali, demoqrafik siyasət, miqrasiya və əmək ehtiyatları."
-    },
-    {
-      "id": "ksq9-4a",
-      "title": "9-cu sinif: KSQ 4 (I variant)",
-      "cat": "imtahan",
-      "url": "quizzes.html?exam=ksq9-4a",
-      "meta": "10 sual · 45 dəq",
-      "description": "Ekoloji monitorinq, ekoloji siyasət və təbii zonalar."
-    },
-    {
-      "id": "ksq9-4b",
-      "title": "9-cu sinif: KSQ 4 (II variant)",
-      "cat": "imtahan",
-      "url": "quizzes.html?exam=ksq9-4b",
-      "meta": "10 sual · 45 dəq",
-      "description": "Ekoloji monitorinq, ekoloji siyasət və təbii zonalar."
     },
     {
       "id": "lit3",
