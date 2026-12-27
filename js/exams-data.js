@@ -7861,5 +7861,4037 @@ window.EXAMS = {
     "exp": "Daha ağır okean tavası materik tavasının altına dalır; nəticədə dərin okean çökəkliyi və vulkanlı dağ silsiləsi yaranır."
    }
   ]
+ },
+ "ksq6-1-asan": {
+  "id": "ksq6-1-asan",
+  "code": "KSQ 1",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 1 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Məkanı tanıyaq – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 1,
+  "questions": [
+   {
+    "q": "Coğrafiya nəyi öyrənir?",
+    "opts": [
+     "Yalnız qədim dövlətlərin tarixini",
+     "Yalnız canlıların daxili quruluşunu",
+     "Yer səthinin təbiətini, əhalini və təsərrüfatı",
+     "Yalnız ulduzların quruluşunu"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Coğrafiya ənənəvi olaraq hansı iki sahəyə bölünür?",
+    "opts": [
+     "Fiziki və insan coğrafiyası",
+     "Lokal və qlobal coğrafiya",
+     "Kənd və şəhər coğrafiyası",
+     "Riyazi və tarixi coğrafiya"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Fiziki coğrafiyanın öyrənmə sahəsinə hansı aiddir?",
+    "opts": [
+     "Ticarət əlaqələri",
+     "Xalqların adət-ənənələri",
+     "Vulkan və zəlzələlər",
+     "Nəqliyyat vasitələri"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Aşağıdakılardan hansı təbii obyektdir?",
+    "opts": [
+     "Körpü",
+     "Çay",
+     "Yol",
+     "Zavod"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Aşağıdakılardan hansı sosial-iqtisadi obyektdir?",
+    "opts": [
+     "Meşə",
+     "Fabrik",
+     "Göl",
+     "Dağ"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Təsəvvürümüzdə yaratdığımız məkan necə adlanır?",
+    "opts": [
+     "Fiziki məkan",
+     "Xəyali məkan",
+     "Virtual məkan",
+     "Regional məkan"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "İnternetdəki xəritələr və onlayn xidmətlər hansı məkana aiddir?",
+    "opts": [
+     "Xəyali məkana",
+     "Fiziki məkana",
+     "Təbii məkana",
+     "Virtual məkana"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Bütün dünyanı əhatə edən məkan miqyası hansıdır?",
+    "opts": [
+     "Lokal",
+     "Regional",
+     "Qlobal",
+     "Yerli"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Yaşadığımız kiçik ərazi hansı miqyaslı məkandır?",
+    "opts": [
+     "Lokal",
+     "Regional",
+     "Qlobal",
+     "Kosmik"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "GPS nə üçün istifadə olunur?",
+    "opts": [
+     "Mövqeyi müəyyən etmək üçün",
+     "Temperaturu ölçmək üçün",
+     "Havanı təmizləmək üçün",
+     "Yağıntını ölçmək üçün"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Ağdam adı qədim türk dilində nə deməkdir?",
+    "opts": [
+     "Böyük çay",
+     "Ağ torpaq",
+     "Uca dağ",
+     "Kiçik qala"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Bakı hansı yarımadada yerləşir?",
+    "opts": [
+     "Balkan",
+     "Kiçik Asiya",
+     "Ərəbistan",
+     "Abşeron"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "“Sultanbud” meşəsində hansı ağaclar yayılıb?",
+    "opts": [
+     "Dəmirağac",
+     "Küknar",
+     "Saqqızağacı",
+     "Palma"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Bakı-Tbilisi-Ceyhan nədir?",
+    "opts": [
+     "Dağ silsiləsi",
+     "Boru kəməri layihəsi",
+     "Milli park",
+     "Qayaüstü təsvirlər toplusu"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Qədim qayaüstü təsvirləri ilə tanınan yer hansıdır?",
+    "opts": [
+     "Qobustan",
+     "Zaqatala",
+     "Lənkəran",
+     "Xızı"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Şanxay şəhəri hansı ölkədədir?",
+    "opts": [
+     "Pakistan",
+     "Türkiyə",
+     "Hindistan",
+     "Çin"
+    ],
+    "ans": 3,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-1-orta": {
+  "id": "ksq6-1-orta",
+  "code": "KSQ 1",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 1 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Məkanı tanıyaq – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 1,
+  "questions": [
+   {
+    "q": "Sosial-iqtisadi obyektlər yalnız hansı sırada verilib?",
+    "opts": [
+     "Çay, zavod, yol",
+     "Dağ, düzənlik, park",
+     "Göl, meşə, bina",
+     "Zavod, bank, körpü"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Kür boyunca torpağın nəmliyi nəticəsində meşələrin yaranması məkanın hansı xüsusiyyətidir?",
+    "opts": [
+     "Məkanın virtuallığı",
+     "Komponentlərin şaquli yayılması",
+     "Məkanın xəyali təsviri",
+     "Komponentlərin qarşılıqlı əlaqəsi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Buzlaqların əriməsi məkanda hansı xüsusiyyəti göstərir?",
+    "opts": [
+     "Təbii proseslərlə dəyişikliyi",
+     "Xəyali məkanın yaranmasını",
+     "İnsan fəaliyyəti ilə tikintini",
+     "Obyektlərin sayca sabitliyini"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Göydələnlərin ucaldılması obyektlərin hansı yayılmasına nümunədir?",
+    "opts": [
+     "Üfüqi",
+     "Şaquli",
+     "Xəyali",
+     "Virtual"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "İnsanın təbiətə təsirini öyrənən və sürətlə inkişaf edən yeni sahə hansıdır?",
+    "opts": [
+     "Ətraf mühit coğrafiyası",
+     "Qədim dövr coğrafiyası",
+     "Kosmik fizika",
+     "Siyasi tarix"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Məktəbdən evə gedən yolu zehnimizdə canlandırmaq nəyə nümunədir?",
+    "opts": [
+     "Sənaye məkanına",
+     "Xəyali məkana",
+     "Virtual məkana",
+     "Qlobal məkana"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Lahorda havanın çirklənməsinin səbəbi hansıdır?",
+    "opts": [
+     "Meşə sahələrinin genişləndirilməsi",
+     "Tullantıların təkrar emal edilməsi",
+     "Yanacağın keyfiyyətinin artırılması",
+     "Avtomobil və sənaye obyektlərinin çoxluğu"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Havanın çirklənməsinin qarşısını alan tədbir hansıdır?",
+    "opts": [
+     "Meşələri qırmaq",
+     "Tullantıları yandırmaq",
+     "Çoxlu ağac əkmək",
+     "Avtomobillərin sayını artırmaq"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "COVID-19 pandemiyasının yayılma ardıcıllığı hansıdır?",
+    "opts": [
+     "Lokal – regional – qlobal",
+     "Regional – lokal – qlobal",
+     "Qlobal – regional – lokal",
+     "Lokal – qlobal – regional"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Coğrafiyada “məkanın miqyası” nəyi bildirir?",
+    "opts": [
+     "Hadisənin baş verdiyi tarixi",
+     "Obyektin dəniz səviyyəsindən hündürlüyünü",
+     "Hadisənin baş verdiyi ərazinin ölçüsünü",
+     "Xəritənin neçə dəfə kiçildildiyini"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Fiziki məkan üçün hansı fikir doğrudur?",
+    "opts": [
+     "Yalnız insanın yaratmadığı obyektlərdən ibarətdir",
+     "Yalnız internetdə görünən məkandır",
+     "Ətrafdakı obyekt və hadisələri əhatə edən maddi məkandır",
+     "Yalnız təsəvvürdə mövcud olan məkandır"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Lənkəranda sitrus meyvələrinin becərilməsinə nə imkan verir?",
+    "opts": [
+     "Uzun sürən şaxtalar",
+     "Bol yağıntı və sarı torpaqlar",
+     "Quraqlıq və şoran torpaqlar",
+     "Qumlu səhra torpaqları"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Trabzona yaxın turistləri cəlb edən təbii yer hansıdır?",
+    "opts": [
+     "Sarısu gölü",
+     "Fandi buxtası",
+     "Tuz gölü",
+     "Uzungöl"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Şanxayın iqtisadi inkişafına müsbət təsir edən amil hansıdır?",
+    "opts": [
+     "Səhrada yerləşməsi",
+     "Sakit okeana çıxışı",
+     "Atlantik okeanına çıxışı",
+     "Əhalisinin çox az olması"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Azərbaycanın neft və qazı xaricə hansı yolla nəql edilir?",
+    "opts": [
+     "Boru kəmərləri ilə",
+     "Yalnız təyyarələrlə",
+     "Yalnız avtobuslarla",
+     "Elektrik xətləri ilə"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Ölkəmizin iqtisadi inkişafında hansı ehtiyatların rolu daha mühümdür?",
+    "opts": [
+     "Gil və əhəng",
+     "Torf və kömür",
+     "Neft və qaz",
+     "Duz və qum"
+    ],
+    "ans": 2,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-1-cetin": {
+  "id": "ksq6-1-cetin",
+  "code": "KSQ 1",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 1 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Məkanı tanıyaq – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 1,
+  "questions": [
+   {
+    "q": "Hansı sırada məkanlar kiçikdən böyüyə düzülüb?",
+    "opts": [
+     "Şəhər – otaq – bina – ölkə",
+     "Otaq – bina – şəhər – ölkə",
+     "Ölkə – şəhər – bina – otaq",
+     "Bina – otaq – ölkə – şəhər"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Hansı hadisə qlobal miqyasda nəticə doğurur?",
+    "opts": [
+     "Bir küçədə işıqforun quraşdırılması",
+     "Sinif otağının divarlarının rənglənməsi",
+     "Bir həyətdə skamyanın təmir edilməsi",
+     "Cənubi Amerikada həmişəyaşıl meşələrin məhv edilməsi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Tıxacın səbəb olduğu həm ekoloji, həm sosial nəticə hansı sırada verilib?",
+    "opts": [
+     "Havanın təmizlənməsi və vaxta qənaət",
+     "Meşələrin artması və yolların boşalması",
+     "Havanın çirklənməsi və gecikmələr",
+     "Səs-küyün azalması və rahat hərəkət"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Dağlar arasındakı şəhərdə zavod tikilib və yaxın çay çirklənib. Bu, nəyi göstərir?",
+    "opts": [
+     "Sosial-iqtisadi obyektin təbii komponentə mənfi təsirini",
+     "Komponentlərin bir-birindən asılı olmadığını",
+     "Təbii komponentin zavoda müsbət təsirini",
+     "Xəyali məkanın fiziki məkana çevrilməsini"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "“Nə üçün burada yerləşir?” sualına cavab axtaran şagird nəyi araşdırır?",
+    "opts": [
+     "Yalnız obyektin adının yazılışını",
+     "Yalnız obyektin rəngini",
+     "Obyektin yerləşməsinin səbəbini",
+     "Yalnız obyektin qiymətini"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Hansı cütlükdə birinci təbii, ikinci sosial-iqtisadi prosesdir?",
+    "opts": [
+     "Zavod tikintisi – şəhər salınması",
+     "Vulkan püskürməsi – körpü tikintisi",
+     "Yol salınması – quraqlıq",
+     "Buzlaqların əriməsi – quraqlıq"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "İnternet oyunundakı şəhər hansı məkana aiddir?",
+    "opts": [
+     "Fiziki məkana",
+     "Virtual məkana",
+     "Təbii məkana",
+     "Lokal təbii məkana"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Aşağıdakılardan hansı regional miqyasa daha uyğundur?",
+    "opts": [
+     "Bir məhəllədə parkın salınması",
+     "Sinif otağında havanın dəyişilməsi",
+     "Şərqi və Cənubi Asiyada havanın çirklənməsi",
+     "Planetdə qlobal istiləşmə"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Bakının regional və qlobal əhəmiyyətini artıran amil hansıdır?",
+    "opts": [
+     "Stadionların yaşayış yerlərinə yaxınlığı",
+     "Küçələrdə tıxacların tez-tez yaranması",
+     "Dənizkənarı havanın küləkli keçməsi",
+     "Beynəlxalq nəqliyyat yollarının buradan keçməsi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Xəzərdən əsən küləklər Bakının havasına necə təsir edir?",
+    "opts": [
+     "Tamamilə qurudur",
+     "Heç bir təsir göstərmir",
+     "Mülayimləşdirir",
+     "Kəskin qızdırır"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Gəzinti zamanı ətraf mühitə qayğıya aid davranış hansıdır?",
+    "opts": [
+     "Tullantıları çaya atmaq",
+     "Bitkiləri qoparıb aparmaq",
+     "Tonqalı yanılı qoyub getmək",
+     "Tullantıları toplayıb xüsusi yerə qoymaq"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "“Yer kürəsi” və “kənd” məkanları nə ilə daha çox fərqlənir?",
+    "opts": [
+     "Miqyasları ilə",
+     "Maddi olmaları ilə",
+     "Komponentlərinin olması ilə",
+     "Coğrafiyanın öyrəndiyi məkan olmaları ilə"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Trabzonun turizm obyektləri mətndə hansı miqyasa nümunədir?",
+    "opts": [
+     "Lokal",
+     "Qlobal",
+     "Kosmik",
+     "Materik"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Əhalinin Şanxayda cəmlənməsinə ən çox nə səbəb olub?",
+    "opts": [
+     "İqtisadi imkanların genişliyi",
+     "Sənayenin zəifliyi",
+     "Səhra ikliminin yayılması",
+     "Dənizdən uzaq olması"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Hansı fikir səhvdir?",
+    "opts": [
+     "Komponentlər bir-birinə təsir edir",
+     "Obyektlərin məkanda mövqeyi var",
+     "Məkanda komponentlər müxtəlifdir",
+     "Məkanın mənzərəsi zaman keçdikcə dəyişmir"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Yeni şəhər planlaşdırarkən ilk növbədə nəyi bilmək vacibdir?",
+    "opts": [
+     "Kompasın ixtiraçısını",
+     "Məkanın xüsusiyyətlərini",
+     "Qədim xəritələrin rəngini",
+     "Ulduzların adlarını"
+    ],
+    "ans": 1,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-2-asan": {
+  "id": "ksq6-2-asan",
+  "code": "KSQ 2",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 2 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Məkanın bələdçisi – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 2,
+  "questions": [
+   {
+    "q": "Xəritə nədir?",
+    "opts": [
+     "Ərazinin yerdən çəkilmiş fotoşəkli",
+     "Hava şəraitini ölçən cihaz",
+     "Yerin həqiqi ölçüdə modeli",
+     "Yer səthinin şərti işarələrlə kiçildilmiş təsviri"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Planda ərazi necə təsvir olunur?",
+    "opts": [
+     "Yalnız sözlərlə",
+     "Yandan, kəsik şəklində",
+     "Aşağıdan yuxarıya",
+     "Yuxarıdan, quşbaxışı"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Miqyas nəyi göstərir?",
+    "opts": [
+     "Məsafənin neçə dəfə kiçildildiyini",
+     "Ərazinin neçə yaşı olduğunu",
+     "Obyektin hansı rəngdə olduğunu",
+     "Ərazidə neçə nəfər yaşadığını"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Üfüqün neçə əsas cəhəti var?",
+    "opts": [
+     "6",
+     "8",
+     "2",
+     "4"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "İstiqamətləri müəyyən etmək üçün hansı cihazdan istifadə olunur?",
+    "opts": [
+     "Barometr",
+     "Kompas",
+     "Termometr",
+     "Ruletka"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Şimal istiqamətini gecə hansı ulduza görə tapmaq olar?",
+    "opts": [
+     "Mars",
+     "Günəş",
+     "Qütb ulduzu",
+     "Venera"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Yer kürəsini Şimal və Cənub yarımkürələrinə nə ayırır?",
+    "opts": [
+     "Qrinviç meridianı",
+     "Ekvator",
+     "180° meridianı",
+     "Şimal qütbü"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Şimal və Cənub qütblərini birləşdirən yarımçevrələr necə adlanır?",
+    "opts": [
+     "Miqyas",
+     "Paralel",
+     "Meridian",
+     "Ekvator"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Başlanğıc meridian hansıdır?",
+    "opts": [
+     "Bakı meridianı",
+     "180° meridianı",
+     "90° meridianı",
+     "Qrinviç meridianı"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Coğrafi enlik haradan hesablanır?",
+    "opts": [
+     "Qrinviçdən",
+     "Ekvatordan",
+     "Okean sahilindən",
+     "Şimal qütbündən"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Yerin kiçildilmiş modeli necə adlanır?",
+    "opts": [
+     "Eskiz",
+     "Qlobus",
+     "Plan",
+     "Diaqram"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Fiziki xəritədə hündürlük əsasən nə ilə göstərilir?",
+    "opts": [
+     "Rənglərlə",
+     "Fotoşəkillərlə",
+     "Səs siqnalları ilə",
+     "Hərflərlə"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Planda obyektləri göstərən simvollar necə adlanır?",
+    "opts": [
+     "Şərti işarələr",
+     "Azimutlar",
+     "Koordinatlar",
+     "Meridianlar"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "CİS nəyin qısaldılmış adıdır?",
+    "opts": [
+     "Coğrafi İnformasiya Sistemi",
+     "Coğrafi İnkişaf Strategiyası",
+     "Coğrafi İstiqamət Sxemi",
+     "Coğrafi İqlim Stansiyası"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Coğrafi uzunluq hansı hədlərdə dəyişir?",
+    "opts": [
+     "0°–360°",
+     "0°–90°",
+     "0°–180°",
+     "90°–180°"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Aerofotoşəkil necə alınır?",
+    "opts": [
+     "Əl ilə rəsm etməklə",
+     "Ölçü lenti ilə",
+     "Havadan çəkilməklə",
+     "Torpağı qazmaqla"
+    ],
+    "ans": 2,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-2-orta": {
+  "id": "ksq6-2-orta",
+  "code": "KSQ 2",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 2 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Məkanın bələdçisi – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 2,
+  "questions": [
+   {
+    "q": "1:500 ədədi miqyası hansı izahlı miqyasa uyğundur?",
+    "opts": [
+     "1 sm-də 50 m",
+     "1 sm-də 0,5 m",
+     "1 sm-də 5 m",
+     "1 sm-də 500 m"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "“1 sm-də 2 km” hansı ədədi miqyasdır?",
+    "opts": [
+     "1:200 000",
+     "1:20 000",
+     "1:2 000",
+     "1:2 000 000"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Şimal ilə şərq arasındakı aralıq cəhət hansıdır?",
+    "opts": [
+     "Şimal-şərq",
+     "Cənub-qərb",
+     "Cənub-şərq",
+     "Şimal-qərb"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Planda yol və çay hansı şərti işarə ilə göstərilir?",
+    "opts": [
+     "Rəqəmli",
+     "Konturlu",
+     "Miqyassız",
+     "Xətti"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Meşə və bağ kimi sahəsi olan obyektlər hansı işarə ilə göstərilir?",
+    "opts": [
+     "Konturlu",
+     "Miqyassız",
+     "Ox işarəsi",
+     "Xətti"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Körpü kimi kiçik, lakin vacib obyektlər planda necə göstərilir?",
+    "opts": [
+     "Dərinlik şkalası ilə",
+     "Dərəcə toru ilə",
+     "Konturlu şərti işarə ilə",
+     "Miqyassız şərti işarə ilə"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Üzü şərqə dayanan insanın sağında hansı cəhət olar?",
+    "opts": [
+     "Şimal",
+     "Şərq",
+     "Cənub",
+     "Qərb"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Qütblərə doğru paralellərin uzunluğu necə dəyişir?",
+    "opts": [
+     "Kiçilir",
+     "Böyüyür",
+     "Əvvəl kiçilib sonra böyüyür",
+     "Dəyişmir"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Eyni paralel üzərindəki obyektlərin nəyi eynidir?",
+    "opts": [
+     "Yerli vaxtı",
+     "Hündürlüyü",
+     "Coğrafi uzunluğu",
+     "Coğrafi enliyi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Qrinviç meridianından qərbdəki obyektlər hansı uzunluğa malikdir?",
+    "opts": [
+     "Şərq uzunluğuna",
+     "Qərb uzunluğuna",
+     "Cənub enliyinə",
+     "Şimal enliyinə"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Nə üçün xəritədə təhriflər yaranır?",
+    "opts": [
+     "Xəritələr yalnız bir rəngdə çəkilir",
+     "Kürəni müstəviyə olduğu kimi köçürmək olmur",
+     "Miqyas heç vaxt yazılmır",
+     "Peyklər yalnız gecə şəkil çəkir"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "X–XI əsrlərdə qlobus düzəldən alim kimdir?",
+    "opts": [
+     "Hekatey",
+     "Eratosfen",
+     "Bell",
+     "Biruni"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Miletli Hekatey nə ilə tanınır?",
+    "opts": [
+     "Telefonu ixtira etməsi ilə",
+     "Kompası təkmilləşdirməsi ilə",
+     "Qədim xəritə çəkməsi ilə",
+     "Süni peyk hazırlaması ilə"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "GPS peykləri Yer səthindən təxminən hansı hündürlükdədir?",
+    "opts": [
+     "385 000 km",
+     "20 000 km",
+     "200 km",
+     "2 000 km"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Xətti miqyasla məsafə ölçərkən hansı alətdən istifadə olunur?",
+    "opts": [
+     "Termometr",
+     "Pərgar",
+     "Teleskop",
+     "Barometr"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Azərbaycanın rayonlar üzrə əhali sıxlığı xəritəsi üçün nə bilinməlidir?",
+    "opts": [
+     "Rayonların yağıntısı və küləyi",
+     "Rayonların adı və yaranma tarixi",
+     "Rayonların sahəsi və əhalisinin sayı",
+     "Rayonların hündürlüyü və çayları"
+    ],
+    "ans": 2,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-2-cetin": {
+  "id": "ksq6-2-cetin",
+  "code": "KSQ 2",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 2 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Məkanın bələdçisi – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 2,
+  "questions": [
+   {
+    "q": "Miqyası 1:10 000 olan planda 5 sm-lik məsafə həqiqətdə neçə metrdir?",
+    "opts": [
+     "50 m",
+     "500 m",
+     "200 m",
+     "5 000 m"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Həqiqi məsafə 3 km, miqyas “1 sm-də 500 m”-dir. Planda bu neçə sm olar?",
+    "opts": [
+     "3 sm",
+     "15 sm",
+     "6 sm",
+     "60 sm"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "8 m uzunluğunda divar 20 sm göstərilib. Miqyas neçədir?",
+    "opts": [
+     "1:400",
+     "1:160",
+     "1:40",
+     "1:4"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Sürəti 5 km/saat olan piyada 1:25 000 planda 10 sm yolu nə qədərə gedər?",
+    "opts": [
+     "30 dəqiqəyə",
+     "2 saata",
+     "15 dəqiqəyə",
+     "50 dəqiqəyə"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hansı miqyaslı təsvirdə obyektlər daha ətraflı görünər?",
+    "opts": [
+     "1:500 000",
+     "1:5 000",
+     "1:5 000 000",
+     "1:50 000"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "40° şimal enliyi və 50° şərq uzunluğundakı nöqtə hansı yarımkürələrdədir?",
+    "opts": [
+     "Şimal və Şərq",
+     "Cənub və Qərb",
+     "Cənub və Şərq",
+     "Şimal və Qərb"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Aşağıdakı koordinatlardan hansı Cənub və Qərb yarımkürələrindədir?",
+    "opts": [
+     "20° ş.e., 60° ş.u.",
+     "20° ş.e., 60° q.u.",
+     "20° c.e., 60° ş.u.",
+     "20° c.e., 60° q.u."
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Hansı nöqtələrin yalnız coğrafi enliyi var?",
+    "opts": [
+     "Qrinviç nöqtələrinin",
+     "Ekvator nöqtələrinin",
+     "Okean nöqtələrinin",
+     "Qütb nöqtələrinin"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Nöqtə A-dan B-yə şimal-şərqə gedilibsə, qayıdış hansı istiqamətdədir?",
+    "opts": [
+     "Şimal-şərqə",
+     "Şimal-qərbə",
+     "Cənub-qərbə",
+     "Cənub-şərqə"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Arxası cənuba olan adamın solunda hansı cəhət yerləşər?",
+    "opts": [
+     "Şərq",
+     "Qərb",
+     "Cənub",
+     "Şimal"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Buludlu gecədə, internet olmayan meşədə istiqaməti nə ilə tapmaq etibarlıdır?",
+    "opts": [
+     "Günəşin vəziyyəti ilə",
+     "Kompasla",
+     "Qütb ulduzu ilə",
+     "Onlayn xəritə ilə"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "CİS-də məlumatlar necə toplanır?",
+    "opts": [
+     "Yalnız bir ümumi şəkildə",
+     "Yalnız səs yazıları şəklində",
+     "Yalnız kağız dəftərlərdə",
+     "Növünə görə ayrı-ayrı laylarda"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Müasir xəritələr nə üçün qısa müddətdə hazırlana bilir?",
+    "opts": [
+     "Təhriflər tamamilə yox olduğu üçün",
+     "Miqyasdan istifadə edilmədiyi üçün",
+     "Süni peyk məlumatlarından istifadə olunduğu üçün",
+     "Yalnız əl ilə çəkildiyi üçün"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Qlobusun xəritədən üstünlüyü hansıdır?",
+    "opts": [
+     "Dəftərdə daşımaq daha asandır",
+     "Bütün səthi eyni anda göstərir",
+     "Kiçik kəndi daha ətraflı göstərir",
+     "Yerin formasını daha düzgün göstərir"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Təcili yardım zəng edənin yerini tez tapmaq üçün nədən istifadə edir?",
+    "opts": [
+     "CİS və naviqasiyadan",
+     "Pərgar və xətkeşdən",
+     "Qədim kağız xəritədən",
+     "Yağışölçəndən"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Eratosfen xəritəsini nə vaxt çəkmişdir?",
+    "opts": [
+     "e.ə. 220-ci ildə",
+     "XX əsrdə",
+     "XI əsrdə",
+     "1876-cı ildə"
+    ],
+    "ans": 0,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-3-asan": {
+  "id": "ksq6-3-asan",
+  "code": "KSQ 3",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 3 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Çöl tədqiqatı – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 3,
+  "questions": [
+   {
+    "q": "Bilavasitə ərazidə aparılan praktik araşdırma necə adlanır?",
+    "opts": [
+     "Arxiv işi",
+     "Çöl tədqiqatı",
+     "Virtual oyun",
+     "Laboratoriya dərsi"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Çöl tədqiqatının ilk mərhələsi hansıdır?",
+    "opts": [
+     "Nəticələrin təqdimatı",
+     "Məlumatın təhlili",
+     "Tədqiqat sualının qoyulması",
+     "Məlumatın toplanması"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Ədədlərlə ifadə olunan məlumatlar necə adlanır?",
+    "opts": [
+     "Kəmiyyət tipli",
+     "Təsviri",
+     "Xəyali",
+     "Keyfiyyət tipli"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Keyfiyyət tipli məlumata nümunə hansıdır?",
+    "opts": [
+     "Ərazinin eskizi",
+     "Ağacların sayı",
+     "Çayın eni (metrlə)",
+     "Əhalinin sayı"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Kəmiyyət tipli məlumata nümunə hansıdır?",
+    "opts": [
+     "Ərazinin fotoşəkli",
+     "Sakinin fikri",
+     "Çayın eni (metrlə)",
+     "Yerin sözlə təsviri"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Temperaturu ölçmək üçün hansı alət lazımdır?",
+    "opts": [
+     "Kompas",
+     "Ruletka",
+     "Fotoaparat",
+     "Termometr"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Yağıntının miqdarını ölçən alət hansıdır?",
+    "opts": [
+     "Pərgar",
+     "Termometr",
+     "Kompas",
+     "Yağışölçən"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Himalay dağları hansı qitədədir?",
+    "opts": [
+     "Asiyada",
+     "Afrikada",
+     "Avropada",
+     "Avstraliyada"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Dünyanın ən yüksək zirvəsi hansıdır?",
+    "opts": [
+     "Şahdağ",
+     "Bazardüzü",
+     "Qapıcıq",
+     "Everest"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Nepallılar Everesti necə adlandırırlar?",
+    "opts": [
+     "Samanyolu",
+     "Saqarmata",
+     "Comolunqma",
+     "Menabe"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Tədqiqat zamanı hansı qaydalara mütləq əməl edilməlidir?",
+    "opts": [
+     "Ticarət qaydalarına",
+     "Yarış qaydalarına",
+     "Təhlükəsizlik qaydalarına",
+     "Oyun qaydalarına"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Xəstəlik və zədə hallarına qarşı özümüzlə nə götürməliyik?",
+    "opts": [
+     "Musiqi aləti",
+     "İlkin tibbi yardım çantası",
+     "Qlobus",
+     "Teleskop"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Tədqiqatın son mərhələsi hansıdır?",
+    "opts": [
+     "Nəticələrin təqdimatı",
+     "Sualın qoyulması",
+     "Məlumatın toplanması",
+     "Planın tərtibi"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Anket-sorğu hansı mərhələdə keçirilir?",
+    "opts": [
+     "Nəticələrin təqdimatı",
+     "Mövzunun arxivləşdirilməsi",
+     "Sualın qoyulması",
+     "Məlumatın toplanması"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Tədqiqat zamanı hansı alət istiqaməti müəyyən edir?",
+    "opts": [
+     "Ölçü lenti",
+     "Kompas",
+     "Yağışölçən",
+     "Termometr"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Qruplar tədqiqatı günün hansı vaxtında aparmalıdır?",
+    "opts": [
+     "Günəş doğmazdan çox əvvəl",
+     "Gecə yarısı",
+     "İşıqlı saatlarda",
+     "Qaranlıq düşəndən sonra"
+    ],
+    "ans": 2,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-3-orta": {
+  "id": "ksq6-3-orta",
+  "code": "KSQ 3",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 3 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Çöl tədqiqatı – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 3,
+  "questions": [
+   {
+    "q": "Çöl tədqiqatı mərhələlərinin düzgün ardıcıllığı hansıdır?",
+    "opts": [
+     "Toplama – sual – təhlil – plan – nəticə",
+     "Sual – plan – toplama – təhlil – nəticə",
+     "Sual – təhlil – plan – toplama – nəticə",
+     "Plan – nəticə – sual – toplama – təhlil"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Tədqiqat planında hansı məsələ öz əksini tapır?",
+    "opts": [
+     "Yalnız yekun nəticələr",
+     "Yalnız tədqiqatın qiymətləndirilməsi",
+     "Yalnız hazır diaqramlar",
+     "Yer, zaman, iştirakçılar və alətlər"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Birinci mənbədən toplanan məlumat hansıdır?",
+    "opts": [
+     "İnternetdəki hazır hesabat",
+     "Kitabdan götürülmüş cədvəl",
+     "Qəzetdə dərc olunmuş məqalə",
+     "Çayın dərinliyinin şəxsən ölçülməsi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "İkinci mənbəyə aid olan hansıdır?",
+    "opts": [
+     "Özümüzün çəkdiyimiz eskiz",
+     "Qəzetdə dərc olunmuş müsahibə",
+     "Çayda apardığımız ölçmə",
+     "Özümüzün keçirdiyimiz sorğu"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Toplanmış məlumatlar əsasən hansı üç üsulla təhlil edilir?",
+    "opts": [
+     "Lokal, regional, qlobal",
+     "Mətn, riyazi, qrafik",
+     "Ağız, əl, göz",
+     "Gündəlik, aylıq, illik"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Temperaturun aylar üzrə diaqramı hansı təhlil üsuludur?",
+    "opts": [
+     "Qrafik",
+     "Müsahibə",
+     "Xəyali",
+     "Mətn"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Cədvəldə saylarla verilən sorğu nəticəsi hansı üsula aiddir?",
+    "opts": [
+     "Eskiz",
+     "Riyazi",
+     "Mətn",
+     "Müşahidəsiz"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Ümumi tədqiqat ləvazimatına hansı aiddir?",
+    "opts": [
+     "Ştangen aləti",
+     "Rezin çəkmə",
+     "Qeyd dəftərçəsi",
+     "Yağışölçən"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Çayda ölçmə aparan tədqiqatçıya hansı xüsusi ləvazimat lazımdır?",
+    "opts": [
+     "Planşet oyunu",
+     "Yol nişanı",
+     "Rezin çəkmə",
+     "Teleskop"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Everestə qalxan alpinistlər nə üçün düşərgələr qururlar?",
+    "opts": [
+     "Neft axtarmaq üçün",
+     "Ticarət mərkəzi açmaq üçün",
+     "Meşə salmaq üçün",
+     "Hava şəraitinə uyğunlaşmaq üçün"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Saqarmata Milli Parkı nə məqsədlə yaradılıb?",
+    "opts": [
+     "Yeni şəhər salmaq",
+     "Faydalı qazıntı çıxarmaq",
+     "Təbiəti qorumaq",
+     "Sənayeni inkişaf etdirmək"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Dağ yamaclarındakı tullantılar düzənlikdəki insanlara necə təsir edir?",
+    "opts": [
+     "Sularla daşınıb su hövzələrini çirkləndirir",
+     "Havanı təmizləyir",
+     "Heç bir təsir göstərmir",
+     "Torpağın münbitliyini artırır"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Məktəb həyətində zibil hansı mənfi hala səbəb olur?",
+    "opts": [
+     "Havanın rütubətinin azalmasına",
+     "Quşların qorunmasına",
+     "Suyun təmizlənməsinə",
+     "Gəmiricilərin və həşəratların toplanmasına"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Çay sahilində tədqiqat zamanı əsas təhlükə hansıdır?",
+    "opts": [
+     "Sel və suya düşmə",
+     "Buzlaqda oksigen artımı",
+     "Metroda sıxlıq",
+     "Kosmik toz"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Tədqiqat nəticəsinə verilən cavablar necə olmalıdır?",
+    "opts": [
+     "Mövzudan kənar",
+     "Uzun və təxminlərə əsaslanan",
+     "Qısa və faktlara əsaslanan",
+     "Yalnız rəylərə əsaslanan"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Himalay dağları təxminən nə qədər məsafəyə uzanır?",
+    "opts": [
+     "2400 km",
+     "24 000 km",
+     "8849 km",
+     "240 km"
+    ],
+    "ans": 0,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-3-cetin": {
+  "id": "ksq6-3-cetin",
+  "code": "KSQ 3",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 3 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Çöl tədqiqatı – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 3,
+  "questions": [
+   {
+    "q": "“Turist malları mağazaları çox, yerli tələbat malları azdır”. Uyğun tədqiqat sualı hansıdır?",
+    "opts": [
+     "Şəhərdə hansı növ ticarət obyektləri var?",
+     "Turistlər hansı dildə danışır?",
+     "Harada nəqliyyat daha sıxdır?",
+     "Şəhərin havasını nə çirkləndirir?"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hansı sırada yalnız kəmiyyət məlumatları verilib?",
+    "opts": [
+     "Eskiz, fotoşəkil",
+     "Müsahibə, əhali sayı",
+     "Peyk şəkli, turist sayı",
+     "Piyadaların sayı, mağazaların sayı"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Hansı sırada yalnız keyfiyyət məlumatları verilib?",
+    "opts": [
+     "Fotoşəkil, müsahibə, eskiz",
+     "Fotoşəkil, əhali sayı, eskiz",
+     "Müsahibə, çayın eni, rəy",
+     "Temperatur, yağıntı, sürət"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Sorğuda 200 nəfərdən 12%-i velosipeddən istifadə edir. Bu neçə nəfərdir?",
+    "opts": [
+     "12",
+     "60",
+     "24",
+     "48"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Ölçmələr 10, 12, 14 °C-dir. Orta temperatur neçədir?",
+    "opts": [
+     "11 °C",
+     "36 °C",
+     "13 °C",
+     "12 °C"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Hər turist 8 kq zibil atarsa, 150 turist nə qədər zibil atar?",
+    "opts": [
+     "158 kq",
+     "1200 kq",
+     "120 kq",
+     "12 000 kq"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Küçədə tıxacı öyrənmək üçün ən uyğun üsul hansıdır?",
+    "opts": [
+     "Müxtəlif saatlarda avtomobilləri saymaq",
+     "Yağıntının miqdarını ölçmək",
+     "Bir dəfə gecə foto çəkmək",
+     "Qədim xəritəni öyrənmək"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Nəticələrin dəqiqliyini artırmağın yolu hansıdır?",
+    "opts": [
+     "Ölçmələri təkrar aparmaq",
+     "Yalnız bir ölçmə ilə kifayətlənmək",
+     "Alətsiz təxmin etmək",
+     "Uyğun olmayan nəticələri gizlətmək"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Nəticə tədqiqat sualına cavab vermirsə, nə etməli?",
+    "opts": [
+     "Sualı gizlədib nəticə uydurmalı",
+     "Rəqəmləri istənilən kimi dəyişməli",
+     "Planı və məlumatları yenidən yoxlamalı",
+     "Təqdimatı cavabsız bitirməli"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "“Bakıda nəqliyyat sıxlığını necə azaltmaq olar?” nə sayılır?",
+    "opts": [
+     "Kəmiyyət göstəricisi",
+     "İkinci mənbə",
+     "Tədqiqat sualı",
+     "Tədqiqat nəticəsi"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Meşədə tədqiqat aparan qrup üçün hansı davranış təhlükəlidir?",
+    "opts": [
+     "Təcili əlaqə nömrəsini götürmək",
+     "Qrupdan ayrılmamaq",
+     "Hava proqnozuna baxmaq",
+     "Tanımadığı bitkinin dadına baxmaq"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Alyaskada buzlaqların əriməsini öyrənmək üçün hansı məlumat ən faydalıdır?",
+    "opts": [
+     "Şəhər avtobuslarının rəngi",
+     "Ticarət mərkəzlərinin sayı",
+     "Müxtəlif illərin peyk şəkilləri",
+     "Bir turistin ad günü"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Milli park yaradıldıqdan sonra da çirklənmə davam edirsə, nə lazımdır?",
+    "opts": [
+     "Su nümunəsi götürməyi dayandırmaq",
+     "Turistlərə zibil atmağa icazə vermək",
+     "Parkın xəritəsini ləğv etmək",
+     "Tədqiqat aparıb tədbirlər görmək"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Saqarmata parkı UNESCO-nun Ümumdünya irsi siyahısına nə vaxt salınıb?",
+    "opts": [
+     "1997",
+     "1979",
+     "1961",
+     "2009"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Müsahibə və ölçmə apardıqdan sonra növbəti addım nədir?",
+    "opts": [
+     "Yeni mövzu seçib işi buraxmaq",
+     "Məlumatı qruplaşdırıb təhlil etmək",
+     "Təhlil etmədən nəticə yazmaq",
+     "Planı ilk dəfə tərtib etmək"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Çirklənmiş ərazinin xəritə-sxemi nəyi göstərməyə kömək edir?",
+    "opts": [
+     "Dağların yaranma fəslini",
+     "Zibilin harada çox toplandığını",
+     "Alpinistlərin adlarını",
+     "Tədqiqatçıların yaşını"
+    ],
+    "ans": 1,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-4-asan": {
+  "id": "ksq6-4-asan",
+  "code": "KSQ 4",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 4 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Kainatı seyr edirəm – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 4,
+  "questions": [
+   {
+    "q": "Bizim qalaktika necə adlanır?",
+    "opts": [
+     "Süd yolu",
+     "Günəş sistemi",
+     "Böyük Ayı",
+     "Andromeda"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Günəş nədir?",
+    "opts": [
+     "Kiçik asteroid",
+     "Yerin təbii peyki",
+     "İşıq və istilik şüalandıran ulduz",
+     "Soyuq planet"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Yerin təbii peyki hansıdır?",
+    "opts": [
+     "Venera",
+     "Ay",
+     "Mars",
+     "Günəş"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Kainatın yaranışı hesab edilən hadisə hansıdır?",
+    "opts": [
+     "Böyük partlayış",
+     "Günəş tutulması",
+     "Qabarma",
+     "Meteor yağışı"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Gecə və gündüzün növbələşməsinin səbəbi nədir?",
+    "opts": [
+     "Günəşin Yer ətrafında dövr etməsi",
+     "Yerin öz oxu ətrafında fırlanması",
+     "Ayın Yer ətrafında fırlanması",
+     "Yerin Günəş ətrafında dövr etməsi"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Yer öz oxu ətrafında tam dövrü nə qədər vaxta başa vurur?",
+    "opts": [
+     "365 günə",
+     "12 saata",
+     "30 günə",
+     "24 saata"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Yer hansı istiqamətdə fırlanır?",
+    "opts": [
+     "Şərqdən qərbə",
+     "Şimaldan cənuba",
+     "Qərbdən şərqə",
+     "Cənubdan şimala"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Günəş səhərlər hansı tərəfdən “çıxır”?",
+    "opts": [
+     "Qərbdən",
+     "Cənubdan",
+     "Şimaldan",
+     "Şərqdən"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Yerin formasına verilən ad hansıdır?",
+    "opts": [
+     "Konus",
+     "Kub",
+     "Silindr",
+     "Geoid"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Atmosferə daxil olub Yer səthinə düşən bərk cisim necə adlanır?",
+    "opts": [
+     "Meteorit",
+     "Planet",
+     "Ulduz",
+     "Peyk"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Xalq arasında “düşən ulduz” adlandırılan işıq izi nədir?",
+    "opts": [
+     "Komet nüvəsi",
+     "Meteor",
+     "Qalaktika",
+     "Süni peyk"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Planetlər hansı formaya malik soyuq səma cisimləridir?",
+    "opts": [
+     "Kub formalı",
+     "Lent formalı",
+     "Kürə formalı",
+     "Piramida formalı"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Ayda nə yoxdur?",
+    "opts": [
+     "Süxurlar",
+     "Kraterlər",
+     "Gecə və gündüz",
+     "Hava və atmosfer"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Qabarma və çəkilməni əsasən nə yaradır?",
+    "opts": [
+     "Güclü küləklər",
+     "Ayın cazibə qüvvəsi",
+     "Çayların axını",
+     "Vulkan püskürməsi"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Yerin oxu haradan keçir?",
+    "opts": [
+     "Yerin mərkəzindən",
+     "Yalnız ekvator boyunca",
+     "Ayın mərkəzindən",
+     "Günəşin səthindən"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "“Marslı” romanının müəllifi kimdir?",
+    "opts": [
+     "Baden Pauell",
+     "Aleksandr Bell",
+     "Endryu Ueyr",
+     "Əbu Reyhan Biruni"
+    ],
+    "ans": 2,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-4-orta": {
+  "id": "ksq6-4-orta",
+  "code": "KSQ 4",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 4 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Kainatı seyr edirəm – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 4,
+  "questions": [
+   {
+    "q": "Fəsillərin yaranmasının səbəbi hansıdır?",
+    "opts": [
+     "Yerin öz oxu ətrafında fırlanması",
+     "Meyilli oxla Günəş ətrafında hərəkət",
+     "Ayın Yer ətrafında fırlanması",
+     "Yerin Aya yaxınlaşıb uzaqlaşması"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Yer Günəş ətrafında tam dövrü nə qədər müddətə edir?",
+    "opts": [
+     "360 gün düz",
+     "365 gün 6 saat 9 dəqiqə",
+     "12 saat 25 dəqiqə",
+     "24 saat 56 dəqiqə"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Yerin oxu orbit müstəvisinə hansı bucaq altında meyillidir?",
+    "opts": [
+     "180°",
+     "90°",
+     "66,5°",
+     "23°-dən az"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Ekvatorda gündüzün uzunluğu ilboyu neçə saatdır?",
+    "opts": [
+     "24",
+     "6",
+     "18",
+     "12"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Şimal yarımkürəsində yay olanda Cənub yarımkürəsində hansı fəsil olur?",
+    "opts": [
+     "Yay",
+     "Payız",
+     "Qış",
+     "Yaz"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Yer hansı hissədə batıq, hansı hissədə qabarıqdır?",
+    "opts": [
+     "Şimalda batıq, cənubda qabarıq",
+     "Qütblərdə batıq, ekvatorda qabarıq",
+     "Şərqdə batıq, qərbdə qabarıq",
+     "Ekvatorda batıq, qütblərdə qabarıq"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Gün ərzində ən yüksək temperatur nə vaxt müşahidə olunur?",
+    "opts": [
+     "Günəş doğmazdan əvvəl",
+     "Gecə yarısında",
+     "Günəş yüksəkdə olan günorta saatlarında",
+     "Günəş batdıqdan çox sonra"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Ay Yerdən təqribən nə qədər məsafədədir?",
+    "opts": [
+     "20 min km",
+     "940 min km",
+     "38 min km",
+     "385 min km"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Ayın səthində kraterlərin çox olmasının səbəbi nədir?",
+    "opts": [
+     "Sıx meşələr",
+     "Atmosferin olmaması",
+     "Okeanların çoxluğu",
+     "Güclü yağışlar"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Qabarma prosesi təxminən hansı müddətdən bir təkrarlanır?",
+    "opts": [
+     "6 saat düz",
+     "1 il",
+     "12 saat 25 dəqiqə",
+     "24 gün"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Qabarma hündürlüyü 16 m-ə çatan yer hansıdır?",
+    "opts": [
+     "Fandi buxtası",
+     "Tuz gölü",
+     "Sarısu gölü",
+     "Xəzər sahili"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Ekvator ərazisində temperaturun yüksək olmasının səbəbi nədir?",
+    "opts": [
+     "Şüaların düz bucağa yaxın düşməsi",
+     "Gecələrin olmaması",
+     "Günəşə okeanların yaxın olması",
+     "Ayın cazibəsinin olmaması"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Peyklər mənşəyinə görə necə qruplaşdırılır?",
+    "opts": [
+     "Isti və soyuq",
+     "İri və parlaq",
+     "Daxili və xarici",
+     "Təbii və süni"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "2019-cu ildə Ayın görünməyən tərəfinə gəmi endirən ölkə hansıdır?",
+    "opts": [
+     "Hindistan",
+     "Rusiya",
+     "Yaponiya",
+     "Çin"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "2013-cü ildə güclü meteor partlaması harada baş verib?",
+    "opts": [
+     "Çelyabinsk vilayətində",
+     "Alyaskada",
+     "Arizona ştatında",
+     "Ankarada"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Dinozavrların məhvi ilə bağlı ən çox qəbul edilən versiya hansıdır?",
+    "opts": [
+     "Yerə meteor düşməsi",
+     "Ayın parçalanması",
+     "Günəşin tutulması",
+     "Güclü qabarma"
+    ],
+    "ans": 0,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-4-cetin": {
+  "id": "ksq6-4-cetin",
+  "code": "KSQ 4",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 4 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Kainatı seyr edirəm – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 4,
+  "questions": [
+   {
+    "q": "Yerin oxu orbit müstəvisinə perpendikulyar olsaydı, nə baş verərdi?",
+    "opts": [
+     "Fəsillər dəyişməzdi",
+     "Gecə-gündüz yaranmazdı",
+     "Ay tutulması olmazdı",
+     "Yer fırlanmazdı"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Yer öz oxu ətrafında fırlanmasaydı, hansı hadisə 24 saatda təkrarlanmazdı?",
+    "opts": [
+     "Yerin Günəş ətrafında dövrü",
+     "Ayın Yerdən uzaqlığı",
+     "Süxurların yaranması",
+     "Gecə ilə gündüzün növbələşməsi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "22 iyunda hansı yerdə gündüz daha uzundur?",
+    "opts": [
+     "60° şimal enliyində",
+     "30° cənub enliyində",
+     "Ekvatorda",
+     "60° cənub enliyində"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Dekabrda Şimal yarımkürəsi üçün hansı fikir doğrudur?",
+    "opts": [
+     "Yay fəsli hökm sürür",
+     "Gündüz hər yerdə 12 saatdır",
+     "Gündüzlər qısa, gecələr uzundur",
+     "Gündüzlər uzun, gecələr qısadır"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanda havanın Çaddan sərin olmasının səbəbi nədir?",
+    "opts": [
+     "Gecələrin heç olmaması",
+     "Günəşin ondan daha kiçik görünməsi",
+     "Ekvatora daha yaxın yerləşməsi",
+     "Günəş şüalarının daha kiçik bucaqla düşməsi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Bakıda və ondan xeyli şərqdəki şəhərdə Günəş necə çıxır?",
+    "opts": [
+     "Şərqdəki şəhərdə heç vaxt",
+     "Bakıda daha tez",
+     "Şərqdəki şəhərdə daha tez",
+     "Hər ikisində eyni anda"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Yer şərqdən qərbə fırlansaydı, nə müşahidə olunardı?",
+    "opts": [
+     "Gün 12 saat olardı",
+     "Günəş qərbdən çıxardı",
+     "Ay görünməzdi",
+     "Fəsillər yox olardı"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Meteoroidin Yer səthinə meteorit kimi çatması nə zaman mümkündür?",
+    "opts": [
+     "Böyük olub tam yanmadıqda",
+     "Kiçik olub tez yandıqda",
+     "Ayın arxasında qaldıqda",
+     "Atmosferə daxil olmadıqda"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Nə üçün Yerdən Ay müxtəlif formalarda görünür?",
+    "opts": [
+     "Yer ətrafında dövr edərkən işıqlı hissə fərqli görünür",
+     "Buludlar onu hər dəfə parçalayır",
+     "Ay hər gün formasını həqiqətən dəyişir",
+     "Ay özü işıq saçıb sönür"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Ayda gecə və gündüz temperaturunun kəskin fərqlənməsinin səbəbi nədir?",
+    "opts": [
+     "Sıx bitki örtüyü",
+     "Güclü küləklər",
+     "Okeanların genişliyi",
+     "Atmosferin olmaması"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Gəmi limana qabarma vaxtı girməyə üstünlük verir. Səbəb nədir?",
+    "opts": [
+     "Gecə gündüzə çevrilir",
+     "Suyun səviyyəsi yüksək olur",
+     "Külək tamamilə kəsilir",
+     "Suyun səviyyəsi aşağı olur"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Hansı fikir doğrudur?",
+    "opts": [
+     "Günəş sistemi yalnız ulduzlardan ibarətdir",
+     "Günəş sistemi Günəş və onun ətrafındakı cisimlərdir",
+     "Qalaktika Günəş sisteminin bir hissəsidir",
+     "Günəş Yerin ətrafında fırlanır"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Hansı hadisə Yerin Günəş ətrafında hərəkəti ilə bağlıdır?",
+    "opts": [
+     "Şəhərlər arasında saat fərqi",
+     "Günəşin hər səhər çıxması",
+     "Yazın yayla əvəz olunması",
+     "Axşamın düşməsi"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Cənub qütbünə yaxınlaşdıqca iyun ayında nə artır?",
+    "opts": [
+     "Şüaların düşmə bucağı",
+     "Havanın temperaturu",
+     "Gündüzün uzunluğu",
+     "Gecənin uzunluğu"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Nə üçün qütblərə yaxın ərazilər az istilik alır?",
+    "opts": [
+     "Şüalar düz bucaq altında düşür",
+     "Şüalar maili düşüb geniş sahəyə yayılır",
+     "Qütblərə Günəş işığı heç çatmır",
+     "Qütblər Günəşdən milyon dəfə uzaqdır"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Günəşlə Yer haqqında hansı müqayisə doğrudur?",
+    "opts": [
+     "Günəş planet, Yer ulduzdur",
+     "Hər ikisi ulduzdur",
+     "Günəş ulduz, Yer planetdir",
+     "Hər ikisi peykdir"
+    ],
+    "ans": 2,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-5-asan": {
+  "id": "ksq6-5-asan",
+  "code": "KSQ 5",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 5 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Təbiəti kəşf edirəm – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 5,
+  "questions": [
+   {
+    "q": "Yerin üst bərk qatı necə adlanır?",
+    "opts": [
+     "Atmosfer",
+     "Biosfer",
+     "Hidrosfer",
+     "Litosfer"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Yeri əhatə edən hava təbəqəsi hansıdır?",
+    "opts": [
+     "Litosfer",
+     "Biosfer",
+     "Atmosfer",
+     "Hidrosfer"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Yerin su təbəqəsi necə adlanır?",
+    "opts": [
+     "Atmosfer",
+     "Litosfer",
+     "Hidrosfer",
+     "Troposfer"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Canlıların yaşadığı təbəqə hansıdır?",
+    "opts": [
+     "Biosfer",
+     "Stratosfer",
+     "Nüvə",
+     "Mantiya"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hidrosferə hansı aiddir?",
+    "opts": [
+     "Bulud olmayan hava",
+     "Dağlar",
+     "Süxurlar",
+     "Buzlaqlar"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Yer səthindəki bütün nahamarlıqların cəmi necə adlanır?",
+    "opts": [
+     "Dövran",
+     "Torpaq",
+     "İqlim",
+     "Relyef"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Torpaq Yerin hansı qatıdır?",
+    "opts": [
+     "Üst münbit qatı",
+     "Qaz qatı",
+     "Mərkəzi qatı",
+     "Su qatı"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Havanın üfüqi istiqamətdə hərəkəti necə adlanır?",
+    "opts": [
+     "Rütubət",
+     "Külək",
+     "Yağıntı",
+     "Buxarlanma"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Havadakı su buxarı necə adlanır?",
+    "opts": [
+     "Külək",
+     "Rütubət",
+     "Dolu",
+     "Təzyiq"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Gözlə görünməyən canlılar necə adlanır?",
+    "opts": [
+     "Süxurlar",
+     "Mikroorqanizmlər",
+     "Yırtıcılar",
+     "Otyeyənlər"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Bitkilər günəş enerjisindən istifadə edib üzvi maddə yaradır. Bu proses hansıdır?",
+    "opts": [
+     "Fotosintez",
+     "Aşınma",
+     "Buxarlanma",
+     "Qabarma"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Fotosintez zamanı ətraf mühitə hansı qaz yayılır?",
+    "opts": [
+     "Neon",
+     "Karbon qazı",
+     "Hidrogen",
+     "Oksigen"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Tuz gölü hansı ölkədədir?",
+    "opts": [
+     "Braziliya",
+     "Nepal",
+     "Türkiyə",
+     "Misir"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Dünyanın ən böyük səhrası kimi göstərilən hansıdır?",
+    "opts": [
+     "Amazon",
+     "Himalay",
+     "Sahara",
+     "Menabe"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "“Planetin ağciyərləri” adlandırılan meşələr hansılardır?",
+    "opts": [
+     "Amazon meşələri",
+     "Duzdağ meşələri",
+     "Sahara kolluqları",
+     "Sibir tundrası"
+    ],
+    "ans": 0,
+    "pts": 9
+   },
+   {
+    "q": "Manqr meşələri harada yayılır?",
+    "opts": [
+     "Qütb buzlaqlarının üstündə",
+     "Su ilə qurunun kəsişdiyi sahillərdə",
+     "Uca dağ zirvələrində",
+     "Quraq səhra mərkəzində"
+    ],
+    "ans": 1,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-5-orta": {
+  "id": "ksq6-5-orta",
+  "code": "KSQ 5",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 5 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Təbiəti kəşf edirəm – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 5,
+  "questions": [
+   {
+    "q": "Külək, bulud və yağıntı atmosferin hansı qatında yaranır?",
+    "opts": [
+     "Kosmosda",
+     "Litosferdə",
+     "Troposferdə",
+     "Ən üst qatında"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Atmosferin əhəmiyyətinə hansı aiddir?",
+    "opts": [
+     "Faydalı qazıntı yaratması",
+     "Meteoritlərin qarşısını alması",
+     "Okeanları duzlandırması",
+     "Zəlzələ törətməsi"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Zəlzələ və vulkanlar hansı təbəqədə baş verir?",
+    "opts": [
+     "Atmosferin üst qatında",
+     "Buzlaqlarda",
+     "Litosferdə",
+     "Biosferin canlılarında"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Süxurlar hansı amillərin təsiri ilə aşınır?",
+    "opts": [
+     "Yalnız mikroskop işığı",
+     "Peyk, komet, ulduz",
+     "Külək, su və buz",
+     "Miqyas, plan, xəritə"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Torpaq necə əmələ gəlir?",
+    "opts": [
+     "Dəniz suyunun buxarlanıb duz qoyması ilə",
+     "Buludların soyuyub qara çevrilməsi ilə",
+     "Çürüntülərin aşınmış süxurlara qarışması ilə",
+     "Meteoritlərin kosmosdan düşməsi ilə"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Hansı göllərin suyu adətən içməli olur?",
+    "opts": [
+     "Axarı olan göllərin",
+     "Dənizlə birləşən göllərin",
+     "Bütün şoran göllərin",
+     "Axarı olmayan göllərin"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hündürlük artdıqca havanın temperaturu necə dəyişir?",
+    "opts": [
+     "Aşağı düşür",
+     "Dəyişmir",
+     "Yüksəlir",
+     "Kəskin artır"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Ekvatordan qütblərə doğru temperatur necə dəyişir?",
+    "opts": [
+     "Azalır",
+     "Artır",
+     "Sabit qalır",
+     "İki dəfə artır"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Tuz gölünün qurumasının səbəbi nədir?",
+    "opts": [
+     "Göldən çoxlu çayın başlaması",
+     "Qışda yağıntının həddən artıq olması",
+     "Flaminqoların gölə gəlməsi",
+     "Ona tökülən çaylardan suvarmada istifadə"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Yayda Tuz gölünün rənginin dəyişməsi nə ilə bağlıdır?",
+    "opts": [
+     "Suyun şirinləşməsi ilə",
+     "Duzun miqdarının artması ilə",
+     "Buzların əriməsi ilə",
+     "Balıqların çoxalması ilə"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Yer kürəsində oksigenin əsas mənbəyi hansıdır?",
+    "opts": [
+     "Dağlardakı süxurlar",
+     "Okeanlardakı yosunlar",
+     "Qütblərdəki buzlar",
+     "Səhralardakı qumlar"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Su dövranını hərəkətə gətirən əsas enerji mənbəyi nədir?",
+    "opts": [
+     "Günəş",
+     "Ay",
+     "Vulkanlar",
+     "Küləkli buludlar"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Su dövranının ilkin mərhələsi hansıdır?",
+    "opts": [
+     "Çay axını",
+     "Yeraltı axın",
+     "Yağıntı",
+     "Buxarlanma"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Fotosintez hansı ərazidə daha intensivdir?",
+    "opts": [
+     "Mərkəzi Asiya səhralarında",
+     "Amazon meşələrində",
+     "Şimali Afrika səhrasında",
+     "Qütbətrafı buzlaqlarda"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Manqr meşələrinin sahillər üçün faydası nədir?",
+    "opts": [
+     "Dalğaları gücləndirir",
+     "Balıqları uzaqlaşdırır",
+     "Sahildəki suyu qurudur",
+     "Sahilləri dalğalardan qoruyur"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Amerikada 1991-ci ildə qurulan qapalı təcrübə laboratoriyası necə adlanır?",
+    "opts": [
+     "NASA-2",
+     "Saqarmata",
+     "Change-4",
+     "Biosfer-2"
+    ],
+    "ans": 3,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-5-cetin": {
+  "id": "ksq6-5-cetin",
+  "code": "KSQ 5",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 5 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Təbiəti kəşf edirəm – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 5,
+  "questions": [
+   {
+    "q": "“Biosfer-2” təcrübəsi nəyi göstərdi?",
+    "opts": [
+     "Küləyin bitkilər üçün rolu yoxdur",
+     "Canlılar susuz və qidasız yaşaya bilir",
+     "Qapalı mühitdə problem yaranmır",
+     "Təbii sistemi süni yaratmaq çox çətindir"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "“Biosfer-2”də süni küləyin təbii küləkdən fərqli olması nəyə səbəb oldu?",
+    "opts": [
+     "Günəşin tutulmasına",
+     "Okeanın duzlanmasına",
+     "Ağac budaqlarının qırılmasına",
+     "Dağların yaranmasına"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Meşə tamamilə qırılsa, ilk növbədə hansı zəncirvari nəticə gözlənilir?",
+    "opts": [
+     "Torpaq yuyulur, canlılar yaşayış yerini itirir",
+     "Relyef yox olur, iqlim dəyişmir",
+     "Torpaq münbitləşir, canlılar çoxalır",
+     "Oksigen artır, rütubət yüksəlir"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hansı zəncir süxur dövranına uyğundur?",
+    "opts": [
+     "Parçalanma – daşınma – toplanma",
+     "Sual – plan – təqdimat",
+     "Doğulma – böyümə – təhsil",
+     "Buxarlanma – donma – uçma"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Qida zəncirinin düzgün ardıcıllığı hansıdır?",
+    "opts": [
+     "Dovşan – bitki – tülkü",
+     "Tülkü – dovşan – bitki",
+     "Bitki – tülkü – dovşan",
+     "Bitki – dovşan – tülkü"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Qütbətrafı ərazilərdə fotosintez nə üçün zəifdir?",
+    "opts": [
+     "Günəş şüaları düz bucaqla düşür",
+     "Bitki örtüyü həddən artıq sıxdır",
+     "Uzun müddət qaranlıq və soyuq olur",
+     "Oksigen həddən artıq azalır"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Manqr meşələrinin qırılması qlobal istiləşməni niyə sürətləndirər?",
+    "opts": [
+     "Dəniz suyu tam şirinləşər",
+     "Günəş Yerə yaxınlaşar",
+     "Karbon qazının udulması azalar",
+     "Ayın cazibəsi artar"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Sahara süxurlarının kiçik hissələrə parçalanmasına nə səbəb olur?",
+    "opts": [
+     "Gecə-gündüz temperaturunun kəskin fərqi",
+     "İlboyu davam edən şaxta",
+     "Sıx meşə köklərinin çoxluğu",
+     "Daim yağan güclü leysanlar"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Axarsız göl quraq iqlimdə yerləşirsə, suyu necə olar?",
+    "opts": [
+     "Buz halında",
+     "Duzlu",
+     "Şirin",
+     "Tamamilə duzsuz"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Komponentlərdən birinin dəyişməsi digərlərinə təsir edir. Səbəb nədir?",
+    "opts": [
+     "Onlar bir-birindən tam asılı deyil",
+     "Hamısı litosferin hissəsidir",
+     "Hamısı canlı komponentdir",
+     "Onlar təbii sistemdə bir-birinə bağlıdır"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Hansı cütlükdə hər iki komponent cansızdır?",
+    "opts": [
+     "Bitki və torpaqda yaşayan qurd",
+     "Heyvan və relyef",
+     "Bakteriya və hava",
+     "Süxur və su"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Biosfer haqqında hansı fikir doğrudur?",
+    "opts": [
+     "Yalnız cansız cisimlərdən ibarətdir",
+     "Digər üç təbəqənin təmasda olduğu yerləri əhatə edir",
+     "Yalnız Yerin mərkəzində yerləşir",
+     "Atmosferdən tamamilə ayrıdır"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Dağın ətəyindən zirvəsinə qalxan turist nəyi hiss edər?",
+    "opts": [
+     "Temperaturun sabit qalmasını",
+     "Gündüzün gecəyə çevrilməsini",
+     "Havanın getdikcə soyumasını",
+     "Havanın getdikcə istiləşməsini"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Yumşaq və bərk süxurlar haqqında hansı fikir doğrudur?",
+    "opts": [
+     "Bərk süxurlara daha çox dağlıq relyefdə rast gəlinir",
+     "Bərk süxurlar yalnız okean səthində olur",
+     "Yumşaq süxurlar ən uca dağları yaradır",
+     "Süxurun bərkliyinin relyefə təsiri yoxdur"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Çaylar hansı əlaqələndirici rolu oynayır?",
+    "opts": [
+     "Yalnız Ay ilə Günəşi birləşdirir",
+     "Atmosfer, litosfer və hidrosferi əlaqələndirir",
+     "Biosferi Yerdən ayırır",
+     "Yalnız iki qalaktikanı birləşdirir"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Lokal təbii sistemə nümunə hansıdır?",
+    "opts": [
+     "Dünya okeanı",
+     "Manqr meşəsi",
+     "Günəş sistemi",
+     "Bütün Yer kürəsi"
+    ],
+    "ans": 1,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-6-asan": {
+  "id": "ksq6-6-asan",
+  "code": "KSQ 6",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 6 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Yurdumuzun təbiətinə səyahət – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 6,
+  "questions": [
+   {
+    "q": "Azərbaycanın ən uzun çayı hansı cütlükdə verilib?",
+    "opts": [
+     "Pirsaat və Sumqayıt",
+     "Samur və Qanıx",
+     "Tərtər və Qabırrı",
+     "Kür və Araz"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Kür çayı hara tökülür?",
+    "opts": [
+     "Qara dənizə",
+     "Xəzər dənizinə",
+     "Aralıq dənizinə",
+     "Sarısu gölünə"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Araz çayı hansı çaya tökülür?",
+    "opts": [
+     "Kürə",
+     "Samura",
+     "Qanığa",
+     "Tərtərə"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanda ən böyük göl hansıdır?",
+    "opts": [
+     "Maral göl",
+     "Sarısu",
+     "Böyük Alagöl",
+     "Göygöl"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Böyük Qafqazın ən uca zirvəsi hansıdır?",
+    "opts": [
+     "Qapıcıq",
+     "Bazardüzü",
+     "Everest",
+     "Kömürköy"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Kiçik Qafqazın ən uca zirvəsi hansıdır?",
+    "opts": [
+     "Qapıcıq",
+     "Şahdağ",
+     "Kömürköy",
+     "Bazardüzü"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Talış dağlarının ən uca zirvəsi hansıdır?",
+    "opts": [
+     "Gamış",
+     "Bazardüzü",
+     "Qapıcıq",
+     "Kömürköy"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Ölkəmizi şərqdən hansı dəniz əhatə edir?",
+    "opts": [
+     "Qırmızı",
+     "Aralıq",
+     "Xəzər",
+     "Qara"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Dəmirağac əsasən hansı bölgənin meşələrində bitir?",
+    "opts": [
+     "Şirvan",
+     "Qobustan",
+     "Abşeron",
+     "Lənkəran"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Kür boyunca yayılan sıx meşələr necə adlanır?",
+    "opts": [
+     "Amazon cəngəlliyi",
+     "İynəyarpaqlı tayqa",
+     "Manqr meşələri",
+     "Tuqay meşələri"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Duzdağ mağarası harada yerləşir?",
+    "opts": [
+     "Naxçıvanda",
+     "Lənkəranda",
+     "Qubada",
+     "Zaqatalada"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Rəngli dağları ilə tanınan yer hansıdır?",
+    "opts": [
+     "Ucar",
+     "Neftçala",
+     "Xızı",
+     "Salyan"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Şirvan qoruğu hansı heyvanı qorumaq üçün yaradılıb?",
+    "opts": [
+     "Bəbir",
+     "Canavar",
+     "Ceyran",
+     "Flaminqo"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Xəzərin nadir balıqlarından biri hansıdır?",
+    "opts": [
+     "Sazan",
+     "Forel",
+     "Nərə",
+     "Köpəkbalığı"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Çay plantasiyaları ilə məşhur bölgə hansıdır?",
+    "opts": [
+     "Abşeron",
+     "Lənkəran",
+     "Naxçıvan",
+     "Qobustan"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Qızılağac Milli Parkı əsasən nə ilə tanınır?",
+    "opts": [
+     "Köçəri quşlarla",
+     "Uca zirvələri ilə",
+     "Qayaüstü rəsmlərlə",
+     "Duz mağaraları ilə"
+    ],
+    "ans": 0,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-6-orta": {
+  "id": "ksq6-6-orta",
+  "code": "KSQ 6",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 6 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Yurdumuzun təbiətinə səyahət – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 6,
+  "questions": [
+   {
+    "q": "Böyük Qafqaz dağları ölkəni nədən qoruyur?",
+    "opts": [
+     "Günəş şüalarından",
+     "Soyuq küləklərdən",
+     "İsti bulaqlardan",
+     "Xəzərin rütubətindən"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Xızı dağlarının qırmızımtıl rənginə nə səbəb olur?",
+    "opts": [
+     "Daimi qar örtüyü",
+     "Süxurlardakı dəmirli birləşmələr",
+     "Qayaları örtən duz qatı",
+     "Sıx palıd meşələri"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Kür və Araz hansı ölkənin ərazisindən başlayır?",
+    "opts": [
+     "İran",
+     "Türkiyə",
+     "Rusiya",
+     "Ermənistan"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Kür və Araz ən çox hansı fəsildə bol sulu olur?",
+    "opts": [
+     "Yazda",
+     "Yayda",
+     "Qışda",
+     "Payızda"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Kür-Araz düzənliyinin iqlimi necədir?",
+    "opts": [
+     "İlboyu şaxtalı və qarlı",
+     "İlboyu rütubətli və leysanlı",
+     "Yayı isti, qışı mülayim, yağıntısı az",
+     "Yayı sərin, qışı sərt, yağıntısı bol"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Kür-Araz düzənliyi hansı istiqamətə meyillidir?",
+    "opts": [
+     "Şimala, Bazardüzünə tərəf",
+     "Kiçik Qafqaza tərəf",
+     "Türkiyəyə tərəf",
+     "Xəzər dənizinə tərəf"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Naxçıvana ildə təxminən nə qədər yağıntı düşür?",
+    "opts": [
+     "1600 mm",
+     "2710 mm",
+     "27 mm",
+     "271 mm"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Lənkəranda hansı meyvələr geniş becərilir?",
+    "opts": [
+     "Sitrus meyvələri",
+     "Yalnız alma",
+     "Yalnız ərik",
+     "Xurma palması"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Talış dağlarında yağıntı ən çox harada və nə vaxt düşür?",
+    "opts": [
+     "Düzənliyə qovuşan hissədə, əsasən qışda",
+     "Yüksək zirvələrdə, əsasən yayda",
+     "Hər yerdə eyni, yalnız yazda",
+     "Cənub yamacında, yalnız yayda"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Xəzər dənizi Azərbaycanı hansı küləklərdən qoruyur?",
+    "opts": [
+     "Atlantikdən gələn rütubətli küləklərdən",
+     "Qafqazdan əsən dağ küləklərindən",
+     "Mərkəzi Asiyadan gələn quru küləklərdən",
+     "Kür boyunca əsən sərin küləklərdən"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Kiçik Qafqazda meşələrin yaranmasında hansı havanın rolu var?",
+    "opts": [
+     "Mərkəzi Asiyanın tozlu havasının",
+     "Qütbdən gələn quru havanın",
+     "Atlantikdən gələn rütubətli havanın",
+     "Saharadan gələn quru havanın"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Duzdağdakı mağara nə ilə əhəmiyyətlidir?",
+    "opts": [
+     "İsti bulaqlarının olması ilə",
+     "Köçəri quşların qışlaması ilə",
+     "Sitrus bağlarının salınması ilə",
+     "Duzun müalicəvi əhəmiyyəti ilə"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Şirvan qoruğu neçənci ildə yaradılıb?",
+    "opts": [
+     "1976",
+     "1997",
+     "1907",
+     "1961"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Sarısu gölü hansı çayla əlaqəlidir?",
+    "opts": [
+     "Tərtər",
+     "Kür",
+     "Samur",
+     "Qanıx"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Qarabağ dağlarından başlayan çaylar hansı istiqamətlərə axır?",
+    "opts": [
+     "Qərbə və şimala",
+     "Yalnız qərbə",
+     "Şərqə və cənuba",
+     "Yalnız şimala"
+    ],
+    "ans": 2,
+    "pts": 9
+   },
+   {
+    "q": "Lənkəran dağətəklərindəki bulaqların xüsusiyyəti nədir?",
+    "opts": [
+     "Çoxu istidir",
+     "Hamısı duz mədənidir",
+     "Neftlə qarışıqdır",
+     "İlboyu donmuş olur"
+    ],
+    "ans": 0,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-6-cetin": {
+  "id": "ksq6-6-cetin",
+  "code": "KSQ 6",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 6 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Yurdumuzun təbiətinə səyahət – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 6,
+  "questions": [
+   {
+    "q": "Ucarda 36 °C istilik olarkən Şahdağda qar olmasının əsas səbəbi nədir?",
+    "opts": [
+     "Coğrafi uzunluq fərqi",
+     "Hündürlük fərqi",
+     "Əhali sayının fərqi",
+     "Saat qurşağı fərqi"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Keçmişdə Şirvanda ceyranların azalmasına nə səbəb oldu?",
+    "opts": [
+     "Sürülərin gətirilməsi və canavarların artması",
+     "Duz mədənlərinin açılması",
+     "Manqr meşələrinin qırılması",
+     "Göllərin həddən artıq dolması"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Şirvan düzündə qoruq yaradılmazdan əvvəl neçə baş ceyran qalmışdı?",
+    "opts": [
+     "7700",
+     "77",
+     "7",
+     "770"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Tuqay meşələri nə üçün “Azərbaycanın Amazon meşələri” adlanır?",
+    "opts": [
+     "Çox sıx və keçilməz olduğu üçün",
+     "Uca dağ zirvələrində yerləşdiyi üçün",
+     "Yalnız palmalardan ibarət olduğu üçün",
+     "Amazon çayı ilə suvarıldığı üçün"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Tuqay meşələrinin qırılmasının nəticəsi hansı olub?",
+    "opts": [
+     "Heyvanların növü və sayı çoxalıb",
+     "Kür çayı tamamilə duzlaşıb",
+     "Torpaqların münbitliyi kəskin artıb",
+     "Bəzi heyvanlar yoxa çıxıb, torpaq pisləşib"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Tuqay meşələrinin Kür boyunca yayılmasını nə ilə izah etmək olar?",
+    "opts": [
+     "Torpaqların rütubətli olması ilə",
+     "Ərazinin yüksək dağlıq olması ilə",
+     "Süxurlarda duzun çox olması ilə",
+     "Havanın daim şaxtalı olması ilə"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Hansı cütlük düzgün deyil?",
+    "opts": [
+     "Kömürköy – Talış dağları",
+     "Duzdağ – Naxçıvan",
+     "Bazardüzü – Böyük Qafqaz",
+     "Qapıcıq – Talış dağları"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Kür dağlıq hissədən düzənliyə çıxanda axını necə dəyişir?",
+    "opts": [
+     "Geriyə dönür",
+     "Sürətlənir",
+     "Yavaşıyır",
+     "Tamamilə dayanır"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Kür və Araz hansı istiqamətdə, əsasən, axır və nəyə görə?",
+    "opts": [
+     "Dağlara doğru, cazibəyə görə",
+     "Şimala doğru, Qütb ulduzuna görə",
+     "Xəzərə doğru, relyefin alçalmasına görə",
+     "Türkiyəyə doğru, küləklərə görə"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Lənkəranın rəngarəng təbiəti hansı yaxınlıqla bağlıdır?",
+    "opts": [
+     "Yalnız geniş duz çöllərinin olması",
+     "Səhra, buzlaq və okeanın yaxınlığı",
+     "Yalnız iri sənaye şəhərlərinin olması",
+     "Dağ, düzənlik və dənizin bir-birinə yaxınlığı"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Meşədə ağac gövdələrinin mamır bağlaması nəyin əlamətidir?",
+    "opts": [
+     "Havanın çox quru olmasının",
+     "Torpağın duzlu olmasının",
+     "Rütubətin çox olmasının",
+     "Güclü neft ehtiyatının"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Yağıntının miqdarı dağlarda hündürlüyə görə necə dəyişir?",
+    "opts": [
+     "Müəyyən hündürlüyə qədər artır, sonra azalır",
+     "Ətəkdən zirvəyə qədər heç dəyişmir",
+     "Zirvəyə qədər durmadan artır",
+     "Yalnız durmadan azalır"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Kür-Araz düzənliyində bitki örtüyünün kasıb olmasının səbəbi nədir?",
+    "opts": [
+     "Havanın həmişə soyuq olması",
+     "Yağıntının az olması",
+     "Günəş işığının çatmaması",
+     "Hündürlüyün 4000 m olması"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Talış dağları ölkəyə hansı tərəfdən gələn isti küləklərin qarşısını qismən alır?",
+    "opts": [
+     "Şimaldan",
+     "Qərbdən",
+     "Cənubdan",
+     "Şimal-qərbdən"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Hansı amil Azərbaycan təbiətinin formalaşmasına aid deyil?",
+    "opts": [
+     "Ərazidən axan çaylar",
+     "Əhalinin danışdığı dil",
+     "Dəniz sahilində yerləşməsi",
+     "Sərhəd boyu uzanan dağlar"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Sarısu gölünə çoxlu köçəri quşun gəlməsinin səbəbi nədir?",
+    "opts": [
+     "Uca qayalıqlar",
+     "Duz mağaraları",
+     "Qalın qar örtüyü",
+     "Qamışlıq və bataqlıqlar"
+    ],
+    "ans": 3,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-7-asan": {
+  "id": "ksq6-7-asan",
+  "code": "KSQ 7",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 7 (Asan)",
+  "level": "Asan",
+  "icon": "📗",
+  "desc": "Dünya bizim evimizdir – asan səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 7,
+  "questions": [
+   {
+    "q": "Cəmiyyətin əsasını nə təşkil edir?",
+    "opts": [
+     "Bank",
+     "Bələdiyyə",
+     "Ailə",
+     "Şirkət"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Dövlətin əsas qanunu necə adlanır?",
+    "opts": [
+     "Konstitusiya",
+     "Nizamnamə",
+     "Büdcə",
+     "Müqavilə"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Fərdlərin birliyi nəyi təşkil edir?",
+    "opts": [
+     "Biosferi",
+     "Relyefi",
+     "Təbii sistemi",
+     "Cəmiyyəti"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Ortaq xüsusiyyətləri olan sosial birlik necə adlanır?",
+    "opts": [
+     "Kollec",
+     "Şirkət",
+     "Peyk",
+     "Millət"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "QHT nədir?",
+    "opts": [
+     "Qeyri-hökumət təşkilatı",
+     "Qanunvericilik hüquq təsisatı",
+     "Qlobal hava təbəqəsi",
+     "Qədim həmkarlar təşkilatı"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "“Qrinpis” təşkilatının məqsədi nədir?",
+    "opts": [
+     "Neft hasil etmək",
+     "Təbii mühiti qorumaq",
+     "Vergi toplamaq",
+     "Telefon istehsal etmək"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycanda dövlət dili hansıdır?",
+    "opts": [
+     "Rus dili",
+     "İngilis dili",
+     "Azərbaycan dili",
+     "Ərəb dili"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Dövlət rəmzlərinə hansı aiddir?",
+    "opts": [
+     "Pul, bank, birja",
+     "Bayraq, gerb, himn",
+     "Məktəb, park, stadion",
+     "Plan, xəritə, qlobus"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Telefonu 1876-cı ildə kim ixtira edib?",
+    "opts": [
+     "Aleksandr Bell",
+     "Eratosfen",
+     "Baden Pauell",
+     "Endryu Ueyr"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Skaut hərəkatının banisi kimdir?",
+    "opts": [
+     "Hekatey",
+     "Biruni",
+     "Aleksandr Bell",
+     "Baden Pauell"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Novruzun ilk çərşənbəsi necə adlanır?",
+    "opts": [
+     "Od çərşənbəsi",
+     "Torpaq çərşənbəsi",
+     "Su çərşənbəsi",
+     "Yel çərşənbəsi"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Bələdiyyə üzvləri necə seçilir?",
+    "opts": [
+     "Seçki yolu ilə",
+     "İmtahansız təyinatla",
+     "İrsən",
+     "Püşk atmaqla"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "SOCAR hansı sahədə fəaliyyət göstərir?",
+    "opts": [
+     "Toxuculuq",
+     "Turizm düşərgələri",
+     "Neft və qaz",
+     "Kitab nəşri"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Türkiyədə “Çocuk bayramı” nə vaxt qeyd olunur?",
+    "opts": [
+     "9 may",
+     "23 aprel",
+     "20 mart",
+     "1 iyun"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Vətəndaşların dövlət büdcəsinə ödədiyi pul necə adlanır?",
+    "opts": [
+     "Müavinət",
+     "Təqaüd",
+     "Pensiya",
+     "Vergi"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Cəmiyyətdə peşə bacarıqlarını inkişaf etdirən əsas təhsil ocağı hansıdır?",
+    "opts": [
+     "Düşərgə",
+     "Universitet",
+     "Muzey",
+     "Uşaq bağçası"
+    ],
+    "ans": 1,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-7-orta": {
+  "id": "ksq6-7-orta",
+  "code": "KSQ 7",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 7 (Orta)",
+  "level": "Orta",
+  "icon": "📗",
+  "desc": "Dünya bizim evimizdir – orta səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 7,
+  "questions": [
+   {
+    "q": "Ailə nəyin əsasında birgə yaşayan sosial qrupdur?",
+    "opts": [
+     "Eyni iş yerində çalışma",
+     "Onlayn tanışlıq",
+     "Eyni sinifdə oxuma",
+     "Nikah və ya qan qohumluğu"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Hindistanda hansı ailə sistemi geniş yayılıb?",
+    "opts": [
+     "Valideynsiz yaşayan şagirdlər qrupu",
+     "Bir neçə ailənin bir evdə yaşadığı birgə ailə",
+     "Yalnız bir nəfərdən ibarət ailə",
+     "Ancaq uşaqsız gənc ailə"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Fərd haqqında hansı fikir doğrudur?",
+    "opts": [
+     "Həm bioloji, həm sosial varlıqdır",
+     "Cəmiyyətdən tam asılı deyil",
+     "Yalnız bioloji varlıqdır",
+     "Digər fərdlərlə tam eynidir"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Dövlətin əsas vəzifələrinə hansı aiddir?",
+    "opts": [
+     "Hər kəsə eyni peşə seçmək",
+     "Ailələrin adət-ənənəsini yazmaq",
+     "Qəbul etdiyi qanunlara əməl etməmək",
+     "Sərhədləri və təhlükəsizliyi qorumaq"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Dövlət vəzifələrini yerinə yetirmək üçün vəsaiti əsasən haradan toplayır?",
+    "opts": [
+     "Yalnız reklam satışından",
+     "Ailə hədiyyələrindən",
+     "Vergilərdən",
+     "Skaut üzvlük haqlarından"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Bələdiyyənin gördüyü işlərə hansı aiddir?",
+    "opts": [
+     "Konstitusiyanın qəbulu",
+     "Diplomatik səfirlik açılması",
+     "Sərhəd qoşunlarının idarəsi",
+     "Abadlıq və yolların təmiri"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "İşçilərin sosial hüquqlarını müəssisədə hansı təşkilat qoruyur?",
+    "opts": [
+     "Həmkarlar təşkilatı",
+     "Universitetlər birliyi",
+     "Skaut düşərgəsi",
+     "Türk Şurası"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Azərbaycan Skautları Assosiasiyası nə vaxt təsis olunub?",
+    "opts": [
+     "1997",
+     "2009",
+     "1907",
+     "1961"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Skautçuların devizi hansıdır?",
+    "opts": [
+     "Təbiətdən hər şeyi götürək",
+     "Hər gün yeni rekord vuraq",
+     "Hər gün bir xeyirxah iş görək",
+     "Yalnız özümüzü düşünək"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "“Qrinpis” hərəkatı hansı etirazlarla yaranıb?",
+    "opts": [
+     "Nepalda dağ turizmi",
+     "Londonda telefon sınaqları",
+     "Alyaska yaxınlığındakı nüvə sınaqları",
+     "Ankarada bayram tədbirləri"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Türkdilli Dövlətlərin Əməkdaşlıq Şurası nə vaxt yaradılıb?",
+    "opts": [
+     "2009",
+     "1920",
+     "1997",
+     "1971"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "TDT-nin birgə layihəsinə nümunə hansıdır?",
+    "opts": [
+     "Saqarmata parkı",
+     "Ortaq türk əlifbası",
+     "Biosfer-2 laboratoriyası",
+     "Change-4 aparatı"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Novruzun dördüncü çərşənbəsindən sonra insanlar nəyə başlayır?",
+    "opts": [
+     "Buz ovuna",
+     "Qış tədarükünə",
+     "Əkin işlərinə",
+     "Məhsul bayramına"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "Alman ailələrində 18 yaşlı övladlar, əsasən, nə edir?",
+    "opts": [
+     "Uşaq bağçasına gedir",
+     "Təhsildən tam uzaqlaşır",
+     "Mütləq birgə ailədə qalır",
+     "Müstəqil mövqe qurmağa başlayır"
+    ],
+    "ans": 3,
+    "pts": 8
+   },
+   {
+    "q": "Vətəndaşın vəzifəsinə hansı aiddir?",
+    "opts": [
+     "Vergidən yayınmaq",
+     "Qanunlara riayət etmək",
+     "Ətraf mühiti çirkləndirmək",
+     "Dövlət rəmzlərini dəyişmək"
+    ],
+    "ans": 1,
+    "pts": 9
+   },
+   {
+    "q": "Diplomatik əlaqələr əsasən hansı münasibətləri ifadə edir?",
+    "opts": [
+     "Ailədaxili",
+     "Siyasi",
+     "Astronomik",
+     "Geoloji"
+    ],
+    "ans": 1,
+    "pts": 9
+   }
+  ]
+ },
+ "ksq6-7-cetin": {
+  "id": "ksq6-7-cetin",
+  "code": "KSQ 7",
+  "kind": "Kiçik Summativ Qiymətləndirmə",
+  "title": "6-cı sinif · KSQ 7 (Çətin)",
+  "level": "Çətin",
+  "icon": "📗",
+  "desc": "Dünya bizim evimizdir – çətin səviyyə.",
+  "pass": 50,
+  "time": 2700,
+  "shuffle": true,
+  "grade": 6,
+  "num": 7,
+  "questions": [
+   {
+    "q": "Şirkətin ağac əkməsi hansı məsuliyyətə aiddir?",
+    "opts": [
+     "Hüquqi",
+     "Ekoloji",
+     "Ailə",
+     "İqtisadi"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Şirkətin vergini vaxtında ödəməsi hansı məsuliyyətdir?",
+    "opts": [
+     "Mədəni",
+     "Qohumluq",
+     "Ekoloji",
+     "İqtisadi"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Şirkətin bayram şənliyinə sponsorluq etməsi hansı məsuliyyətdir?",
+    "opts": [
+     "Hərbi",
+     "Ekoloji",
+     "Sosial",
+     "Geoloji"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Hansı sıra kiçikdən böyüyə sosial birlikləri göstərir?",
+    "opts": [
+     "Cəmiyyət – ailə – fərd",
+     "Fərd – ailə – cəmiyyət",
+     "Fərd – cəmiyyət – ailə",
+     "Ailə – fərd – cəmiyyət"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Millət və dövlət haqqında hansı fikir doğrudur?",
+    "opts": [
+     "Bir dövlətdə bir neçə millət yaşaya bilər",
+     "Bir dövlətdə yalnız bir millət yaşayır",
+     "Millət dövlətin yazılı qanunudur",
+     "Dövlət insanlar olmadan yaranır"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Ailə qaydalarının dövlət qanunlarından fərqi nədir?",
+    "opts": [
+     "Ailə qaydalarını parlament qəbul edir",
+     "Ailə qaydaları Konstitusiyadan üstündür",
+     "Ailə qaydaları, adətən, yazılı nizamlanmır",
+     "Dövlət qanunları heç vaxt yazılmır"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "QHT-ni bələdiyyədən fərqləndirən əsas cəhət nədir?",
+    "opts": [
+     "Hökumətdən asılı olmayan könüllü qurum olması",
+     "Sosial problemlərlə maraqlanması",
+     "İnsanlardan ibarət olması",
+     "Üzvlərinin cəmiyyətdə yaşaması"
+    ],
+    "ans": 0,
+    "pts": 5
+   },
+   {
+    "q": "Rəqəmsal vətəndaş üçün düzgün davranış hansıdır?",
+    "opts": [
+     "Başqasının adından yazışmaq",
+     "Yoxlanmamış xəbəri dərhal yaymaq",
+     "Resurslardan məsuliyyətlə və təhlükəsiz istifadə",
+     "Şifrəsini tanımadığı şəxslərlə bölüşmək"
+    ],
+    "ans": 2,
+    "pts": 5
+   },
+   {
+    "q": "Qlobal vətəndaşlıq düşüncəsinə zidd fikir hansıdır?",
+    "opts": [
+     "Sərvətlərdən qənaətlə istifadə etmək",
+     "Qadın və kişi hüquqlarını bərabər saymaq",
+     "Ekoloji problemin həllinə lokaldan başlamaq",
+     "İnsanları irqlərə ayırıb üstünlük vermək"
+    ],
+    "ans": 3,
+    "pts": 5
+   },
+   {
+    "q": "Xaricdə yaşayan Azərbaycan vətəndaşı nə etməlidir?",
+    "opts": [
+     "Yerli qanunlara əməl etməməli",
+     "Yerli qanun və adətlərə hörmət etməli",
+     "Öz mədəniyyətini tamamilə unutmalı",
+     "Vətəni ilə əlaqəni kəsməli"
+    ],
+    "ans": 1,
+    "pts": 5
+   },
+   {
+    "q": "Mobil və internet əlaqələrinin iqtisadiyyata təsiri hansıdır?",
+    "opts": [
+     "Şirkət məhsulunu başqa ölkələrdə sata bilir",
+     "Reklam yayılmasının qarşısını alır",
+     "Ölkələrarası ticarəti qeyri-mümkün edir",
+     "Problemlərin həllini aylarla ləngidir"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Lokal əlaqəyə nümunə hansıdır?",
+    "opts": [
+     "Beynəlxalq vebinar keçirilməsi",
+     "TDT sammitinin keçirilməsi",
+     "Qonşunun qonşuya kömək etməsi",
+     "İki qitənin ticarət müqaviləsi"
+    ],
+    "ans": 2,
+    "pts": 8
+   },
+   {
+    "q": "İş yerində gənclərin təcrübəlilərlə çalışması nəyə müsbət təsir edir?",
+    "opts": [
+     "Günün uzunluğuna",
+     "İşin keyfiyyətinə və intizama",
+     "Relyefin formasına",
+     "Yerin fırlanma sürətinə"
+    ],
+    "ans": 1,
+    "pts": 8
+   },
+   {
+    "q": "Azərbaycan mədəniyyətində Şərq və Qərb çalarlarının birləşməsi nə ilə bağlıdır?",
+    "opts": [
+     "Şərqlə Qərbin qovşağında yerləşməsi ilə",
+     "Okeanın ortasında yerləşməsi ilə",
+     "Cənub yarımkürəsində olması ilə",
+     "Dünyadan təcrid olunması ilə"
+    ],
+    "ans": 0,
+    "pts": 8
+   },
+   {
+    "q": "Konstitusiya ilə başqa sənəd ziddiyyət təşkil etsə, hansı üstündür?",
+    "opts": [
+     "Ailə ənənəsi",
+     "Şirkət nizamnaməsi",
+     "Skaut qaydaları",
+     "Konstitusiya"
+    ],
+    "ans": 3,
+    "pts": 9
+   },
+   {
+    "q": "Novruz çərşənbələrinin adları nə ilə bağlıdır?",
+    "opts": [
+     "Türk dövlətlərinin adları ilə",
+     "Planetlərin adları ilə",
+     "Peşələrin adları ilə",
+     "Təbiətin əsas komponentləri ilə"
+    ],
+    "ans": 3,
+    "pts": 9
+   }
+  ]
  }
 };
