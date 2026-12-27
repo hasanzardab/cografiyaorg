@@ -4,6 +4,588 @@
 // grade və num verilməsə, başlıqdakı "6-cı sinif" və koddakı sonuncu rəqəmdən (məs. "KSQ 2") götürülür.
 // img: şəkil yolu (məs. "https://img.cografiya.org/miq1/sual1.png"); fayl yoxdursa şəkil gizlədilir.
 window.EXAMS = {
+ "bsq11-1": {
+ "id": "bsq11-1",
+ "code": "BSQ 1",
+ "kind": "Böyük Summativ Qiymətləndirmə",
+ "title": "11-ci sinif · BSQ 1",
+ "level": "Qarışıq",
+ "icon": "🎓",
+ "desc": "Xəritə, təbiətdən səmərəli istifadə və demoqrafik mənzərə (1–3-cü bölmələr).",
+ "pass": 50,
+ "time": 3600,
+ "shuffle": true,
+ "grade": 11,
+ "num": 1,
+ "questions": [
+  {
+   "q": "Ərazinin kiçildilmiş, ümumiləşdirilmiş və şərti işarələrlə təqdim olunmuş modeli necə adlanır?",
+   "opts": [
+    "Statistik cədvəl",
+    "Aerofotoşəkil",
+    "Qrafik təsvir",
+    "Kartoqrafik təsvir"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "Miqyas və məzmundan asılı olaraq obyektlərin seçilib ümumiləşdirilməsi necə adlanır?",
+   "opts": [
+    "Vizual təhlil",
+    "Operativ kartoqrafiya",
+    "Kartoqrafik generalizasiya",
+    "Kartometrik təhlil"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "Xəritədə koordinatların, uzunluq və sahələrin hesablanması hansı metoda aiddir?",
+   "opts": [
+    "Qrafik təhlil",
+    "Kartometrik təhlil",
+    "Vizual təhlil",
+    "Statistik sorğu"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Topoqrafik xəritə əsasında ərazinin profilinin qurulması hansı metoddur?",
+   "opts": [
+    "Qrafik təhlil",
+    "Vizual təhlil",
+    "Kartometrik təhlil",
+    "Sorğu metodu"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Kəmiyyətləri müqayisə etmək üçün əsasən hansı diaqramdan istifadə olunur?",
+   "opts": [
+    "Sahəvi",
+    "Dairəvi",
+    "Xətti profil",
+    "Sütunlu"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "Əhalisi çox olan ölkələrin ərazisinin qabarıq göstərildiyi xəritə hansıdır?",
+   "opts": [
+    "Kontur xəritə",
+    "Topoqrafik xəritə",
+    "Anamorfoz xəritə",
+    "Fiziki xəritə"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "Coğrafi məlumatları toplayan, saxlayan, emal edən və nümayiş etdirən sistem necə adlanır?",
+   "opts": [
+    "CİS",
+    "BMM",
+    "TMK",
+    "AİZ"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Yer qabığında dərinliyə doğru hər 33 m-də temperatur 1°C artır. Bu göstərici necə adlanır?",
+   "opts": [
+    "İstilik qurşağı",
+    "İstixana effekti",
+    "Geotermik pillə",
+    "Passionarlıq"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "Kaynozoyda başlayıb müasir dövrədək davam edən tektonik proseslər necə adlanır?",
+   "opts": [
+    "Ekzogen",
+    "Arxeoloji",
+    "Neotektonik",
+    "Paleotektonik"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "Elektrik enerjisinin 20%-dən çoxunu GeoES-lərdən alan ölkə hansıdır?",
+   "opts": [
+    "Polşa",
+    "İslandiya",
+    "Niderland",
+    "Norveç"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Azərbaycanda Talış ətəklərindəki isti suların temperaturu hansı intervaldadır?",
+   "opts": [
+    "4–15°C",
+    "38–64°C",
+    "100–120°C",
+    "80–95°C"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Toz burulğanı Ərəbistan yarımadasında necə adlanır?",
+   "opts": [
+    "Tayfun",
+    "Briz",
+    "Sirokko",
+    "Həbib"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "Ozon qatı Yer səthindən təqribən hansı hündürlükdə yerləşir?",
+   "opts": [
+    "80–90 km",
+    "20–25 km",
+    "2–5 km",
+    "200–250 km"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Çayda suyun səviyyəsinin zamandan asılılıq qrafiki necə adlanır?",
+   "opts": [
+    "Kartoqram",
+    "Hidroqraf",
+    "Klimatoqram",
+    "Profil"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Qohum dillərin məcmusu necə adlanır?",
+   "opts": [
+    "Etnogenez",
+    "Tayfa",
+    "Millət",
+    "Dil ailəsi"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "Etnogenezin düzgün ardıcıllığı hansıdır?",
+   "opts": [
+    "Nəsil, tayfa, xalq, millət",
+    "Xalq, nəsil, tayfa, millət",
+    "Millət, xalq, tayfa, nəsil",
+    "Tayfa, nəsil, millət, xalq"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Etnosun yaranmasının landşaftla əlaqəsini kim əsaslandırmışdır?",
+   "opts": [
+    "L.N.Qumilyov",
+    "F.Maknamer",
+    "İ.Qaspıralı",
+    "Abraham Maslou"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Etnosun ətrafdan daha çox enerji qəbul edib fəaliyyətə çevirməsi necə adlanır?",
+   "opts": [
+    "Urbanizasiya",
+    "Assimilyasiya",
+    "Passionarlıq",
+    "Generalizasiya"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "İnsan İnkişafı İndeksinin əsas göstəricilərinə hansı aiddir?",
+   "opts": [
+    "Orta ömür, adambaşına ÜDM, təhsil",
+    "İxrac, idxal, valyuta məzənnəsi",
+    "Ərazi, əhali sayı, meşə sahəsi",
+    "Yol uzunluğu, liman sayı, neft hasilatı"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "İşçinin bir iş yerindən digərinə keçməsi ilə bağlı işsizlik hansıdır?",
+   "opts": [
+    "Dövri",
+    "Friksion",
+    "Gizli",
+    "Struktur"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Texnoloji inkişaf nəticəsində bir ixtisasa ehtiyacın azalması ilə yaranan işsizlik hansıdır?",
+   "opts": [
+    "Struktur",
+    "Mövsümi",
+    "Dövri",
+    "Friksion"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Təbii işsizliyə hansılar daxildir?",
+   "opts": [
+    "Friksion və struktur",
+    "Friksion və dövri",
+    "Yalnız dövri",
+    "Dövri və struktur"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Əmək ehtiyatları 6842 min nəfərdən 6894 min nəfərə çatıb. Artım təxminən neçə faizdir?",
+   "opts": [
+    "7,6%",
+    "5,2%",
+    "0,52%",
+    "0,76%"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "Azərbaycanda 2022-ci ildə əhalinin yaş tərkibində ən böyük pay hansı qrupundur?",
+   "opts": [
+    "65 yaşdan yuxarı",
+    "0–14 yaş",
+    "Hər üç qrup bərabərdir",
+    "15–64 yaş"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "Bakı iqtisadi rayonunda milli tərkibin müxtəlifliyi əsasən nə ilə bağlıdır?",
+   "opts": [
+    "Kənd təsərrüfatının üstünlüyü ilə",
+    "Dağlıq relyefin yaratdığı təcridlə",
+    "XIX–XX əsrlərdə neft sənayesinin inkişafı ilə",
+    "Son illərdə turizmin zəifləməsi ilə"
+   ],
+   "ans": 2,
+   "pts": 4
+  }
+ ]
+},
+ "bsq11-2": {
+ "id": "bsq11-2",
+ "code": "BSQ 2",
+ "kind": "Böyük Summativ Qiymətləndirmə",
+ "title": "11-ci sinif · BSQ 2",
+ "level": "Qarışıq",
+ "icon": "🎓",
+ "desc": "İqtisadi inkişaf, qlobal problemlər və beynəlxalq inteqrasiya (4–6-cı bölmələr).",
+ "pass": 50,
+ "time": 3600,
+ "shuffle": true,
+ "grade": 11,
+ "num": 2,
+ "questions": [
+  {
+   "q": "2015-ci ildə BMT-də dünya liderlərinin qəbul etdiyi inkişaf modeli hansıdır?",
+   "opts": [
+    "Dayanıqlı inkişaf",
+    "Tam iqtisadi inteqrasiya",
+    "Passionar inkişaf",
+    "Güzəştli ticarət"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Təbii sərvət ixracının iqtisadiyyatın digər sahələrinə mənfi təsiri necə adlanır?",
+   "opts": [
+    "Ticarət balansı",
+    "Demoqrafik keçid",
+    "İstixana effekti",
+    "Holland sindromu"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "“Əsrin müqaviləsi” hansı ildə bağlanmışdır?",
+   "opts": [
+    "2006",
+    "1991",
+    "2000",
+    "1994"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "Müasir dövrdə ölkənin iqtisadi inkişafını xarakterizə edən iki əsas göstərici hansıdır?",
+   "opts": [
+    "İİİ və CİS",
+    "İxrac və kredit",
+    "BMM və AİZ",
+    "ÜDM və ÜMM"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "Gəlir əldə etmək üçün qoyulan kapital necə adlanır?",
+   "opts": [
+    "Vergi",
+    "Lizinq",
+    "Subsidiya",
+    "İnvestisiya"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "1980-ci ildən kənd təsərrüfatında başlayan dövr necə adlanır?",
+   "opts": [
+    "Biotexnoloji inqilab",
+    "Neolit inqilabı",
+    "Sənaye çevrilişi",
+    "Demoqrafik inqilab"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Bakı–Tbilisi–Ceyhan boru kəməri hansı ildə istifadəyə verilmişdir?",
+   "opts": [
+    "1999",
+    "1994",
+    "2019",
+    "2006"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "İxrac və idxal arasındakı münasibət necə adlanır?",
+   "opts": [
+    "Valyuta məzənnəsi",
+    "İstehlak səbəti",
+    "Ticarət balansı",
+    "Dövlət büdcəsi"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "Neft, qaz və daş kömür hansı enerji mənbələridir?",
+   "opts": [
+    "Bioloji və bərpa olunan",
+    "Alternativ və ekoloji təmiz",
+    "Tükənən və bərpa olunmayan",
+    "Tükənməyən və bərpa olunan"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "Günəş enerjisindən istifadəyə əsaslanan sahə necə adlanır?",
+   "opts": [
+    "Hidroenergetika",
+    "Geotermiya",
+    "Helioenergetika",
+    "Bioenergetika"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "Hazırda dünyanın ən nəhəng günəş elektrik stansiyalarından bir neçəsi harada yerləşir?",
+   "opts": [
+    "İslandiyada",
+    "Kaliforniyada",
+    "Sibirdə",
+    "Qrenlandiyada"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Qabarma-çəkilmə elektrik stansiyaları harada qurulur?",
+   "opts": [
+    "Dağ zirvələrində",
+    "Meşə massivlərində",
+    "Okean və dəniz sahillərində",
+    "Səhraların mərkəzində"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "Hidrosferdəki suyun təxminən neçə faizi okean və dənizlərdədir?",
+   "opts": [
+    "97%",
+    "3%",
+    "70%",
+    "50%"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Ərzaq təhlükəsizliyinə nəzarət edən BMT təşkilatı hansıdır?",
+   "opts": [
+    "FAO (ƏKTT)",
+    "UNESCO",
+    "IAEA",
+    "UNWTO"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "İl ərzində insanın sağlamlığı üçün minimum ehtiyacların toplusu necə adlanır?",
+   "opts": [
+    "İstehlak səbəti",
+    "Qida piramidası",
+    "Valyuta ehtiyatı",
+    "Ticarət balansı"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Tullantıların emal edilib yenidən istifadə olunması prosesi necə adlanır?",
+   "opts": [
+    "İnvestisiya",
+    "Utilizasiya",
+    "Assimilyasiya",
+    "Generalizasiya"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Beynəlxalq iqtisadi inteqrasiyanın ən sadə forması hansıdır?",
+   "opts": [
+    "İqtisadi ittifaq",
+    "Güzəştli ticarət zonası",
+    "İqtisadi və valyuta birliyi",
+    "Tam inteqrasiya"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Avropa İttifaqı hazırda neçə dövləti birləşdirir?",
+   "opts": [
+    "27",
+    "15",
+    "50",
+    "33"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Atom enerjisi üzrə beynəlxalq agentlik hansıdır?",
+   "opts": [
+    "UNESCO",
+    "IAEA",
+    "FAO",
+    "ICESCO"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Aşağıdakılardan hansı dünya maliyyə mərkəzidir?",
+   "opts": [
+    "Şuşa",
+    "Manaus",
+    "Reykyavik",
+    "Sinqapur"
+   ],
+   "ans": 3,
+   "pts": 4
+  },
+  {
+   "q": "Geri qaytarılmaq şərti ilə müddətli və faizlə verilən pul vəsaiti nədir?",
+   "opts": [
+    "Kredit",
+    "Dividend",
+    "İnvestisiya qrantı",
+    "Dotasiya"
+   ],
+   "ans": 0,
+   "pts": 4
+  },
+  {
+   "q": "Lizinq kreditdən əsasən nə ilə fərqlənir?",
+   "opts": [
+    "Yalnız dövlətlərarası bağışlamadır",
+    "Yalnız bir günlük verilir",
+    "Uzunmüddətlidir, adətən əlavə girov istəmir",
+    "Faizsiz və müddətsiz nağd puldur"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "1945-ci ildən bəri dünyada cəmi neçə müharibəsiz gün olduğu hesablanır?",
+   "opts": [
+    "260",
+    "26",
+    "1000",
+    "365"
+   ],
+   "ans": 1,
+   "pts": 4
+  },
+  {
+   "q": "Vahid türk dili ideyası kimə məxsusdur?",
+   "opts": [
+    "L.N.Qumilyov",
+    "Abraham Maslou",
+    "İsmayıl bəy Qaspıralı",
+    "M.F.Axundzadə"
+   ],
+   "ans": 2,
+   "pts": 4
+  },
+  {
+   "q": "Dil və mənşəyə görə Azərbaycan türkləri hansı qola aiddir?",
+   "opts": [
+    "Bulqar",
+    "Oğuz",
+    "Uyğur",
+    "Qıpçaq"
+   ],
+   "ans": 1,
+   "pts": 4
+  }
+ ]
+},
  "ksq9-1-asan": {
  "id": "ksq9-1-asan",
  "code": "KSQ 1",
