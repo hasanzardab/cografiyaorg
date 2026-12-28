@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atmosfer və günəş radiasiyası</title>
+<link rel="canonical" href="https://cografiya.org/test-atmosfer">
+<meta name="description" content="Atmosfer və günəş radiasiyası mövzusunda interaktiv test.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:"Segoe UI",system-ui,Roboto,sans-serif;color:#eef6ff;overflow:hidden;background:linear-gradient(#10203f,#1b376a 70%,#24639c)}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main{position:relative;z-index:1;height:100vh;height:100dvh;max-width:480px;margin:auto;display:flex;flex-direction:column;padding:calc(8px + env(safe-area-inset-top)) 12px calc(8px + env(safe-area-inset-bottom));gap:7px}
+h1{font-size:14px;line-height:1.3;text-align:center;color:#9fdcff}
+.top{display:flex;justify-content:space-between;font-size:12px}
+.bar{height:5px;background:#ffffff22;border-radius:5px}
+.bar i{display:block;height:100%;width:0;border-radius:5px;background:linear-gradient(90deg,#4cc9f0,#ffd166);transition:width .3s}
+#box{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:6px}
+#q{font-size:14.5px;line-height:1.35;white-space:pre-line;background:#0b1f42e6;border:1px solid #4cc9f055;border-radius:14px;padding:10px 12px;font-weight:600}
+button{font:inherit;color:inherit;cursor:pointer}
+.o{display:flex;gap:9px;align-items:center;text-align:left;width:100%;font-size:13.5px;line-height:1.25;padding:7px 9px;border-radius:12px;border:1px solid #ffffff2b;background:#102a54d9;flex:none}
+.o b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#4cc9f033;font-size:12px}
+.o.ok{background:#0f7a4f;border-color:#6dffb5}
+.o.no{background:#9b2c45;border-color:#ff8fa3;animation:shake .4s}
+.o:disabled{cursor:default}
+@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.go{border:0;border-radius:12px;padding:10px;font-weight:700;font-size:15px;background:#ffd166;color:#1a2440;flex:none}
+#nav{display:flex;gap:8px;flex:none}#nav .go{flex:1}#prev:disabled{opacity:.4;cursor:default}
+.fx{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+#msg{height:18px;text-align:center;font-size:13px;font-weight:700}
+@media(max-height:640px){h1{font-size:12px}#q{font-size:13px;padding:7px 10px}.o{font-size:12.5px;padding:4px 8px}main{gap:5px}}
+@media(prefers-reduced-motion:reduce){.fx{display:none}.o.no{animation:none}}
+/* tam ekran */
+main{max-width:none;width:100%}
+h1{font-size:clamp(14px,min(2.3vh,4.4vw),30px)}
+.top,#msg{font-size:clamp(12px,min(2vh,3.8vw),22px)}
+#msg{height:1.5em;flex:none}
+#q{flex:none;font-size:clamp(14.5px,min(2.3vh,4.4vw),32px)}
+.o{flex:1 0 auto;font-size:clamp(13.5px,min(2.1vh,4.1vw),28px)}
+.o b{width:1.8em;height:1.8em;font-size:.9em}
+.go{font-size:clamp(15px,min(2.3vh,4.4vw),28px)}
+#src{font-size:10px;text-align:center;opacity:.75;flex:none}
+#name{width:100%;font:inherit;font-size:18px;text-align:center;padding:12px;border-radius:12px;border:1px solid #4cc9f0;background:#0b1f42;color:#fff}
+</style>
+</head>
+<body>
+<svg id="sky" viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g fill="#fff" opacity=".7"><circle cx="30" cy="60" r="1.5"/><circle cx="110" cy="190" r="1"/><circle cx="340" cy="90" r="1.5"/><circle cx="270" cy="250" r="1"/><circle cx="60" cy="380" r="1.2"/><circle cx="370" cy="420" r="1"/><circle cx="200" cy="40" r="1"/><circle cx="20" cy="560" r="1.4"/></g>
+<circle cx="200" cy="1030" r="380" fill="#4cc9f0" opacity=".12"/>
+<circle cx="200" cy="1030" r="355" fill="#4cc9f0" opacity=".2"/>
+<circle cx="200" cy="1030" r="332" fill="#1667a8"/>
+<path fill="#2f9e6e" d="M70 760Q120 705 180 720T200 765Q160 775 170 800H80ZM240 710Q300 710 345 760L330 800Q280 790 285 750Q240 745 240 710Z"/>
+</svg>
+<main>
+<h1>Yerin hava təbəqəsi. Atmosfer və onun əhəmiyyəti. Günəş radiasiyası</h1>
+<div class="top"><span id="num"></span><span id="score"></span></div>
+<div class="bar"><i id="prog"></i></div>
+<div id="box"></div>
+<div id="msg" aria-live="polite"></div>
+<div id="nav"><button class="go" id="prev">‹ Əvvəlki sual</button><button class="go" id="next"></button></div>
+<p id="src">Suallar DİM və Güvən test vəsaitlərinə əsasən hazırlanıb.<br>Hazırladı: Türkan Həsənova</p>
+</main>
+<script>
+/* Hər sətir: sual|A|B|C|D|E|düzgün cavab */
+const D=`Verilənlərə əsasən havanın qaz tərkibini müəyyən edin.\\na – 78%, b – 20,8%, c – 0,03%, digər qazlar 1%-dək|a – karbon qazı, b – oksigen, c – azot|a – azot, b – oksigen, c – karbon qazı|a – oksigen, b – azot, c – karbon|a – xlor, b – oksigen, c – azot|a – azot, b – karbon qazı, c – oksigen|B
+Verilmiş əlamətlər atmosferin hansı qatına aiddir?\\n– Atmosfer kütləsinin 75-80%-i burada cəmlənmişdir.\\n– Qalınlığı ekvator üzərindən qütblərə doğru azalır.\\n– Bulud əmələ gəlməsi, su dövranı və havanın üfüqi istiqamətdə hərəkəti burada baş verir.|Ekzosfer|Termosfer|Mezosfer|Stratosfer|Troposfer|E
+Termosferlə Stratosfer təbəqəsi arasında yerləşir:|Mezosfer|Troposfer|Litosfer|Ekzosfer|Tektonosfer|A
+Günəş radiasiyasını daha az əks etdirən səth örtüyü:|buzlaq|meşə|göl|qum|qar|C
+Atmosferdə çoxluq təşkil edən qaz:|oksigen|karbon qazı|azot|hidrogen|arqon|C
+Atmosfer qatlarının yüksəkliyə doğru ardıcıllığını müəyyən edin.\\n1. Ekzosfer  2. Termosfer  3. Troposfer\\n4. Mezosfer  5. Stratosfer|5, 4, 3, 2, 1|2, 1, 3, 5, 4|3, 5, 4, 2, 1|1, 2, 3, 4, 5|3, 2, 1, 4, 5|C
+Troposfer təbəqəsinə aid olan əlamətlər:|Aşağı sərhədi 80 km, yuxarı sərhədi isə 800-1000 km hündürlüklərdən keçir.|Hündürlüyə doğru havanın temperaturu artır.|Atmosferin ən üst təbəqəsidir.|Əsas atmosfer hadisələri (külək, yağıntı, şimşək) bu qatda baş verir.|Burada yerləşən ozon təbəqəsi Günəşin ultrabənövşəyi şüalarını udur və canlıları onun zərərli təsirindən qoruyur.|D
+Ümumi günəş radiasiyası 160 kkal/sm²-dir. Udulan radiasiya 40% olarsa, əks olunan radiasiyanın kəmiyyətini tapın.|224 kkal/sm²|96 kkal/sm²|120 kkal/sm²|90 kkal/sm²|20 kkal/sm²|B
+Eyni ərazidə yerləşən I səthin əks olunan radiasiyası 30 kkal/sm², udulan radiasiyası isə 90 kkal/sm²-dir. II səthin albedosunun 60% olduğunu bilərək, udulan radiasiyanın miqdarını hesablayın.|72 kkal/sm²|36 kkal/sm²|60 kkal/sm²|48 kkal/sm²|40 kkal/sm²|D
+Ümumi günəş radiasiyasının miqdarı 160 kkal/sm²-dir. Səthə çatan günəş radiasiyasının 30%-i Yer səthindən əks olunur. Udulan günəş radiasiyasının miqdarını müəyyən edin.|120 kkal/sm²|82 kkal/sm²|48 kkal/sm²|124 kkal/sm²|112 kkal/sm²|E
+Günəş radiasiyasının maksimum və minimum düşdüyü müvafiq iqlim qurşaqları:|tropik və qütb|ekvatorial və qütb|tropik və subarktik|ekvatorial və mülayim|subekvatorial və subantarktik|A
+Ümumi günəş radiasiyasının 60 kkal/sm²-i, yəni 30%-i Yer səthindən əks olunmuşdur. Ümumi və udulan radiasiyanın miqdarını hesablayın.|200 və 60 kkal/sm²|200 və 140 kkal/sm²|60 və 140 kkal/sm²|140 və 60 kkal/sm²|140 və 200 kkal/sm²|B
+Yer səthində albedonun daha yüksək olduğu səth:|buz|meşə|torpaq|qum|su|A
+Məntəqədə havanın temperaturunun sutkalıq gedişi (–2)°C; 0°C; +2°C; +4°C; +6°C; +3°C; +1°C; (–1)°C olarsa, sutkalıq temperatur amplitudunu hesablayın.|1,5°C|8°C|12°C|3°C|15°C|B
+Yer səthindən 2000 m yüksəklikdə uçan hava şarının ətrafında temperatur +7°C-dir. Bu zaman Yer səthində havanın temperaturu nə qədər olar?|12°C|-19°C|7°C|19°C|-7°C|D
+Atmosfer kütləsinin böyük hissəsinin troposferdə cəmlənməsinin səbəbi:|Yerin cazibə qüvvəsi|enən hava axınlarının üstünlüyü|Yerin kürə formasında olması|Yerin Günəş ətrafında fırlanması|havanın su buxarı ilə doyması|A
+Düz radiasiyanın böyük qiymət almasına daha çox təsir edən amil:|buludların az olması və ya olmaması|daimi küləklərin istiqaməti|havanın sutkalıq temperatur amplitudunun kiçik olması|isti okean cərəyanlarının təsiri|qalxan hava axınlarının üstünlüyü|A
+Yüksək dağ zirvələrində günəş radiasiyasının çox olmasına baxmayaraq qar və buzlaqların əriməməsinin səbəbi:|buludluluğun çox olması, səthin bitki ilə örtülməsi|zirvələrdə buludluluğun və yağıntıların çox olması|orta illik temperaturun aşağı olması və səthin əksetdirmə qabiliyyətinin çox olması|atmosfer təzyiqinin aşağı olması, buludluluğun çoxluğu|fiziki aşınmanın intensiv getməsi, temperaturun aşağı olması|C
+M məntəqəsində havanın temperaturunun sutkalıq gedişi -5°C; -2°C; 0°C; +3°C; +6°C; +7°C; +4°C; -1°C olarsa, müvafiq olaraq orta sutkalıq temperaturu və sutkalıq temperatur amplitudunu tapın.|-1,5°C; -12°C|3,5°C; 28°C|12°C; 1,5°C|28°C; -3,5°C|1,5°C; 12°C|E
+Şimal yarımkürəsində mütləq minimum temperatur hansı məntəqədə qeydə alınmışdır?|Moskvada|Tripolidə|Londonda|Oymyakonda|Nyu-Yorkda|D
+Yarımadalarda havanın orta illik temperaturunun artma ardıcıllığı:\\n1. Yukatan  2. Pireney  3. Kola|1, 2, 3|3, 2, 1|1, 3, 2|2, 1, 3|3, 1, 2|B
+Dağın ətəyində havanın temperaturu +11°C, zirvəsində isə -4°C-dir. Dağın nisbi hündürlüyünü hesablayın.|2500 m|1500 m|1000 m|1250 m|3000 m|A
+Dağın ətəyində havanın temperaturu 22°C, zirvəsində isə (-2°C)-dir. Dağın nisbi hündürlüyünü hesablayın.|2400 m|2000 m|4000 m|4200 m|2200 m|C
+Sutkalıq temperatur gedişinə əsasən məntəqənin orta sutkalıq temperaturunu təyin edin.\\n06:00 → -4°, 09:00 → 0°, 12:00 → 4°, 15:00 → 6°,\\n18:00 → 4°, 21:00 → 2°, 24:00 → 0°, 03:00 → -2°|-4°C|16°C|1,25°C|10°C|0°C|C
+Yer kürəsində ən yüksək temperatur qeydə alınmışdır:|Liviyada – Tripolidə (58,1°C)|Avstraliyada – Nollarborda (51°C)|Hindistanda – Tar səhrasında (55°C)|ABŞ – Ölüm dərəsində (56°C)|Misir – Asuanda (59°C)|D
+Yer kürəsində ən aşağı temperatur qeydə alınmışdır:|Şimal-şərqi Sibirdə – Oymyakon qəsəbəsində (-71°C)|Antarktidada – “Dome Fuci” stansiyasında (-91,2°C)|Argentinada – Pataqoniyada (-96,8°C)|Arktikada – Novosibir adalarında (-67,1°C)|Alyaskada – Yukon çayının mənsəbində (-77°C)|B
+Eyni temperatur və təzyiqə malik olan nöqtələri birləşdirən izoxətlər necə adlanır?|izoterm, izobar|izobar, izoqamin|izohips, izogiyet|izoterm, izogiyet|izobat, izobar|A
+Küləyin istiqamətini hansı cihazla təyin edirlər?|termometrlə|flügerlə|nivelirlə|barometrlə|hidroqrafla|B
+Orta dağlıqdan zirvəyə doğru günəş radiasiyasının miqdarının artmasının səbəbi:|atmosfer təzyiqinin azalması|meşələrin geniş ərazi tutması|səthin rənginin tündləşməsi|buzlaqlar və daimi qarların olması|buludluluğun azalması|E
+Ayda sutkalıq temperatur amplitudunun 300°C-yə qədər olmasının səbəbi:|Ayın Yerdən çox kiçik olması|Aya Günəş şüalarının böyük bucaq altında düşməsi|Ayda kristallik süxurların geniş ərazi tutması|Ayda atmosferin hidrogen və neon qazlarından ibarət olması|Ayın ətrafında sıx atmosfer təbəqəsinin olmaması|E
+Ayın ətrafında sıx atmosfer təbəqəsinin olmamasının nəticəsi:|səthinə meteoritlərin daha az düşməsi|sutkalıq temperatur amplitudunun böyük olması|sutkalıq temperatur amplitudunun çox az olması|gündüzlər temperaturun aşağı olması|səthində endogen proseslərin zəifləməsi|B
+Troposferdə havanın qızmasının əsas mənbəyi:|vulkanların intensivliyi|daimi küləklərin istiqaməti|radiasiyanın əks olunması|Yerin daxili enerjisi|qızmış Yer səthi|E
+Cənub qütb dairəsi daxilində ümumi radiasiyanın kəmiyyətinin daha çox olduğu aylar:|aprel-may|dekabr-yanvar|iyun-iyul|iyul-avqust|sentyabr-oktyabr|B
+Troposferin əsas xüsusiyyətlərindən biri:|hündürlüyə doğru havanın temperaturunun və atmosfer təzyiqinin azalması|havanın temperaturunun hündürlüyə doğru artması|Yerin daxili enerjisinin təsiri ilə qızması|havanın temperaturunun yuxarıya doğru dəyişməz qalması|ultrabənövşəyi şüaları udması nəticəsində radiasiya balansının pozulması|A
+Udulan günəş radiasiyasının kəmiyyətinin daha az olduğu ərazilər:|ekvatorboyu|qütb ətrafı|Şimal tropiki|mülayim enliklər|Cənub tropiki|B
+Günəş radiasiyasını daha az əks etdirən səth örtüyü:|su səthi, buzlaq, meşə|yaşıl çəmən, qumluq, qar örtüyü|yaşıl çəmən, qara torpaq, meşə|meşə, bataqlıq, qar örtüyü|buzlaq, yaşıl ot, qar örtüyü|C
+Verilmiş ərazilərin ümumi xüsusiyyətləri:\\nŞimali Afrika və Ərəbistan, Cənubi Amerikanın və Afrikanın cənub-qərbi, Mərkəzi Avstraliya|illik temperatur amplitudunun sutkalıq amplitudadan böyük olması|düz radiasiyanın kəmiyyətinin böyük olması|səpələnən radiasiyanın kəmiyyətinin böyük olması|daimi küləklərin yarana bilməməsi|havanın qalxan hərəkəti nəticəsində buludluluğun yüksək olması|B
+Albedonun ən kiçik olduğu səth örtüyü və bunun səbəbi:|qara torpaq; istilik tutumunun zəif olması|buz səthi; radiasiyanı əksetdirmə qabiliyyətinin yüksək olması|qum; radiasiyanın əsas hissəsini əks etdirməsi|meşə örtüyü; radiasiyanı əksetdirmə qabiliyyətinin zəif olması|su səthi; istilik tutumunun yüksək olması|D
+Albedonun ən yüksək olduğu səth örtüyü və bunun səbəbi:|buz səthi; sıxlığın böyük olması|su səthi; geniş sahə tutması|meşə; bitki örtüyünün sıx olması|qar səthi; istilik tutumunun az olması|qum; məsaməli və suda həll olması|D
+Düz radiasiyanın üstün olduğu ərazilər üçün səciyyəvidir:\\n1. qalxan hava axınları\\n2. enən hava axınları\\n3. yağıntıların nisbətən az düşməsi\\n4. intensiv fiziki aşınma\\n5. şirinsulu göllər\\n6. üzvi aşınmanın intensivliyi|2, 4, 6|1, 3, 5|2, 3, 4|1, 5, 6|1, 3, 4|C
+Ümumi günəş radiasiyasının 40%-i, yəni 36 kkal/sm²/il-i yer səthi tərəfindən udulmuşdur. Müvafiq olaraq ümumi və əks olunan radiasiyanın kəmiyyətini hesablayın.|100 və 36 kkal/sm²/il|36 və 40 kkal/sm²/il|54 və 90 kkal/sm²/il|90 və 54 kkal/sm²/il|90 və 90 kkal/sm²/il|D
+Ümumi günəş radiasiyasının 80 kkal/sm²/il-i, yəni 40%-i yer səthindən əks olunmuşdur. Müvafiq olaraq ümumi və udulan radiasiyanın miqdarını hesablayın.|100 və 120 kkal/sm²/il|120 və 200 kkal/sm²/il|80 və 120 kkal/sm²/il|200 və 80 kkal/sm²/il|200 və 120 kkal/sm²/il|E`;
+const Q=D.split("\n").map(l=>l.split("|")),L="ABCDE";
+const $=id=>document.getElementById(id);
+let i=0,ans=[],student="",timer;
+const right=k=>L.indexOf(Q[k][6]);
+const good=()=>ans.filter((a,k)=>a===right(k)).length;
+function start(){
+  clearTimeout(timer);i=0;ans=[];const box=$("box");box.textContent="";
+  const w=el("div","","");w.style.cssText="margin:auto 0;display:flex;flex-direction:column;gap:12px";
+  const inp=document.createElement("input");inp.id="name";inp.placeholder="Ad və soyadını yaz";inp.maxLength=40;inp.autocomplete="off";
+  inp.onkeydown=e=>{if(e.key==="Enter")$("next").click()};
+  w.append(inp);box.append(w);
+  $("num").textContent=Q.length+" sual";$("score").textContent="";$("prog").style.width="0";$("msg").textContent="";
+  $("prev").style.display="none";$("next").textContent="Testə başla";
+}
+function el(tag,cls,text){const e=document.createElement(tag);e.className=cls;e.textContent=text;return e}
+function show(){
+  clearTimeout(timer);
+  const q=Q[i],box=$("box");box.textContent="";box.scrollTop=0;
+  box.append(el("div","",i+1+". "+q[0].replace(/\\n/g,"\n")));box.firstChild.id="q";
+  q.slice(1,6).forEach((t,k)=>{const b=el("button","o","");b.append(el("b","",L[k]),el("span","",t));b.onclick=()=>pick(k);box.append(b)});
+  $("num").textContent="Sual "+(i+1)+" / "+Q.length;status();
+  $("msg").textContent="";if(ans[i]!==undefined)mark();
+  $("prev").style.display="";$("prev").disabled=i===0;
+  $("next").textContent=i<Q.length-1?"Sonrakı sual ›":"Nəticəyə bax";
+}
+function status(){
+  $("score").textContent=student+" | Düzgün: "+good();
+  $("prog").style.width=ans.filter(a=>a!==undefined).length/Q.length*100+"%";
+}
+function mark(){
+  const k=ans[i],a=right(i),btns=document.querySelectorAll(".o");
+  btns.forEach(b=>b.disabled=true);btns[a].classList.add("ok");
+  if(k!==a)btns[k].classList.add("no");
+  $("msg").textContent=k===a?"Əla, düzgün cavab! 🌟":"Səhvdir. Düzgün cavab: "+L[a];
+}
+function result(){
+  clearTimeout(timer);i=Q.length;
+  const d=good(),n=ans.filter(a=>a!==undefined).length,e=Q.length-n,p=Math.round(d/Q.length*100);
+  $("box").textContent="";
+  const r=el("div","",`Test bitdi!\n${student}\n${d} düz, ${n-d} səhv${e?", "+e+" cavabsız":""} (${p}%)\n${p>=80?"🏆 Əla nəticə!":p>=50?"👍 Yaxşıdır, bir az da çalış!":"🌍 Mövzunu təkrar et və yenidən yoxla!"}`);
+  r.id="q";r.style.cssText="margin:auto 0;text-align:center;font-size:18px;padding:24px";$("box").append(r);
+  $("msg").textContent="";$("prev").disabled=false;$("next").textContent="Yenidən başla";if(p>=50)rain(["✦","◆","★"],90);
+}
+const forward=()=>{if(++i<Q.length)show();else result()};
+function rain(items,n){
+  for(let k=0;k<n;k++){
+    const p=el("span","fx",items[k%items.length]);
+    p.style.cssText=`left:${Math.random()*100}vw;font-size:${12+Math.random()*16}px;color:${["#ffd166","#fff3b0","#ffb703","#4cc9f0"][k%4]};animation-duration:${1.2+Math.random()*1.3}s;animation-delay:${Math.random()*.5}s`;
+    p.onanimationend=()=>p.remove();document.body.append(p);
+  }
+}
+function pick(k){
+  ans[i]=k;mark();status();
+  if(k===right(i))rain(["✦","◆","●","★"],70);
+  else{rain(["🌧️","⚡","💧"],22);timer=setTimeout(forward,2200)}
+}
+$("prev").onclick=()=>{if(i>0){i--;show()}};
+$("next").onclick=()=>{
+  const inp=$("name");
+  if(inp){student=inp.value.trim();if(!student){$("msg").textContent="Əvvəlcə adını yaz";inp.focus();return}show();return}
+  if(i>=Q.length)start();else forward();
+};
+start();
+</script>
+</body>
+</html>

@@ -143,6 +143,17 @@
       "description": "Atmosferə dair 15 sual, hər suala 20 saniyə.",
       "cta": "Oyuna başla →",
       "url": "oyun-milyoncu-atmosfer.html"
+    },
+    {
+      "id": "test-atmosfer",
+      "group": "quiz",
+      "icon": "🌍",
+      "level": "Test",
+      "code": "TEST · Atmosfer",
+      "title": "Atmosfer və günəş radiasiyası",
+      "description": "42 sualdan ibarət interaktiv test.",
+      "cta": "Testə başla →",
+      "url": "test-atmosfer.html"
     }
   ]
 }
