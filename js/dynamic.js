@@ -42,8 +42,48 @@
         Object.keys(old).forEach(function (k) { if (!(k in E)) E[k] = old[k]; });
         return Object.keys(fresh).length;
     }
+    // ---- Ortaq məzmun (cografiya-content): testlərin əsas mənbəyi. Əlçatmazdırsa exams-data.js qalır ----
+    var CONTENT = 'https://raw.githubusercontent.com/hasanzardab/cografiya-content/main/app/src/main/assets/';
+    function getJson(name) {
+        return fetch(CONTENT + name, { cache: 'no-cache' })
+            .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    }
+    function today() {
+        var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+        return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+    }
+    function applyContent(res) {
+        var tests = res[0] && res[0].tests, publish = (res[1] && res[1].publish) || {};
+        if (!Array.isArray(tests) || !tests.length) return;
+        var E = window.EXAMS = window.EXAMS || {}, next = {};
+        tests.forEach(function (t) {
+            if ((publish[t.id] || '') > today()) return;   // gizli və ya tarixi çatmayıb
+            var old = E[t.id] || {};
+            var num = String(t.code || '').match(/(\d+)\s*$/);
+            next[t.id] = Object.assign({ icon: '📘', shuffle: true, kind: t.kind, grade: Number(t.grade) || undefined, num: num ? Number(num[1]) : undefined }, old, {
+                id: t.id, code: t.code || '', title: t.title, level: t.level || 'Orta', desc: t.desc || '',
+                pass: t.passScore || 0, time: t.timeSec || 0,
+                questions: (t.questions || []).map(function (q) {
+                    var x = { q: q.text, opts: q.options, ans: q.answer, pts: q.points || 1 };
+                    if (q.explanation) x.exp = q.explanation;
+                    if (q.figure && q.figure.src) x.img = q.figure.src.replace('file:///android_asset/', CONTENT);
+                    return x;
+                })
+            });
+        });
+        var order = Object.keys(next).filter(function (k) { return !(k in E); })
+            .concat(Object.keys(E).filter(function (k) { return k in next; }));
+        Object.keys(E).forEach(function (k) { delete E[k]; });
+        order.forEach(function (k) { E[k] = next[k]; });
+    }
+
     // Yalnız imtahan səhifəsində (quizzes.html) window.EXAMS-ı birləşdiririk
-    window.examsReady = !document.getElementById('exam-hub') ? Promise.resolve(0) : load('exam').then(mergeExams).then(function (n) {
+    window.examsReady = !document.getElementById('exam-hub') ? Promise.resolve(0) : Promise.all([
+        Promise.all([getJson('tests.json'), getJson('config.json').catch(function () { return {}; })]).catch(function () { return null; }),
+        load('exam').catch(function () { return []; })
+    ]).then(function (res) {
+        if (res[0]) applyContent(res[0]);
+        var n = mergeExams(res[1]);   // admin.html dəyişiklikləri üstdə qalır
         document.dispatchEvent(new CustomEvent('exams-dynamic', { detail: { count: n } }));
         return n;
     }).catch(function () { return 0; });
