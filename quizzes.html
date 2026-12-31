@@ -49,6 +49,12 @@
                     </div>
                     <div id="exam-runner" class="hidden" aria-live="polite"></div>
                     <div id="exam-history"></div>
+                    <style>#exam-runner:not(.hidden) ~ #app-results { display: none; }</style>
+                    <div id="app-results" hidden class="mt-6 bg-white border border-slate-200 rounded-2xl shadow-sm p-6 sm:p-8 text-left">
+                        <h2 class="text-xl font-black text-slate-900">Tətbiqdəki nəticələrim</h2>
+                        <p id="app-results-note" class="text-sm text-slate-500 mt-1 mb-3"></p>
+                        <ul id="app-results-list"></ul>
+                    </div>
                     <p class="text-[11px] text-slate-500 text-center mt-6">Nəticələr yalnız bu cihazın brauzerində saxlanır. İstənilən imtahanı istənilən qədər təkrar həll edə bilərsiniz.</p>
                 </div>
             </div>
@@ -77,6 +83,7 @@
     <script src="js/dynamic.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
     <script src="js/auth.js" defer></script>
+    <script src="js/app-results.js" defer></script>
     <script src="js/channel-stats.js" defer></script>
     <script src="js/cografiya-ai.js" defer></script>
     <div id="site-footer"></div>
