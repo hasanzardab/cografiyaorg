@@ -67,6 +67,10 @@
                         </div>
                         <button type="submit" id="go" class="w-full mt-6 px-4 py-3 text-sm font-bold text-white bg-gradient-to-r from-ocean-600 to-geo-600 hover:from-ocean-700 hover:to-geo-700 rounded-xl shadow-sm hover:shadow-md transition disabled:opacity-60 disabled:cursor-not-allowed">Qeydiyyatdan keç</button>
                     </form>
+                    <div class="mt-4">
+                        <p class="text-center text-xs text-slate-500 mb-3">və ya</p>
+                        <button type="button" id="google" class="w-full px-4 py-3 text-sm font-bold text-slate-700 bg-white border border-slate-300 rounded-xl shadow-sm hover:shadow-md transition disabled:opacity-60 disabled:cursor-not-allowed">Google ilə davam et</button>
+                    </div>
                     <div id="msg" role="status" aria-live="polite" hidden></div>
                 </div>
                 <p class="text-center text-sm text-slate-500 mt-6">Artıq hesabınız var? <a href="giris.html" class="font-semibold text-geo-700 hover:text-geo-800 hover:underline">Daxil olun</a></p>
@@ -96,6 +100,11 @@
         const f = document.getElementById('f');
         const msg = document.getElementById('msg');
         const go = document.getElementById('go');
+
+        const google = document.getElementById('google');
+        google.addEventListener('click', () => googleSignIn(google, msg));
+        // «Geri» düyməsi ilə qayıdanda düymə kilidli qalmasın
+        window.addEventListener('pageshow', (e) => { if (e.persisted) setBusy(google, false); });
 
         f.addEventListener('submit', async (e) => {
             e.preventDefault();
