@@ -53,6 +53,19 @@ function setBusy(btn, busy, text) {
     }
 }
 
+// Google ilə giriş. Google-dan sonra istifadəçi giris.html-ə qayıdır, oradan da istədiyi səhifəyə keçir.
+async function googleSignIn(btn, msgEl) {
+    setBusy(btn, true, 'Google açılır…');
+    const { error } = await sb.auth.signInWithOAuth({
+        provider: 'google',
+        options: { redirectTo: BASE_URL + 'giris.html?oauth=1&next=' + encodeURIComponent(safeNext()) }
+    });
+    if (error) {
+        setBusy(btn, false);
+        showMsg(msgEl, authErr(error), 'err');
+    }
+}
+
 // Girişdən sonra qayıdılacaq səhifə: yalnız sayt daxilindəki .html faylı
 function safeNext() {
     const n = new URLSearchParams(location.search).get('next');
