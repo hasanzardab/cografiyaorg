@@ -13,6 +13,7 @@
     function safeImg(u) {
         if (typeof u !== 'string') return null;
         if (/^https:\/\/commons\.wikimedia\.org\/wiki\/Special:FilePath\/[^\s"'<>]+$/i.test(u)) return u;
+        if (window.appContent && u.startsWith(window.appContent.base) && /\.(jpe?g|png|webp|svg)$/i.test(u)) return u;
         return (R2_IMG.test(u) || /^[\w\-./]+\.(jpe?g|png|webp|svg)$/i.test(u)) ? u : null;
     }
 
@@ -78,10 +79,21 @@
         grid.replaceChildren(p);
     }
 
-    fetch('data/maps.json?t=' + Date.now(), { cache: 'no-store' })
-        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-        .then(data => {
+    Promise.all([
+        fetch('data/maps.json?t=' + Date.now(), { cache: 'no-store' })
+            .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+        window.appContent ? window.appContent.list('maps.json', 'items') : []
+    ])
+        .then(([data, app]) => {
             const items = (Array.isArray(data.items) ? data.items : []).filter(m => m && m.title);
+            app.forEach(m => {
+                // şəkil xəritəsi məzmun reposundan açılır; tətbiqdaxili HTML xəritə yalnız saytda eyni adlı səhifə varsa işləyir
+                let url = m.url || m.src || '';
+                if (/\.html$/i.test(url)) url = url.replace(/^file:\/\/\/android_asset\/maps\//, '');
+                url = window.appContent.url(url);
+                if (!safeUrl(url) || items.some(x => x.title === m.title || x.url === url)) return;
+                items.push(Object.assign({}, m, { url: url, image: /\.(jpe?g|png|webp|svg)$/i.test(url) ? url : window.appContent.url(m.image) }));
+            });
             if (!items.length) return message('Hələlik xəritə əlavə edilməyib.');
             grid.replaceChildren(...items.map(card));
             if (window.lucide && lucide.createIcons) lucide.createIcons();

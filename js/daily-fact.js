@@ -102,6 +102,8 @@
             return [];
         });
 
+    var app = window.appContent ? window.appContent.list('facts.json', 'items') : Promise.resolve([]);
+
     var dynamic = (
         window.siteContent
             ? window.siteContent.load('fact')
@@ -118,9 +120,12 @@
             return [];
         });
 
-    Promise.all([statics, dynamic]).then(function (r) {
+    Promise.all([statics, dynamic, app]).then(function (r) {
+        // tətbiqdəki fakt eyni id-li sayt faktını əvəz edir
+        var byId = new Map();
+        r[0].concat(r[2].filter(function (f) { return f.text; })).forEach(function (f) { byId.set(f.id || f.text, f); });
         pool = {
-            base: r[0],
+            base: Array.from(byId.values()),
             dyn: r[1]
         };
         render();

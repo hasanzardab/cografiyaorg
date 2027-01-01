@@ -239,10 +239,22 @@
         .then(data => Array.isArray(data.items) ? data.items : []);
     const fromAdmin = (window.siteContent ? window.siteContent.load('article') : Promise.resolve([])).catch(() => []);
 
-    Promise.allSettled([fromFile, fromAdmin])
-        .then(([f, d]) => {
+    const fromApp = (window.appContent ? window.appContent.list('knowledge.json', 'topics') : Promise.resolve([])).then(list => list.map(t => ({
+        id: t.id, title: t.title, summary: t.summary, tag: t.section, read: t.readMin, date: t.date,
+        blocks: (t.blocks || []).map(b => b.type === 'term' ? { type: 'p', text: '**' + b.term + '** — ' + b.definition }
+            : b.type === 'image' ? Object.assign({}, b, { src: window.appContent.url(b.src) }) : b)
+    })));
+
+    Promise.allSettled([fromFile, fromAdmin, fromApp])
+        .then(([f, d, m]) => {
             if (f.status === 'rejected' && !(d.value && d.value.length)) throw f.reason;
-            const stat = f.status === 'fulfilled' ? f.value : [];
+            const stat = f.status === 'fulfilled' ? f.value.slice() : [];
+            // tətbiq mövzusu eyni id/başlıqlı məqalənin mətnini yeniləyir (tarix, şəkil, rəng qalır), yenisi əlavə olunur
+            (m.value || []).forEach(t => {
+                const i = stat.findIndex(a => a.id === t.id || a.title === t.title);
+                if (i < 0) stat.push(t);
+                else stat[i] = Object.assign({}, stat[i], { title: t.title, summary: t.summary || stat[i].summary, blocks: t.blocks });
+            });
             const dyn = d.status === 'fulfilled' ? d.value : [];
             const hidden = new Set(dyn.filter(a => a.hidden).map(a => a.id));
             const shown = dyn.filter(a => !a.hidden);

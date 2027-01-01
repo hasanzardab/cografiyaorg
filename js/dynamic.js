@@ -48,6 +48,18 @@
         return fetch(CONTENT + name, { cache: 'no-cache' })
             .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
     }
+    // Tətbiq məzmunu: dərc tarixi (config.publish) çatmayan elementlər göstərilmir
+    window.appContent = {
+        base: CONTENT,
+        list: function (file, key) {
+            return Promise.all([getJson(file), getJson('config.json').catch(function () { return {}; })]).then(function (r) {
+                var publish = r[1].publish || {};
+                return (r[0][key] || []).filter(function (x) { return x && (publish[x.id] || '') <= today(); })
+                    .map(function (x) { return publish[x.id] ? Object.assign({ date: publish[x.id] }, x) : x; });
+            }).catch(function () { return []; });
+        },
+        url: function (u) { return typeof u === 'string' ? u.replace('file:///android_asset/', CONTENT) : u; }
+    };
     function today() {
         var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
         return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());

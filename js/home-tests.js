@@ -42,10 +42,18 @@
 
     Promise.all([
         fetch('data/tests.json?t=' + Date.now(), { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
-        dynamicCards()
+        dynamicCards(),
+        window.appContent ? window.appContent.list('tests.json', 'tests') : []
     ])
-        .then(([data, dyn]) => {
-            const base = Array.isArray(data.items) ? data.items : [];
+        .then(([data, dyn, app]) => {
+            const site = Array.isArray(data.items) ? data.items : [];
+            const known = new Set(site.map(t => t.id));
+            const fresh = app.filter(t => !known.has(t.id)).reverse().map(t => ({
+                id: t.id, title: t.title, cat: 'imtahan', url: 'quizzes.html?exam=' + encodeURIComponent(t.id),
+                meta: (t.questions || []).length + ' sual' + (t.timeSec ? ' · ' + Math.round(t.timeSec / 60) + ' dəq' : ''),
+                description: t.desc || ''
+            }));
+            const base = fresh.concat(site);
             const seen = new Set(dyn.map(t => t.id));
             const items = dyn.filter(t => !t.tombstone).concat(base.filter(t => !seen.has(t.id))).filter(t => t && t.title && t.cat).slice(0, 4);
             if (!items.length) throw new Error('boş');
