@@ -241,6 +241,7 @@
 
     const fromApp = (window.appContent ? window.appContent.list('knowledge.json', 'topics') : Promise.resolve([])).then(list => list.map(t => ({
         id: t.id, title: t.title, summary: t.summary, tag: t.section, read: t.readMin, date: t.date,
+        image: t.image ? window.appContent.url(t.image) : undefined,
         blocks: (t.blocks || []).map(b => b.type === 'term' ? { type: 'p', text: '**' + b.term + '** — ' + b.definition }
             : b.type === 'image' ? Object.assign({}, b, { src: window.appContent.url(b.src) }) : b)
     })));
@@ -253,7 +254,7 @@
             (m.value || []).forEach(t => {
                 const i = stat.findIndex(a => a.id === t.id || a.title === t.title);
                 if (i < 0) stat.push(t);
-                else stat[i] = Object.assign({}, stat[i], { title: t.title, summary: t.summary || stat[i].summary, blocks: t.blocks });
+                else stat[i] = Object.assign({}, stat[i], { title: t.title, summary: t.summary || stat[i].summary, image: t.image || stat[i].image, blocks: t.blocks });
             });
             const dyn = d.status === 'fulfilled' ? d.value : [];
             const hidden = new Set(dyn.filter(a => a.hidden).map(a => a.id));
